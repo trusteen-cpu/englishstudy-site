@@ -1,5 +1,5 @@
 {
-  "_help": "마스터 영어 첫 화면의 12개 메뉴. 항목에 내용을 올리면 그 항목의 url만 채우면 된다. url이 비어 있으면 '준비 중' 화면으로 간다. lock: true 를 붙이면 🔒 교재 표시(worker.js APPS에도 넣어야 실제로 잠김). more 는 같은 항목 안의 추가 연결.",
+  "_help": "마스터 영어 첫 화면의 공부 메뉴(14개). 항목에 내용을 올리면 그 항목의 url만 채우면 된다. url이 비어 있으면 '준비 중' 화면으로 간다. lock: true 를 붙이면 🔒 교재 표시(worker.js APPS에도 넣어야 실제로 잠김). more 는 같은 항목 안의 추가 연결.",
   "groups": [
     { "id": "vocabulary", "title": "Vocabulary", "ko": "단어", "icon": "🔤", "color": "#D8573C", "items": [
       { "name": "초급 단어", "note": "기초 단어 1000", "url": "/apps/words-1000-basic/" },
@@ -61,6 +61,18 @@
       { "name": "문장 만들기", "url": "" },
       { "name": "일기 · 이메일 쓰기", "url": "" },
       { "name": "에세이 쓰기", "url": "" }
+    ]},
+    { "id": "documentary", "title": "Documentary", "ko": "다큐멘터리", "icon": "🌍", "color": "#2E7D5B", "items": [
+      { "name": "자연 · 동물", "url": "" },
+      { "name": "과학 · 우주", "url": "" },
+      { "name": "역사", "url": "" },
+      { "name": "인물 · 전기", "url": "" }
+    ]},
+    { "id": "play", "title": "영어 연극 대본", "ko": "Play Scripts", "icon": "🎭", "color": "#A23B72", "items": [
+      { "name": "어린이 연극", "url": "" },
+      { "name": "짧은 촌극 (Skits)", "url": "" },
+      { "name": "명작 동화 각색", "url": "" },
+      { "name": "셰익스피어", "url": "" }
     ]}
   ]
 }

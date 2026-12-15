@@ -143,7 +143,7 @@ a{color:inherit}
 .bunting span{position:relative;width:38px;height:40px;flex:0 0 38px;clip-path:polygon(0 0,100% 0,50% 100%);display:grid;place-items:start center;padding-top:4px;font-family:var(--serif);font-weight:800;font-size:16px;color:#fff}
 .bunting::before{content:"";position:absolute}
 @media (max-width:760px){.deco{min-height:240px}.bunting span{width:30px;flex-basis:30px;font-size:13px}}
-/* ── 12개 공부 메뉴 (menu.json) ── */
+/* ── 공부 메뉴 (menu.json) ── */
 .mhead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding-block:30px 14px}
 .mhead h2{font-family:var(--serif);font-weight:800;font-size:24px;margin:0}
 .mhead span{color:var(--ink-3);font-size:13.5px}
@@ -239,7 +239,7 @@ a{color:inherit}
   </section>
 
   <section id="study" aria-labelledby="mTitle">
-    <div class="mhead"><h2 id="mTitle">📚 공부 메뉴</h2><span>열두 갈래 · 하나씩 채워 갑니다</span></div>
+    <div class="mhead"><h2 id="mTitle">📚 공부 메뉴</h2><span>열네 갈래 · 하나씩 채워 갑니다</span></div>
     <nav class="mjump" id="mjump" aria-label="메뉴 바로 가기"></nav>
     <div class="mgrid" id="mgrid"></div>
   </section>
@@ -279,7 +279,7 @@ a{color:inherit}
 </div>
 
 <script>
-/* 12개 공부 메뉴 — menu.json 을 읽어 카드로 늘어놓는다 */
+/* 공부 메뉴 — menu.json 을 읽어 카드로 늘어놓는다 */
 (function(){
   const esc = t => String(t||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const soon = (g,it) => "/soon/?g=" + encodeURIComponent(g.id) + "&t=" + encodeURIComponent(it.name);
