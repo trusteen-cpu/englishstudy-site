@@ -2,10 +2,10 @@
   "_help": "마스터 영어 첫 화면의 12개 메뉴. 항목에 내용을 올리면 그 항목의 url만 채우면 된다. url이 비어 있으면 '준비 중' 화면으로 간다. lock: true 는 체험·코드가 필요한 교재. more 는 같은 항목 안의 추가 연결.",
   "groups": [
     { "id": "vocabulary", "title": "Vocabulary", "ko": "단어", "icon": "🔤", "color": "#D8573C", "items": [
-      { "name": "초급 단어", "note": "기초 단어 1000", "url": "/apps/words-1000-basic/", "lock": true },
-      { "name": "중급 단어", "note": "핵심 단어 1000", "url": "/apps/words-1000-mid/", "lock": true,
+      { "name": "초급 단어", "note": "기초 단어 1000", "url": "/apps/words-1000-basic/" },
+      { "name": "중급 단어", "note": "핵심 단어 1000", "url": "/apps/words-1000-mid/",
         "more": [ { "name": "중상급 2000", "url": "/apps/words-2000/" } ] },
-      { "name": "고급 단어", "note": "단어 마스터 5000", "url": "/apps/words-5000/", "lock": true }
+      { "name": "고급 단어", "note": "단어 마스터 5000", "url": "/apps/words-5000/" }
     ]},
     { "id": "reading", "title": "Reading", "ko": "읽기", "icon": "📖", "color": "#2F6B57", "items": [
       { "name": "동화책", "url": "" },

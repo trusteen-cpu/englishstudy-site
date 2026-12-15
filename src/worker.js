@@ -2,7 +2,8 @@
 // /apps/<교재>/... 는 산 사람(코드)이나 체험 중인 사람만 연다. 나머지 파일은 그대로 내보낸다.
 // 필요한 설정: KV 바인딩 KV, 비밀 값 SECRET(서명용)·ADMIN_KEY(코드 발급 화면 열쇠)
 
-const APPS = ["voa", "words-1000-mid", "words-1000-basic", "words-2000", "words-5000"];
+// 단어 앱(words-*)은 2026-12-16부터 누구나 무료로 연다 — 잠그는 교재는 여기 있는 것만
+const APPS = ["voa"];
 const DAY = 24 * 3600 * 1000;
 const TRIAL_MS = 1 * DAY;            // 1일 체험
 const TRIAL_AGAIN_MS = 30 * DAY;     // 같은 곳(네트워크)에서 같은 교재 체험은 30일에 한 번
