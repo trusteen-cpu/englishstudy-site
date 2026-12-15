@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>영어 동화 50편 · 마스터 영어</title>
+<meta property="og:title" content="영어 동화 50편 · 마스터 영어">
+<meta property="og:description" content="피터 래빗·이솝·그림·안데르센 — 원어민 목소리로 읽어 주는 영어 동화">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+[hidden]{display:none!important}
+:root{
+  --ground:#EEF1EC; --paper:#FBFCF9; --ink:#16241F; --ink-2:#4A5A53; --ink-3:#7F8C86; --line:#CBD4CE;
+  --mark:#F2D23C; --hl:rgba(242,210,60,.55); --focus:#2F6B57; --accent:#2F6B57;
+  --serif:"Literata",Georgia,"Times New Roman",serif;
+  --sans:"IBM Plex Sans KR","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;
+  --shadow:0 1px 0 rgba(22,36,31,.06),0 10px 24px -14px rgba(22,36,31,.28);
+}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--ground:#111916;--paper:#18221E;--ink:#E6EDE8;--ink-2:#AFBDB6;--ink-3:#7E8D86;--line:#2B3833;--hl:rgba(231,199,53,.32)}}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--ground);color:var(--ink);font-family:var(--sans);display:flex;flex-direction:column}
+a{color:inherit}
+/* 머리 */
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:var(--paper);border-bottom:1px solid var(--line);flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:var(--mark);color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;box-shadow:0 4px 12px -6px rgba(0,0,0,.4);white-space:nowrap}
+.top h1{margin:0;font-size:18px;font-weight:700;line-height:1.2}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:var(--ink-3)}
+.top .sp{flex:1}
+.menu-btn{display:none;font:inherit;font-weight:700;font-size:14px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:10px;padding:8px 12px;cursor:pointer}
+/* 두 칸 */
+.main{flex:1;display:grid;grid-template-columns:300px 1fr;min-height:0}
+.side{border-right:1px solid var(--line);background:var(--paper);overflow:auto;padding:12px 10px 30px}
+.search{width:100%;font:inherit;font-size:14px;padding:9px 11px;border:1.5px solid var(--line);border-radius:10px;background:var(--ground);color:var(--ink);margin-bottom:8px}
+.grp{margin:14px 6px 4px;font-size:12px;font-weight:700;color:var(--ink-3);letter-spacing:.03em;text-transform:uppercase}
+.side ol{list-style:none;margin:0;padding:0}
+.side li a{display:flex;gap:9px;align-items:baseline;padding:8px 9px;border-radius:9px;text-decoration:none;font-size:14.5px;line-height:1.35}
+.side li a:hover{background:var(--ground)}
+.side li a.on{background:var(--accent);color:#fff}
+.side li a.on .mn{color:rgba(255,255,255,.8)}
+.side .no{flex:none;width:24px;text-align:right;font-weight:700;font-size:12.5px;color:var(--ink-3)}
+.side li a.on .no{color:#fff}
+.side .tt{flex:1}
+.side .mn{flex:none;font-size:11.5px;color:var(--ink-3)}
+.side li a.done .tt::after{content:" ✓";color:var(--focus);font-weight:700}
+/* 본문 */
+.read{overflow:auto;padding:26px clamp(16px,5vw,64px) 120px;scroll-behavior:smooth}
+.page{max-width:760px;margin:0 auto}
+.meta{font-size:13px;color:var(--ink-3);font-weight:600}
+.page h2{font-family:var(--serif);font-size:clamp(26px,4vw,36px);line-height:1.2;margin:6px 0 4px}
+.by{font-family:var(--serif);font-style:italic;color:var(--ink-2);margin:0 0 18px}
+.story p{font-family:var(--serif);font-size:var(--fs,20px);line-height:1.75;margin:0 0 .9em}
+.s{cursor:pointer;border-radius:5px;padding:1px 1px;transition:background .15s}
+.s:hover{background:rgba(47,107,87,.10)}
+.s.now{background:var(--hl);box-shadow:0 0 0 2px var(--hl)}
+.credit{margin-top:34px;padding-top:14px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--ink-3);line-height:1.6}
+.navs{display:flex;gap:10px;margin-top:18px}
+.navs button{flex:1;font:inherit;font-weight:600;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:11px;padding:11px;cursor:pointer}
+/* 아래 재생 막대 */
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line);box-shadow:0 -8px 20px -14px rgba(0,0,0,.35);z-index:5}
+.bar button,.bar select{font:inherit;font-size:14px;font-weight:700;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:11px;padding:9px 13px;cursor:pointer}
+.bar .play{background:var(--accent);border-color:var(--accent);color:#fff;min-width:118px}
+.bar label{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;color:var(--ink-2)}
+.bar .pos{font-size:12.5px;color:var(--ink-3);min-width:70px;text-align:center}
+@media (max-width:820px){
+  .main{grid-template-columns:1fr}
+  .side{position:fixed;inset:57px 0 0 0;z-index:6;border-right:0;transform:translateX(-102%);transition:transform .2s}
+  body.list .side{transform:none}
+  .menu-btn{display:inline-block}
+  .top h1 small{display:none}
+  .bar .pos{display:none}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-reading">🏠 홈</a>
+  <h1>📚 영어 동화 50편<small>Story Time · 원어민 목소리로 읽어 줘요</small></h1>
+  <span class="sp"></span>
+  <button class="menu-btn" id="menuBtn">📖 목록</button>
+</header>
+<div class="main">
+  <nav class="side" id="side" aria-label="동화 목록">
+    <input class="search" id="q" type="search" placeholder="제목 찾기 (예: rabbit)">
+    <div id="list"></div>
+  </nav>
+  <main class="read" id="read">
+    <article class="page" id="page"><p class="meta">불러오는 중…</p></article>
+  </main>
+</div>
+<div class="bar" role="toolbar" aria-label="읽어 주기">
+  <button id="prev" title="앞 문장">⏮</button>
+  <button class="play" id="play">▶ 읽어 주기</button>
+  <button id="next" title="다음 문장">⏭</button>
+  <select id="rate" title="빠르기">
+    <option value="0.75">느리게 0.75×</option><option value="0.9">조금 느리게 0.9×</option>
+    <option value="1" selected>보통 1×</option><option value="1.15">조금 빠르게 1.15×</option>
+  </select>
+  <label title="한 문장 읽고 잠시 멈춤 — 따라 말하기"><input type="checkbox" id="echo"> 따라 말하기</label>
+  <select id="fs" title="글자 크기"><option value="17">가</option><option value="20" selected>가+</option><option value="24">가++</option></select>
+  <span class="pos" id="pos"></span>
+</div>
+<script>
+const AUDIO = "https://audio.urantiareaders.com/englishstudy/stories/";
+const GROUPS = [
+  ["Beatrix Potter", "🐰 베아트릭스 포터"], ["Joseph Jacobs", "🏰 영국 옛이야기"], ["Brothers Grimm", "🌲 그림 형제"],
+  ["Hans Christian Andersen", "🦢 안데르센"], ["Rudyard Kipling", "🐘 키플링 · 그렇고 그런 이야기"], ["Aesop", "🦊 이솝 우화"]];
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let S = [], cur = null, sents = [], idx = 0, playing = false, timer = 0;
+const audio = new Audio(), pre = new Audio();
+audio.preload = "auto";
+const DONE = (() => { try { return new Set(JSON.parse(localStorage.getItem("stories.done") || "[]")); } catch(e) { return new Set(); } })();
+const mins = w => Math.max(1, Math.round(w / 130));
+
+fetch("stories.json").then(r => r.json()).then(d => {
+  S = d; drawList();
+  const want = location.hash.slice(1) || (() => { try { return localStorage.getItem("stories.last"); } catch(e) {} })();
+  open(S.find(s => s.id === want) ? want : S[0].id, false);
+});
+
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = GROUPS.map(([a, label]) => {
+    const items = S.map((s, i) => [s, i]).filter(([s]) => s.author === a && (!q || s.title.toLowerCase().includes(q)));
+    if (!items.length) return "";
+    return `<div class="grp">${label}</div><ol>${items.map(([s, i]) =>
+      `<li><a href="#${s.id}" data-id="${s.id}" class="${cur && cur.id === s.id ? "on" : ""} ${DONE.has(s.id) ? "done" : ""}">
+        <span class="no">${i + 1}</span><span class="tt">${esc(s.title)}</span><span class="mn">${mins(s.words)}분</span></a></li>`).join("")}</ol>`;
+  }).join("") || `<p class="meta" style="padding:8px">찾는 제목이 없어요.</p>`;
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-id]"); if (!a) return;
+  e.preventDefault(); open(a.dataset.id, true); document.body.classList.remove("list");
+});
+$("menuBtn").onclick = () => document.body.classList.toggle("list");
+addEventListener("hashchange", () => { const id = location.hash.slice(1); if (id && (!cur || cur.id !== id) && S.find(s => s.id === id)) open(id, false); });
+
+function open(id, push){
+  stop();
+  cur = S.find(s => s.id === id); const n = S.indexOf(cur);
+  if (push) history.replaceState(null, "", "#" + id);
+  try { localStorage.setItem("stories.last", id); } catch(e) {}
+  document.title = cur.title + " · 영어 동화 50편";
+  sents = []; let k = 0;
+  const body = cur.paras.map(p => "<p>" + p.map(t => { sents.push(t); return `<span class="s" data-k="${k++}">${esc(t)}</span>`; }).join(" ") + "</p>").join("");
+  $("page").innerHTML = `
+    <p class="meta">No. ${n + 1} · ${cur.words.toLocaleString()} words · 약 ${mins(cur.words)}분</p>
+    <h2>${esc(cur.title)}</h2><p class="by">by ${esc(cur.author)}</p>
+    <div class="story" id="story">${body}</div>
+    <div class="navs">${n > 0 ? `<button data-go="${S[n-1].id}">← ${esc(S[n-1].title)}</button>` : ""}${n < S.length - 1 ? `<button data-go="${S[n+1].id}">${esc(S[n+1].title)} →</button>` : ""}</div>
+    <p class="credit">이 이야기는 저작권이 끝난 책(Public Domain)에서 가져왔습니다 — Project Gutenberg eBook #${cur.gutenberg}.<br>문장을 누르면 그 문장부터 읽어 줍니다. 읽어 주는 목소리: 미국 영어 여성(Aria).</p>`;
+  idx = 0; mark(); drawList();
+  $("read").scrollTop = 0;
+  const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+}
+$("page").addEventListener("click", e => {
+  const g = e.target.closest("[data-go]"); if (g) { open(g.dataset.go, true); return; }
+  const s = e.target.closest(".s"); if (!s) return;
+  idx = +s.dataset.k; play();
+});
+
+const src = k => AUDIO + cur.id + "/s" + String(k + 1).padStart(3, "0") + ".mp3";
+function mark(){
+  document.querySelectorAll(".s.now").forEach(x => x.classList.remove("now"));
+  const el = document.querySelector(`.s[data-k="${idx}"]`);
+  if (el && playing) { el.classList.add("now"); el.scrollIntoView({block:"center", behavior:"smooth"}); }
+  $("pos").textContent = sents.length ? `${idx + 1} / ${sents.length}` : "";
+  $("play").textContent = playing ? "⏸ 멈춤" : (idx > 0 ? "▶ 이어 읽기" : "▶ 읽어 주기");
+}
+function play(){
+  clearTimeout(timer); playing = true;
+  audio.src = src(idx); audio.playbackRate = +$("rate").value;
+  audio.play().catch(() => { playing = false; mark(); });
+  if (idx + 1 < sents.length) pre.src = src(idx + 1);
+  mark();
+}
+function stop(){ playing = false; clearTimeout(timer); audio.pause(); mark(); }
+audio.addEventListener("ended", () => {
+  if (!playing) return;
+  if (idx + 1 >= sents.length) {
+    playing = false; DONE.add(cur.id);
+    try { localStorage.setItem("stories.done", JSON.stringify([...DONE])); } catch(e) {}
+    idx = 0; mark(); drawList(); $("play").textContent = "🎉 다 읽었어요 · 다시"; return;
+  }
+  idx++;
+  const gap = $("echo").checked ? Math.min(9000, Math.max(1500, audio.duration * 1000 / audio.playbackRate + 600)) : 250;
+  mark(); timer = setTimeout(play, gap);
+});
+audio.addEventListener("error", () => { if (playing) { playing = false; mark(); $("pos").textContent = "소리를 불러오지 못했어요"; } });
+$("play").onclick = () => playing ? stop() : play();
+$("prev").onclick = () => { idx = Math.max(0, idx - 1); playing ? play() : mark(); };
+$("next").onclick = () => { idx = Math.min(sents.length - 1, idx + 1); playing ? play() : mark(); };
+$("rate").onchange = () => { audio.playbackRate = +$("rate").value; };
+$("fs").onchange = () => document.documentElement.style.setProperty("--fs", $("fs").value + "px");
+addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
+  if (e.code === "Space") { e.preventDefault(); $("play").click(); }
+  if (e.key === "ArrowRight") $("next").click();
+  if (e.key === "ArrowLeft") $("prev").click();
+});
+</script>
+</body>
+</html>
