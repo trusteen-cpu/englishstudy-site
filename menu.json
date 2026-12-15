@@ -25,7 +25,7 @@
     ]},
     { "id": "songs", "title": "Songs", "ko": "노래", "icon": "🎵", "color": "#7A3E6E", "items": [
       { "name": "Children songs", "url": "" },
-      { "name": "Pop songs", "url": "" }
+      { "name": "Pop songs", "note": "추억의 팝송 · 공식 영상과 표현 해설", "url": "/apps/pop-songs/" }
     ]},
     { "id": "drama", "title": "Drama English", "ko": "미드·영화 영어", "icon": "🎬", "color": "#B23A48", "items": [
       { "name": "미드 명장면", "url": "" },
