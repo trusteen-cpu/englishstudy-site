@@ -38,7 +38,7 @@
       { "name": "수능 · 공무원 영어", "url": "" }
     ]},
     { "id": "news", "title": "News English", "ko": "뉴스 영어", "icon": "📰", "color": "#4A5A53", "items": [
-      { "name": "VOA Learning English", "note": "뉴스로 듣고 따라 말하기", "url": "/apps/voa/" },
+      { "name": "VOA Learning English", "note": "뉴스 영상 231편 · 6개 분야", "url": "/apps/voa-video/" },
       { "name": "헤드라인 읽기", "url": "" },
       { "name": "시사 표현", "url": "" }
     ]},
