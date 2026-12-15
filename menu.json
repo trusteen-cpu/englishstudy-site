@@ -15,7 +15,8 @@
     { "id": "listening", "title": "Listening", "ko": "듣기", "icon": "🎧", "color": "#1F5E8C", "items": [
       { "name": "News", "url": "" },
       { "name": "TED", "url": "" },
-      { "name": "Podcast", "url": "" }
+      { "name": "Podcast", "url": "" },
+      { "name": "VOA Learning English", "note": "뉴스 영상 231편 · 6개 분야", "url": "/apps/voa-video/" }
     ]},
     { "id": "speaking", "title": "Speaking", "ko": "말하기", "icon": "🗣️", "color": "#C9822B", "items": [
       { "name": "VOA shadowing", "note": "문장마다 세 번 따라 말하기", "url": "/apps/voa/" },
