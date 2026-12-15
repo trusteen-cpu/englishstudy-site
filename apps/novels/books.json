@@ -1,0 +1,563 @@
+{
+"groups": [
+{
+"id": "holmes",
+"label": "🔎 셜록 홈즈"
+},
+{
+"id": "adv",
+"label": "⚔️ 모험 · 미스터리"
+},
+{
+"id": "uk",
+"label": "🎩 영국 소설"
+},
+{
+"id": "us",
+"label": "🗽 미국 소설"
+},
+{
+"id": "short",
+"label": "📜 단편 · 민담"
+}
+],
+"books": [
+{
+"id": "study-in-scarlet",
+"title": "A Study in Scarlet",
+"author": "Arthur Conan Doyle",
+"year": 1887,
+"g": "holmes",
+"words": 43186,
+"chapters": 14,
+"src": [
+244
+]
+},
+{
+"id": "sign-of-four",
+"title": "The Sign of the Four",
+"author": "Arthur Conan Doyle",
+"year": 1890,
+"g": "holmes",
+"words": 42919,
+"chapters": 12,
+"src": [
+2097
+]
+},
+{
+"id": "adventures-holmes",
+"title": "The Adventures of Sherlock Holmes",
+"author": "Arthur Conan Doyle",
+"year": 1892,
+"g": "holmes",
+"words": 104347,
+"chapters": 14,
+"src": [
+1661
+]
+},
+{
+"id": "memoirs-holmes",
+"title": "The Memoirs of Sherlock Holmes",
+"author": "Arthur Conan Doyle",
+"year": 1894,
+"g": "holmes",
+"words": 95375,
+"chapters": 12,
+"src": [
+834
+]
+},
+{
+"id": "hound-baskervilles",
+"title": "The Hound of the Baskervilles",
+"author": "Arthur Conan Doyle",
+"year": 1902,
+"g": "holmes",
+"words": 59020,
+"chapters": 15,
+"src": [
+2852
+]
+},
+{
+"id": "return-holmes",
+"title": "The Return of Sherlock Holmes",
+"author": "Arthur Conan Doyle",
+"year": 1905,
+"g": "holmes",
+"words": 111846,
+"chapters": 24,
+"src": [
+108
+]
+},
+{
+"id": "valley-of-fear",
+"title": "The Valley of Fear",
+"author": "Arthur Conan Doyle",
+"year": 1915,
+"g": "holmes",
+"words": 57438,
+"chapters": 15,
+"src": [
+3289
+]
+},
+{
+"id": "his-last-bow",
+"title": "His Last Bow",
+"author": "Arthur Conan Doyle",
+"year": 1917,
+"g": "holmes",
+"words": 58757,
+"chapters": 8,
+"src": [
+2350
+]
+},
+{
+"id": "case-book-holmes",
+"title": "The Case-Book of Sherlock Holmes",
+"author": "Arthur Conan Doyle",
+"year": 1927,
+"g": "holmes",
+"words": 82638,
+"chapters": 13,
+"src": [
+69700
+]
+},
+{
+"id": "gulliver",
+"title": "Gulliver's Travels",
+"author": "Jonathan Swift",
+"year": 1726,
+"g": "adv",
+"words": 102921,
+"chapters": 39,
+"src": [
+829
+]
+},
+{
+"id": "monte-cristo",
+"title": "The Count of Monte Cristo",
+"author": "Alexandre Dumas",
+"year": 1844,
+"g": "adv",
+"words": 459759,
+"chapters": 117,
+"src": [
+1184
+]
+},
+{
+"id": "strange-disappearance",
+"title": "A Strange Disappearance",
+"author": "Anna Katharine Green",
+"year": 1880,
+"g": "adv",
+"words": 51175,
+"chapters": 20,
+"src": [
+1167
+]
+},
+{
+"id": "dracula",
+"title": "Dracula",
+"author": "Bram Stoker",
+"year": 1897,
+"g": "adv",
+"words": 160460,
+"chapters": 28,
+"src": [
+345
+]
+},
+{
+"id": "invisible-man",
+"title": "The Invisible Man",
+"author": "H. G. Wells",
+"year": 1897,
+"g": "adv",
+"words": 48164,
+"chapters": 28,
+"src": [
+5230
+]
+},
+{
+"id": "bid-for-fortune",
+"title": "A Bid for Fortune",
+"author": "Guy Boothby",
+"year": 1895,
+"g": "adv",
+"words": 85057,
+"chapters": 16,
+"src": [
+21640
+]
+},
+{
+"id": "kim",
+"title": "Kim",
+"author": "Rudyard Kipling",
+"year": 1901,
+"g": "adv",
+"words": 104503,
+"chapters": 15,
+"src": [
+2226
+]
+},
+{
+"id": "call-of-the-wild",
+"title": "The Call of the Wild",
+"author": "Jack London",
+"year": 1903,
+"g": "adv",
+"words": 31716,
+"chapters": 7,
+"src": [
+215
+]
+},
+{
+"id": "tarzan",
+"title": "Tarzan of the Apes",
+"author": "Edgar Rice Burroughs",
+"year": 1912,
+"g": "adv",
+"words": 85499,
+"chapters": 28,
+"src": [
+78
+]
+},
+{
+"id": "jane-eyre",
+"title": "Jane Eyre",
+"author": "Charlotte Brontë",
+"year": 1847,
+"g": "uk",
+"words": 185267,
+"chapters": 39,
+"src": [
+1260
+]
+},
+{
+"id": "tale-of-two-cities",
+"title": "A Tale of Two Cities",
+"author": "Charles Dickens",
+"year": 1859,
+"g": "uk",
+"words": 135423,
+"chapters": 45,
+"src": [
+98
+]
+},
+{
+"id": "heart-of-darkness",
+"title": "Heart of Darkness",
+"author": "Joseph Conrad",
+"year": 1899,
+"g": "uk",
+"words": 37904,
+"chapters": 5,
+"src": [
+219
+]
+},
+{
+"id": "lord-jim",
+"title": "Lord Jim",
+"author": "Joseph Conrad",
+"year": 1900,
+"g": "uk",
+"words": 129133,
+"chapters": 45,
+"src": [
+5658
+]
+},
+{
+"id": "way-of-all-flesh",
+"title": "The Way of All Flesh",
+"author": "Samuel Butler",
+"year": 1903,
+"g": "uk",
+"words": 162054,
+"chapters": 87,
+"src": [
+2084
+]
+},
+{
+"id": "nostromo",
+"title": "Nostromo",
+"author": "Joseph Conrad",
+"year": 1904,
+"g": "uk",
+"words": 167754,
+"chapters": 31,
+"src": [
+2021
+]
+},
+{
+"id": "secret-agent",
+"title": "The Secret Agent",
+"author": "Joseph Conrad",
+"year": 1907,
+"g": "uk",
+"words": 90202,
+"chapters": 13,
+"src": [
+974
+]
+},
+{
+"id": "old-wives-tale",
+"title": "The Old Wives' Tale",
+"author": "Arnold Bennett",
+"year": 1908,
+"g": "uk",
+"words": 214635,
+"chapters": 29,
+"src": [
+5247
+]
+},
+{
+"id": "sons-and-lovers",
+"title": "Sons and Lovers",
+"author": "D. H. Lawrence",
+"year": 1913,
+"g": "uk",
+"words": 160026,
+"chapters": 23,
+"src": [
+217
+]
+},
+{
+"id": "good-soldier",
+"title": "The Good Soldier",
+"author": "Ford Madox Ford",
+"year": 1915,
+"g": "uk",
+"words": 75203,
+"chapters": 13,
+"src": [
+2775
+]
+},
+{
+"id": "rainbow",
+"title": "The Rainbow",
+"author": "D. H. Lawrence",
+"year": 1915,
+"g": "uk",
+"words": 185631,
+"chapters": 30,
+"src": [
+28948
+]
+},
+{
+"id": "portrait-artist",
+"title": "A Portrait of the Artist as a Young Man",
+"author": "James Joyce",
+"year": 1916,
+"g": "uk",
+"words": 84784,
+"chapters": 15,
+"src": [
+4217
+]
+},
+{
+"id": "women-in-love",
+"title": "Women in Love",
+"author": "D. H. Lawrence",
+"year": 1920,
+"g": "uk",
+"words": 180115,
+"chapters": 34,
+"src": [
+4240
+]
+},
+{
+"id": "ulysses",
+"title": "Ulysses",
+"author": "James Joyce",
+"year": 1922,
+"g": "uk",
+"words": 264866,
+"chapters": 44,
+"src": [
+4300
+]
+},
+{
+"id": "sister-carrie",
+"title": "Sister Carrie",
+"author": "Theodore Dreiser",
+"year": 1900,
+"g": "us",
+"words": 155992,
+"chapters": 48,
+"src": [
+233
+]
+},
+{
+"id": "wings-of-the-dove",
+"title": "The Wings of the Dove",
+"author": "Henry James",
+"year": 1902,
+"g": "us",
+"words": 184892,
+"chapters": 37,
+"src": [
+29452,
+30059
+]
+},
+{
+"id": "ambassadors",
+"title": "The Ambassadors",
+"author": "Henry James",
+"year": 1903,
+"g": "us",
+"words": 154761,
+"chapters": 18,
+"src": [
+432
+]
+},
+{
+"id": "golden-bowl",
+"title": "The Golden Bowl",
+"author": "Henry James",
+"year": 1904,
+"g": "us",
+"words": 204425,
+"chapters": 42,
+"src": [
+4264
+]
+},
+{
+"id": "house-of-mirth",
+"title": "The House of Mirth",
+"author": "Edith Wharton",
+"year": 1905,
+"g": "us",
+"words": 129141,
+"chapters": 29,
+"src": [
+284
+]
+},
+{
+"id": "magnificent-ambersons",
+"title": "The Magnificent Ambersons",
+"author": "Booth Tarkington",
+"year": 1918,
+"g": "us",
+"words": 99453,
+"chapters": 35,
+"src": [
+8867
+]
+},
+{
+"id": "winesburg-ohio",
+"title": "Winesburg, Ohio",
+"author": "Sherwood Anderson",
+"year": 1919,
+"g": "us",
+"words": 73916,
+"chapters": 25,
+"src": [
+416
+]
+},
+{
+"id": "main-street",
+"title": "Main Street",
+"author": "Sinclair Lewis",
+"year": 1920,
+"g": "us",
+"words": 166123,
+"chapters": 39,
+"src": [
+543
+]
+},
+{
+"id": "great-gatsby",
+"title": "The Great Gatsby",
+"author": "F. Scott Fitzgerald",
+"year": 1925,
+"g": "us",
+"words": 48118,
+"chapters": 9,
+"src": [
+64317
+]
+},
+{
+"id": "poe-tales",
+"title": "The Black Cat and Other Tales",
+"author": "Edgar Allan Poe",
+"year": 1845,
+"g": "short",
+"words": 94830,
+"chapters": 23,
+"src": [
+2148
+]
+},
+{
+"id": "tales-of-punjab",
+"title": "Tales of the Punjab",
+"author": "Flora Annie Steel",
+"year": 1894,
+"g": "short",
+"words": 77780,
+"chapters": 51,
+"src": [
+6145
+]
+},
+{
+"id": "jury-of-her-peers",
+"title": "A Jury of Her Peers",
+"author": "Susan Glaspell",
+"year": 1917,
+"g": "short",
+"words": 8395,
+"chapters": 1,
+"src": "pdf"
+},
+{
+"id": "cloud-dream",
+"title": "The Cloud Dream of the Nine (구운몽)",
+"author": "Kim Man-jung · tr. James S. Gale",
+"year": 1922,
+"g": "short",
+"words": 94839,
+"chapters": 23,
+"src": "pdf"
+}
+]
+}

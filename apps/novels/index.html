@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>영어 고전 소설 · 마스터 영어</title>
+<meta property="og:title" content="영어 고전 소설 45권 · 마스터 영어">
+<meta property="og:description" content="셜록 홈즈부터 개츠비까지 — 어려운 낱말에 마우스를 올리면 뜻이 보여요">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+[hidden]{display:none!important}
+:root{--ground:#EEF1EC;--paper:#FBFCF9;--ink:#16241F;--ink-2:#4A5A53;--ink-3:#7F8C86;--line:#CBD4CE;--mark:#F2D23C;--accent:#2F6B57;--word:#B45F06;
+  --serif:"Literata",Georgia,"Times New Roman",serif;--sans:"IBM Plex Sans KR","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--ground:#111916;--paper:#18221E;--ink:#E6EDE8;--ink-2:#AFBDB6;--ink-3:#7E8D86;--line:#2B3833;--word:#F0A54A}}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--ground);color:var(--ink);font-family:var(--sans);display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:var(--paper);border-bottom:1px solid var(--line);flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:var(--mark);color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;box-shadow:0 4px 12px -6px rgba(0,0,0,.4);white-space:nowrap}
+.top h1{margin:0;font-size:18px;line-height:1.2}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:var(--ink-3)}
+.top .sp{flex:1}
+.menu-btn{display:none;font:inherit;font-weight:700;font-size:14px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:10px;padding:8px 12px;cursor:pointer}
+.main{flex:1;display:grid;grid-template-columns:310px 1fr;min-height:0}
+.side{border-right:1px solid var(--line);background:var(--paper);overflow:auto;padding:12px 10px 30px}
+.search{width:100%;font:inherit;font-size:14px;padding:9px 11px;border:1.5px solid var(--line);border-radius:10px;background:var(--ground);color:var(--ink)}
+.grp{margin:14px 6px 4px;font-size:12px;font-weight:700;color:var(--ink-3);letter-spacing:.03em}
+.side ol{list-style:none;margin:0;padding:0}
+.side li a{display:block;padding:8px 10px;border-radius:9px;text-decoration:none;color:inherit;line-height:1.3}
+.side li a:hover{background:var(--ground)}
+.side li a.on{background:var(--accent);color:#fff}
+.side .tt{font-size:14.5px;font-weight:600}
+.side .au{display:block;font-size:12px;color:var(--ink-3);margin-top:2px}
+.side li a.on .au{color:rgba(255,255,255,.8)}
+.read{overflow:auto;padding:22px clamp(16px,5vw,64px) 60px}
+.page{max-width:760px;margin:0 auto}
+.meta{font-size:13px;color:var(--ink-3);font-weight:600;margin:0}
+.page h2{font-family:var(--serif);font-size:clamp(26px,4vw,36px);line-height:1.2;margin:6px 0 2px}
+.by{font-family:var(--serif);font-style:italic;color:var(--ink-2);margin:0 0 14px}
+.bar{position:sticky;top:-22px;z-index:3;display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--ground);padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:16px}
+.bar select,.bar button{font:inherit;font-size:14px;font-weight:600;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:10px;padding:8px 11px;cursor:pointer;max-width:100%}
+.bar #chap{flex:1;min-width:180px}
+.bar label{display:inline-flex;gap:6px;align-items:center;font-size:13.5px;font-weight:600;color:var(--ink-2)}
+.story h3{font-family:var(--serif);font-size:22px;margin:4px 0 16px}
+.story p{font-family:var(--serif);font-size:var(--fs,19px);line-height:1.8;margin:0 0 .9em}
+.story p.verse{white-space:pre-line;padding-left:1.4em;font-style:italic}
+.w{border-bottom:1.5px dotted var(--word);cursor:help}
+.w:hover,.w.on{background:rgba(180,95,6,.14);border-radius:3px}
+body.plain .w{border-bottom:0;cursor:auto}
+body.plain .w:hover{background:none}
+.tip{position:fixed;z-index:20;max-width:300px;background:#16241F;color:#fff;border-radius:11px;padding:10px 13px;font-size:14px;line-height:1.5;box-shadow:0 10px 24px -8px rgba(0,0,0,.5);pointer-events:none}
+.tip b{font-size:15.5px}
+.tip i{color:#9FB5AC;font-style:normal;font-size:12px;margin-left:5px}
+.tip .ko{display:block;color:#F2D23C;font-weight:700;margin-top:2px}
+.tip .en{display:block;color:#CFDAD5;font-size:12.5px;margin-top:3px}
+.navs{display:flex;gap:10px;margin-top:22px}
+.navs button{flex:1;font:inherit;font-weight:600;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:11px;padding:12px;cursor:pointer}
+.credit{margin-top:26px;padding-top:12px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--ink-3);line-height:1.6}
+.loading{color:var(--ink-3);padding:30px 0}
+@media (max-width:820px){
+  .main{grid-template-columns:1fr}
+  .side{position:fixed;inset:57px 0 0 0;z-index:6;border-right:0;transform:translateX(-102%);transition:transform .2s}
+  body.list .side{transform:none}
+  .menu-btn{display:inline-block}
+  .top h1 small{display:none}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-reading">🏠 홈</a>
+  <h1>📕 영어 고전 소설<small>어려운 낱말에 마우스를 올리면 뜻이 보여요</small></h1>
+  <span class="sp"></span>
+  <button class="menu-btn" id="menuBtn">📚 책 목록</button>
+</header>
+<div class="main">
+  <nav class="side" aria-label="책 목록">
+    <input class="search" id="q" type="search" placeholder="책 · 작가 찾기 (예: Holmes)">
+    <div id="list"></div>
+  </nav>
+  <main class="read" id="read">
+    <article class="page">
+      <p class="meta" id="meta"></p>
+      <h2 id="title">불러오는 중…</h2>
+      <p class="by" id="by"></p>
+      <div class="bar">
+        <button id="prev" title="앞 장">◀</button>
+        <select id="chap" aria-label="장 고르기"></select>
+        <button id="next" title="다음 장">▶</button>
+        <label title="어려운 낱말에 점선 밑줄"><input type="checkbox" id="hard" checked> 어려운 낱말</label>
+        <select id="fs" title="글자 크기"><option value="16">가</option><option value="19" selected>가+</option><option value="23">가++</option></select>
+      </div>
+      <div class="story" id="story"></div>
+      <div class="navs" id="navs"></div>
+      <p class="credit" id="credit"></p>
+    </article>
+  </main>
+</div>
+<div class="tip" id="tip" hidden></div>
+<script>
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let IDX = null, GL = {}, book = null, ci = 0;
+const cache = {};
+const store = (k, v) => { try { v === undefined ? 0 : localStorage.setItem(k, v); return localStorage.getItem(k); } catch(e) { return null; } };
+
+Promise.all([fetch("books.json").then(r => r.json()), fetch("glossary.json").then(r => r.json()).catch(() => ({}))]).then(([idx, gl]) => {
+  IDX = idx; GL = gl; drawList();
+  const [b, c] = (location.hash.slice(1) || store("novels.last") || "").split("/");
+  openBook(IDX.books.find(x => x.id === b) ? b : IDX.books[0].id, c ? +c : null);
+});
+
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = IDX.groups.map(g => {
+    const bs = IDX.books.filter(b => b.g === g.id && (!q || (b.title + " " + b.author).toLowerCase().includes(q)));
+    if (!bs.length) return "";
+    return `<div class="grp">${esc(g.label)}</div><ol>${bs.map(b =>
+      `<li><a href="#${b.id}" data-id="${b.id}" class="${book && book.id === b.id ? "on" : ""}"><span class="tt">${esc(b.title)}</span>
+       <span class="au">${esc(b.author)} · ${b.year} · ${b.chapters}장</span></a></li>`).join("")}</ol>`;
+  }).join("") || `<p class="meta" style="padding:8px">찾는 책이 없어요.</p>`;
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-id]"); if (!a) return;
+  e.preventDefault(); openBook(a.dataset.id); document.body.classList.remove("list");
+});
+$("menuBtn").onclick = () => document.body.classList.toggle("list");
+
+async function openBook(id, chap){
+  const info = IDX.books.find(b => b.id === id);
+  $("title").textContent = info.title; $("by").textContent = "by " + info.author + " (" + info.year + ")";
+  $("meta").textContent = `${info.words.toLocaleString()} words · ${info.chapters}장`;
+  $("story").innerHTML = `<p class="loading">책을 펴는 중…</p>`; $("navs").innerHTML = "";
+  book = cache[id] || (cache[id] = await fetch("books/" + id + ".json").then(r => r.json()));
+  drawList();
+  const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block: "nearest"});
+  $("chap").innerHTML = book.ch.map((c, i) => `<option value="${i}">${i + 1}. ${esc(c.t)}</option>`).join("");
+  const saved = store("novels.pos." + id);
+  openChap(chap != null ? chap : (saved ? +saved : 0));
+  $("credit").innerHTML = `저작권이 끝난 책(Public Domain)입니다 — ${Array.isArray(info.src) ? "Project Gutenberg eBook #" + info.src.join(", #") : "옛 판본 전자책"}.<br>
+    점선 밑줄 낱말은 마스터 영어 단어장(중급 1000 · 2000 · 5000)에 있는 낱말이에요. 마우스를 올리거나(폰에서는 누르면) 뜻이 보여요.`;
+}
+
+function openChap(i){
+  ci = Math.max(0, Math.min(book.ch.length - 1, i));
+  const c = book.ch[ci];
+  document.title = book.title + " — " + c.t;
+  history.replaceState(null, "", "#" + book.id + "/" + ci);
+  store("novels.last", book.id + "/" + ci); store("novels.pos." + book.id, ci);
+  $("chap").value = ci;
+  $("story").innerHTML = `<h3>${esc(c.t)}</h3>` + c.p.map(p => `<p${p.includes("\n") ? ' class="verse"' : ""}>${mark(p)}</p>`).join("");
+  const nb = (k, label) => `<button data-c="${k}">${label}</button>`;
+  $("navs").innerHTML = (ci > 0 ? nb(ci - 1, "◀ " + esc(book.ch[ci - 1].t)) : "") + (ci < book.ch.length - 1 ? nb(ci + 1, esc(book.ch[ci + 1].t) + " ▶") : "");
+  $("read").scrollTop = 0;
+}
+$("chap").onchange = () => openChap(+$("chap").value);
+$("prev").onclick = () => openChap(ci - 1);
+$("next").onclick = () => openChap(ci + 1);
+$("navs").addEventListener("click", e => { const b = e.target.closest("[data-c]"); if (b) openChap(+b.dataset.c); });
+$("fs").onchange = () => document.documentElement.style.setProperty("--fs", $("fs").value + "px");
+$("hard").onchange = () => document.body.classList.toggle("plain", !$("hard").checked);
+
+/* 어려운 낱말 찾기: 낱말 → 사전 꼴(기본형) */
+function base(w){
+  w = w.toLowerCase().replace(/[’']s$/, "");
+  if (GL[w]) return w;
+  const tries = [];
+  const dbl = s => /([bcdfgklmnprstvz])\1$/.test(s) ? s.slice(0, -1) : null;
+  if (w.endsWith("ies")) tries.push(w.slice(0, -3) + "y");
+  if (w.endsWith("es")) tries.push(w.slice(0, -2));
+  if (w.endsWith("s")) tries.push(w.slice(0, -1));
+  if (w.endsWith("ied")) tries.push(w.slice(0, -3) + "y");
+  if (w.endsWith("ed")) { const s = w.slice(0, -2); tries.push(s, s + "e", dbl(s)); }
+  if (w.endsWith("ing")) { const s = w.slice(0, -3); tries.push(s, s + "e", dbl(s)); }
+  if (w.endsWith("ily")) tries.push(w.slice(0, -3) + "y");
+  if (w.endsWith("ly")) { const s = w.slice(0, -2); tries.push(s, s + "le"); }
+  if (w.endsWith("er")) { const s = w.slice(0, -2); tries.push(s, s + "e", dbl(s)); }
+  if (w.endsWith("est")) { const s = w.slice(0, -3); tries.push(s, s + "e", dbl(s)); }
+  if (w.endsWith("ness")) tries.push(w.slice(0, -4));
+  for (const t of tries) if (t && GL[t]) return t;
+  return null;
+}
+function mark(p){
+  return esc(p).replace(/[A-Za-z][A-Za-z'’-]*[A-Za-z]/g, m => {
+    const k = m.length > 3 && base(m);
+    return k ? `<span class="w" data-k="${k}">${m}</span>` : m;
+  });
+}
+
+/* 뜻 풍선 */
+const tip = $("tip");
+function show(el){
+  if (document.body.classList.contains("plain")) return;
+  const g = GL[el.dataset.k]; if (!g) return;
+  tip.innerHTML = `<b>${esc(el.dataset.k)}</b>${g[1] ? `<i>${esc(g[1])}</i>` : ""}${g[0] ? `<span class="ko">${esc(g[0])}</span>` : ""}${g[2] ? `<span class="en">${esc(g[2])}</span>` : ""}`;
+  tip.hidden = false;
+  const r = el.getBoundingClientRect(), tw = tip.offsetWidth, th = tip.offsetHeight;
+  let x = Math.min(innerWidth - tw - 8, Math.max(8, r.left + r.width / 2 - tw / 2));
+  let y = r.top - th - 8; if (y < 8) y = r.bottom + 8;
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+  document.querySelectorAll(".w.on").forEach(x => x.classList.remove("on")); el.classList.add("on");
+}
+function hide(){ tip.hidden = true; document.querySelectorAll(".w.on").forEach(x => x.classList.remove("on")); }
+$("story").addEventListener("mouseover", e => { const w = e.target.closest(".w"); if (w) show(w); });
+$("story").addEventListener("mouseout", e => { if (e.target.closest(".w")) hide(); });
+$("story").addEventListener("click", e => { const w = e.target.closest(".w"); if (w) { e.stopPropagation(); show(w); } else hide(); });
+$("read").addEventListener("scroll", hide, {passive: true});
+document.addEventListener("click", e => { if (!e.target.closest(".w")) hide(); });
+addEventListener("keydown", e => {
+  if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
+  if (e.key === "ArrowRight") openChap(ci + 1);
+  if (e.key === "ArrowLeft") openChap(ci - 1);
+});
+</script>
+</body>
+</html>

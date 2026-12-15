@@ -10,7 +10,8 @@
     { "id": "reading", "title": "Reading", "ko": "읽기", "icon": "📖", "color": "#2F6B57", "items": [
       { "name": "동화책", "note": "영어 동화 50편 · 읽어 주기", "url": "/apps/stories/" },
       { "name": "미국 교과서", "url": "" },
-      { "name": "신문기사", "url": "" }
+      { "name": "신문기사", "url": "" },
+      { "name": "영어 고전 소설", "note": "45권 · 어려운 낱말 뜻 보기", "url": "/apps/novels/" }
     ]},
     { "id": "listening", "title": "Listening", "ko": "듣기", "icon": "🎧", "color": "#1F5E8C", "items": [
       { "name": "News", "url": "" },
