@@ -309,12 +309,12 @@ a{color:inherit}
 /* 새 교재는 이 목록 맨 끝에 한 줄 더하면 된다 (만든 순서)
    kind: "app"(움직이는 앱 · 1일 체험) / "file"(파일 자료 · 미리보기)   price: 올릴 때 정하는 가격 */
 const APPS = [
-  { title:"VOA 섀도잉", feat:["🎧 듣기","💬 자막·번역","🗣️ 따라 말하기"], desc:"미국의 소리 뉴스를 문장마다 세 번씩 따라 말하는 영상 교재.", skills:["듣기","말하기"], art:"wave", hue:"#1F5E8C", price:3000, url:"apps/voa/" },
 ].map(a => ({ kind:"app", ...a }));
 const ALL = ["듣기","말하기","읽기","쓰기"];
 const won = n => "₩" + n.toLocaleString("ko-KR");
 const grid = document.getElementById("grid");
-document.getElementById("count").textContent = `교재 ${APPS.length}종 · ${won(Math.min(...APPS.map(a=>a.price)))}부터`;
+if(APPS.length){ document.getElementById("count").textContent = `교재 ${APPS.length}종 · ${won(Math.min(...APPS.map(a=>a.price)))}부터`; }
+else { document.querySelectorAll(".steps,.shelfhead,#grid").forEach(el => el.hidden = true); }  /* 팔 교재가 없으면 선반을 숨김 */
 
 /* ▼▼ 입금 계좌 — 여기 세 줄만 직접 적어 넣으세요 ▼▼ */
 const OPEN = false;   /* 판매 시작 전: 체험·받기를 막고 "준비 중"으로 보여 줌. 신고·계좌 준비가 끝나면 true */

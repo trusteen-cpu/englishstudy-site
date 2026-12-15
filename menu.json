@@ -1,5 +1,5 @@
 {
-  "_help": "마스터 영어 첫 화면의 12개 메뉴. 항목에 내용을 올리면 그 항목의 url만 채우면 된다. url이 비어 있으면 '준비 중' 화면으로 간다. lock: true 는 체험·코드가 필요한 교재. more 는 같은 항목 안의 추가 연결.",
+  "_help": "마스터 영어 첫 화면의 12개 메뉴. 항목에 내용을 올리면 그 항목의 url만 채우면 된다. url이 비어 있으면 '준비 중' 화면으로 간다. lock: true 를 붙이면 🔒 교재 표시(worker.js APPS에도 넣어야 실제로 잠김). more 는 같은 항목 안의 추가 연결.",
   "groups": [
     { "id": "vocabulary", "title": "Vocabulary", "ko": "단어", "icon": "🔤", "color": "#D8573C", "items": [
       { "name": "초급 단어", "note": "기초 단어 1000", "url": "/apps/words-1000-basic/" },
@@ -18,7 +18,7 @@
       { "name": "Podcast", "url": "" }
     ]},
     { "id": "speaking", "title": "Speaking", "ko": "말하기", "icon": "🗣️", "color": "#C9822B", "items": [
-      { "name": "VOA shadowing", "note": "문장마다 세 번 따라 말하기", "url": "/apps/voa/", "lock": true },
+      { "name": "VOA shadowing", "note": "문장마다 세 번 따라 말하기", "url": "/apps/voa/" },
       { "name": "Mid English shadowing", "note": "미드 대사 따라 말하기", "url": "" }
     ]},
     { "id": "songs", "title": "Songs", "ko": "노래", "icon": "🎵", "color": "#7A3E6E", "items": [
@@ -37,7 +37,7 @@
       { "name": "수능 · 공무원 영어", "url": "" }
     ]},
     { "id": "news", "title": "News English", "ko": "뉴스 영어", "icon": "📰", "color": "#4A5A53", "items": [
-      { "name": "VOA Learning English", "note": "뉴스로 듣고 따라 말하기", "url": "/apps/voa/", "lock": true },
+      { "name": "VOA Learning English", "note": "뉴스로 듣고 따라 말하기", "url": "/apps/voa/" },
       { "name": "헤드라인 읽기", "url": "" },
       { "name": "시사 표현", "url": "" }
     ]},
