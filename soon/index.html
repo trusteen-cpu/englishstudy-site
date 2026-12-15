@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>준비 중 · 마스터 영어</title>
+<style>
+:root{--ground:#EEF1EC;--paper:#FBFCF9;--ink:#16241F;--ink-2:#4A5A53;--ink-3:#7F8C86;--line:#CBD4CE;--mark:#F2D23C;--c:#2F6B57}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--ground:#111916;--paper:#18221E;--ink:#E6EDE8;--ink-2:#AFBDB6;--ink-3:#7E8D86;--line:#2B3833}}
+body{margin:0;min-height:100vh;background:var(--ground);color:var(--ink);font-family:"IBM Plex Sans KR","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;padding:22px 18px;box-sizing:border-box}
+.home{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:var(--mark);color:#16241F;font-weight:800;font-size:16px;text-decoration:none;padding:11px 18px;border-radius:12px;box-shadow:0 6px 16px -8px rgba(0,0,0,.4)}
+.home:hover{filter:brightness(.96)}
+.box{margin-top:9vh;background:var(--paper);border-radius:18px;max-width:440px;width:100%;overflow:hidden;box-shadow:0 10px 24px -14px rgba(22,36,31,.4);text-align:center}
+.bar{height:8px;background:var(--c)}
+.in{padding:28px 24px 26px}
+.ic{font-size:44px}
+.grp{margin:10px 0 2px;color:var(--c);font-weight:700;font-size:14px;letter-spacing:.02em}
+h1{margin:0 0 12px;font-size:26px}
+p{margin:0 0 6px;color:var(--ink-2);line-height:1.65;font-size:15px}
+.st{display:inline-block;margin:6px 0 16px;border:2px dashed var(--line);border-radius:999px;padding:4px 14px;font-weight:700;color:var(--ink-3)}
+.sib{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:7px;justify-content:center}
+.sib a{display:block;font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 11px}
+.back{display:inline-block;margin-top:18px;color:var(--c);font-weight:600;text-decoration:none}
+</style>
+</head>
+<body>
+<a class="home" href="/">🏠 마스터 영어 홈</a>
+<div class="box">
+  <div class="bar"></div>
+  <div class="in">
+    <div class="ic" id="ic">🛠️</div>
+    <div class="grp" id="grp"></div>
+    <h1 id="t">준비 중</h1>
+    <div class="st">🛠️ 준비 중</div>
+    <p>이 자료는 지금 만들고 있습니다.</p>
+    <p>하나씩 채워 올리니 조금만 기다려 주세요.</p>
+    <ul class="sib" id="sib"></ul>
+    <a class="back" id="back" href="/#study">← 공부 메뉴로 돌아가기</a>
+  </div>
+</div>
+<script>
+const q = new URLSearchParams(location.search), gid = q.get("g"), t = q.get("t");
+const $ = id => document.getElementById(id);
+const esc = s => String(s||"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+if (t) { $("t").textContent = t; document.title = t + " · 준비 중 · 마스터 영어"; }
+fetch("/menu.json").then(r => r.json()).then(d => {
+  const i = (d.groups||[]).findIndex(g => g.id === gid); if (i < 0) return;
+  const g = d.groups[i];
+  document.documentElement.style.setProperty("--c", g.color);
+  $("ic").textContent = g.icon; $("grp").textContent = (i+1) + ". " + g.title + " · " + g.ko;
+  $("back").href = "/#m-" + g.id;
+  const others = (g.items||[]).filter(it => it.name !== t);
+  $("sib").innerHTML = others.map(it => {
+    const href = it.url || "/soon/?g=" + encodeURIComponent(g.id) + "&t=" + encodeURIComponent(it.name);
+    return `<li><a href="${esc(href)}">${esc(it.name)}${it.url ? "" : " · 준비 중"}</a></li>`;
+  }).join("");
+}).catch(()=>{});
+</script>
+</body>
+</html>
