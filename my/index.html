@@ -16,6 +16,7 @@ header .sp{flex:1}
 .mode button{font:inherit;font-weight:700;border:2px solid var(--line);background:var(--card);color:var(--soft);border-radius:999px;padding:7px 14px;cursor:pointer}
 .mode button.on[data-m=A]{background:var(--acc);border-color:var(--acc);color:#14202B}
 .mode button.on[data-m=B]{background:var(--b);border-color:var(--b);color:#14202B}
+.ctl #snd.warn{background:#E0563B;color:#fff;font-weight:700}
 .ctl button{font:inherit;border:0;background:var(--card);color:var(--ink);border-radius:8px;padding:7px 10px;cursor:pointer}
 .wrap{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 56px)}
 aside{background:var(--side);border-right:1px solid var(--line);padding:10px;overflow:auto;max-height:calc(100vh - 56px);position:sticky;top:56px}
@@ -66,7 +67,7 @@ main{padding:16px;min-width:0}
     <button data-m="A" title="고른 재생목록 안에서 끝없이 이어서 봅니다">A · 이 목록 반복</button>
     <button data-m="B" title="재생목록마다 가장 최신 영상 하나씩 돌아가며 봅니다">B · 최신 영상 돌기</button>
   </div>
-  <div class="ctl"><button id="prev" title="이전">⏮</button> <button id="next" title="다음">⏭</button></div>
+  <div class="ctl"><button id="prev" title="이전">⏮</button> <button id="next" title="다음">⏭</button> <button id="snd" title="소리 켜기">🔊 소리 켜기</button></div>
   <div class="sp"></div>
 </header>
 <div class="wrap">
@@ -210,6 +211,14 @@ function next(step = 1) {
 }
 function skip(pl) { return mode === "B" ? nextLatest(1) : play(pl, cur.idx + 1); }
 $("next").onclick = () => next(1);
+// 소리: 브라우저가 음소거로 자동 재생하면 풀어 주고, 안 풀리면 단추를 빨갛게 보여 준다
+function soundOn() {
+  if (!ready) return;
+  try { player.unMute(); if (player.getVolume() < 30) player.setVolume(100); } catch (e) {}
+  setTimeout(() => { try { $("snd").classList.toggle("warn", player.isMuted()); } catch (e) {} }, 400);
+}
+$("snd").onclick = () => { soundOn(); try { if (player.getPlayerState() !== 1) player.playVideo(); } catch (e) {} };
+document.addEventListener("click", () => { if (ready && player.isMuted && player.isMuted()) soundOn(); }, true);
 $("prev").onclick = () => next(-1);
 
 function setMode(m) {
@@ -232,7 +241,10 @@ window.onYouTubeIframeAPIReady = () => {
     playerVars: { rel: 0, modestbranding: 1, playsinline: 1, cc_lang_pref: "en" },
     events: {
       onReady: () => { ready = true; if (pendingId) player.cueVideoById(pendingId); },
-      onStateChange: e => { if (e.data === YT.PlayerState.ENDED) next(1); },
+      onStateChange: e => {
+        if (e.data === YT.PlayerState.ENDED) next(1);
+        if (e.data === YT.PlayerState.PLAYING) soundOn();
+      },
       onError: () => setTimeout(() => next(1), 800),
     },
   });
