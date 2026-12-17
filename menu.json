@@ -14,9 +14,9 @@
       { "name": "영어 고전 소설", "note": "45권 · 어려운 낱말 뜻 보기", "url": "/apps/novels/" }
     ]},
     { "id": "listening", "title": "Listening", "ko": "듣기", "icon": "🎧", "color": "#1F5E8C", "items": [
-      { "name": "News", "url": "" },
+      { "name": "News", "url": "/apps/news-video/", "note": "영어 뉴스 영상 · 해설" },
       { "name": "TED", "url": "/apps/ted/", "note": "주제별 TED 강연" },
-      { "name": "Podcast", "url": "" },
+      { "name": "Podcast", "url": "/apps/podcast/", "note": "짧은 학습 팟캐스트" },
       { "name": "VOA Learning English", "note": "뉴스 영상 231편 · 6개 분야", "url": "/apps/voa-video/" }
     ]},
     { "id": "speaking", "title": "Speaking", "ko": "말하기", "icon": "🗣️", "color": "#C9822B", "items": [
