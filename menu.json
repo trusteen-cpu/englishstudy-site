@@ -42,13 +42,13 @@
     ]},
     { "id": "news", "title": "News English", "ko": "뉴스 영어", "icon": "📰", "color": "#4A5A53", "items": [
       { "name": "VOA Learning English", "note": "뉴스 영상 231편 · 6개 분야", "url": "/apps/voa-video/" },
-      { "name": "헤드라인 읽기", "url": "" },
-      { "name": "시사 표현", "url": "" }
+      { "name": "헤드라인 읽기", "url": "/apps/headlines/", "note": "제목 문법 · 연습" },
+      { "name": "시사 표현", "url": "/apps/current-expressions/", "note": "분야별 뉴스 표현" }
     ]},
     { "id": "grammar", "title": "Grammar", "ko": "문법", "icon": "🧩", "color": "#5B6B2E", "items": [
       { "name": "기초 문법", "url": "" },
       { "name": "중급 문법", "url": "" },
-      { "name": "고급 문법 · 구문", "url": "" }
+      { "name": "고급 문법 · 구문", "url": "/apps/grammar-adv/", "note": "구문 분석 · 문제" }
     ]},
     { "id": "school", "title": "내신 영어", "ko": "School English", "icon": "🏫", "color": "#8A5A2B", "items": [
       { "name": "중학 내신", "url": "/apps/middle-school/", "note": "학년별 문법 · 독해 · 문제" },
