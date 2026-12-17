@@ -30,8 +30,8 @@
       { "name": "Pop songs", "note": "추억의 팝송 · 공식 영상과 표현 해설", "url": "/apps/pop-songs/" }
     ]},
     { "id": "drama", "title": "Drama English", "ko": "미드·영화 영어", "icon": "🎬", "color": "#B23A48", "items": [
-      { "name": "미드 명장면", "url": "" },
-      { "name": "영화 대사", "url": "" },
+      { "name": "미드 명장면", "url": "/apps/sitcom-scenes/", "note": "공식 클립 · 표현 해설" },
+      { "name": "영화 대사", "url": "/apps/movie-lines/", "note": "명대사 · 장면과 표현" },
       { "name": "미드 단골 표현", "url": "" }
     ]},
     { "id": "exam", "title": "TOEIC · TOEFL", "ko": "시험 영어", "icon": "📝", "color": "#3D5A80", "items": [
