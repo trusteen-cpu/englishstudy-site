@@ -15,7 +15,7 @@
     ]},
     { "id": "listening", "title": "Listening", "ko": "듣기", "icon": "🎧", "color": "#1F5E8C", "items": [
       { "name": "News", "url": "" },
-      { "name": "TED", "url": "" },
+      { "name": "TED", "url": "/apps/ted/", "note": "주제별 TED 강연" },
       { "name": "Podcast", "url": "" },
       { "name": "VOA Learning English", "note": "뉴스 영상 231편 · 6개 분야", "url": "/apps/voa-video/" }
     ]},
