@@ -68,8 +68,8 @@
     { "id": "documentary", "title": "Documentary", "ko": "다큐멘터리", "icon": "🌍", "color": "#2E7D5B", "items": [
       { "name": "자연 · 동물", "url": "" },
       { "name": "과학 · 우주", "url": "" },
-      { "name": "역사", "url": "" },
-      { "name": "인물 · 전기", "url": "" }
+      { "name": "역사", "url": "/apps/docu-history/", "note": "영상 · 해설 · 낱말" },
+      { "name": "인물 · 전기", "url": "/apps/docu-people/", "note": "영상 · 해설 · 낱말" }
     ]},
     { "id": "play", "title": "영어 연극 대본", "ko": "Play Scripts", "icon": "🎭", "color": "#A23B72", "items": [
       { "name": "어린이 연극", "url": "/apps/kids-plays/", "note": "짧은 어린이 영어 연극" },
