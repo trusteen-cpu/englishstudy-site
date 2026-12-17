@@ -21,7 +21,7 @@
     ]},
     { "id": "speaking", "title": "Speaking", "ko": "말하기", "icon": "🗣️", "color": "#C9822B", "items": [
       { "name": "VOA shadowing", "note": "문장마다 세 번 따라 말하기", "url": "/apps/voa/" },
-      { "name": "Mid English shadowing", "note": "미드 대사 따라 말하기", "url": "" }
+      { "name": "Mid English shadowing", "note": "미드 대사 따라 말하기", "url": "/apps/drama-shadowing/" }
     ]},
     { "id": "songs", "title": "Songs", "ko": "노래", "icon": "🎵", "color": "#7A3E6E", "items": [
       { "name": "Children songs", "note": "영어 동요 142곡 · 영상, 가사, 표현 해설", "url": "/apps/children-songs/" },
@@ -36,7 +36,7 @@
       { "name": "TOEIC", "url": "" },
       { "name": "TOEFL", "url": "" },
       { "name": "IELTS", "url": "" },
-      { "name": "수능 · 공무원 영어", "url": "" }
+      { "name": "수능 · 공무원 영어", "url": "/apps/csat/", "note": "유형별 요령 · 문제" }
     ]},
     { "id": "news", "title": "News English", "ko": "뉴스 영어", "icon": "📰", "color": "#4A5A53", "items": [
       { "name": "VOA Learning English", "note": "뉴스 영상 231편 · 6개 분야", "url": "/apps/voa-video/" },
@@ -49,16 +49,16 @@
       { "name": "고급 문법 · 구문", "url": "" }
     ]},
     { "id": "school", "title": "내신 영어", "ko": "School English", "icon": "🏫", "color": "#8A5A2B", "items": [
-      { "name": "중학 내신", "url": "" },
+      { "name": "중학 내신", "url": "/apps/middle-school/", "note": "학년별 문법 · 독해 · 문제" },
       { "name": "고등 내신", "note": "수능 연계 단어 Day 17~60", "url": "/apps/csat-voca/",
         "more": [ { "name": "수능 연계 단어", "url": "/apps/csat-voca/" } ] },
-      { "name": "서술형 대비", "url": "" }
+      { "name": "서술형 대비", "url": "/apps/essay-answer/", "note": "조건 영작 · 모범 답안" }
     ]},
     { "id": "conversation", "title": "Conversational English", "ko": "회화", "icon": "💬", "color": "#2A7F8F", "items": [
       { "name": "기초 회화", "url": "" },
       { "name": "생활 표현", "url": "" },
-      { "name": "여행 영어", "url": "" },
-      { "name": "비즈니스 영어", "url": "" }
+      { "name": "여행 영어", "url": "/apps/travel/", "note": "공항 · 호텔 · 식당" },
+      { "name": "비즈니스 영어", "url": "/apps/business/", "note": "회의 · 전화 · 발표" }
     ]},
     { "id": "writing", "title": "영어 작문", "ko": "Writing", "icon": "✍️", "color": "#6B4FA0", "items": [
       { "name": "문장 만들기", "url": "" },
