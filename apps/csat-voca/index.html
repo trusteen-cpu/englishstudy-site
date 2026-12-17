@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>수능 연계 단어 · 마스터 영어</title>
+<meta property="og:title" content="수능 연계 단어 · 마스터 영어">
+<meta property="og:description" content="고등 내신 · 수능 연계 단어 Day 17~60 · 뜻, 예문, 테스트 시험지">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+[hidden]{display:none!important}
+:root{--ground:#F6F2EC;--paper:#FFFDF9;--ink:#2A2118;--ink-2:#584A3C;--ink-3:#8A7B6B;--line:#E3D8CA;--mark:#F2D23C;--accent:#8A5A2B;--soft:#F1E6D8;--ok:#2E8B57;--no:#C0392B;
+  --serif:"Literata",Georgia,serif;--sans:"IBM Plex Sans KR","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--ground:#17130F;--paper:#201A15;--ink:#F0E8DE;--ink-2:#C8B9A8;--ink-3:#9A8A78;--line:#3A3027;--accent:#E0A86A;--soft:#2D241C;--ok:#6CCB94;--no:#F08070}}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--ground);color:var(--ink);font-family:var(--sans);display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:var(--paper);border-bottom:1px solid var(--line);flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:var(--mark);color:#231A21;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;box-shadow:0 4px 12px -6px rgba(0,0,0,.4);white-space:nowrap}
+.top h1{margin:0;font-size:18px;line-height:1.2}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:var(--ink-3)}
+.top .sp{flex:1}
+.menu-btn{display:none;font:inherit;font-weight:700;font-size:14px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:10px;padding:8px 12px;cursor:pointer}
+.main{flex:1;display:grid;grid-template-columns:260px 1fr;min-height:0}
+.side{border-right:1px solid var(--line);background:var(--paper);overflow:auto;padding:12px 10px 30px}
+.count{font-size:12px;color:var(--ink-3);margin:2px 6px 8px}
+.side ol{list-style:none;margin:0;padding:0}
+.side li a{display:grid;grid-template-columns:62px 1fr;gap:0 8px;align-items:center;padding:8px 9px;border-radius:9px;text-decoration:none;color:inherit;line-height:1.3}
+.side li a:hover{background:var(--soft)}
+.side li a.on{background:var(--accent);color:#fff}
+.side .n{font-weight:800;font-size:15px}
+.side .pv{font-size:12px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.side li a.on .pv{color:rgba(255,255,255,.85)}
+.side li a.seen .n::after{content:" ✓";color:var(--ok);font-size:12px}
+.side li a.on.seen .n::after{color:#fff}
+.read{overflow:auto;padding:22px clamp(16px,4vw,56px) 60px}
+.page{max-width:900px;margin:0 auto}
+.meta{font-size:13px;color:var(--ink-3);font-weight:600;margin:0}
+.page h2{font-family:var(--serif);font-size:clamp(28px,4vw,40px);line-height:1.15;margin:4px 0 12px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.tools button,.btn{font:inherit;font-size:13.5px;font-weight:600;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:6px 13px;cursor:pointer}
+.tools button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.w{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin:0 0 9px}
+.w .hd{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.w .no{font-size:12px;font-weight:700;color:#fff;background:var(--accent);border-radius:99px;padding:2px 8px;align-self:center}
+.w .en{font-family:var(--serif);font-size:22px;font-weight:700}
+.w .m{font-size:15.5px;color:var(--accent);font-weight:600}
+.say{border:0;background:none;cursor:pointer;font-size:16px;padding:0 2px;color:var(--ink-3)}
+.w .ex{margin:7px 0 0;padding:8px 12px;background:var(--soft);border-radius:10px}
+.w .ex p{margin:0}
+.w .ex .s{font-family:var(--serif);font-size:16.5px;line-height:1.5}
+.w .ex .s b{color:var(--accent)}
+.w .ex .k{font-size:14px;color:var(--ink-2);margin-top:2px}
+body.hidem .w .m,body.hidek .w .ex .k{filter:blur(6px);cursor:pointer;user-select:none}
+body.hidem .w .m.peek,body.hidek .w .ex .k.peek{filter:none}
+body.hideex .w .ex{display:none}
+.testbtn{display:block;width:100%;margin:22px 0 10px;font:inherit;font-size:19px;font-weight:800;padding:17px;border:0;border-radius:14px;background:var(--accent);color:#fff;cursor:pointer;box-shadow:0 10px 22px -14px rgba(0,0,0,.6)}
+.navs{display:flex;gap:10px;margin-top:8px}
+.navs button{flex:1;font:inherit;font-weight:600;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:11px;padding:12px;cursor:pointer}
+.navs button:disabled{opacity:.4;cursor:default}
+/* 시험지 */
+.sheet{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.sheet .ttl{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:10px}
+.sheet .ttl b{font-size:18px}
+.sheet .who{font-size:14px;color:var(--ink-2)}
+.inst{font-size:14.5px;color:var(--ink-2);margin:0 0 12px}
+.qs{display:grid;grid-template-columns:1fr 1fr;gap:4px 26px;margin:0;padding:0;list-style:none}
+.q{display:grid;grid-template-columns:30px 1fr;gap:2px 6px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.q .qn{font-weight:700;color:var(--ink-3);font-size:14px;padding-top:2px}
+.q .qm{font-size:14.5px;line-height:1.45}
+.q .ans{grid-column:2;display:flex;align-items:center;gap:6px}
+.q input{font:inherit;font-family:var(--serif);font-size:17px;width:100%;max-width:220px;padding:5px 9px;border:1.5px solid var(--line);border-radius:8px;background:var(--ground);color:var(--ink)}
+.q .hint{font-size:13px;color:var(--ink-3);white-space:nowrap}
+.q.right input{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,transparent)}
+.q.wrong input{border-color:var(--no);background:color-mix(in srgb,var(--no) 10%,transparent)}
+.q .fix{grid-column:2;font-family:var(--serif);font-weight:700;color:var(--no);font-size:15px}
+.q.right .fix{color:var(--ok)}
+.q .line{display:none}
+.score{font-size:22px;font-weight:800;margin:14px 0 4px;text-align:center}
+.trow{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:16px 0 4px}
+.trow .btn{font-size:15px;padding:10px 18px;border-radius:12px}
+.trow .btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
+.key{display:none}
+.credit{margin-top:18px;font-size:12.5px;color:var(--ink-3);line-height:1.6}
+.loading{color:var(--ink-3);padding:30px 0}
+@media (max-width:820px){
+  .main{grid-template-columns:1fr}
+  .side{position:fixed;inset:57px 0 0 0;z-index:6;border-right:0;transform:translateX(-102%);transition:transform .2s}
+  body.list .side{transform:none}
+  .menu-btn{display:inline-block}
+  .top h1 small{display:none}
+  .qs{grid-template-columns:1fr}
+}
+@media print{
+  @page{size:A4;margin:14mm}
+  :root{--ground:#fff;--paper:#fff;--ink:#000;--ink-2:#222;--ink-3:#555;--line:#999}
+  body{display:block;background:#fff}
+  .top,.side,.tools,.trow,.score,.navs,.credit,.testbtn,.noprint{display:none!important}
+  .main{display:block}.read{overflow:visible;padding:0}
+  .sheet{border:0;padding:0}
+  .qs{grid-template-columns:1fr 1fr;gap:0 22px}
+  .q{padding:6px 0;break-inside:avoid}
+  .q .ans input{display:none}
+  .q .line{display:inline-block;flex:1;border-bottom:1px solid #000;height:18px;max-width:200px}
+  .q .fix{display:none}
+  .q.right input,.q.wrong input{background:none}
+  .key{display:block;break-before:page}
+  .key h3{font-size:16px;margin:0 0 8px}
+  .key ol{columns:3;font-size:13px;margin:0;padding-left:26px}
+  .key li{font-family:var(--serif)}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-school">🏠 홈</a>
+  <h1>📝 수능 연계 단어<small>고등 내신 · Day 17~60 · 뜻과 예문으로 익히고 시험지로 확인해요</small></h1>
+  <span class="sp"></span>
+  <button class="menu-btn" id="menuBtn">📅 Day 목록</button>
+</header>
+<div class="main">
+  <nav class="side" aria-label="Day 목록">
+    <p class="count" id="count"></p>
+    <ol id="list"></ol>
+  </nav>
+  <main class="read" id="read">
+    <article class="page" id="page"><p class="loading">불러오는 중…</p></article>
+  </main>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const esc = t => String(t ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const store = (k, v) => { try { if (v !== undefined) localStorage.setItem(k, v); return localStorage.getItem(k); } catch(e) { return null; } };
+let DAYS = [], cur = -1;
+const seen = new Set((store("csat.seen") || "").split(",").filter(Boolean));
+["hidem","hidek","hideex"].forEach(c => { if (store("csat." + c)) document.body.classList.add(c); });
+
+fetch("words.json").then(r => r.json()).then(d => {
+  DAYS = d.days; drawList(); route();
+}).catch(() => { $("page").innerHTML = '<p class="loading">단어를 불러오지 못했습니다. 새로 고침해 주세요.</p>'; });
+addEventListener("hashchange", route);
+
+function route(){
+  const [d, mode] = location.hash.slice(1).split("/");
+  let i = DAYS.findIndex(x => String(x.day) === d);
+  if (i < 0) i = Math.max(0, DAYS.findIndex(x => String(x.day) === store("csat.last")));
+  mode === "test" ? test(i) : open(i);
+}
+function go(i, mode){ location.hash = DAYS[i].day + (mode ? "/" + mode : ""); }
+
+function drawList(){
+  $("count").textContent = `모두 ${DAYS.length}일 · ${DAYS.reduce((a, x) => a + x.words.length, 0)}단어`;
+  $("list").innerHTML = DAYS.map((x, i) => `<li><a href="#${x.day}" class="${i === cur ? "on" : ""} ${seen.has(String(x.day)) ? "seen" : ""}">
+    <span class="n">Day ${x.day}</span><span class="pv">${esc(x.words.slice(0, 3).map(w => w.w).join(", "))} …</span></a></li>`).join("");
+  const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block: "nearest"});
+}
+$("list").addEventListener("click", () => document.body.classList.remove("list"));
+$("menuBtn").onclick = () => document.body.classList.toggle("list");
+
+function say(t){
+  if (!("speechSynthesis" in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(t); u.lang = "en-US"; u.rate = .9;
+  const v = speechSynthesis.getVoices().find(v => /^en[-_]US/i.test(v.lang)); if (v) u.voice = v;
+  speechSynthesis.speak(u);
+}
+// 예문에서 낱말(또는 바뀐 꼴)을 굵게
+function mark(s, w){
+  const stem = w.length > 5 ? w.slice(0, w.length - 2) : w.replace(/e$/, "");
+  const re = new RegExp("\\b(" + stem.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "[a-z]*)", "i");
+  return esc(s).replace(re, "<b>$1</b>");
+}
+
+function setDay(i, title){
+  cur = i; const x = DAYS[i];
+  store("csat.last", x.day); seen.add(String(x.day)); store("csat.seen", [...seen].join(","));
+  document.title = `Day ${x.day} ${title} · 수능 연계 단어`;
+  drawList(); $("read").scrollTop = 0;
+  return x;
+}
+
+function open(i){
+  const x = setDay(i, "단어");
+  const B = document.body.classList;
+  $("page").innerHTML = `
+    <p class="meta">수능 연계 단어 · ${x.words.length}단어</p>
+    <h2>Day ${x.day}</h2>
+    <div class="tools">
+      <button data-t="hidem" class="${B.contains("hidem") ? "on" : ""}">뜻 가리기</button>
+      <button data-t="hidek" class="${B.contains("hidek") ? "on" : ""}">예문 해석 가리기</button>
+      <button data-t="hideex" class="${B.contains("hideex") ? "on" : ""}">예문 숨기기</button>
+      <button data-s="all">🔊 단어 모두 듣기</button>
+    </div>
+    ${x.words.map((w, k) => `<div class="w">
+      <div class="hd"><span class="no">${k + 1}</span><span class="en">${esc(w.w)}</span>
+        <button class="say" data-say="${esc(w.w)}" title="발음 듣기" aria-label="${esc(w.w)} 발음 듣기">🔊</button>
+        <span class="m">${esc(w.m)}</span></div>
+      ${w.en ? `<div class="ex"><p class="s">${mark(w.en, w.w)} <button class="say" data-say="${esc(w.en)}" aria-label="예문 듣기">🔊</button></p><p class="k">${esc(w.ko)}</p></div>` : ""}
+    </div>`).join("")}
+    <button class="testbtn" id="toTest">📝 테스트 시험지 · Day ${x.day}</button>
+    <div class="navs">
+      <button id="prev" ${i ? "" : "disabled"}>← Day ${i ? DAYS[i-1].day : ""}</button>
+      <button id="next" ${i < DAYS.length - 1 ? "" : "disabled"}>Day ${i < DAYS.length - 1 ? DAYS[i+1].day : ""} →</button>
+    </div>
+    <p class="credit">단어 목록: 수능 연계 교재 VOCA 1800 Day 17~60 · 예문과 해석은 마스터 영어가 새로 썼습니다. 발음은 브라우저 음성으로 읽습니다.</p>`;
+  $("toTest").onclick = () => go(i, "test");
+  $("prev").onclick = () => go(i - 1); $("next").onclick = () => go(i + 1);
+}
+
+$("page").addEventListener("click", e => {
+  const t = e.target.closest("[data-t]");
+  if (t) { const on = document.body.classList.toggle(t.dataset.t); t.classList.toggle("on", on); store("csat." + t.dataset.t, on ? "1" : ""); return; }
+  const s = e.target.closest("[data-say]"); if (s) { say(s.dataset.say); return; }
+  if (e.target.closest("[data-s=all]")) { say(DAYS[cur].words.map(w => w.w).join(". ")); return; }
+  const p = e.target.closest(".m,.k"); if (p) p.classList.toggle("peek");
+});
+
+let order = [];
+function test(i, shuffle){
+  const x = setDay(i, "시험지");
+  order = x.words.map((_, k) => k);
+  if (shuffle) for (let k = order.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [order[k], order[j]] = [order[j], order[k]]; }
+  $("page").innerHTML = `
+    <p class="meta noprint"><a href="#${x.day}" style="color:var(--accent);font-weight:700;text-decoration:none">← Day ${x.day} 단어로 돌아가기</a></p>
+    <h2 class="noprint">Day ${x.day} 테스트</h2>
+    <div class="sheet">
+      <div class="ttl"><b>수능 연계 단어 · Day ${x.day} 시험지</b><span class="who">이름 ________ &nbsp; 날짜 ________ &nbsp; 점수 ____ / ${x.words.length}</span></div>
+      <p class="inst">다음 우리말 뜻에 알맞은 영어 단어를 쓰시오. 첫 글자와 (글자 수)를 참고하세요.</p>
+      <ol class="qs">${order.map((k, n) => { const w = x.words[k]; return `<li class="q" data-k="${k}">
+        <span class="qn">${n + 1}.</span><span class="qm">${esc(w.m)}</span>
+        <span class="ans"><input autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="${n + 1}번 답" placeholder="${esc(w.w[0])}…"><span class="line"></span><span class="hint">${esc(w.w[0])} (${w.w.length})</span></span>
+        <span class="fix" hidden></span></li>`; }).join("")}</ol>
+      <div class="key"><h3>정답 · Day ${x.day}</h3><ol>${order.map(k => `<li>${esc(x.words[k].w)}</li>`).join("")}</ol></div>
+    </div>
+    <p class="score" id="score" hidden></p>
+    <div class="trow">
+      <button class="btn main" id="grade">✔ 채점하기</button>
+      <button class="btn" id="again">↺ 다시 풀기</button>
+      <button class="btn" id="mix">🔀 순서 섞어 풀기</button>
+      <button class="btn" id="print">🖨 인쇄용 시험지</button>
+    </div>
+    <p class="credit">인쇄하면 빈칸 시험지와 정답지(다음 쪽)가 함께 나옵니다.</p>`;
+  const inputs = [...document.querySelectorAll(".q input")];
+  inputs.forEach((el, n) => el.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); (inputs[n + 1] || $("grade")).focus(); } }));
+  $("grade").onclick = () => {
+    let ok = 0;
+    document.querySelectorAll(".q").forEach(q => {
+      const w = x.words[+q.dataset.k].w, v = q.querySelector("input").value.trim().toLowerCase();
+      const r = v === w.toLowerCase(); ok += r;
+      q.classList.toggle("right", r); q.classList.toggle("wrong", !r);
+      const f = q.querySelector(".fix"); f.hidden = false; f.textContent = r ? "✓ 맞았어요" : "정답: " + w;
+    });
+    const s = $("score"); s.hidden = false;
+    s.textContent = `${x.words.length}문제 가운데 ${ok}개 맞음 (${Math.round(ok / x.words.length * 100)}점)`;
+    s.scrollIntoView({block: "center", behavior: "smooth"});
+  };
+  $("again").onclick = () => test(i);
+  $("mix").onclick = () => test(i, true);
+  $("print").onclick = () => print();
+  inputs[0] && inputs[0].focus({preventScroll: true});
+}
+</script>
+</body>
+</html>

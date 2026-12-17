@@ -50,7 +50,8 @@
     ]},
     { "id": "school", "title": "내신 영어", "ko": "School English", "icon": "🏫", "color": "#8A5A2B", "items": [
       { "name": "중학 내신", "url": "" },
-      { "name": "고등 내신", "url": "" },
+      { "name": "고등 내신", "note": "수능 연계 단어 Day 17~60", "url": "/apps/csat-voca/",
+        "more": [ { "name": "수능 연계 단어", "url": "/apps/csat-voca/" } ] },
       { "name": "서술형 대비", "url": "" }
     ]},
     { "id": "conversation", "title": "Conversational English", "ko": "회화", "icon": "💬", "color": "#2A7F8F", "items": [
