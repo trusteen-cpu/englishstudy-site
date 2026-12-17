@@ -5,7 +5,9 @@
       { "name": "초급 단어", "note": "기초 단어 1000", "url": "/apps/words-1000-basic/" },
       { "name": "중급 단어", "note": "핵심 단어 1000", "url": "/apps/words-1000-mid/",
         "more": [ { "name": "중상급 2000", "url": "/apps/words-2000/" } ] },
-      { "name": "고급 단어", "note": "단어 마스터 5000", "url": "/apps/words-5000/" }
+      { "name": "고급 단어", "note": "단어 마스터 5000", "url": "/apps/words-5000/" },
+      { "name": "숙어 · 구동사", "note": "자주 쓰는 숙어·구동사", "url": "/apps/idioms/" },
+      { "name": "영어 속담 · 명언", "note": "주제별 속담과 명언", "url": "/apps/proverbs/" }
     ]},
     { "id": "reading", "title": "Reading", "ko": "읽기", "icon": "📖", "color": "#2F6B57", "items": [
       { "name": "동화책", "note": "영어 동화 50편 · 읽어 주기", "url": "/apps/stories/" },
