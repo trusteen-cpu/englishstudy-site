@@ -63,9 +63,9 @@
       { "name": "비즈니스 영어", "url": "/apps/business/", "note": "회의 · 전화 · 발표" }
     ]},
     { "id": "writing", "title": "영어 작문", "ko": "Writing", "icon": "✍️", "color": "#6B4FA0", "items": [
-      { "name": "문장 만들기", "url": "" },
-      { "name": "일기 · 이메일 쓰기", "url": "" },
-      { "name": "에세이 쓰기", "url": "" }
+      { "name": "문장 만들기", "url": "/apps/sentences/", "note": "문장 틀 · 직접 쓰기" },
+      { "name": "일기 · 이메일 쓰기", "url": "/apps/diary-email/", "note": "모범글 · 직접 쓰기" },
+      { "name": "에세이 쓰기", "url": "/apps/essay/", "note": "구성법 · 모범 답안" }
     ]},
     { "id": "documentary", "title": "Documentary", "ko": "다큐멘터리", "icon": "🌍", "color": "#2E7D5B", "items": [
       { "name": "자연 · 동물", "url": "/apps/docu-nature/", "note": "영상 · 해설 · 낱말" },
