@@ -76,6 +76,11 @@
       { "name": "짧은 촌극 (Skits)", "url": "" },
       { "name": "명작 동화 각색", "url": "" },
       { "name": "셰익스피어", "url": "/apps/shakespeare/", "note": "명작 10편 · 1시간 공연 대본" }
+    ]},
+    { "id": "subjects", "title": "Subjects in English", "ko": "영어로 배우는 교과", "icon": "🎒", "color": "#3C6E9E", "items": [
+      { "name": "과학", "note": "초·중등 과학 영상", "url": "/apps/subj-science/" },
+      { "name": "수학", "note": "수학 용어 · 영상 수업", "url": "/apps/subj-math/" },
+      { "name": "사회 · 지리", "note": "사회 · 지리 영상", "url": "/apps/subj-social/" }
     ]}
   ]
 }
