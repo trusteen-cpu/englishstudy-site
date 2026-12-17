@@ -57,8 +57,8 @@
       { "name": "서술형 대비", "url": "/apps/essay-answer/", "note": "조건 영작 · 모범 답안" }
     ]},
     { "id": "conversation", "title": "Conversational English", "ko": "회화", "icon": "💬", "color": "#2A7F8F", "items": [
-      { "name": "기초 회화", "url": "" },
-      { "name": "생활 표현", "url": "" },
+      { "name": "기초 회화", "url": "/apps/conv-basic/", "note": "대화 · 따라 말하기" },
+      { "name": "생활 표현", "url": "/apps/daily-expressions/", "note": "상황별 표현" },
       { "name": "여행 영어", "url": "/apps/travel/", "note": "공항 · 호텔 · 식당" },
       { "name": "비즈니스 영어", "url": "/apps/business/", "note": "회의 · 전화 · 발표" }
     ]},
