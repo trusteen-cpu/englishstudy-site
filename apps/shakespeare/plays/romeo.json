@@ -1,0 +1,2615 @@
+{
+ "id": "romeo",
+ "title": "Romeo and Juliet",
+ "ko": "로미오와 줄리엣",
+ "genre": "비극",
+ "year": "1595년 무렵",
+ "source": "pg1513",
+ "about": "원수 사이인 베로나의 두 집안, 몬터규가의 아들 로미오와 캐풀렛가의 딸 줄리엣이 가면무도회에서 첫눈에 사랑에 빠져 몰래 결혼하지만, 단 며칠 만에 싸움과 추방, 엇갈린 편지로 함께 죽음을 맞는 이야기입니다. 셰익스피어가 젊은 시절에 쓴 비극으로, 사랑의 시와 거리의 말장난, 운명의 그림자가 한데 어우러져 있습니다. 이 각색본은 원문의 대사를 그대로 살리면서 장면과 줄을 덜어 내어 약 1시간 공연 분량으로 줄였습니다. 프롤로그, 무도회의 소네트, 발코니 장면, 매브 여왕, 머큐쇼의 죽음, 새벽의 이별, 줄리엣의 약 마시는 독백, 무덤 장면 같은 이름난 대목은 모두 남겼습니다. 하인들의 익살과 몇몇 작은 장면은 짧은 해설로 이어 붙여 줄거리가 끊기지 않게 했습니다.",
+ "staging": "대사가 있는 역은 17명이지만, 코러스와 영주, 샘프슨과 약제사, 에이브럼과 발사자처럼 겹치기 배역을 하면 12~13명으로 공연할 수 있습니다. 무대는 높은 단(발코니·창가) 하나와 빈 바닥만 있으면 되고, 광장·정원·암자·무덤을 조명과 소품(횃불, 약병, 단검)으로 바꿔 보여 주면 됩니다. 1~2막(만남과 결혼)에 약 25분, 3막(싸움과 이별)에 약 20분, 4~5막(약과 무덤)에 약 15분을 잡으면 알맞습니다.",
+ "cast": [
+  {
+   "name": "CHORUS",
+   "ko": "코러스",
+   "desc": "이야기의 시작을 알리는 해설자"
+  },
+  {
+   "name": "PRINCE",
+   "ko": "영주 에스칼루스",
+   "desc": "베로나의 영주"
+  },
+  {
+   "name": "ROMEO",
+   "ko": "로미오",
+   "desc": "몬터규 집안의 외아들"
+  },
+  {
+   "name": "MONTAGUE",
+   "ko": "몬터규",
+   "desc": "로미오의 아버지, 몬터규 집안의 가장"
+  },
+  {
+   "name": "BENVOLIO",
+   "ko": "벤볼리오",
+   "desc": "몬터규의 조카, 로미오의 사촌이자 친구"
+  },
+  {
+   "name": "MERCUTIO",
+   "ko": "머큐쇼",
+   "desc": "영주의 친척, 로미오의 친구"
+  },
+  {
+   "name": "BALTHASAR",
+   "ko": "발사자",
+   "desc": "로미오의 하인"
+  },
+  {
+   "name": "ABRAM",
+   "ko": "에이브럼",
+   "desc": "몬터규 집안의 하인"
+  },
+  {
+   "name": "JULIET",
+   "ko": "줄리엣",
+   "desc": "캐풀렛 집안의 외동딸, 열네 살이 채 안 됨"
+  },
+  {
+   "name": "CAPULET",
+   "ko": "캐풀렛",
+   "desc": "줄리엣의 아버지, 캐풀렛 집안의 가장"
+  },
+  {
+   "name": "LADY CAPULET",
+   "ko": "캐풀렛 부인",
+   "desc": "줄리엣의 어머니"
+  },
+  {
+   "name": "TYBALT",
+   "ko": "티볼트",
+   "desc": "캐풀렛 부인의 조카, 줄리엣의 사촌 오빠"
+  },
+  {
+   "name": "NURSE",
+   "ko": "유모",
+   "desc": "줄리엣을 젖 먹여 키운 유모"
+  },
+  {
+   "name": "SAMPSON",
+   "ko": "샘프슨",
+   "desc": "캐풀렛 집안의 하인"
+  },
+  {
+   "name": "PARIS",
+   "ko": "패리스",
+   "desc": "영주의 친척인 젊은 백작, 줄리엣의 구혼자"
+  },
+  {
+   "name": "FRIAR LAWRENCE",
+   "ko": "로렌스 신부",
+   "desc": "프란치스코회 수도사, 로미오의 고해 신부"
+  },
+  {
+   "name": "APOTHECARY",
+   "ko": "약제사",
+   "desc": "만투아의 가난한 약제사"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 0,
+   "place": "Prologue.",
+   "place_ko": "프롤로그",
+   "summary": "코러스가 무대에 나와 원수 집안에서 태어난 두 연인이 죽음으로써 부모의 싸움을 끝내게 된다는 이야기의 줄거리를 미리 알려 준다.",
+   "lines": [
+    {
+     "dir": "Enter Chorus.",
+     "ko": "코러스 등장."
+    },
+    {
+     "s": "CHORUS",
+     "en": "Two households, both alike in dignity,\nIn fair Verona, where we lay our scene,\nFrom ancient grudge break to new mutiny,\nWhere civil blood makes civil hands unclean.\nFrom forth the fatal loins of these two foes\nA pair of star-cross’d lovers take their life;\nWhose misadventur’d piteous overthrows\nDoth with their death bury their parents’ strife.\nThe fearful passage of their death-mark’d love,\nAnd the continuance of their parents’ rage,\nWhich, but their children’s end, nought could remove,\nIs now the two hours’ traffic of our stage;\nThe which, if you with patient ears attend,\nWhat here shall miss, our toil shall strive to mend.",
+     "ko": "지체 높기로는 서로 견줄 만한 두 집안이\n우리 이야기의 무대, 아름다운 베로나에 있었으니,\n해묵은 원한이 터져 새 싸움이 일어나고\n시민의 피가 시민의 손을 더럽히는 곳이라.\n이 두 원수의 숙명적인 핏줄에서\n별의 뜻을 거스른 한 쌍의 연인이 태어나,\n불운하고 가엾은 그 몰락과\n그들의 죽음이 부모의 싸움을 함께 묻게 되나니.\n죽음이 예정된 그들 사랑의 두려운 여정과\n자식들의 최후가 아니고는 무엇으로도\n없앨 수 없던 부모들의 끝없는 분노,\n이것이 이제 두 시간 동안 이 무대에서 펼쳐질 이야기입니다.\n너그러운 귀로 끝까지 들어 주신다면\n모자란 부분은 저희가 애써 채우겠습니다."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "star-cross’d lovers",
+     "ko": "별이 갈라놓은 연인",
+     "note": "별(운명)이 길을 엇갈리게 한 연인이라는 뜻. 지금도 영어에서 '불운한 연인'을 가리키는 관용 표현으로 쓰인다."
+    },
+    {
+     "en": "alike in dignity",
+     "ko": "지체가 똑같이 높은",
+     "note": "dignity는 여기서 '품위'보다 '신분, 지위'에 가깝다. 두 집안이 대등하기에 싸움이 더 끝나지 않는다."
+    },
+    {
+     "en": "civil blood makes civil hands unclean",
+     "ko": "시민의 피가 시민의 손을 더럽힌다",
+     "note": "civil을 두 번 써서 '같은 도시 사람끼리' 피를 흘린다는 비극을 강조한다. civil에는 '예의 바른'이라는 뜻도 있어 반어가 된다."
+    },
+    {
+     "en": "two hours’ traffic",
+     "ko": "두 시간 동안의 일",
+     "note": "traffic은 '거래, 주고받는 일'이라는 옛 뜻으로, 무대 위에서 벌어지는 일을 말한다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "Verona. A public place.",
+   "place_ko": "베로나, 광장",
+   "summary": "캐풀렛 집안 하인이 몬터규 집안 하인을 도발해 거리 싸움이 벌어지고, 영주가 다시 싸우면 사형이라고 경고한다. 로미오는 자기를 받아 주지 않는 여인을 향한 짝사랑으로 괴로워한다.",
+   "lines": [
+    {
+     "dir": "Enter Sampson, armed with sword and buckler. Enter Abram.",
+     "ko": "캐풀렛가 하인 샘프슨, 칼과 방패를 들고 등장. 몬터규가 하인 에이브럼 등장."
+    },
+    {
+     "s": "SAMPSON",
+     "en": "A dog of the house of Montague moves me.\nI will bite my thumb at them, which is disgrace to\nthem if they bear it.",
+     "ko": "몬터규 집안 개새끼만 봐도 피가 끓는다니까.\n엄지를 깨물어 보여 줘야지. 그걸 참고 넘기면\n저놈들 망신이지."
+    },
+    {
+     "s": "ABRAM",
+     "en": "Do you bite your thumb at us, sir?",
+     "ko": "지금 우리한테 엄지를 깨무는 거요?"
+    },
+    {
+     "s": "SAMPSON",
+     "en": "I do bite my thumb, sir.",
+     "ko": "내 엄지를 깨무는 거요."
+    },
+    {
+     "s": "ABRAM",
+     "en": "Do you bite your thumb at us, sir?",
+     "ko": "우리한테 깨무는 거냐고 물었소."
+    },
+    {
+     "s": "SAMPSON",
+     "en": "No sir, I do not bite my thumb at you, sir; but I bite my thumb, sir.\nBut if you do, sir, I am for you. I serve as good a man as you.",
+     "ko": "아니오, 당신한테 깨무는 건 아니오. 그냥 내 엄지를 깨물 뿐이오.\n하지만 싸우겠다면 상대해 드리지. 내 주인도 당신 주인만큼은 훌륭하거든."
+    },
+    {
+     "s": "ABRAM",
+     "en": "No better.",
+     "ko": "더 낫지는 않지."
+    },
+    {
+     "s": "SAMPSON",
+     "en": "Well, sir.",
+     "ko": "글쎄올시다."
+    },
+    {
+     "dir": "Enter Benvolio, at a distance; then Tybalt.",
+     "ko": "멀리서 벤볼리오 등장, 이어서 티볼트 등장."
+    },
+    {
+     "s": "SAMPSON",
+     "en": "Yes, better, sir.",
+     "ko": "아니, 더 낫소."
+    },
+    {
+     "s": "ABRAM",
+     "en": "You lie.",
+     "ko": "거짓말 마시오."
+    },
+    {
+     "s": "SAMPSON",
+     "en": "Draw, if you be men.",
+     "ko": "사내라면 칼을 뽑아라."
+    },
+    {
+     "dir": "They fight.",
+     "ko": "둘이 싸운다."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "Part, fools! put up your swords, you know not what you do.",
+     "ko": "떨어져라, 이 바보들아! 칼을 거둬. 무슨 짓을 하는지도 모르는구나."
+    },
+    {
+     "s": "TYBALT",
+     "en": "What, art thou drawn among these heartless hinds?\nTurn thee Benvolio, look upon thy death.",
+     "ko": "뭐야, 이 비겁한 머슴들 틈에서 칼을 뽑았나?\n돌아서라, 벤볼리오. 네 죽음을 똑똑히 봐라."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "I do but keep the peace, put up thy sword,\nOr manage it to part these men with me.",
+     "ko": "난 싸움을 말리려는 것뿐이다. 칼을 거둬라.\n아니면 그 칼로 나와 함께 이자들을 떼어 놓든지."
+    },
+    {
+     "s": "TYBALT",
+     "en": "What, drawn, and talk of peace? I hate the word\nAs I hate hell, all Montagues, and thee:\nHave at thee, coward.",
+     "ko": "뭐? 칼을 뽑고서 평화를 말해? 그 말이 싫다,\n지옥만큼, 몬터규 놈들 모두만큼, 그리고 너만큼.\n덤벼라, 겁쟁이!"
+    },
+    {
+     "dir": "They fight. Enter Capulet in his gown, and Lady Capulet; then Montague.",
+     "ko": "둘이 싸운다. 잠옷 차림의 캐풀렛과 캐풀렛 부인 등장. 이어서 몬터규 등장."
+    },
+    {
+     "s": "CAPULET",
+     "en": "What noise is this? Give me my long sword, ho!",
+     "ko": "이게 무슨 소란이냐? 내 장검을 가져와라!"
+    },
+    {
+     "s": "LADY CAPULET",
+     "en": "A crutch, a crutch! Why call you for a sword?",
+     "ko": "목발이나 찾으세요, 목발! 칼은 왜 찾으세요?"
+    },
+    {
+     "s": "MONTAGUE",
+     "en": "Thou villain Capulet! Hold me not, let me go.",
+     "ko": "이 악당 캐풀렛 놈! 날 붙잡지 마라, 놔라!"
+    },
+    {
+     "dir": "Enter Prince Escalus, with Attendants.",
+     "ko": "에스칼루스 영주가 수행원들과 함께 등장."
+    },
+    {
+     "s": "PRINCE",
+     "en": "Rebellious subjects, enemies to peace,\nProfaners of this neighbour-stained steel,—\nThrow your mistemper’d weapons to the ground\nAnd hear the sentence of your moved prince.\nThree civil brawls, bred of an airy word,\nBy thee, old Capulet, and Montague,\nHave thrice disturb’d the quiet of our streets,\nIf ever you disturb our streets again,\nYour lives shall pay the forfeit of the peace.\nOnce more, on pain of death, all men depart.",
+     "ko": "반역하는 신민들아, 평화의 원수들아,\n이웃의 피로 칼을 더럽히는 자들아—\n못된 마음으로 벼린 무기를 땅에 던지고\n노한 영주의 판결을 들어라.\n한마디 헛말에서 비롯된 시가지 싸움이\n캐풀렛 노인, 그리고 몬터규, 그대들 탓에\n벌써 세 번이나 우리 거리의 평온을 깨뜨렸다.\n다시 한 번 거리를 어지럽힌다면\n평화를 깬 대가로 목숨을 내놓아야 할 것이다.\n다시 이르노니, 죽기 싫거든 모두 물러가라."
+    },
+    {
+     "dir": "Exeunt all but Benvolio. Enter Romeo.",
+     "ko": "벤볼리오만 남고 모두 퇴장. 로미오 등장."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "Good morrow, cousin.",
+     "ko": "좋은 아침이야, 로미오."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Is the day so young?",
+     "ko": "아직 아침이야?"
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "But new struck nine.",
+     "ko": "이제 막 아홉 시를 쳤어."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Ay me, sad hours seem long.",
+     "ko": "아, 슬픈 시간은 길기도 하지."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "What sadness lengthens Romeo’s hours?",
+     "ko": "무슨 슬픔이 로미오의 시간을 늘이는데?"
+    },
+    {
+     "s": "ROMEO",
+     "en": "Not having that which, having, makes them short.",
+     "ko": "가지면 시간을 짧게 해 줄 것을 갖지 못한 슬픔."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "In love?",
+     "ko": "사랑에 빠졌구나?"
+    },
+    {
+     "s": "ROMEO",
+     "en": "Out.",
+     "ko": "밖이야."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "Of love?",
+     "ko": "사랑 밖?"
+    },
+    {
+     "s": "ROMEO",
+     "en": "Out of her favour where I am in love.\nHere’s much to do with hate, but more with love:\nWhy, then, O brawling love! O loving hate!\nO anything, of nothing first create!\nO heavy lightness! serious vanity!\nMisshapen chaos of well-seeming forms!\nFeather of lead, bright smoke, cold fire, sick health!\nStill-waking sleep, that is not what it is!\nThis love feel I, that feel no love in this.\nDost thou not laugh?",
+     "ko": "사랑하는 그녀의 마음 밖이지.\n여긴 미움 때문에 난리지만 사랑 때문엔 더 난리야.\n그래, 싸우는 사랑! 사랑하는 미움!\n무(無)에서 처음 생겨난 모든 것!\n무거운 가벼움! 진지한 허영!\n그럴듯한 모양들이 뒤엉킨 일그러진 혼돈!\n납으로 된 깃털, 밝은 연기, 차가운 불, 병든 건강!\n늘 깨어 있는 잠, 잠이면서 잠이 아닌 것!\n나는 이런 사랑을 느끼면서도 그 안에서 사랑을 못 느껴.\n웃기지 않아?"
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "No coz, I rather weep.",
+     "ko": "아니, 오히려 울고 싶어."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Love is a smoke made with the fume of sighs;\nBeing purg’d, a fire sparkling in lovers’ eyes;\nBeing vex’d, a sea nourish’d with lovers’ tears:\nWhat is it else? A madness most discreet,\nA choking gall, and a preserving sweet.\nFarewell, my coz.",
+     "ko": "사랑은 한숨의 김으로 피어오른 연기,\n걷히면 연인의 눈에서 반짝이는 불꽃,\n시달리면 연인의 눈물로 불어난 바다.\n그 밖에 또 뭐냐고? 아주 분별 있는 광기,\n숨 막히는 쓴 즙이자 생명을 지켜 주는 단맛.\n잘 있어, 친구."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "Tell me in sadness who is that you love?",
+     "ko": "진지하게 말해 봐. 네가 사랑하는 사람이 누구야?"
+    },
+    {
+     "s": "ROMEO",
+     "en": "In sadness, cousin, I do love a woman.\nShe hath forsworn to love, and in that vow\nDo I live dead, that live to tell it now.",
+     "ko": "진지하게 말하면, 난 한 여자를 사랑해.\n그런데 그녀는 사랑하지 않겠다고 맹세했고, 그 맹세 때문에\n지금 이렇게 말하는 나는 살아 있어도 죽은 몸이야."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "Be rul’d by me, forget to think of her.",
+     "ko": "내 말대로 해. 그 여자 생각은 잊어버려."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Farewell, thou canst not teach me to forget.",
+     "ko": "잘 있어. 넌 내게 잊는 법을 가르치지 못해."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "I’ll pay that doctrine, or else die in debt.",
+     "ko": "그 가르침, 꼭 해 주고 말겠어. 못 하면 빚진 채 죽지."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "bite my thumb",
+     "ko": "엄지를 깨물다",
+     "note": "엄지손톱을 윗니에 대고 튕기는 모욕의 몸짓. 오늘날 손가락 욕과 비슷하다. 샘프슨은 법에 걸릴까 봐 '당신한테 한 건 아니'라고 둘러댄다."
+    },
+    {
+     "en": "art thou drawn",
+     "ko": "칼을 뽑았느냐",
+     "note": "thou는 '너', art는 are의 옛 형태. drawn은 '칼을 뽑은'이라는 뜻이다."
+    },
+    {
+     "en": "Good morrow",
+     "ko": "좋은 아침",
+     "note": "morrow는 morning의 옛말. Good morrow는 '안녕(아침 인사)'이다."
+    },
+    {
+     "en": "O brawling love! O loving hate!",
+     "ko": "싸우는 사랑! 사랑하는 미움!",
+     "note": "서로 반대되는 말을 붙이는 '모순어법(oxymoron)'. 사랑에 빠져 혼란스러운 로미오의 마음을 보여 준다."
+    },
+    {
+     "en": "in sadness",
+     "ko": "진지하게",
+     "note": "여기서 sadness는 '슬픔'이 아니라 '진지함'이라는 옛 뜻. 로미오는 이를 '슬픔'으로 받아 말장난을 한다."
+    },
+    {
+     "en": "I do live dead",
+     "ko": "살아 있어도 죽은 몸",
+     "note": "살아 있으면서 죽었다는 모순된 표현. 짝사랑에 빠진 젊은이의 과장된 슬픔을 보여 준다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "A Street.",
+   "place_ko": "거리",
+   "summary": "패리스 백작이 캐풀렛에게 줄리엣과의 혼인을 청하고, 캐풀렛은 오늘 밤 잔치에 그를 초대한다. 로미오는 우연히 잔치 소식을 듣고 로잘린을 보러 가기로 한다.",
+   "lines": [
+    {
+     "dir": "Enter Capulet and Paris.",
+     "ko": "캐풀렛과 패리스 등장."
+    },
+    {
+     "s": "PARIS",
+     "en": "But now my lord, what say you to my suit?",
+     "ko": "그런데 어르신, 제 청혼은 어떻게 생각하십니까?"
+    },
+    {
+     "s": "CAPULET",
+     "en": "My child is yet a stranger in the world,\nShe hath not seen the change of fourteen years;\nLet two more summers wither in their pride\nEre we may think her ripe to be a bride.",
+     "ko": "내 딸은 아직 세상 물정을 모르오.\n열네 해가 바뀌는 것도 아직 보지 못했소.\n여름이 두 번 더 한창때를 지나 시들어야\n신부가 될 만큼 무르익었다 하겠소."
+    },
+    {
+     "s": "PARIS",
+     "en": "Younger than she are happy mothers made.",
+     "ko": "그보다 어린 나이에 행복한 어머니가 된 이들도 있습니다."
+    },
+    {
+     "s": "CAPULET",
+     "en": "And too soon marr’d are those so early made.\nBut woo her, gentle Paris, get her heart,\nMy will to her consent is but a part;\nThis night I hold an old accustom’d feast,",
+     "ko": "그렇게 일찍 된 이들은 너무 일찍 망가지기도 하지.\n하지만 패리스 공, 딸에게 구애해서 그 마음을 얻으시오.\n딸의 동의에 비하면 내 뜻은 일부일 뿐이오.\n오늘 밤 해마다 열던 잔치를 여니 오시구려."
+    },
+    {
+     "dir": "Exeunt. Enter Benvolio and Romeo.",
+     "ko": "두 사람 퇴장. 벤볼리오와 로미오 등장."
+    },
+    {
+     "nar": "Capulet’s servant, who cannot read, asks Romeo to read the guest list for him. So Romeo learns of the feast, and that Rosaline will be there.",
+     "ko": "글을 모르는 캐풀렛가 하인이 로미오에게 손님 명단을 읽어 달라고 부탁한다. 그렇게 로미오는 잔치가 열린다는 것과 로잘린도 온다는 것을 알게 된다."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "At this same ancient feast of Capulet’s\nSups the fair Rosaline whom thou so lov’st;\nCompare her face with some that I shall show,\nAnd I will make thee think thy swan a crow.",
+     "ko": "해마다 열리는 캐풀렛가 잔치에\n네가 그토록 사랑하는 아름다운 로잘린도 온대.\n내가 보여 줄 얼굴들과 그녀를 견주어 봐.\n네 백조가 까마귀로 보이게 해 줄 테니."
+    },
+    {
+     "s": "ROMEO",
+     "en": "I’ll go along, no such sight to be shown,\nBut to rejoice in splendour of my own.",
+     "ko": "같이 가 주지. 그런 걸 보려는 게 아니라\n내 사랑의 눈부심을 즐기러 가는 거야."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "suit",
+     "ko": "청혼, 간청",
+     "note": "suit는 여기서 '정장'이 아니라 '청원, 구혼'. 지금도 suitor는 '구혼자'라는 뜻이다."
+    },
+    {
+     "en": "Ere",
+     "ko": "~하기 전에",
+     "note": "ere는 before의 옛말. Ere we may think her ripe는 '그 아이가 무르익었다고 여기기 전에'라는 뜻이다."
+    },
+    {
+     "en": "thy swan a crow",
+     "ko": "네 백조를 까마귀로",
+     "note": "지금 최고로 보이는 연인도 더 나은 사람 옆에 서면 초라해 보일 것이라는 비유."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 3,
+   "place": "Room in Capulet’s House.",
+   "place_ko": "캐풀렛의 집, 방",
+   "summary": "캐풀렛 부인이 유모 앞에서 줄리엣에게 패리스와의 혼인 이야기를 꺼낸다. 줄리엣은 어머니 뜻을 거스르지 않는 선에서 그를 살펴보겠다고 답한다.",
+   "lines": [
+    {
+     "dir": "Enter Lady Capulet and Nurse.",
+     "ko": "캐풀렛 부인과 유모 등장."
+    },
+    {
+     "s": "LADY CAPULET",
+     "en": "Nurse, where’s my daughter? Call her forth to me.",
+     "ko": "유모, 내 딸은 어디 있나? 이리 불러오게."
+    },
+    {
+     "s": "NURSE",
+     "en": "Now, by my maidenhead, at twelve year old,\nI bade her come. What, lamb! What ladybird!\nGod forbid! Where’s this girl? What, Juliet!",
+     "ko": "열두 살 적 제 처녀성을 걸고 말씀드리지만,\n벌써 오라고 했는걸요. 얘, 아기 양! 무당벌레 아가씨!\n어머나, 이 아가씨가 어디 갔담? 줄리엣 아가씨!"
+    },
+    {
+     "dir": "Enter Juliet.",
+     "ko": "줄리엣 등장."
+    },
+    {
+     "s": "JULIET",
+     "en": "How now, who calls?",
+     "ko": "왜 그래, 누가 불러?"
+    },
+    {
+     "s": "NURSE",
+     "en": "Your mother.",
+     "ko": "어머님이요."
+    },
+    {
+     "s": "JULIET",
+     "en": "Madam, I am here. What is your will?",
+     "ko": "어머니, 저 여기 있어요. 무슨 일이세요?"
+    },
+    {
+     "s": "NURSE",
+     "en": "Thou wast the prettiest babe that e’er I nurs’d:\nAnd I might live to see thee married once, I have my wish.",
+     "ko": "아가씨는 제가 젖 먹여 키운 아기 중에 제일 예뻤지요.\n아가씨 시집가는 걸 한 번만 보고 죽으면 소원이 없겠어요."
+    },
+    {
+     "s": "LADY CAPULET",
+     "en": "Marry, that marry is the very theme\nI came to talk of. Tell me, daughter Juliet,\nHow stands your disposition to be married?",
+     "ko": "그래, 바로 그 시집 이야기를 하러\n온 거야. 말해 보렴, 줄리엣.\n결혼에 대해서는 어떻게 생각하니?"
+    },
+    {
+     "s": "JULIET",
+     "en": "It is an honour that I dream not of.",
+     "ko": "그런 영광은 꿈도 꾸어 본 적 없어요."
+    },
+    {
+     "s": "LADY CAPULET",
+     "en": "Well, think of marriage now: younger than you,\nHere in Verona, ladies of esteem,\nAre made already mothers.\nThus, then, in brief;\nThe valiant Paris seeks you for his love.",
+     "ko": "그럼 이제 생각해 보렴. 이 베로나에서는\n너보다 어린 귀부인들도\n벌써 어머니가 되었단다.\n짧게 말하마.\n용감한 패리스 백작이 너를 아내로 원하신다."
+    },
+    {
+     "s": "NURSE",
+     "en": "A man, young lady! Lady, such a man\nAs all the world—why he’s a man of wax.",
+     "ko": "멋진 남자예요, 아가씨! 온 세상을 다 뒤져도\n그런 남자는—글쎄, 밀랍으로 빚은 인형 같다니까요."
+    },
+    {
+     "s": "LADY CAPULET",
+     "en": "What say you, can you love the gentleman?\nThis night you shall behold him at our feast;",
+     "ko": "어떠니, 그분을 사랑할 수 있겠니?\n오늘 밤 잔치에서 그분을 보게 될 거야."
+    },
+    {
+     "s": "JULIET",
+     "en": "I’ll look to like, if looking liking move:\nBut no more deep will I endart mine eye\nThan your consent gives strength to make it fly.",
+     "ko": "보아서 마음이 움직인다면 좋아하려고 해 볼게요.\n하지만 어머니께서 허락하시는 힘 이상으로\n제 눈길의 화살을 깊이 날리지는 않겠어요."
+    },
+    {
+     "s": "NURSE",
+     "en": "Go, girl, seek happy nights to happy days.",
+     "ko": "가세요, 아가씨. 행복한 낮에 이어 행복한 밤도 찾으셔야죠."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Marry",
+     "ko": "그래, 정말",
+     "note": "원래 성모 마리아(Mary)를 부르는 맹세에서 온 감탄사. 캐풀렛 부인은 이 말과 '결혼하다(marry)'로 말장난을 한다."
+    },
+    {
+     "en": "a man of wax",
+     "ko": "밀랍 인형 같은 남자",
+     "note": "밀랍으로 빚은 조각처럼 흠잡을 데 없이 잘생긴 남자라는 칭찬."
+    },
+    {
+     "en": "I’ll look to like, if looking liking move",
+     "ko": "보고 마음이 끌리면 좋아해 볼게요",
+     "note": "look과 like를 되풀이하는 말놀이. 줄리엣은 공손하지만 확답은 피한다."
+    },
+    {
+     "en": "Thou wast the prettiest babe that e’er I nurs’d",
+     "ko": "내가 젖 먹여 키운 아기 중에 제일 예뻤다",
+     "note": "wast는 thou와 함께 쓰는 was, e’er는 ever의 준말. 유모의 수다스럽고 다정한 성격이 드러난다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 4,
+   "place": "A Street.",
+   "place_ko": "거리",
+   "summary": "가면을 쓴 로미오와 친구들이 캐풀렛가 잔치로 향한다. 머큐쇼는 꿈의 요정 매브 여왕 이야기를 늘어놓고, 로미오는 불길한 예감에 사로잡힌다.",
+   "lines": [
+    {
+     "dir": "Enter Romeo, Mercutio, Benvolio, with Maskers and Torch-bearers.",
+     "ko": "로미오, 머큐쇼, 벤볼리오가 가면 쓴 무리, 횃불잡이들과 함께 등장."
+    },
+    {
+     "s": "ROMEO",
+     "en": "And we mean well in going to this mask;\nBut ’tis no wit to go.",
+     "ko": "좋은 뜻으로 이 가면무도회에 가는 거지만\n가는 건 현명한 일이 아니야."
+    },
+    {
+     "s": "MERCUTIO",
+     "en": "Why, may one ask?",
+     "ko": "왜, 물어봐도 될까?"
+    },
+    {
+     "s": "ROMEO",
+     "en": "I dreamt a dream tonight.",
+     "ko": "간밤에 꿈을 꿨어."
+    },
+    {
+     "s": "MERCUTIO",
+     "en": "And so did I.",
+     "ko": "나도 꿨는데."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Well what was yours?",
+     "ko": "그래, 네 꿈은 뭐였는데?"
+    },
+    {
+     "s": "MERCUTIO",
+     "en": "That dreamers often lie.",
+     "ko": "꿈꾸는 놈들은 곧잘 거짓말을 한다는 꿈."
+    },
+    {
+     "s": "ROMEO",
+     "en": "In bed asleep, while they do dream things true.",
+     "ko": "침대에 누워서 참된 걸 꿈꾸는 거지."
+    },
+    {
+     "s": "MERCUTIO",
+     "en": "O, then, I see Queen Mab hath been with you.\nShe is the fairies’ midwife, and she comes\nIn shape no bigger than an agate-stone\nOn the fore-finger of an alderman,\nDrawn with a team of little atomies\nOver men’s noses as they lie asleep:\nAnd in this state she gallops night by night\nThrough lovers’ brains, and then they dream of love;\nO’er courtiers’ knees, that dream on curtsies straight;\nO’er lawyers’ fingers, who straight dream on fees;\nO’er ladies’ lips, who straight on kisses dream,\nSometime she driveth o’er a soldier’s neck,\nAnd then dreams he of cutting foreign throats,\nThis is that very Mab\nThat plats the manes of horses in the night;\nThis is she,—",
+     "ko": "오호, 그럼 매브 여왕이 너한테 다녀갔구나.\n요정들의 산파인데, 시의원 집게손가락에 낀\n마노 반지 알보다도 작은 몸으로\n조그만 티끌 같은 것들이 끄는 수레를 타고\n잠든 사람들 콧등 위를 지나가지.\n그렇게 위풍당당하게 밤마다 달리지.\n연인들의 머릿속을 지나가면 사랑을 꿈꾸고,\n궁정 신하들 무릎 위로 가면 곧장 절하는 꿈을 꾸고,\n변호사들 손가락 위로 가면 곧장 수임료를 꿈꾸고,\n귀부인들 입술 위로 가면 곧장 입맞춤을 꿈꾸지.\n때로는 병사의 목 위로 마차를 몰면\n그 병사는 외국 놈들 목을 베는 꿈을 꾸지.\n바로 이 매브가\n밤중에 말갈기를 땋아 놓는 장본인이고,\n바로 이 여왕이—"
+    },
+    {
+     "s": "ROMEO",
+     "en": "Peace, peace, Mercutio, peace,\nThou talk’st of nothing.",
+     "ko": "그만, 그만해, 머큐쇼, 그만.\n넌 아무것도 아닌 얘기만 하는구나."
+    },
+    {
+     "s": "MERCUTIO",
+     "en": "True, I talk of dreams,\nWhich are the children of an idle brain,\nBegot of nothing but vain fantasy,\nWhich is as thin of substance as the air,\nAnd more inconstant than the wind,",
+     "ko": "맞아, 난 꿈 얘기를 하는 거야.\n꿈은 한가한 머리가 낳은 자식이고\n헛된 공상 말고는 아무것에서도 나오지 않았지.\n공기처럼 실체가 없고\n바람보다도 변덕스럽지."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "This wind you talk of blows us from ourselves:\nSupper is done, and we shall come too late.",
+     "ko": "네가 말하는 그 바람이 우리를 엉뚱한 데로 날려 보내는군.\n저녁은 끝났겠다. 너무 늦겠어."
+    },
+    {
+     "s": "ROMEO",
+     "en": "I fear too early: for my mind misgives\nSome consequence yet hanging in the stars,\nShall bitterly begin his fearful date\nWith this night’s revels; and expire the term\nOf a despised life, clos’d in my breast\nBy some vile forfeit of untimely death.\nBut he that hath the steerage of my course\nDirect my suit. On, lusty gentlemen!",
+     "ko": "너무 이를까 봐 두려워. 아직 별들 속에 걸려 있는\n어떤 운명이 오늘 밤의 잔치에서\n그 무서운 첫날을 쓰디쓰게 시작해서,\n내 가슴에 갇힌 이 하찮은 목숨의 기한을\n때 이른 죽음이라는 끔찍한 벌로\n끝내 버릴 것만 같은 예감이 들어.\n하지만 내 뱃길의 키를 잡으신 분이\n내 돛을 이끌어 주시겠지. 가자, 멋진 친구들!"
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "Strike, drum.",
+     "ko": "북을 울려라."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Queen Mab",
+     "ko": "매브 여왕",
+     "note": "사람들에게 꿈을 꾸게 하는 작은 요정 여왕. 머큐쇼의 이 긴 대사는 상상력이 가장 화려한 독백으로 유명하다."
+    },
+    {
+     "en": "hanging in the stars",
+     "ko": "별들에 걸려 있는",
+     "note": "프롤로그의 star-cross’d처럼 운명이 별에 정해져 있다는 생각. 로미오의 예감은 결말을 미리 비춘다."
+    },
+    {
+     "en": "talk’st / hath",
+     "ko": "talk / has",
+     "note": "thou 뒤에는 동사에 -st나 -est를 붙인다(thou talk’st). hath는 has의 옛 형태."
+    },
+    {
+     "en": "’tis no wit to go",
+     "ko": "가는 건 현명하지 않다",
+     "note": "’tis는 it is의 준말, wit는 '재치'가 아니라 '분별, 지혜'라는 뜻이다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 5,
+   "place": "A Hall in Capulet’s House.",
+   "place_ko": "캐풀렛의 집, 큰 홀",
+   "summary": "잔치에서 로미오는 줄리엣을 보고 첫눈에 반한다. 티볼트는 로미오를 알아보고 분노하지만 캐풀렛이 말린다. 로미오와 줄리엣은 입맞춤을 나눈 뒤에야 서로가 원수 집안임을 알게 된다.",
+   "lines": [
+    {
+     "dir": "Enter Capulet with the Guests and Gentlewomen to the Maskers.",
+     "ko": "캐풀렛이 손님들, 귀부인들과 함께 가면 쓴 무리를 맞으러 등장."
+    },
+    {
+     "s": "CAPULET",
+     "en": "You are welcome, gentlemen! Come, musicians, play.\nA hall, a hall, give room! And foot it, girls.",
+     "ko": "잘 오셨소, 여러분! 자, 악사들, 연주하라.\n자리를 넓혀라, 비켜라! 아가씨들, 춤을 추어요."
+    },
+    {
+     "dir": "Music plays, and they dance. Romeo sees Juliet.",
+     "ko": "음악이 울리고 사람들이 춤춘다. 로미오가 줄리엣을 본다."
+    },
+    {
+     "s": "ROMEO",
+     "en": "What lady is that, which doth enrich the hand\nOf yonder knight?\nO, she doth teach the torches to burn bright!\nIt seems she hangs upon the cheek of night\nAs a rich jewel in an Ethiop’s ear;\nBeauty too rich for use, for earth too dear!\nSo shows a snowy dove trooping with crows\nAs yonder lady o’er her fellows shows.\nDid my heart love till now? Forswear it, sight!\nFor I ne’er saw true beauty till this night.",
+     "ko": "저기 저 기사의 손을 빛내 주는\n저 아가씨는 누구지?\n아, 저 여인은 횃불에게 밝게 타는 법을 가르치는구나!\n밤의 뺨에 걸린 그 모습은\n흑인의 귀에 달린 값진 보석 같구나.\n쓰기엔 너무 귀하고 이 땅에 두기엔 너무 소중한 아름다움!\n까마귀 떼 속에 섞인 눈처럼 흰 비둘기처럼\n저 아가씨는 다른 여인들 사이에서 돋보이는구나.\n내 마음이 지금껏 사랑을 했던가? 아니라고 맹세하라, 눈이여!\n오늘 밤까지 나는 참된 아름다움을 본 적이 없었으니."
+    },
+    {
+     "s": "TYBALT",
+     "en": "This by his voice, should be a Montague.\nFetch me my rapier, boy. What, dares the slave\nCome hither, cover’d with an antic face,\nTo fleer and scorn at our solemnity?\nNow by the stock and honour of my kin,\nTo strike him dead I hold it not a sin.",
+     "ko": "목소리를 들으니 몬터규 놈이 틀림없다.\n얘야, 내 칼을 가져와라. 뭐, 저 천한 놈이 감히\n괴상한 가면을 뒤집어쓰고 여기까지 와서\n우리 잔치를 비웃고 조롱해?\n우리 가문의 혈통과 명예를 걸고 맹세컨대\n저놈을 쳐 죽여도 죄가 되지 않는다."
+    },
+    {
+     "s": "CAPULET",
+     "en": "Why how now, kinsman!\nWherefore storm you so?",
+     "ko": "아니, 웬일이냐, 조카!\n왜 그리 펄펄 뛰느냐?"
+    },
+    {
+     "s": "TYBALT",
+     "en": "Uncle, this is a Montague, our foe;\nA villain that is hither come in spite,\nTo scorn at our solemnity this night.",
+     "ko": "숙부님, 저놈은 우리 원수 몬터규 집안입니다.\n오늘 밤 우리 잔치를 비웃으려고\n일부러 쳐들어온 악당이에요."
+    },
+    {
+     "s": "CAPULET",
+     "en": "Content thee, gentle coz, let him alone,\nVerona brags of him\nTo be a virtuous and well-govern’d youth.\nTherefore be patient, take no note of him,",
+     "ko": "참아라, 얘야. 내버려 둬.\n베로나에서는 그 아이를\n덕 있고 행실 바른 젊은이라고 자랑들 한다.\n그러니 참고 모른 척해라."
+    },
+    {
+     "s": "TYBALT",
+     "en": "It fits when such a villain is a guest:\nI’ll not endure him.",
+     "ko": "그런 악당이 손님으로 왔으니 찡그려도 마땅하지요.\n저놈은 못 참습니다."
+    },
+    {
+     "s": "CAPULET",
+     "en": "He shall be endur’d.\nAm I the master here, or you? Go to.",
+     "ko": "참아야 한다.\n여기 주인이 나냐, 너냐? 이놈아."
+    },
+    {
+     "s": "TYBALT",
+     "en": "I will withdraw: but this intrusion shall,\nNow seeming sweet, convert to bitter gall.",
+     "ko": "물러가겠습니다. 하지만 이 무례한 침입은\n지금은 달콤해 보여도 쓰디쓴 독이 될 겁니다."
+    },
+    {
+     "dir": "Exit Tybalt. Romeo takes Juliet’s hand.",
+     "ko": "티볼트 퇴장. 로미오가 줄리엣의 손을 잡는다."
+    },
+    {
+     "s": "ROMEO",
+     "en": "If I profane with my unworthiest hand\nThis holy shrine, the gentle sin is this,\nMy lips, two blushing pilgrims, ready stand\nTo smooth that rough touch with a tender kiss.",
+     "ko": "보잘것없는 이 손으로 거룩한 성지를\n더럽혔다면, 그 가벼운 죄를 씻으려고\n얼굴 붉힌 두 순례자, 내 입술이\n부드러운 입맞춤으로 거친 손길을 달래려 하오."
+    },
+    {
+     "s": "JULIET",
+     "en": "Good pilgrim, you do wrong your hand too much,\nWhich mannerly devotion shows in this;\nFor saints have hands that pilgrims’ hands do touch,\nAnd palm to palm is holy palmers’ kiss.",
+     "ko": "순례자님, 손을 너무 탓하시네요.\n이렇게 공손한 믿음을 보여 주었는데요.\n성자의 손도 순례자의 손이 닿는 법이니\n손바닥을 맞대는 것이 순례자의 거룩한 입맞춤이지요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Have not saints lips, and holy palmers too?",
+     "ko": "성자에게도, 거룩한 순례자에게도 입술이 있지 않나요?"
+    },
+    {
+     "s": "JULIET",
+     "en": "Ay, pilgrim, lips that they must use in prayer.",
+     "ko": "있지요, 순례자님. 기도할 때 써야 하는 입술이요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "O, then, dear saint, let lips do what hands do:\nThey pray, grant thou, lest faith turn to despair.",
+     "ko": "아, 그렇다면 성자여, 손이 하는 일을 입술도 하게 해 주오.\n입술이 기도하니 들어주오, 믿음이 절망으로 바뀌지 않도록."
+    },
+    {
+     "s": "JULIET",
+     "en": "Saints do not move, though grant for prayers’ sake.",
+     "ko": "성자는 움직이지 않아요. 기도는 들어주더라도요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Then move not while my prayer’s effect I take.\nThus from my lips, by thine my sin is purg’d.",
+     "ko": "그럼 움직이지 마오. 내 기도의 응답을 받는 동안.\n이렇게 그대 입술로 내 입술의 죄가 씻기는구려."
+    },
+    {
+     "dir": "Kissing her.",
+     "ko": "줄리엣에게 입 맞춘다."
+    },
+    {
+     "s": "JULIET",
+     "en": "Then have my lips the sin that they have took.",
+     "ko": "그럼 그 죄가 이제 제 입술에 묻었네요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Sin from my lips? O trespass sweetly urg’d!\nGive me my sin again.",
+     "ko": "내 입술에서 옮겨 간 죄라고요? 아, 달콤하게 꾀어내는 허물이여!\n내 죄를 다시 돌려주오."
+    },
+    {
+     "dir": "Kissing her again.",
+     "ko": "다시 입 맞춘다."
+    },
+    {
+     "s": "JULIET",
+     "en": "You kiss by the book.",
+     "ko": "입맞춤도 법도대로 하시네요."
+    },
+    {
+     "s": "NURSE",
+     "en": "Madam, your mother craves a word with you.",
+     "ko": "아가씨, 어머님께서 하실 말씀이 있으시대요."
+    },
+    {
+     "dir": "Juliet goes to her mother.",
+     "ko": "줄리엣이 어머니에게 간다."
+    },
+    {
+     "s": "ROMEO",
+     "en": "What is her mother?",
+     "ko": "저 아가씨 어머니가 누구요?"
+    },
+    {
+     "s": "NURSE",
+     "en": "Marry, bachelor,\nHer mother is the lady of the house,\nI nurs’d her daughter that you talk’d withal.\nI tell you, he that can lay hold of her\nShall have the chinks.",
+     "ko": "아이고, 총각도,\n아가씨 어머니는 이 댁 마님이시죠.\n방금 총각이 얘기 나눈 그 아가씨는 내가 젖 먹여 키웠지요.\n정말이지, 저 아가씨를 붙잡는 사내는\n돈방석에 앉게 될 거예요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Is she a Capulet?\nO dear account! My life is my foe’s debt.",
+     "ko": "캐풀렛가의 딸이라고?\n아, 값비싼 셈이로구나! 내 목숨이 원수에게 빚이 되었다."
+    },
+    {
+     "dir": "Exeunt all but Juliet and Nurse.",
+     "ko": "줄리엣과 유모만 남고 모두 퇴장."
+    },
+    {
+     "s": "JULIET",
+     "en": "Come hither, Nurse. What is yond gentleman?\nWhat’s he that follows here, that would not dance?",
+     "ko": "유모, 이리 와 봐. 저 신사는 누구야?\n저기 따라 나가는 사람, 춤추지 않던 사람은?"
+    },
+    {
+     "s": "NURSE",
+     "en": "I know not.",
+     "ko": "모르겠는데요."
+    },
+    {
+     "s": "JULIET",
+     "en": "Go ask his name. If he be married,\nMy grave is like to be my wedding bed.",
+     "ko": "가서 이름을 물어봐. 만약 결혼한 사람이라면\n내 무덤이 내 신혼 침대가 될 거야."
+    },
+    {
+     "s": "NURSE",
+     "en": "His name is Romeo, and a Montague,\nThe only son of your great enemy.",
+     "ko": "이름은 로미오, 몬터규 집안이에요.\n아가씨 집안 원수의 외아들이래요."
+    },
+    {
+     "s": "JULIET",
+     "en": "My only love sprung from my only hate!\nToo early seen unknown, and known too late!\nProdigious birth of love it is to me,\nThat I must love a loathed enemy.",
+     "ko": "단 하나의 미움에서 단 하나의 사랑이 싹트다니!\n모르고 너무 일찍 보았고, 알고 나니 너무 늦었구나!\n불길한 사랑이 내게 태어났어.\n미운 원수를 사랑해야 하다니."
+    },
+    {
+     "s": "NURSE",
+     "en": "What’s this? What’s this?",
+     "ko": "뭐라고요? 뭐라고 하셨어요?"
+    },
+    {
+     "s": "JULIET",
+     "en": "A rhyme I learn’d even now\nOf one I danc’d withal.",
+     "ko": "방금 같이 춤춘 사람한테서\n배운 시 한 구절이야."
+    },
+    {
+     "dir": "One calls within, ‘Juliet’.",
+     "ko": "안에서 '줄리엣' 하고 부르는 소리."
+    },
+    {
+     "s": "NURSE",
+     "en": "Anon, anon!\nCome let’s away, the strangers all are gone.",
+     "ko": "지금 가요, 가요!\n어서 가요. 손님들도 다 갔어요."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "she doth teach the torches to burn bright",
+     "ko": "그녀는 횃불에게 밝게 타는 법을 가르친다",
+     "note": "줄리엣이 횃불보다 더 빛난다는 과장된 찬사. 로미오의 사랑을 상징하는 '빛'의 이미지가 처음 나온다."
+    },
+    {
+     "en": "pilgrim / palmer",
+     "ko": "순례자",
+     "note": "palmer는 성지에서 종려나무 잎(palm)을 가져온 순례자. palm(손바닥)과 말장난이 된다. 두 사람의 첫 대화 14줄은 함께 소네트 한 편을 이룬다."
+    },
+    {
+     "en": "You kiss by the book",
+     "ko": "입맞춤도 책에 적힌 대로 하시네요",
+     "note": "by the book은 '규칙대로, 정석대로'. 로미오가 입맞춤까지 교묘한 논리로 이끈 것을 놀리는 말이다."
+    },
+    {
+     "en": "Wherefore storm you so?",
+     "ko": "왜 그렇게 화를 내느냐?",
+     "note": "wherefore는 '어디'가 아니라 '왜(why)'라는 뜻의 옛말이다."
+    },
+    {
+     "en": "My life is my foe’s debt",
+     "ko": "내 목숨이 원수의 손에 달렸다",
+     "note": "사랑하는 여인이 원수의 딸이니 이제 자기 목숨을 원수에게 빚진 것과 같다는 뜻."
+    },
+    {
+     "en": "My only love sprung from my only hate!",
+     "ko": "단 하나의 미움에서 단 하나의 사랑이 싹트다니!",
+     "note": "로미오처럼 줄리엣도 사랑과 미움을 맞세워 말한다. 작품 전체의 주제를 한 줄에 담은 유명한 구절."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 2,
+   "place": "Capulet’s Garden.",
+   "place_ko": "캐풀렛가의 정원",
+   "summary": "잔치가 끝난 밤, 로미오는 담을 넘어 캐풀렛가 정원에 숨어든다. 발코니에 나온 줄리엣과 사랑을 고백하고, 줄리엣은 진심이라면 내일 결혼할 장소와 시간을 알려 달라고 한다.",
+   "lines": [
+    {
+     "dir": "Enter Romeo.",
+     "ko": "로미오 등장."
+    },
+    {
+     "s": "ROMEO",
+     "en": "He jests at scars that never felt a wound.",
+     "ko": "상처 한번 입어 본 적 없는 놈이나 흉터를 비웃지."
+    },
+    {
+     "dir": "Juliet appears above at a window.",
+     "ko": "줄리엣이 위쪽 창가에 나타난다."
+    },
+    {
+     "s": "ROMEO",
+     "en": "But soft, what light through yonder window breaks?\nIt is the east, and Juliet is the sun!\nArise fair sun and kill the envious moon,\nWho is already sick and pale with grief,\nThat thou her maid art far more fair than she.\nIt is my lady, O it is my love!\nO, that she knew she were!\nSee how she leans her cheek upon her hand.\nO that I were a glove upon that hand,\nThat I might touch that cheek.",
+     "ko": "가만, 저 창문 너머로 비치는 빛은 무엇일까?\n저기가 동쪽이고 줄리엣은 태양이로구나!\n떠올라라, 고운 태양아. 그리고 시샘하는 달을 없애 버려라.\n달의 시녀인 네가 달보다 훨씬 아름다워서\n달은 벌써 슬픔에 병들어 창백해졌구나.\n나의 여인이다, 아, 나의 사랑이다!\n아, 그녀가 그걸 알아준다면!\n저것 봐, 손에 뺨을 기대는구나.\n아, 내가 저 손의 장갑이라면\n저 뺨에 닿을 수 있을 텐데."
+    },
+    {
+     "s": "JULIET",
+     "en": "Ay me.",
+     "ko": "아아."
+    },
+    {
+     "s": "ROMEO",
+     "en": "She speaks.\nO speak again bright angel,",
+     "ko": "말을 한다.\n아, 다시 말해 주오, 빛나는 천사여."
+    },
+    {
+     "s": "JULIET",
+     "en": "O Romeo, Romeo, wherefore art thou Romeo?\nDeny thy father and refuse thy name.\nOr if thou wilt not, be but sworn my love,\nAnd I’ll no longer be a Capulet.",
+     "ko": "아, 로미오, 로미오, 당신은 왜 로미오인가요?\n아버지를 부정하고 그 이름을 버리세요.\n그게 싫다면 내 사랑이라고 맹세만 해 주세요.\n그러면 나는 더 이상 캐풀렛이 아니에요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Shall I hear more, or shall I speak at this?",
+     "ko": "(방백) 더 들을까, 아니면 지금 대답할까?"
+    },
+    {
+     "s": "JULIET",
+     "en": "’Tis but thy name that is my enemy;\nThou art thyself, though not a Montague.\nWhat’s Montague? It is nor hand nor foot,\nNor arm, nor face, nor any other part\nBelonging to a man. O be some other name.\nWhat’s in a name? That which we call a rose\nBy any other name would smell as sweet;\nSo Romeo would, were he not Romeo call’d,\nRetain that dear perfection which he owes\nWithout that title. Romeo, doff thy name,\nAnd for thy name, which is no part of thee,\nTake all myself.",
+     "ko": "내 원수는 당신의 이름뿐이에요.\n몬터규가 아니어도 당신은 당신이에요.\n몬터규가 뭔가요? 손도 발도 아니고\n팔도 얼굴도 아니고, 사람 몸의 어느 부분도\n아니잖아요. 아, 다른 이름이 되어 주세요.\n이름이 무슨 상관이죠? 우리가 장미라고 부르는 꽃은\n다른 이름으로 불러도 똑같이 향기로울 거예요.\n로미오도 로미오라고 불리지 않더라도\n그 이름 없이 지금 지닌 귀한 완전함을\n그대로 간직하겠지요. 로미오, 그 이름을 벗어 버리세요.\n당신의 일부도 아닌 그 이름 대신\n나를 모두 가지세요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "I take thee at thy word.\nCall me but love, and I’ll be new baptis’d;\nHenceforth I never will be Romeo.",
+     "ko": "그 말 그대로 받아들이겠소.\n나를 사랑이라고만 불러 주오. 그러면 새로 세례를 받겠소.\n이제부터 나는 결코 로미오가 아니오."
+    },
+    {
+     "s": "JULIET",
+     "en": "How cam’st thou hither, tell me, and wherefore?\nThe orchard walls are high and hard to climb,\nAnd the place death, considering who thou art,\nIf any of my kinsmen find thee here.",
+     "ko": "여기는 어떻게, 그리고 왜 왔는지 말해 주세요.\n정원 담은 높아서 넘기 어렵고,\n당신이 누군지 생각하면 여기는 죽음의 자리예요.\n우리 집안 사람 누구라도 당신을 찾아낸다면요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "With love’s light wings did I o’erperch these walls,\nFor stony limits cannot hold love out,\nAnd what love can do, that dares love attempt:\nTherefore thy kinsmen are no stop to me.",
+     "ko": "사랑의 가벼운 날개를 타고 이 담을 넘었소.\n돌담으로는 사랑을 막을 수 없으니까.\n사랑은 할 수 있는 일이면 무엇이든 감히 해내오.\n그러니 그대 집안 사람들도 나를 막지 못하오."
+    },
+    {
+     "s": "JULIET",
+     "en": "Dost thou love me? I know thou wilt say Ay,\nAnd I will take thy word. Yet, if thou swear’st,\nThou mayst prove false. At lovers’ perjuries,\nThey say Jove laughs. O gentle Romeo,\nIf thou dost love, pronounce it faithfully.",
+     "ko": "나를 사랑하나요? '그렇다'고 대답할 줄 알아요.\n그 말을 믿을게요. 하지만 맹세를 하면\n거짓이 될 수도 있지요. 연인들의 거짓 맹세에는\n주피터 신도 웃는다잖아요. 아, 다정한 로미오,\n사랑한다면 진실하게 말해 주세요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Lady, by yonder blessed moon I vow,\nThat tips with silver all these fruit-tree tops,—",
+     "ko": "아가씨, 저 과일나무 우듬지마다 은빛을 입히는\n저 거룩한 달을 두고 맹세하오—"
+    },
+    {
+     "s": "JULIET",
+     "en": "O swear not by the moon, th’inconstant moon,\nThat monthly changes in her circled orb,\nLest that thy love prove likewise variable.",
+     "ko": "아, 달을 두고 맹세하지 마세요. 변덕스러운 달은\n달마다 둥근 궤도에서 모습이 바뀌잖아요.\n당신 사랑도 그렇게 변할까 봐 두려워요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "What shall I swear by?",
+     "ko": "그럼 무엇을 두고 맹세할까요?"
+    },
+    {
+     "s": "JULIET",
+     "en": "Do not swear at all.\nOr if thou wilt, swear by thy gracious self,\nWhich is the god of my idolatry,\nAnd I’ll believe thee.",
+     "ko": "아예 맹세하지 마세요.\n꼭 하고 싶다면 당신의 고귀한 자신을 두고 하세요.\n당신은 내가 우러러 섬기는 신이니까요.\n그러면 믿을게요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "If my heart’s dear love,—",
+     "ko": "내 마음의 소중한 사랑을 두고—"
+    },
+    {
+     "s": "JULIET",
+     "en": "Well, do not swear. Although I joy in thee,\nI have no joy of this contract tonight;\nIt is too rash, too unadvis’d, too sudden,\nToo like the lightning, which doth cease to be\nEre one can say “It lightens.” Sweet, good night.\nThis bud of love, by summer’s ripening breath,\nMay prove a beauteous flower when next we meet.\nGood night, good night. As sweet repose and rest\nCome to thy heart as that within my breast.",
+     "ko": "아니, 맹세하지 마세요. 당신이 있어 기쁘지만\n오늘 밤 이 약속은 기쁘지 않아요.\n너무 성급하고, 너무 무분별하고, 너무 갑작스러워요.\n'번개 친다' 말하기도 전에 사라져 버리는\n번개와 너무 닮았어요. 내 사랑, 잘 자요.\n이 사랑의 꽃봉오리는 여름의 무르익히는 숨결을 받아\n다음에 만날 때 아름다운 꽃이 될지도 몰라요.\n잘 자요, 잘 자요. 내 가슴속에 있는 것처럼\n달콤한 쉼과 평안이 당신 마음에도 찾아가기를."
+    },
+    {
+     "s": "ROMEO",
+     "en": "O wilt thou leave me so unsatisfied?",
+     "ko": "아, 이렇게 애태우게 해 놓고 가려오?"
+    },
+    {
+     "s": "JULIET",
+     "en": "What satisfaction canst thou have tonight?",
+     "ko": "오늘 밤 무엇으로 마음을 채우고 싶은데요?"
+    },
+    {
+     "s": "ROMEO",
+     "en": "Th’exchange of thy love’s faithful vow for mine.",
+     "ko": "그대의 진실한 사랑의 맹세와 내 맹세를 주고받는 것."
+    },
+    {
+     "s": "JULIET",
+     "en": "I gave thee mine before thou didst request it;\nAnd yet I would it were to give again.",
+     "ko": "당신이 청하기도 전에 내 맹세는 이미 드렸어요.\n그래도 다시 드릴 수 있으면 좋겠어요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Would’st thou withdraw it? For what purpose, love?",
+     "ko": "그 맹세를 거두겠다는 거요? 무엇 때문에, 내 사랑?"
+    },
+    {
+     "s": "JULIET",
+     "en": "But to be frank and give it thee again.\nAnd yet I wish but for the thing I have;\nMy bounty is as boundless as the sea,\nMy love as deep; the more I give to thee,\nThe more I have, for both are infinite.\nI hear some noise within. Dear love, adieu.",
+     "ko": "아낌없이 다시 드리고 싶어서요.\n하지만 나는 이미 가진 것을 바랄 뿐이네요.\n내 너그러움은 바다처럼 끝이 없고\n내 사랑도 바다만큼 깊어요. 당신에게 주면 줄수록\n더 많이 갖게 돼요. 둘 다 끝이 없으니까요.\n안에서 무슨 소리가 나요. 내 사랑, 안녕."
+    },
+    {
+     "dir": "Nurse calls within.",
+     "ko": "안에서 유모가 부른다."
+    },
+    {
+     "s": "JULIET",
+     "en": "Anon, good Nurse!—Sweet Montague be true.\nThree words, dear Romeo, and good night indeed.\nIf that thy bent of love be honourable,\nThy purpose marriage, send me word tomorrow,\nBy one that I’ll procure to come to thee,\nWhere and what time thou wilt perform the rite,\nAnd all my fortunes at thy foot I’ll lay\nAnd follow thee my lord throughout the world.",
+     "ko": "곧 가, 유모!—다정한 몬터규, 변하지 마세요.\n로미오, 세 마디만 하고 정말 작별할게요.\n당신의 사랑이 명예로운 것이라면,\n결혼할 생각이라면, 내일 소식을 보내 주세요.\n내가 당신에게 사람을 보낼 테니\n언제 어디서 예식을 올릴지 알려 주세요.\n그러면 내 모든 운명을 당신 발아래 내려놓고\n나의 주인인 당신을 세상 끝까지 따라가겠어요."
+    },
+    {
+     "s": "NURSE",
+     "en": "Madam.",
+     "ko": "(안에서) 아가씨!"
+    },
+    {
+     "s": "JULIET",
+     "en": "I come, anon.—\nTomorrow will I send.\n’Tis almost morning; I would have thee gone,\nAnd yet no farther than a wanton’s bird,\nThat lets it hop a little from her hand,\nAnd with a silk thread plucks it back again,",
+     "ko": "곧 간다니까!—\n내일 사람을 보낼게요.\n벌써 아침이 다 되었네요. 당신이 가야 하는데,\n장난꾸러기 아이가 새를 손에서\n조금 뛰어가게 했다가\n비단실로 다시 끌어당기듯\n멀리는 보내고 싶지 않아요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "I would I were thy bird.",
+     "ko": "내가 그대의 새라면 좋겠소."
+    },
+    {
+     "s": "JULIET",
+     "en": "Sweet, so would I:\nYet I should kill thee with much cherishing.\nGood night, good night. Parting is such sweet sorrow\nThat I shall say good night till it be morrow.",
+     "ko": "나도 그랬으면 좋겠어요.\n하지만 너무 아끼다가 당신을 죽게 할지도 몰라요.\n잘 자요, 잘 자요. 헤어짐은 이토록 달콤한 슬픔이라\n아침이 올 때까지 잘 자라는 말만 하고 있을 거예요."
+    },
+    {
+     "dir": "Exit Juliet.",
+     "ko": "줄리엣 퇴장."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Sleep dwell upon thine eyes, peace in thy breast.\nWould I were sleep and peace, so sweet to rest.\nHence will I to my ghostly Sire’s cell,\nHis help to crave and my dear hap to tell.",
+     "ko": "그대 눈에는 잠이, 그대 가슴에는 평화가 깃들기를.\n내가 잠과 평화가 되어 그대 곁에서 달콤하게 쉬었으면.\n이제 신부님의 암자로 가야겠다.\n도움을 청하고 이 기쁜 일을 말씀드려야지."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "But soft",
+     "ko": "가만",
+     "note": "soft는 '조용히, 잠깐'이라는 감탄사. 무언가를 발견하고 멈출 때 쓴다."
+    },
+    {
+     "en": "wherefore art thou Romeo?",
+     "ko": "당신은 왜 로미오인가요?",
+     "note": "wherefore는 '어디에(where)'가 아니라 '왜(why)'. 줄리엣은 로미오를 찾는 게 아니라 '왜 하필 원수 집안 사람이냐'고 탄식한다."
+    },
+    {
+     "en": "What’s in a name? That which we call a rose / By any other name would smell as sweet",
+     "ko": "이름이 무슨 상관인가요? 장미는 다른 이름으로 불러도 향기로워요",
+     "note": "이름(집안)보다 사람 그 자체가 중요하다는 뜻. 오늘날에도 자주 인용되는 구절이다."
+    },
+    {
+     "en": "doff thy name",
+     "ko": "이름을 벗어 버려라",
+     "note": "doff는 do off, 곧 옷이나 모자를 '벗다'라는 옛말. 이름을 옷처럼 벗어 던지라는 비유다."
+    },
+    {
+     "en": "th’inconstant moon",
+     "ko": "변덕스러운 달",
+     "note": "달은 날마다 모양이 바뀌므로 '변하는 마음'의 상징이다. 줄리엣은 그런 달에 맹세하지 말라고 한다."
+    },
+    {
+     "en": "Parting is such sweet sorrow",
+     "ko": "헤어짐은 이토록 달콤한 슬픔",
+     "note": "헤어지는 것은 슬프지만 다시 만날 기대 때문에 달콤하다는 모순어법. 작품에서 가장 유명한 구절 가운데 하나."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 3,
+   "place": "Friar Lawrence’s Cell.",
+   "place_ko": "로렌스 신부의 암자",
+   "summary": "새벽에 약초를 캐던 로렌스 신부에게 로미오가 찾아와 줄리엣과 결혼시켜 달라고 청한다. 신부는 로미오의 변덕을 나무라면서도 두 집안의 화해를 바라며 돕기로 한다.",
+   "lines": [
+    {
+     "dir": "Enter Friar Lawrence with a basket.",
+     "ko": "로렌스 신부가 바구니를 들고 등장."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "Virtue itself turns vice being misapplied,\nAnd vice sometime’s by action dignified.\nWithin the infant rind of this weak flower\nPoison hath residence, and medicine power:",
+     "ko": "미덕도 잘못 쓰면 악덕이 되고\n악덕도 때로는 행동으로 귀해지는 법.\n이 연약한 꽃의 어린 껍질 속에도\n독이 깃들어 있고, 약의 힘도 들어 있구나."
+    },
+    {
+     "dir": "Enter Romeo.",
+     "ko": "로미오 등장."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Good morrow, father.",
+     "ko": "안녕하세요, 신부님."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "Benedicite!\nWhat early tongue so sweet saluteth me?\nOur Romeo hath not been in bed tonight.",
+     "ko": "주님의 축복을!\n이리 이른 아침에 누가 이렇게 다정하게 인사하나?\n우리 로미오가 간밤에 잠자리에 들지 않은 게로구나."
+    },
+    {
+     "s": "ROMEO",
+     "en": "That last is true; the sweeter rest was mine.",
+     "ko": "그 말씀이 맞아요. 잠보다 더 달콤한 쉼을 누렸거든요."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "God pardon sin. Wast thou with Rosaline?",
+     "ko": "하느님, 죄를 용서하소서. 로잘린과 함께 있었느냐?"
+    },
+    {
+     "s": "ROMEO",
+     "en": "With Rosaline, my ghostly father? No.\nI have forgot that name, and that name’s woe.",
+     "ko": "로잘린과요, 신부님? 아니에요.\n그 이름도, 그 이름 때문에 겪은 괴로움도 다 잊었어요."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "That’s my good son. But where hast thou been then?",
+     "ko": "옳지, 착하구나. 그럼 어디 있었느냐?"
+    },
+    {
+     "s": "ROMEO",
+     "en": "Then plainly know my heart’s dear love is set\nOn the fair daughter of rich Capulet.\nAs mine on hers, so hers is set on mine;\nAnd all combin’d, save what thou must combine\nBy holy marriage.\nbut this I pray,\nThat thou consent to marry us today.",
+     "ko": "솔직히 말씀드리면 제 마음은\n부자 캐풀렛의 아름다운 딸에게 가 있어요.\n제 마음이 그녀에게 가 있듯 그녀 마음도 제게 와 있어요.\n모든 게 하나로 맺어졌고, 이제 신부님께서\n거룩한 혼인으로 맺어 주시기만 하면 돼요.\n그러니 부탁드려요.\n오늘 저희를 결혼시켜 주세요."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "Holy Saint Francis! What a change is here!\nIs Rosaline, that thou didst love so dear,\nSo soon forsaken? Young men’s love then lies\nNot truly in their hearts, but in their eyes.",
+     "ko": "성 프란치스코여! 이게 웬 변덕이냐!\n그토록 사랑하던 로잘린을\n이렇게 빨리 버렸단 말이냐? 그러고 보면 젊은이들의 사랑은\n마음이 아니라 눈에 있는 게로구나."
+    },
+    {
+     "s": "ROMEO",
+     "en": "I pray thee chide me not, her I love now\nDoth grace for grace and love for love allow.\nThe other did not so.",
+     "ko": "꾸짖지 마세요. 지금 제가 사랑하는 사람은\n호의에는 호의로, 사랑에는 사랑으로 답해 줘요.\n전에 그 사람은 그러지 않았어요."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "O, she knew well\nThy love did read by rote, that could not spell.\nBut come young waverer, come go with me,\nIn one respect I’ll thy assistant be;\nFor this alliance may so happy prove,\nTo turn your households’ rancour to pure love.",
+     "ko": "아, 그 아가씨는 잘 알았던 게지.\n네 사랑이 철자도 모르면서 외워서 읽는 흉내뿐이라는 걸.\n하지만 가자, 갈팡질팡하는 젊은이, 나와 함께 가자.\n한 가지 까닭으로 내가 너를 도와주마.\n이 혼인이 행복하게 맺어져서\n두 집안의 원한이 순수한 사랑으로 바뀔지도 모르니까."
+    },
+    {
+     "s": "ROMEO",
+     "en": "O let us hence; I stand on sudden haste.",
+     "ko": "아, 어서 가요. 저는 급해 죽겠어요."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "Wisely and slow; they stumble that run fast.",
+     "ko": "지혜롭게, 천천히 하거라. 빨리 뛰는 자가 넘어지는 법이다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Benedicite!",
+     "ko": "주님의 축복을!",
+     "note": "라틴어로 '축복하소서'. 신부가 인사로 쓰는 말이다."
+    },
+    {
+     "en": "ghostly father",
+     "ko": "영적인 아버지, 신부님",
+     "note": "ghostly는 '유령 같은'이 아니라 '영적인(spiritual)'이라는 옛 뜻. 고해 신부를 가리킨다."
+    },
+    {
+     "en": "Poison hath residence, and medicine power",
+     "ko": "독도 깃들고 약의 힘도 있다",
+     "note": "같은 꽃이 독도 되고 약도 된다는 신부의 말은, 뒤에 그가 줄리엣에게 줄 약과 비극의 결말을 미리 암시한다."
+    },
+    {
+     "en": "they stumble that run fast",
+     "ko": "빨리 뛰는 자가 넘어진다",
+     "note": "'서두르면 일을 그르친다'는 속담 같은 교훈. 이 경고는 뒤에 그대로 현실이 된다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 5,
+   "place": "Capulet’s Garden.",
+   "place_ko": "캐풀렛가의 정원",
+   "summary": "줄리엣은 로미오에게 보낸 유모가 돌아오기를 애타게 기다린다. 유모는 한참 애를 태운 끝에 오늘 오후 신부의 암자에서 결혼식이 열린다고 알려 준다.",
+   "lines": [
+    {
+     "nar": "That morning Juliet sent the Nurse to find Romeo. He told her: Juliet must come to Friar Lawrence’s cell this afternoon, to be married.",
+     "ko": "그날 아침 줄리엣은 유모를 로미오에게 보냈다. 로미오는 유모에게, 오늘 오후 줄리엣이 로렌스 신부의 암자로 와서 결혼식을 올리자고 전했다."
+    },
+    {
+     "dir": "Enter Juliet.",
+     "ko": "줄리엣 등장."
+    },
+    {
+     "s": "JULIET",
+     "en": "The clock struck nine when I did send the Nurse,\nIn half an hour she promised to return.\nNow is the sun upon the highmost hill\nOf this day’s journey, and from nine till twelve\nIs three long hours, yet she is not come.",
+     "ko": "유모를 보낼 때 시계가 아홉 시를 쳤고\n유모는 반 시간이면 돌아온다고 했어.\n그런데 해는 벌써 오늘 하루 여정의\n가장 높은 언덕에 올라왔고, 아홉 시부터 열두 시까지\n긴 세 시간이 지났는데도 유모는 오지 않아."
+    },
+    {
+     "dir": "Enter Nurse.",
+     "ko": "유모 등장."
+    },
+    {
+     "s": "JULIET",
+     "en": "O honey Nurse, what news?",
+     "ko": "아, 우리 유모, 무슨 소식이야?"
+    },
+    {
+     "s": "NURSE",
+     "en": "I am aweary, give me leave awhile;\nFie, how my bones ache! What a jaunt have I had!",
+     "ko": "아이고 지쳤어요. 좀 쉬게 해 주세요.\n에구, 뼈마디야! 어찌나 쏘다녔는지!"
+    },
+    {
+     "s": "JULIET",
+     "en": "Nay come, I pray thee speak; good, good Nurse, speak.",
+     "ko": "제발, 말해 줘. 착한 유모, 어서 말해 줘."
+    },
+    {
+     "s": "NURSE",
+     "en": "Jesu, what haste? Can you not stay a while? Do you not see that I am\nout of breath?",
+     "ko": "어이구, 뭐가 그리 급해요? 잠깐 못 기다려요? 숨이 차서 헉헉대는 거\n안 보여요?"
+    },
+    {
+     "s": "JULIET",
+     "en": "How art thou out of breath, when thou hast breath\nTo say to me that thou art out of breath?\nIs thy news good or bad? Answer to that;",
+     "ko": "숨이 차다고 말할 숨은 있으면서\n어떻게 숨이 차다는 거야?\n좋은 소식이야, 나쁜 소식이야? 그것만 대답해."
+    },
+    {
+     "s": "NURSE",
+     "en": "Have you got leave to go to shrift today?",
+     "ko": "오늘 고해성사 하러 가도 된다고 허락받았어요?"
+    },
+    {
+     "s": "JULIET",
+     "en": "I have.",
+     "ko": "받았어."
+    },
+    {
+     "s": "NURSE",
+     "en": "Then hie you hence to Friar Lawrence’ cell;\nThere stays a husband to make you a wife.\nHie you to church. I must another way,\nTo fetch a ladder by the which your love\nMust climb a bird’s nest soon when it is dark.",
+     "ko": "그럼 어서 로렌스 신부님 암자로 가세요.\n아가씨를 아내로 맞을 신랑이 거기서 기다려요.\n어서 성당에 가세요. 나는 다른 데 가서\n사다리를 구해 와야 해요. 날이 어두워지면\n아가씨 신랑이 그걸 타고 새 둥지로 올라와야 하니까요."
+    },
+    {
+     "s": "JULIET",
+     "en": "Hie to high fortune! Honest Nurse, farewell.",
+     "ko": "큰 행운을 향해 서둘러 가야지! 고마운 유모, 안녕."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "hie you hence",
+     "ko": "어서 여기서 가세요",
+     "note": "hie는 '서두르다', hence는 '여기서부터, 여기를 떠나'라는 옛말이다."
+    },
+    {
+     "en": "shrift",
+     "ko": "고해성사",
+     "note": "신부에게 죄를 고백하는 일. 줄리엣은 고해를 핑계로 집을 나가 결혼식을 올린다."
+    },
+    {
+     "en": "out of breath",
+     "ko": "숨이 찬",
+     "note": "줄리엣은 '숨이 차다'는 말을 할 숨은 있지 않느냐며 유모의 말을 그대로 받아 되돌려 준다. 조급한 마음이 드러나는 말놀이."
+    },
+    {
+     "en": "Hie to high fortune!",
+     "ko": "큰 행운을 향해 서둘러 가자!",
+     "note": "발음이 같은 hie(서두르다)와 high(높은)를 겹친 말장난."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 6,
+   "place": "Friar Lawrence’s Cell.",
+   "place_ko": "로렌스 신부의 암자",
+   "summary": "로렌스 신부는 지나치게 격렬한 사랑을 경계하라고 로미오를 타이른 뒤, 찾아온 줄리엣과 로미오를 몰래 결혼시키러 데려간다.",
+   "lines": [
+    {
+     "dir": "Enter Friar Lawrence and Romeo.",
+     "ko": "로렌스 신부와 로미오 등장."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "So smile the heavens upon this holy act\nThat after-hours with sorrow chide us not.",
+     "ko": "하늘이 이 거룩한 예식에 미소 지으시어\n훗날 슬픔이 우리를 꾸짖는 일이 없기를."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Amen, amen, but come what sorrow can,\nIt cannot countervail the exchange of joy\nThat one short minute gives me in her sight.\nDo thou but close our hands with holy words,\nThen love-devouring death do what he dare,\nIt is enough I may but call her mine.",
+     "ko": "아멘, 아멘. 하지만 어떤 슬픔이 닥쳐도\n그녀를 바라보는 짧은 일 분이 주는 기쁨을\n이기지는 못할 거예요.\n거룩한 말씀으로 저희 손을 맺어 주시기만 하면\n사랑을 삼키는 죽음이 무슨 짓을 하든 상관없어요.\n그녀를 내 사람이라 부를 수만 있으면 족해요."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "These violent delights have violent ends,\nAnd in their triumph die; like fire and powder,\nWhich as they kiss consume. The sweetest honey\nIs loathsome in his own deliciousness,\nAnd in the taste confounds the appetite.\nTherefore love moderately: long love doth so;\nToo swift arrives as tardy as too slow.",
+     "ko": "이런 격렬한 기쁨은 격렬하게 끝나는 법이다.\n불과 화약이 입 맞추는 순간 함께 타 버리듯\n절정에서 사라지지. 가장 단 꿀도\n그 단맛 때문에 물리게 되고\n맛보는 순간 입맛을 버려 놓는다.\n그러니 적당히 사랑하거라. 오래가는 사랑은 그렇단다.\n너무 서두르면 너무 느린 것만큼이나 늦게 닿는 법이다."
+    },
+    {
+     "dir": "Enter Juliet.",
+     "ko": "줄리엣 등장."
+    },
+    {
+     "s": "JULIET",
+     "en": "Good even to my ghostly confessor.",
+     "ko": "신부님, 안녕하세요."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "Come, come with me, and we will make short work,\nFor, by your leaves, you shall not stay alone\nTill holy church incorporate two in one.",
+     "ko": "자, 나를 따라오너라. 얼른 끝내자꾸나.\n미안하지만 거룩한 교회가 너희 둘을 하나로 맺어 줄 때까지는\n너희끼리 둘만 남겨 둘 수 없구나."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "These violent delights have violent ends",
+     "ko": "격렬한 기쁨은 격렬하게 끝난다",
+     "note": "작품 전체를 꿰뚫는 경고. 지금도 자주 인용되는 유명한 구절이다."
+    },
+    {
+     "en": "like fire and powder, / Which as they kiss consume",
+     "ko": "불과 화약이 입 맞추는 순간 타 버리듯",
+     "note": "불꽃이 화약에 닿자마자 폭발하는 모습에 성급한 사랑을 빗댔다. powder는 gunpowder(화약)."
+    },
+    {
+     "en": "Good even",
+     "ko": "안녕하세요(오후 인사)",
+     "note": "even은 evening의 옛말이지만 셰익스피어 시대에는 정오가 지나면 쓰는 인사였다."
+    },
+    {
+     "en": "incorporate two in one",
+     "ko": "둘을 하나로 만들다",
+     "note": "결혼으로 두 사람이 한 몸이 된다는 성경의 표현을 빌린 말이다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 1,
+   "place": "A public Place.",
+   "place_ko": "광장",
+   "summary": "결혼식 직후, 티볼트가 로미오에게 결투를 걸지만 로미오는 응하지 않는다. 대신 나선 머큐쇼가 로미오의 팔 밑으로 찔려 죽고, 분노한 로미오는 티볼트를 죽인다. 영주는 로미오를 베로나에서 추방한다.",
+   "lines": [
+    {
+     "dir": "Enter Mercutio and Benvolio.",
+     "ko": "머큐쇼와 벤볼리오 등장."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "I pray thee, good Mercutio, let’s retire:\nThe day is hot, the Capulets abroad,",
+     "ko": "머큐쇼, 제발 그만 들어가자.\n날은 덥고 캐풀렛 놈들은 나돌아 다니잖아."
+    },
+    {
+     "dir": "Enter Tybalt and others.",
+     "ko": "티볼트와 그 일행 등장."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "By my head, here comes the Capulets.",
+     "ko": "이런, 캐풀렛 놈들이 온다."
+    },
+    {
+     "s": "MERCUTIO",
+     "en": "By my heel, I care not.",
+     "ko": "흥, 내 알 바 아니야."
+    },
+    {
+     "dir": "Enter Romeo.",
+     "ko": "로미오 등장."
+    },
+    {
+     "s": "TYBALT",
+     "en": "Well, peace be with you, sir, here comes my man.\nRomeo, the love I bear thee can afford\nNo better term than this: Thou art a villain.",
+     "ko": "됐다, 너와는 볼일 없다. 내가 찾던 놈이 오는군.\n로미오, 내가 너한테 품은 애정으로는\n이보다 나은 말을 해 줄 수가 없구나. 너는 악당이다."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Tybalt, the reason that I have to love thee\nDoth much excuse the appertaining rage\nTo such a greeting. Villain am I none;\nTherefore farewell; I see thou know’st me not.",
+     "ko": "티볼트, 내게는 당신을 사랑할 이유가 있어서\n그런 인사에 마땅히 치밀 분노도\n너그러이 넘기겠소. 나는 악당이 아니오.\n그러니 잘 가시오. 당신은 나를 모르는 것 같군."
+    },
+    {
+     "s": "TYBALT",
+     "en": "Boy, this shall not excuse the injuries\nThat thou hast done me, therefore turn and draw.",
+     "ko": "애송이, 그런다고 네가 나한테 준\n모욕이 용서되지는 않는다. 돌아서서 칼을 뽑아라."
+    },
+    {
+     "s": "ROMEO",
+     "en": "I do protest I never injur’d thee,\nBut love thee better than thou canst devise\nTill thou shalt know the reason of my love.\nAnd so good Capulet, which name I tender\nAs dearly as mine own, be satisfied.",
+     "ko": "맹세하건대 나는 당신을 모욕한 적이 없소.\n오히려 당신이 상상도 못 할 만큼 당신을 아끼오.\n내가 왜 그러는지 언젠가 알게 될 거요.\n그러니 캐풀렛 형제, 그 이름을 나는\n내 이름만큼이나 소중히 여기니 이만 노여움을 푸시오."
+    },
+    {
+     "s": "MERCUTIO",
+     "en": "O calm, dishonourable, vile submission!\nAlla stoccata carries it away.\nTybalt, you rat-catcher, will you walk?",
+     "ko": "아, 이 무슨 차분하고 비굴하고 치사한 굴복이냐!\n칼 한 번 찌르는 시늉에 다 넘어가는구나.\n티볼트, 이 쥐잡이 고양이 놈아, 나랑 한판 붙을래?"
+    },
+    {
+     "dir": "Draws.",
+     "ko": "칼을 뽑는다."
+    },
+    {
+     "s": "TYBALT",
+     "en": "What wouldst thou have with me?",
+     "ko": "나한테 원하는 게 뭐냐?"
+    },
+    {
+     "s": "MERCUTIO",
+     "en": "Good King of Cats, nothing but one of your nine lives;",
+     "ko": "고양이 왕 나리, 당신 목숨 아홉 개 중에 하나만 주시면 돼."
+    },
+    {
+     "s": "TYBALT",
+     "en": "I am for you.",
+     "ko": "상대해 주지."
+    },
+    {
+     "dir": "Drawing.",
+     "ko": "칼을 뽑는다."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Gentle Mercutio, put thy rapier up.",
+     "ko": "머큐쇼, 제발 칼을 거둬."
+    },
+    {
+     "s": "MERCUTIO",
+     "en": "Come, sir, your passado.",
+     "ko": "자, 어디 한번 찔러 보시지."
+    },
+    {
+     "dir": "They fight.",
+     "ko": "둘이 싸운다."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Gentlemen, for shame, forbear this outrage,\nTybalt, Mercutio, the Prince expressly hath\nForbid this bandying in Verona streets.\nHold, Tybalt! Good Mercutio!",
+     "ko": "여보게들, 부끄럽지도 않나, 이 난동을 그만둬.\n티볼트, 머큐쇼, 영주님께서 베로나 거리에서\n이런 싸움을 하지 말라고 분명히 금하셨어.\n그만, 티볼트! 머큐쇼, 그만!"
+    },
+    {
+     "dir": "Romeo steps between them. Tybalt stabs Mercutio under Romeo’s arm, and flies with his followers.",
+     "ko": "로미오가 두 사람 사이에 끼어든다. 티볼트가 로미오의 팔 밑으로 머큐쇼를 찌르고 일행과 함께 달아난다."
+    },
+    {
+     "s": "MERCUTIO",
+     "en": "I am hurt.\nA plague o’ both your houses. I am sped.\nIs he gone, and hath nothing?",
+     "ko": "찔렸다.\n너희 두 집안 다 염병에나 걸려라. 난 끝장이다.\n그놈은 가 버렸어? 아무 상처도 없이?"
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "What, art thou hurt?",
+     "ko": "뭐, 다쳤어?"
+    },
+    {
+     "s": "MERCUTIO",
+     "en": "Ay, ay, a scratch, a scratch. Marry, ’tis enough.",
+     "ko": "그래, 그래, 긁혔어, 살짝 긁혔지. 하지만 그거면 충분해."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Courage, man; the hurt cannot be much.",
+     "ko": "힘내, 친구. 상처가 깊지는 않을 거야."
+    },
+    {
+     "s": "MERCUTIO",
+     "en": "No, ’tis not so deep as a well, nor so wide as a church door, but ’tis\nenough, ’twill serve. Ask for me tomorrow, and you shall find me a\ngrave man. I am peppered, I warrant, for this world. A plague o’ both\nyour houses.\nWhy the devil came you between us? I was hurt under your\narm.",
+     "ko": "그래, 우물만큼 깊지도 않고 성당 문만큼 넓지도 않지. 하지만\n이걸로 충분해, 제 몫은 할 거야. 내일 나를 찾아와 봐. 아주 묵직한(무덤 속)\n사람이 돼 있을 테니. 이승에서는 이제 끝장났어. 너희 두 집안\n다 염병에나 걸려라.\n대체 왜 우리 사이에 끼어든 거야? 네 팔 밑으로\n찔렸단 말이야."
+    },
+    {
+     "s": "ROMEO",
+     "en": "I thought all for the best.",
+     "ko": "잘해 보려고 그랬던 거야."
+    },
+    {
+     "s": "MERCUTIO",
+     "en": "Help me into some house, Benvolio,\nOr I shall faint. A plague o’ both your houses.\nThey have made worms’ meat of me.\nI have it, and soundly too. Your houses!",
+     "ko": "벤볼리오, 어디 집 안으로 좀 데려다줘.\n정신이 아득해. 너희 두 집안 다 염병에나 걸려라.\n놈들이 나를 벌레 밥으로 만들어 버렸어.\n제대로 당했다. 너희 집안들!"
+    },
+    {
+     "dir": "Exeunt Mercutio and Benvolio.",
+     "ko": "머큐쇼와 벤볼리오 퇴장."
+    },
+    {
+     "s": "ROMEO",
+     "en": "This gentleman, the Prince’s near ally,\nMy very friend, hath got his mortal hurt\nIn my behalf;\nO sweet Juliet,\nThy beauty hath made me effeminate\nAnd in my temper soften’d valour’s steel.",
+     "ko": "영주님의 가까운 친척이자\n나의 진정한 친구가 나 때문에\n치명상을 입었다.\n아, 사랑하는 줄리엣,\n그대의 아름다움이 나를 나약하게 만들고\n내 기질 속의 강철 같은 용기를 무르게 했구나."
+    },
+    {
+     "dir": "Re-enter Benvolio.",
+     "ko": "벤볼리오 다시 등장."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "O Romeo, Romeo, brave Mercutio’s dead,\nThat gallant spirit hath aspir’d the clouds,\nWhich too untimely here did scorn the earth.",
+     "ko": "아, 로미오, 로미오, 용감한 머큐쇼가 죽었어.\n이 땅을 너무 일찍 등지고\n그 씩씩한 영혼이 구름 위로 올라가 버렸어."
+    },
+    {
+     "dir": "Re-enter Tybalt.",
+     "ko": "티볼트 다시 등장."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "Here comes the furious Tybalt back again.",
+     "ko": "성난 티볼트가 다시 온다."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Again in triumph, and Mercutio slain?\nAway to heaven respective lenity,\nAnd fire-ey’d fury be my conduct now!\nNow, Tybalt, take the ‘villain’ back again\nThat late thou gav’st me, for Mercutio’s soul\nIs but a little way above our heads,\nStaying for thine to keep him company.\nEither thou or I, or both, must go with him.",
+     "ko": "의기양양하게 살아서, 머큐쇼는 죽었는데?\n점잖은 관용 따위는 하늘로 꺼져 버려라.\n이제는 불타는 눈의 분노가 나를 이끌어라!\n티볼트, 아까 네가 내게 준 '악당'이라는 말,\n이제 도로 가져가라. 머큐쇼의 영혼이\n우리 머리 위 가까이에서\n네 영혼이 와서 길동무가 되기를 기다리고 있다.\n너든 나든, 아니면 둘 다, 그와 함께 가야 한다."
+    },
+    {
+     "s": "TYBALT",
+     "en": "Thou wretched boy, that didst consort him here,\nShalt with him hence.",
+     "ko": "이 가련한 애송이, 여기서 그놈과 어울렸으니\n저승에도 같이 가라."
+    },
+    {
+     "s": "ROMEO",
+     "en": "This shall determine that.",
+     "ko": "이 칼이 결정할 것이다."
+    },
+    {
+     "dir": "They fight; Tybalt falls.",
+     "ko": "둘이 싸운다. 티볼트가 쓰러진다."
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "Romeo, away, be gone!\nThe citizens are up, and Tybalt slain.\nStand not amaz’d. The Prince will doom thee death\nIf thou art taken. Hence, be gone, away!",
+     "ko": "로미오, 어서 도망쳐!\n시민들이 들고일어났고 티볼트는 죽었어.\n멍하니 서 있지 마. 붙잡히면 영주님이\n사형을 내리실 거야. 어서, 어서 가!"
+    },
+    {
+     "s": "ROMEO",
+     "en": "O, I am fortune’s fool!",
+     "ko": "아, 나는 운명의 노리개로구나!"
+    },
+    {
+     "s": "BENVOLIO",
+     "en": "Why dost thou stay?",
+     "ko": "왜 아직 서 있어?"
+    },
+    {
+     "dir": "Exit Romeo. Enter Prince, attended; Montague, Capulet, Lady Capulet and others.",
+     "ko": "로미오 퇴장. 영주가 수행원들과 함께 등장. 몬터규, 캐풀렛, 캐풀렛 부인과 사람들도 등장."
+    },
+    {
+     "s": "PRINCE",
+     "en": "Where are the vile beginners of this fray?",
+     "ko": "이 싸움을 일으킨 고약한 자들이 어디 있느냐?"
+    },
+    {
+     "s": "LADY CAPULET",
+     "en": "Tybalt, my cousin! O my brother’s child!\nO Prince! O husband! O, the blood is spill’d\nOf my dear kinsman! Prince, as thou art true,\nFor blood of ours shed blood of Montague.",
+     "ko": "티볼트, 내 조카! 아, 내 오라버니의 아들!\n영주님! 여보! 아, 사랑하는 우리 피붙이의\n피가 흘렀어요! 영주님, 공정하시다면\n우리가 흘린 피의 대가로 몬터규의 피를 흘리게 하세요."
+    },
+    {
+     "s": "PRINCE",
+     "en": "Romeo slew him, he slew Mercutio.\nWho now the price of his dear blood doth owe?",
+     "ko": "로미오가 그자를 죽였고, 그자는 머큐쇼를 죽였다.\n그렇다면 머큐쇼의 귀한 피값은 이제 누가 치러야 하느냐?"
+    },
+    {
+     "s": "MONTAGUE",
+     "en": "Not Romeo, Prince, he was Mercutio’s friend;\nHis fault concludes but what the law should end,\nThe life of Tybalt.",
+     "ko": "로미오는 아닙니다, 영주님. 그 아이는 머큐쇼의 친구였습니다.\n그 아이의 잘못이라면, 어차피 법이 끝냈어야 할\n티볼트의 목숨을 끝낸 것뿐입니다."
+    },
+    {
+     "s": "PRINCE",
+     "en": "And for that offence\nImmediately we do exile him hence.\nLet Romeo hence in haste,\nElse, when he is found, that hour is his last.\nMercy but murders, pardoning those that kill.",
+     "ko": "바로 그 죄로\n짐은 그를 즉시 이곳에서 추방한다.\n로미오는 서둘러 이곳을 떠나라.\n그렇지 않으면 발견되는 그 시각이 그의 마지막이 되리라.\n살인자를 용서하는 자비는 또 다른 살인일 뿐이다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "A plague o’ both your houses",
+     "ko": "너희 두 집안 다 염병에나 걸려라",
+     "note": "죽어 가는 머큐쇼가 몬터규와 캐풀렛 양쪽 모두를 저주하는 말. 두 집안의 싸움에 휘말려 죽은 억울함이 담긴 유명한 대사."
+    },
+    {
+     "en": "you shall find me a grave man",
+     "ko": "묵직한 사람이 돼 있을 거야",
+     "note": "grave는 '진지한'과 '무덤'의 두 뜻. 죽어 가면서도 말장난을 멈추지 않는 머큐쇼의 성격이 드러난다."
+    },
+    {
+     "en": "King of Cats",
+     "ko": "고양이 왕",
+     "note": "옛 이야기에서 고양이 왕의 이름이 티버트(Tibert)였기 때문에 티볼트를 놀리는 말. '고양이는 목숨이 아홉 개'라는 속담도 이어 쓴다."
+    },
+    {
+     "en": "O, I am fortune’s fool!",
+     "ko": "나는 운명의 노리개로구나!",
+     "note": "fool은 운명이 가지고 노는 '광대, 놀림감'. 자기 뜻과 상관없이 비극으로 끌려가는 로미오의 처지를 말한다."
+    },
+    {
+     "en": "Zounds",
+     "ko": "젠장",
+     "note": "God's wounds(그리스도의 상처)를 줄인 옛 욕설."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 2,
+   "place": "A Room in Capulet’s House.",
+   "place_ko": "캐풀렛의 집, 방",
+   "summary": "첫날밤을 기다리던 줄리엣에게 유모가 티볼트의 죽음과 로미오의 추방 소식을 전한다. 줄리엣은 잠시 로미오를 원망하지만 곧 남편 편에 서고, 유모는 로미오를 데려오겠다고 약속한다.",
+   "lines": [
+    {
+     "dir": "Enter Juliet.",
+     "ko": "줄리엣 등장."
+    },
+    {
+     "s": "JULIET",
+     "en": "Gallop apace, you fiery-footed steeds,\nTowards Phoebus’ lodging. Such a waggoner\nAs Phaeton would whip you to the west\nAnd bring in cloudy night immediately.\nSpread thy close curtain, love-performing night,\nThat runaway’s eyes may wink, and Romeo\nLeap to these arms, untalk’d of and unseen.\nCome gentle night, come loving black-brow’d night,\nGive me my Romeo, and when I shall die,\nTake him and cut him out in little stars,\nAnd he will make the face of heaven so fine\nThat all the world will be in love with night,\nAnd pay no worship to the garish sun.",
+     "ko": "불타는 발굽의 말들아, 태양신의 집을 향해\n어서 달려라. 파에톤 같은 마부라면\n너희를 채찍질해 서쪽으로 몰아\n당장 구름 낀 밤을 데려올 텐데.\n사랑을 이루어 주는 밤이여, 빈틈없는 장막을 펼쳐\n엿보는 눈들이 감기게 하고, 로미오가\n남의 입에도 오르지 않고 아무도 모르게 이 품에 뛰어들게 하라.\n오라, 다정한 밤이여, 검은 눈썹의 사랑스러운 밤이여,\n나의 로미오를 내게 다오. 그리고 그가 죽으면\n그를 데려가 작은 별들로 오려 내라.\n그러면 그가 하늘의 얼굴을 너무나 아름답게 꾸며\n온 세상이 밤과 사랑에 빠지고\n번쩍이는 태양은 더 이상 섬기지 않으리라."
+    },
+    {
+     "dir": "Enter Nurse, with cords.",
+     "ko": "유모가 밧줄 사다리를 들고 등장."
+    },
+    {
+     "s": "JULIET",
+     "en": "Ay me, what news? Why dost thou wring thy hands?",
+     "ko": "아, 무슨 소식이야? 왜 손을 쥐어짜고 있어?"
+    },
+    {
+     "s": "NURSE",
+     "en": "Ah, well-a-day, he’s dead, he’s dead, he’s dead!\nWe are undone, lady, we are undone.\nAlack the day, he’s gone, he’s kill’d, he’s dead.",
+     "ko": "아이고, 큰일 났어요. 죽었어요, 죽었어요, 죽었어요!\n우린 끝장이에요, 아가씨, 끝장이라고요.\n이 무슨 날벼락이야, 가 버렸어요. 죽임을 당했어요. 죽었어요."
+    },
+    {
+     "s": "JULIET",
+     "en": "What devil art thou, that dost torment me thus?\nHath Romeo slain himself?",
+     "ko": "유모는 무슨 악마길래 나를 이렇게 괴롭혀?\n로미오가 스스로 목숨을 끊었어?"
+    },
+    {
+     "s": "NURSE",
+     "en": "O Tybalt, Tybalt, the best friend I had.",
+     "ko": "아, 티볼트, 티볼트, 내게 제일 좋은 친구였는데."
+    },
+    {
+     "s": "JULIET",
+     "en": "What storm is this that blows so contrary?\nIs Romeo slaughter’d and is Tybalt dead?",
+     "ko": "이건 무슨 폭풍이 이렇게 거꾸로 부는 거야?\n로미오가 살해되고 티볼트도 죽었다는 거야?"
+    },
+    {
+     "s": "NURSE",
+     "en": "Tybalt is gone, and Romeo banished,\nRomeo that kill’d him, he is banished.",
+     "ko": "티볼트는 죽고 로미오는 추방됐어요.\n티볼트를 죽인 로미오가 추방됐다고요."
+    },
+    {
+     "s": "JULIET",
+     "en": "O God! Did Romeo’s hand shed Tybalt’s blood?",
+     "ko": "오, 하느님! 로미오의 손이 티볼트의 피를 흘렸다고?"
+    },
+    {
+     "s": "NURSE",
+     "en": "It did, it did; alas the day, it did.",
+     "ko": "그래요, 그랬어요. 아이고 원통해라, 그랬다니까요."
+    },
+    {
+     "s": "JULIET",
+     "en": "O serpent heart, hid with a flowering face!\nDid ever dragon keep so fair a cave?\nBeautiful tyrant, fiend angelical,\nDove-feather’d raven, wolvish-ravening lamb!\nA damned saint, an honourable villain!",
+     "ko": "아, 꽃 같은 얼굴 뒤에 숨은 뱀의 마음이여!\n용이 이렇게 아름다운 동굴에 산 적이 있었던가?\n아름다운 폭군, 천사 같은 악마,\n비둘기 깃털을 단 까마귀, 늑대처럼 탐욕스러운 어린양!\n저주받은 성자, 명예로운 악당!"
+    },
+    {
+     "s": "NURSE",
+     "en": "Will you speak well of him that kill’d your cousin?",
+     "ko": "아가씨 사촌을 죽인 사람을 좋게 말하겠다고요?"
+    },
+    {
+     "s": "JULIET",
+     "en": "Shall I speak ill of him that is my husband?\nMy husband lives, that Tybalt would have slain,\nAnd Tybalt’s dead, that would have slain my husband.\nAll this is comfort; wherefore weep I then?\nTybalt is dead, and Romeo banished.\nThat ‘banished,’ that one word ‘banished,’\nHath slain ten thousand Tybalts.",
+     "ko": "내 남편을 나쁘게 말하란 말이야?\n티볼트가 죽이려 했던 내 남편은 살아 있고,\n내 남편을 죽이려 했던 티볼트는 죽었어.\n이건 다 위안이 되는 일인데 나는 왜 울지?\n티볼트는 죽고 로미오는 추방됐다.\n그 '추방'이라는 말, 그 한마디 '추방'이\n티볼트 만 명을 죽인 것보다 더 끔찍해."
+    },
+    {
+     "s": "NURSE",
+     "en": "Hie to your chamber. I’ll find Romeo\nTo comfort you. I wot well where he is.\nI’ll to him, he is hid at Lawrence’ cell.",
+     "ko": "어서 방으로 가세요. 아가씨를 위로해 드리게\n로미오를 찾아올게요. 어디 있는지 잘 알아요.\n로렌스 신부님 암자에 숨어 있으니 가 볼게요."
+    },
+    {
+     "s": "JULIET",
+     "en": "O find him, give this ring to my true knight,\nAnd bid him come to take his last farewell.",
+     "ko": "아, 그이를 찾아서 나의 진실한 기사에게 이 반지를 전해 줘.\n그리고 마지막 작별을 하러 오라고 해."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Gallop apace, you fiery-footed steeds",
+     "ko": "불타는 발굽의 말들아, 어서 달려라",
+     "note": "태양의 마차를 끄는 말들에게 빨리 서쪽으로 가 해를 지게 하라는 뜻. 밤이 와야 로미오를 만날 수 있기 때문이다. apace는 '빨리'."
+    },
+    {
+     "en": "Phaeton",
+     "ko": "파에톤",
+     "note": "그리스 신화에서 아버지 태양신의 마차를 몰다가 제어하지 못한 소년. 마차를 미친 듯 빨리 몰 사람의 대명사로 쓰였다."
+    },
+    {
+     "en": "Beautiful tyrant, fiend angelical",
+     "ko": "아름다운 폭군, 천사 같은 악마",
+     "note": "1막의 로미오처럼 줄리엣도 모순어법을 쏟아 낸다. 사랑과 배신감 사이에서 갈라진 마음을 보여 준다."
+    },
+    {
+     "en": "banished",
+     "ko": "추방된",
+     "note": "운율 때문에 ban-ish-ed처럼 세 음절로 읽는 경우가 많다. 줄리엣과 로미오 모두 이 한 단어를 되풀이하며 절망한다."
+    },
+    {
+     "en": "well-a-day / Alack the day",
+     "ko": "아이고, 이 무슨 날벼락",
+     "note": "슬픔이나 놀라움을 나타내는 옛 감탄사. 유모는 이런 탄식을 늘어놓느라 누가 죽었는지 바로 말하지 못해 줄리엣을 애태운다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 3,
+   "place": "Friar Lawrence’s cell.",
+   "place_ko": "로렌스 신부의 암자",
+   "summary": "신부의 암자에 숨은 로미오는 추방 판결을 듣고 죽음보다 괴롭다며 절망한다. 신부는 그를 꾸짖고 달래어, 오늘 밤 줄리엣을 만난 뒤 새벽에 만투아로 떠나라고 일러 준다.",
+   "lines": [
+    {
+     "dir": "Enter Friar Lawrence and Romeo.",
+     "ko": "로렌스 신부와 로미오 등장."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Father, what news? What is the Prince’s doom?",
+     "ko": "신부님, 무슨 소식이에요? 영주님의 판결은요?"
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "A gentler judgment vanish’d from his lips,\nNot body’s death, but body’s banishment.",
+     "ko": "그분 입에서 그보다 너그러운 판결이 나왔단다.\n몸의 죽음이 아니라 몸의 추방이다."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Ha, banishment? Be merciful, say death;\nFor exile hath more terror in his look,\nMuch more than death. Do not say banishment.",
+     "ko": "하, 추방이라고요? 자비를 베푸신다면 죽음이라고 하세요.\n추방의 얼굴은 죽음보다\n훨씬 더 무서워요. 추방이라는 말은 하지 마세요."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "Hence from Verona art thou banished.\nBe patient, for the world is broad and wide.",
+     "ko": "너는 베로나에서 추방되었다.\n참거라. 세상은 넓고도 넓으니."
+    },
+    {
+     "s": "ROMEO",
+     "en": "There is no world without Verona walls,\nBut purgatory, torture, hell itself.\nHence banished is banish’d from the world,\nAnd world’s exile is death.\nHeaven is here\nWhere Juliet lives, and every cat and dog,\nAnd little mouse, every unworthy thing,\nLive here in heaven and may look on her,\nBut Romeo may not.",
+     "ko": "베로나 성벽 밖에는 세상이 없어요.\n연옥과 고문, 지옥 그 자체가 있을 뿐이에요.\n여기서 추방되는 건 세상에서 추방되는 것이고\n세상에서 쫓겨나는 건 죽음이에요.\n줄리엣이 사는 이곳이\n천국이에요. 고양이도 개도\n조그만 생쥐도, 하찮은 것들은 모두\n이 천국에 살면서 그녀를 바라볼 수 있는데\n로미오만은 그럴 수 없어요."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "Thou fond mad man, hear me speak a little,",
+     "ko": "이 어리석고 미친 녀석아, 내 말 좀 들어 보거라."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Thou canst not speak of that thou dost not feel.\nWert thou as young as I, Juliet thy love,\nAn hour but married, Tybalt murdered,\nDoting like me, and like me banished,\nThen mightst thou speak, then mightst thou tear thy hair,\nAnd fall upon the ground as I do now,\nTaking the measure of an unmade grave.",
+     "ko": "느껴 보지도 못한 일을 어떻게 말씀하실 수 있어요?\n신부님이 저처럼 젊고, 줄리엣이 신부님의 연인이고,\n결혼한 지 겨우 한 시간 만에 티볼트를 죽이고,\n저처럼 사랑에 빠졌다가 저처럼 추방당했다면\n그때는 말씀하실 수 있겠지요. 그때는 머리를 쥐어뜯으며\n지금 저처럼 땅바닥에 쓰러져\n아직 파지 않은 무덤의 치수를 재고 계시겠지요."
+    },
+    {
+     "dir": "He throws himself on the ground. Knocking within. Enter Nurse.",
+     "ko": "로미오가 바닥에 몸을 던진다. 문 두드리는 소리. 유모 등장."
+    },
+    {
+     "s": "NURSE",
+     "en": "O holy Friar, O, tell me, holy Friar,\nWhere is my lady’s lord, where’s Romeo?",
+     "ko": "아, 거룩하신 신부님, 말씀해 주세요, 신부님.\n우리 아가씨 서방님은 어디 계세요? 로미오는요?"
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "There on the ground, with his own tears made drunk.",
+     "ko": "저기 바닥에 있다. 제 눈물에 취해서."
+    },
+    {
+     "s": "NURSE",
+     "en": "Stand up, stand up; stand, and you be a man.\nFor Juliet’s sake, for her sake, rise and stand.\nO, she says nothing, sir, but weeps and weeps;\nAnd now falls on her bed, and then starts up,\nAnd Tybalt calls, and then on Romeo cries,\nAnd then down falls again.",
+     "ko": "일어나세요, 일어나요. 사내라면 일어서세요.\n줄리엣을 위해서, 아가씨를 위해서 일어나세요.\n아가씨는 아무 말도 안 하고 울고 또 울기만 해요.\n침대에 쓰러졌다가 벌떡 일어나서\n티볼트를 부르다가 또 로미오를 부르며 울고\n그러다 다시 쓰러져요."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "What, rouse thee, man. Thy Juliet is alive,\nFor whose dear sake thou wast but lately dead.\nThere art thou happy. Tybalt would kill thee,\nBut thou slew’st Tybalt; there art thou happy.\nGo, get thee to thy love as was decreed,\nAscend her chamber, hence and comfort her.\nBut look thou stay not till the watch be set,\nFor then thou canst not pass to Mantua;\nWhere thou shalt live till we can find a time\nTo blaze your marriage, reconcile your friends,\nBeg pardon of the Prince, and call thee back",
+     "ko": "자, 정신 차려라, 이 사람아. 네 줄리엣은 살아 있다.\n방금 전까지 그 아이 때문에 죽을 것 같던 너 아니냐.\n그러니 너는 행복하다. 티볼트가 너를 죽이려 했지만\n네가 티볼트를 죽였다. 그러니 너는 행복하다.\n가거라, 정해진 대로 네 사랑에게 가서\n그 방으로 올라가 위로해 주어라.\n하지만 야경꾼이 자리를 잡을 때까지 머물러서는 안 된다.\n그러면 만투아로 빠져나갈 수 없으니까.\n거기서 지내고 있으면, 때를 보아\n너희 결혼을 알리고, 두 집안을 화해시키고,\n영주님께 용서를 빌어 너를 다시 불러들이마."
+    },
+    {
+     "s": "NURSE",
+     "en": "Here sir, a ring she bid me give you, sir.\nHie you, make haste, for it grows very late.",
+     "ko": "여기요, 아가씨가 전해 드리라던 반지예요.\n어서 서두르세요. 시간이 많이 늦었어요."
+    },
+    {
+     "dir": "Exit Nurse.",
+     "ko": "유모 퇴장."
+    },
+    {
+     "s": "ROMEO",
+     "en": "How well my comfort is reviv’d by this.",
+     "ko": "이걸 보니 위안이 되살아나는구나."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "Give me thy hand; ’tis late; farewell; good night.",
+     "ko": "손을 다오. 늦었다. 잘 가거라, 잘 자거라."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "doom",
+     "ko": "판결",
+     "note": "doom은 여기서 '파멸'이 아니라 '판결, 선고'라는 옛 뜻이다."
+    },
+    {
+     "en": "Wert thou as young as I",
+     "ko": "신부님이 저처럼 젊다면",
+     "note": "wert는 thou에 붙는 were의 옛 형태. If를 빼고 동사를 앞으로 낸 가정법이다."
+    },
+    {
+     "en": "there art thou happy",
+     "ko": "그러니 너는 행복하다",
+     "note": "신부는 같은 말을 세 번 되풀이하며 로미오가 아직 누리는 복을 하나하나 짚어 준다."
+    },
+    {
+     "en": "the watch be set",
+     "ko": "야경꾼이 자리 잡다",
+     "note": "the watch는 밤에 성문과 거리를 지키는 야경대. 그들이 배치되면 도시를 빠져나갈 수 없다."
+    },
+    {
+     "en": "Heaven is here / Where Juliet lives",
+     "ko": "줄리엣이 사는 이곳이 천국",
+     "note": "로미오에게는 줄리엣 곁이 곧 천국이고, 그곳을 떠나는 추방은 지옥과 같다. 여기서 here는 베로나를 가리킨다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 5,
+   "place": "An open Gallery to Juliet’s Chamber, overlooking the Garden.",
+   "place_ko": "정원이 내려다보이는 줄리엣 방의 발코니",
+   "summary": "첫날밤을 보낸 로미오와 줄리엣이 새벽에 아프게 헤어진다. 곧이어 부모는 목요일에 패리스와 결혼하라고 명령하고, 거절하는 줄리엣에게 캐풀렛은 집에서 내쫓겠다며 격노한다. 유모마저 패리스와 결혼하라고 권하자 줄리엣은 홀로 신부를 찾아가기로 한다.",
+   "lines": [
+    {
+     "dir": "Enter Romeo and Juliet at the window.",
+     "ko": "로미오와 줄리엣이 창가에 등장."
+    },
+    {
+     "s": "JULIET",
+     "en": "Wilt thou be gone? It is not yet near day.\nIt was the nightingale, and not the lark,\nThat pierc’d the fearful hollow of thine ear;\nBelieve me, love, it was the nightingale.",
+     "ko": "벌써 가려고요? 아직 날이 새려면 멀었어요.\n당신의 겁먹은 귓속을 파고든 건\n종달새가 아니라 나이팅게일이었어요.\n정말이에요, 내 사랑. 나이팅게일이었어요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "It was the lark, the herald of the morn,\nNo nightingale. Look, love, what envious streaks\nDo lace the severing clouds in yonder east.\nNight’s candles are burnt out, and jocund day\nStands tiptoe on the misty mountain tops.\nI must be gone and live, or stay and die.",
+     "ko": "아침을 알리는 종달새였소.\n나이팅게일이 아니오. 보오, 내 사랑, 저 동쪽에서\n시샘하는 빛줄기가 흩어지는 구름에 수를 놓는구려.\n밤의 촛불은 다 타 버렸고, 즐거운 낮이\n안개 낀 산봉우리 위에 발끝으로 서 있소.\n나는 떠나서 살든지, 남아서 죽든지 해야 하오."
+    },
+    {
+     "s": "JULIET",
+     "en": "It is, it is! Hie hence, be gone, away.\nO now be gone, more light and light it grows.",
+     "ko": "낮이에요, 낮이에요! 어서 가요, 떠나요, 어서.\n아, 이제 가요. 점점 더 밝아지고 있어요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "More light and light, more dark and dark our woes.",
+     "ko": "날이 밝아질수록 우리 슬픔은 더 어두워지는구려."
+    },
+    {
+     "dir": "Enter Nurse.",
+     "ko": "유모 등장."
+    },
+    {
+     "s": "NURSE",
+     "en": "Your lady mother is coming to your chamber.\nThe day is broke, be wary, look about.",
+     "ko": "마님이 아가씨 방으로 오고 계세요.\n날이 밝았어요. 조심하세요, 잘 살피시고요."
+    },
+    {
+     "dir": "Exit Nurse.",
+     "ko": "유모 퇴장."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Farewell, farewell, one kiss, and I’ll descend.",
+     "ko": "잘 있어요, 잘 있어요. 한 번만 입 맞추고 내려가겠소."
+    },
+    {
+     "dir": "He descends.",
+     "ko": "로미오가 아래로 내려간다."
+    },
+    {
+     "s": "JULIET",
+     "en": "O God! I have an ill-divining soul!\nMethinks I see thee, now thou art so low,\nAs one dead in the bottom of a tomb.\nEither my eyesight fails, or thou look’st pale.",
+     "ko": "오, 하느님! 내 마음이 불길한 걸 내다보나 봐요!\n당신이 저 아래 있으니\n무덤 밑바닥에 누운 죽은 사람처럼 보여요.\n내 눈이 흐려진 걸까요, 당신이 창백해 보여요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "And trust me, love, in my eye so do you.\nDry sorrow drinks our blood. Adieu, adieu.",
+     "ko": "내 눈에도 그대가 그렇게 보이오, 내 사랑.\n메마른 슬픔이 우리 피를 마셔 버리는구려. 안녕, 안녕."
+    },
+    {
+     "dir": "Exit Romeo. Enter Lady Capulet.",
+     "ko": "로미오 퇴장. 캐풀렛 부인 등장."
+    },
+    {
+     "s": "LADY CAPULET",
+     "en": "But now I’ll tell thee joyful tidings, girl.\nMarry, my child, early next Thursday morn\nThe gallant, young, and noble gentleman,\nThe County Paris, at Saint Peter’s Church,\nShall happily make thee there a joyful bride.",
+     "ko": "이제 기쁜 소식을 전해 주마, 얘야.\n다음 목요일 아침 일찍\n용감하고 젊고 고귀한 신사,\n패리스 백작이 성 베드로 성당에서\n너를 행복한 신부로 맞을 거란다."
+    },
+    {
+     "s": "JULIET",
+     "en": "Now by Saint Peter’s Church, and Peter too,\nHe shall not make me there a joyful bride.\nI will not marry yet; and when I do, I swear\nIt shall be Romeo, whom you know I hate,\nRather than Paris.",
+     "ko": "성 베드로 성당과 성 베드로를 걸고 말하지만\n그분은 그곳에서 저를 행복한 신부로 만들지 못할 거예요.\n저는 아직 결혼하지 않겠어요. 하게 된다면 맹세코\n패리스보다는 차라리 어머니도 아시다시피\n제가 미워하는 로미오와 하겠어요."
+    },
+    {
+     "dir": "Enter Capulet and Nurse.",
+     "ko": "캐풀렛과 유모 등장."
+    },
+    {
+     "s": "CAPULET",
+     "en": "Have you deliver’d to her our decree?",
+     "ko": "우리 결정을 아이에게 전했소?"
+    },
+    {
+     "s": "LADY CAPULET",
+     "en": "Ay, sir; but she will none, she gives you thanks.\nI would the fool were married to her grave.",
+     "ko": "네, 하지만 싫대요. 고맙지만 사양하겠대요.\n저 바보 같은 것, 차라리 무덤하고나 결혼해 버렸으면."
+    },
+    {
+     "s": "CAPULET",
+     "en": "How, will she none? Doth she not give us thanks?\nBut fettle your fine joints ’gainst Thursday next\nTo go with Paris to Saint Peter’s Church,\nOr I will drag thee on a hurdle thither.",
+     "ko": "뭐, 싫다고? 고마운 줄도 모른단 말이냐?\n목요일에 패리스와 성 베드로 성당에 갈 수 있게\n그 고운 몸단장이나 해 두어라.\n안 그러면 죄인 끌듯 수레에 싣고 끌고 갈 테다."
+    },
+    {
+     "s": "JULIET",
+     "en": "Good father, I beseech you on my knees,\nHear me with patience but to speak a word.",
+     "ko": "아버지, 무릎 꿇고 빌어요.\n제발 참으시고 한마디만 들어 주세요."
+    },
+    {
+     "s": "CAPULET",
+     "en": "Hang thee young baggage, disobedient wretch!\nI tell thee what,—get thee to church a Thursday,\nOr never after look me in the face.\nAnd you be mine, I’ll give you to my friend;\nAnd you be not, hang, beg, starve, die in the streets,\nFor by my soul, I’ll ne’er acknowledge thee,",
+     "ko": "목이나 매라, 이 말 안 듣는 계집애야!\n잘 들어라. 목요일에 성당에 가든지,\n아니면 다시는 내 얼굴을 볼 생각 마라.\n네가 내 딸이라면 내 친구에게 주겠다.\n내 딸이 아니라면 목을 매든, 구걸하든, 굶든, 길바닥에서 죽든 마음대로 해라.\n내 영혼을 걸고 다시는 너를 딸로 인정하지 않겠다."
+    },
+    {
+     "dir": "Exit Capulet.",
+     "ko": "캐풀렛 퇴장."
+    },
+    {
+     "s": "JULIET",
+     "en": "O sweet my mother, cast me not away,\nDelay this marriage for a month, a week,\nOr, if you do not, make the bridal bed\nIn that dim monument where Tybalt lies.",
+     "ko": "아, 다정한 어머니, 저를 버리지 마세요.\n이 결혼을 한 달, 아니 일주일만이라도 미뤄 주세요.\n그렇지 않으시면 티볼트가 누워 있는\n저 어두운 묘지에 신방을 차려 주세요."
+    },
+    {
+     "dir": "Exit Lady Capulet.",
+     "ko": "캐풀렛 부인 퇴장."
+    },
+    {
+     "s": "JULIET",
+     "en": "O God! O Nurse, how shall this be prevented?\nSome comfort, Nurse.",
+     "ko": "오, 하느님! 유모, 이 일을 어떻게 막지?\n위로 좀 해 줘, 유모."
+    },
+    {
+     "s": "NURSE",
+     "en": "Romeo is banished; and all the world to nothing\nThat he dares ne’er come back to challenge you.\nI think it best you married with the County.\nO, he’s a lovely gentleman.\nRomeo’s a dishclout to him.",
+     "ko": "로미오는 추방됐어요. 장담하건대\n그분은 아가씨를 찾으러 감히 돌아오지 못할 거예요.\n제 생각엔 백작님과 결혼하시는 게 제일 좋겠어요.\n아, 얼마나 멋진 신사예요.\n그분에 비하면 로미오는 행주 조각이에요."
+    },
+    {
+     "s": "JULIET",
+     "en": "Speakest thou from thy heart?",
+     "ko": "진심으로 하는 말이야?"
+    },
+    {
+     "s": "NURSE",
+     "en": "And from my soul too,",
+     "ko": "영혼까지 걸고 하는 말이에요."
+    },
+    {
+     "s": "JULIET",
+     "en": "Amen.\nWell, thou hast comforted me marvellous much.\nGo in, and tell my lady I am gone,\nHaving displeas’d my father, to Lawrence’ cell,\nTo make confession and to be absolv’d.",
+     "ko": "아멘.\n그래, 유모 덕분에 아주 큰 위로가 됐어.\n들어가서 어머니께 말씀드려 줘.\n아버지를 노엽게 해 드려서 로렌스 신부님께\n고해하고 죄를 용서받으러 갔다고."
+    },
+    {
+     "dir": "Exit Nurse.",
+     "ko": "유모 퇴장."
+    },
+    {
+     "s": "JULIET",
+     "en": "Ancient damnation! O most wicked fiend!\nI’ll to the Friar to know his remedy.\nIf all else fail, myself have power to die.",
+     "ko": "망할 늙은이! 아, 이런 못된 악마가!\n신부님께 가서 방법을 여쭤봐야지.\n다른 모든 게 안 되면, 내게는 죽을 힘이라도 있으니."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "the nightingale, and not the lark",
+     "ko": "종달새가 아니라 나이팅게일",
+     "note": "나이팅게일은 밤에, 종달새는 새벽에 운다. 줄리엣은 아침이 온 것을 부정하며 로미오를 붙잡으려 한다."
+    },
+    {
+     "en": "Night’s candles are burnt out",
+     "ko": "밤의 촛불이 다 탔다",
+     "note": "밤의 촛불은 '별'을 뜻한다. 별이 사라졌으니 아침이 왔다는 시적인 표현."
+    },
+    {
+     "en": "I have an ill-divining soul",
+     "ko": "내 영혼이 불길한 것을 내다본다",
+     "note": "divine은 '예언하다, 점치다'. 줄리엣이 본 '무덤 밑의 로미오'는 실제 결말을 미리 보여 준다."
+    },
+    {
+     "en": "Thursday",
+     "ko": "목요일",
+     "note": "결혼 날짜가 정해지면서 이야기의 시간이 급하게 조여든다. 이 비극은 단 며칠 만에 벌어진다."
+    },
+    {
+     "en": "And you be mine",
+     "ko": "네가 내 딸이라면",
+     "note": "여기서 and는 '그리고'가 아니라 '만약(if)'이라는 옛 용법이다."
+    },
+    {
+     "en": "Ancient damnation!",
+     "ko": "망할 늙은이!",
+     "note": "직역하면 '늙은 저주받을 것'. 어릴 때부터 믿어 온 유모에게 배신감을 느낀 줄리엣의 분노가 담겨 있다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 1,
+   "place": "Friar Lawrence’s Cell.",
+   "place_ko": "로렌스 신부의 암자",
+   "summary": "절망한 줄리엣이 칼을 들고 신부를 찾아온다. 신부는 마흔두 시간 동안 죽은 듯 잠들게 하는 약을 주며, 가족 묘지에서 깨어날 때 로미오가 데리러 오게 하겠다고 계획을 알려 준다.",
+   "lines": [
+    {
+     "dir": "Enter Friar Lawrence. Enter Juliet.",
+     "ko": "로렌스 신부 등장. 줄리엣 등장."
+    },
+    {
+     "s": "JULIET",
+     "en": "O shut the door, and when thou hast done so,\nCome weep with me, past hope, past cure, past help!",
+     "ko": "아, 문을 닫아 주세요. 그리고 닫으셨으면\n저와 함께 울어 주세요. 희망도, 치료도, 도움도 없어요!"
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "O Juliet, I already know thy grief;\nI hear thou must, and nothing may prorogue it,\nOn Thursday next be married to this County.",
+     "ko": "아, 줄리엣, 네 슬픔은 이미 알고 있다.\n다음 목요일에 그 백작과 결혼해야 하고\n아무것도 그 날을 미룰 수 없다고 들었다."
+    },
+    {
+     "s": "JULIET",
+     "en": "If in thy wisdom, thou canst give no help,\nDo thou but call my resolution wise,\nAnd with this knife I’ll help it presently.",
+     "ko": "신부님의 지혜로도 도와주실 수 없다면\n제 결심이 현명하다고만 말씀해 주세요.\n그러면 이 칼로 당장 해결하겠어요."
+    },
+    {
+     "dir": "She shows a knife.",
+     "ko": "줄리엣이 칼을 꺼내 보인다."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "Hold, daughter. I do spy a kind of hope,\nIf, rather than to marry County Paris\nThou hast the strength of will to slay thyself,\nThen is it likely thou wilt undertake\nA thing like death to chide away this shame,\nAnd if thou dar’st, I’ll give thee remedy.",
+     "ko": "멈춰라, 얘야. 한 가닥 희망이 보이는구나.\n패리스 백작과 결혼하느니\n차라리 스스로 목숨을 끊을 만큼 의지가 굳다면\n이 수치를 물리치기 위해\n죽음과 비슷한 일도 해낼 수 있겠지.\n네가 감히 해 보겠다면 방법을 알려 주마."
+    },
+    {
+     "s": "JULIET",
+     "en": "O, bid me leap, rather than marry Paris,\nFrom off the battlements of yonder tower,\nOr bid me go into a new-made grave,\nAnd hide me with a dead man in his shroud;\nAnd I will do it without fear or doubt,\nTo live an unstain’d wife to my sweet love.",
+     "ko": "아, 패리스와 결혼하느니\n저 탑의 성가퀴에서 뛰어내리라고 하세요.\n아니면 새로 판 무덤에 들어가\n수의를 입은 시체와 함께 숨으라고 하세요.\n사랑하는 내 님의 깨끗한 아내로 살 수 있다면\n두려움도 망설임도 없이 하겠어요."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "Hold then. Go home, be merry, give consent\nTo marry Paris. Wednesday is tomorrow;\nTake thou this vial, being then in bed,\nAnd this distilled liquor drink thou off,\nAnd in this borrow’d likeness of shrunk death\nThou shalt continue two and forty hours,\nAnd then awake as from a pleasant sleep.\nThou shalt be borne to that same ancient vault\nWhere all the kindred of the Capulets lie.\nIn the meantime, against thou shalt awake,\nShall Romeo by my letters know our drift,\nAnd hither shall he come, and he and I\nWill watch thy waking, and that very night\nShall Romeo bear thee hence to Mantua.",
+     "ko": "그렇다면 잘 들어라. 집에 가서 즐거운 척하고\n패리스와 결혼하겠다고 해라. 내일이 수요일이다.\n잠자리에 들거든 이 약병을 들고\n이 증류한 약물을 남김없이 마셔라.\n그러면 너는 오그라든 죽음의 모습을 빌려\n마흔두 시간 동안 지내다가\n달콤한 잠에서 깨듯 깨어날 것이다.\n너는 캐풀렛 집안 사람들이 모두 누워 있는\n그 오래된 납골당으로 옮겨질 것이다.\n그동안 네가 깨어나기 전에\n로미오가 내 편지로 우리 계획을 알고\n이리 올 것이다. 그와 내가\n네가 깨어나는 것을 지켜보고, 바로 그날 밤\n로미오가 너를 만투아로 데려갈 것이다."
+    },
+    {
+     "s": "JULIET",
+     "en": "Give me, give me! O tell not me of fear!\nLove give me strength, and strength shall help afford.\nFarewell, dear father.",
+     "ko": "주세요, 주세요! 아, 두려움 같은 건 말씀하지 마세요!\n사랑이여, 제게 힘을 주세요. 그 힘이 저를 도와줄 거예요.\n안녕히 계세요, 신부님."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "prorogue",
+     "ko": "미루다",
+     "note": "'연기하다, 늦추다'라는 뜻. 오늘날에는 주로 의회를 '정회하다'라는 뜻으로 쓰인다."
+    },
+    {
+     "en": "two and forty hours",
+     "ko": "마흔두 시간",
+     "note": "옛 영어에서는 숫자를 '둘과 마흔'처럼 작은 수부터 말하기도 했다. four-and-twenty(24)도 같은 방식."
+    },
+    {
+     "en": "vial",
+     "ko": "약병",
+     "note": "작은 유리병. 이 약병은 이후 줄리엣의 독백과 결말에서 중요한 소품이 된다."
+    },
+    {
+     "en": "unstain’d wife",
+     "ko": "더럽혀지지 않은 아내",
+     "note": "이미 로미오와 결혼했으므로 패리스와 결혼하는 것은 중혼이자 죄가 된다. 줄리엣이 목숨을 걸 만큼 절박한 까닭이다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 3,
+   "place": "Juliet’s Chamber.",
+   "place_ko": "줄리엣의 방",
+   "summary": "결혼식 전날 밤, 홀로 남은 줄리엣은 약이 듣지 않거나 독일지도, 무덤에서 너무 일찍 깨어날지도 모른다는 두려움에 떤다. 그러나 티볼트의 유령을 본 듯한 환상 속에서 로미오를 부르며 약을 마신다.",
+   "lines": [
+    {
+     "nar": "Juliet goes home and begs her father’s pardon. Overjoyed, Capulet moves the wedding forward a day: it will be tomorrow, Wednesday.",
+     "ko": "줄리엣은 집에 돌아가 아버지에게 용서를 빈다. 크게 기뻐한 캐풀렛은 결혼식을 하루 앞당겨 내일 수요일에 올리기로 한다."
+    },
+    {
+     "dir": "Juliet’s chamber. Lady Capulet and Nurse leave her.",
+     "ko": "줄리엣의 방. 캐풀렛 부인과 유모가 줄리엣을 두고 나간다."
+    },
+    {
+     "s": "JULIET",
+     "en": "Farewell. God knows when we shall meet again.\nI have a faint cold fear thrills through my veins\nThat almost freezes up the heat of life.\nMy dismal scene I needs must act alone.\nCome, vial.\nWhat if this mixture do not work at all?\nShall I be married then tomorrow morning?\nNo, No! This shall forbid it. Lie thou there.",
+     "ko": "안녕히. 언제 다시 만날지는 하느님만 아시겠지.\n희미하고 차가운 두려움이 핏줄 속을 파고들어\n생명의 온기를 얼려 버릴 것만 같아.\n이 끔찍한 장면은 나 혼자 연기해야 해.\n자, 약병아.\n이 약이 전혀 듣지 않으면 어떡하지?\n그러면 내일 아침 결혼하게 되는 걸까?\n아니, 아니야! 이게 막아 줄 거야. 넌 거기 있어라."
+    },
+    {
+     "dir": "Laying down her dagger.",
+     "ko": "단검을 내려놓는다."
+    },
+    {
+     "s": "JULIET",
+     "en": "What if it be a poison, which the Friar\nSubtly hath minister’d to have me dead,\nHow if, when I am laid into the tomb,\nI wake before the time that Romeo\nCome to redeem me? There’s a fearful point!\nWhere bloody Tybalt, yet but green in earth,\nLies festering in his shroud;\nO look, methinks I see my cousin’s ghost\nSeeking out Romeo that did spit his body\nUpon a rapier’s point. Stay, Tybalt, stay!\nRomeo, Romeo, Romeo, here’s drink! I drink to thee.",
+     "ko": "이게 독이면 어떡하지? 신부님이\n나를 죽이려고 몰래 준 독이라면?\n무덤 속에 누웠는데 로미오가\n나를 구하러 오기도 전에 깨어나면 어떡하지?\n그게 정말 무서운 일이야!\n피투성이 티볼트가 묻힌 지 얼마 안 되어\n수의 속에서 썩어 가는 곳인데.\n아, 봐, 사촌 오빠의 유령이 보이는 것 같아.\n칼끝으로 자기 몸을 꿰뚫은\n로미오를 찾고 있어. 멈춰, 티볼트, 멈춰!\n로미오, 로미오, 로미오, 이 잔을 들어요! 당신을 위해 마셔요."
+    },
+    {
+     "dir": "She drinks and throws herself on the bed.",
+     "ko": "약을 마시고 침대에 쓰러진다."
+    }
+   ],
+   "notes": [
+    {
+     "en": "My dismal scene I needs must act alone",
+     "ko": "이 끔찍한 장면은 나 혼자 연기해야 해",
+     "note": "needs must는 '반드시 ~해야 한다'. 줄리엣은 자신을 무대 위 배우에 빗대며 홀로 맞서는 용기를 낸다."
+    },
+    {
+     "en": "minister’d",
+     "ko": "투여한, 준",
+     "note": "minister는 여기서 '목사'가 아니라 동사로 '(약을) 주다, 베풀다'라는 뜻이다."
+    },
+    {
+     "en": "green in earth",
+     "ko": "흙 속에서 아직 생생한",
+     "note": "green은 '새로운, 갓 된'. 묻힌 지 얼마 안 되었다는 뜻이다."
+    },
+    {
+     "en": "I drink to thee",
+     "ko": "당신을 위해 마셔요",
+     "note": "축배를 들 때 쓰는 말. 무서운 약을 사랑의 건배처럼 마시는 장면으로, 뒤의 로미오 장면과 짝을 이룬다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 5,
+   "place": "Juliet’s Chamber; Juliet on the bed.",
+   "place_ko": "줄리엣의 방, 침대 위의 줄리엣",
+   "summary": "결혼식 날 아침, 줄리엣을 깨우러 온 유모가 그녀가 죽은 것을 발견한다. 기쁜 혼례는 장례식으로 바뀐다.",
+   "lines": [
+    {
+     "dir": "Enter Nurse.",
+     "ko": "유모 등장."
+    },
+    {
+     "s": "NURSE",
+     "en": "Mistress! What, mistress! Juliet! Fast, I warrant her, she.\nWhy, lamb, why, lady, fie, you slug-abed!\nI must needs wake you. Lady! Lady! Lady!\nAlas, alas! Help, help! My lady’s dead!",
+     "ko": "아가씨! 아가씨! 줄리엣 아가씨! 아이고, 깊이도 잠들었네.\n얘, 아기 양, 아가씨, 이 잠꾸러기야!\n깨워야겠다. 아가씨! 아가씨! 아가씨!\n아이고, 아이고! 사람 살려요! 아가씨가 죽었어요!"
+    },
+    {
+     "dir": "Enter Lady Capulet, then Capulet.",
+     "ko": "캐풀렛 부인 등장, 이어서 캐풀렛 등장."
+    },
+    {
+     "s": "LADY CAPULET",
+     "en": "O me, O me! My child, my only life.\nRevive, look up, or I will die with thee.",
+     "ko": "아, 아, 내 딸, 내 하나뿐인 목숨!\n살아나라, 눈을 떠라. 아니면 나도 너와 함께 죽겠다."
+    },
+    {
+     "s": "CAPULET",
+     "en": "Ha! Let me see her. Out alas! She’s cold,\nHer blood is settled and her joints are stiff.\nDeath lies on her like an untimely frost\nUpon the sweetest flower of all the field.",
+     "ko": "뭐라고! 어디 보자. 아아, 차갑구나.\n피는 멎었고 마디마디가 굳었다.\n들판에서 가장 고운 꽃 위에 때 아닌 서리가 내리듯\n죽음이 이 아이 위에 내려앉았구나."
+    },
+    {
+     "dir": "Enter Friar Lawrence and Paris.",
+     "ko": "로렌스 신부와 패리스 등장."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "Come, is the bride ready to go to church?",
+     "ko": "자, 신부는 성당에 갈 준비가 되었습니까?"
+    },
+    {
+     "s": "CAPULET",
+     "en": "Ready to go, but never to return.\nO son, the night before thy wedding day\nHath death lain with thy bride.",
+     "ko": "갈 준비는 됐소. 하지만 다시는 돌아오지 못하오.\n아, 사위여, 그대 결혼식 전날 밤\n죽음이 그대의 신부와 함께 누웠다네."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "slug-abed",
+     "ko": "잠꾸러기",
+     "note": "'침대 위의 민달팽이'라는 뜻으로 늦잠 자는 사람을 놀리는 말."
+    },
+    {
+     "en": "like an untimely frost",
+     "ko": "때 아닌 서리처럼",
+     "note": "아직 피어날 때인 꽃이 서리를 맞아 시든다는 비유로, 어린 줄리엣의 죽음을 애도한다."
+    },
+    {
+     "en": "Ready to go, but never to return",
+     "ko": "갈 준비는 됐지만 돌아오지는 못한다",
+     "note": "'성당에 가다'를 '저승으로 가다'로 바꿔 받는 슬픈 말놀이. 혼례식이 장례식으로 바뀐다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 1,
+   "place": "Mantua. A Street.",
+   "place_ko": "만투아, 거리",
+   "summary": "만투아에서 좋은 소식을 기다리던 로미오에게 하인 발사자가 줄리엣이 죽었다는 소식을 전한다. 신부의 편지를 받지 못한 로미오는 가난한 약제사에게서 독약을 사서 줄리엣의 무덤으로 향한다.",
+   "lines": [
+    {
+     "dir": "Enter Romeo.",
+     "ko": "로미오 등장."
+    },
+    {
+     "s": "ROMEO",
+     "en": "If I may trust the flattering eye of sleep,\nMy dreams presage some joyful news at hand.\nI dreamt my lady came and found me dead,—\nAnd breath’d such life with kisses in my lips,\nThat I reviv’d, and was an emperor.",
+     "ko": "잠의 달콤한 눈을 믿어도 된다면\n내 꿈은 곧 기쁜 소식이 오리라고 알려 주는구나.\n꿈에 내 아내가 와서 죽어 있는 나를 보고는\n입맞춤으로 내 입술에 생명을 불어넣어\n나는 되살아나 황제가 되었지."
+    },
+    {
+     "dir": "Enter Balthasar.",
+     "ko": "발사자 등장."
+    },
+    {
+     "s": "ROMEO",
+     "en": "News from Verona! How now, Balthasar?\nDost thou not bring me letters from the Friar?\nHow fares my Juliet? That I ask again;\nFor nothing can be ill if she be well.",
+     "ko": "베로나에서 소식이 왔구나! 그래, 발사자,\n신부님 편지는 가져오지 않았느냐?\n내 줄리엣은 어떻게 지내느냐? 그걸 다시 묻는 건\n그녀만 무사하면 나쁜 일은 하나도 없기 때문이다."
+    },
+    {
+     "s": "BALTHASAR",
+     "en": "Then she is well, and nothing can be ill.\nHer body sleeps in Capel’s monument,\nAnd her immortal part with angels lives.",
+     "ko": "그렇다면 아씨는 무사하시고 나쁜 일은 없습니다.\n아씨의 몸은 캐풀렛가 묘지에 잠들어 계시고\n그 불멸의 영혼은 천사들과 함께 계시니까요."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Is it even so? Then I defy you, stars!\nThou know’st my lodging. Get me ink and paper,\nAnd hire post-horses. I will hence tonight.",
+     "ko": "정말 그렇단 말이냐? 그렇다면 별들아, 너희에게 맞서겠다!\n내 숙소는 알지. 잉크와 종이를 가져오고\n역마를 빌려라. 오늘 밤 떠나겠다."
+    },
+    {
+     "dir": "Exit Balthasar.",
+     "ko": "발사자 퇴장."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Well, Juliet, I will lie with thee tonight.\nLet’s see for means. O mischief thou art swift\nTo enter in the thoughts of desperate men.\nI do remember an apothecary,—\nAnd hereabouts he dwells,—\nWhat, ho! Apothecary!",
+     "ko": "그래, 줄리엣, 오늘 밤 그대 곁에 눕겠소.\n방법을 찾아보자. 아, 재앙이여, 너는 참으로 빠르게\n절망한 사람의 생각 속으로 파고드는구나.\n약제사가 하나 생각난다.\n이 근처에 살았지.\n여보시오! 약제사!"
+    },
+    {
+     "dir": "Enter Apothecary.",
+     "ko": "약제사 등장."
+    },
+    {
+     "s": "APOTHECARY",
+     "en": "Who calls so loud?",
+     "ko": "누가 그리 크게 부르오?"
+    },
+    {
+     "s": "ROMEO",
+     "en": "Come hither, man. I see that thou art poor.\nHold, there is forty ducats. Let me have\nA dram of poison,",
+     "ko": "이리 오시오. 보아하니 가난하구려.\n자, 여기 금화 사십 냥이오. 독약을\n한 모금만 주시오."
+    },
+    {
+     "s": "APOTHECARY",
+     "en": "Such mortal drugs I have, but Mantua’s law\nIs death to any he that utters them.",
+     "ko": "그런 독약이 있기는 하오만, 만투아 법은\n그걸 파는 자는 누구든 사형이오."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Art thou so bare and full of wretchedness,\nAnd fear’st to die? Famine is in thy cheeks,\nThe world is not thy friend, nor the world’s law;\nThen be not poor, but break it and take this.",
+     "ko": "이렇게 헐벗고 비참하게 살면서\n죽는 게 두렵소? 당신 뺨엔 굶주림이 서려 있소.\n세상도 세상의 법도 당신 편이 아니오.\n그러니 가난하게 살지 말고 법을 어기고 이걸 받으시오."
+    },
+    {
+     "s": "APOTHECARY",
+     "en": "My poverty, but not my will consents.",
+     "ko": "내 뜻이 아니라 내 가난이 승낙하는 것이오."
+    },
+    {
+     "s": "ROMEO",
+     "en": "I pay thy poverty, and not thy will.",
+     "ko": "나도 당신 뜻이 아니라 당신 가난에 값을 치르는 것이오."
+    },
+    {
+     "s": "APOTHECARY",
+     "en": "Put this in any liquid thing you will\nAnd drink it off; and, if you had the strength\nOf twenty men, it would despatch you straight.",
+     "ko": "이걸 아무 음료에나 타서\n단숨에 마시시오. 장정 스무 명의 힘을 가졌더라도\n곧장 숨이 끊어질 것이오."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Come, cordial and not poison, go with me\nTo Juliet’s grave, for there must I use thee.",
+     "ko": "가자, 독약이 아니라 기운을 북돋는 약이여, 나와 함께\n줄리엣의 무덤으로 가자. 거기서 너를 써야 하니."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Then I defy you, stars!",
+     "ko": "그렇다면 별들아, 너희에게 맞서겠다!",
+     "note": "프롤로그의 '별이 갈라놓은 연인'과 이어지는 대사. 로미오는 운명에 맞서려 하지만 바로 그 행동이 비극을 완성한다."
+    },
+    {
+     "en": "apothecary",
+     "ko": "약제사",
+     "note": "약을 지어 파는 사람. 오늘날의 약사(pharmacist)에 해당한다."
+    },
+    {
+     "en": "ducats",
+     "ko": "두카트 금화",
+     "note": "베네치아 등 이탈리아에서 쓰던 금화. forty ducats는 가난한 약제사에게 큰돈이다."
+    },
+    {
+     "en": "My poverty, but not my will consents",
+     "ko": "내 뜻이 아니라 내 가난이 승낙한다",
+     "note": "약제사의 변명을 로미오가 같은 구조로 받아넘긴다. 짧지만 기억하기 좋은 대구(對句)."
+    },
+    {
+     "en": "cordial",
+     "ko": "강심제",
+     "note": "심장(cor)을 북돋는 약. 로미오에게는 줄리엣에게 데려다줄 독약이 오히려 '살리는 약'이라는 역설이다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 3,
+   "place": "A churchyard; in it a Monument belonging to the Capulets.",
+   "place_ko": "교회 묘지, 캐풀렛가의 납골당",
+   "summary": "줄리엣의 무덤에서 로미오는 패리스와 싸워 그를 죽이고, 잠든 줄리엣 곁에서 독약을 마신다. 뒤늦게 깨어난 줄리엣은 죽은 로미오를 보고 그의 단검으로 목숨을 끊는다. 신부가 모든 진실을 밝히자 두 집안은 마침내 화해한다.",
+   "lines": [
+    {
+     "nar": "Friar Lawrence’s letter never reached Romeo: the friar who carried it was shut in a house for fear of the plague. Now Lawrence hurries to the tomb, where Juliet will soon wake.",
+     "ko": "로렌스 신부의 편지는 로미오에게 전해지지 못했다. 편지를 가져가던 수도사가 전염병을 막는다는 이유로 어느 집에 갇혀 버렸기 때문이다. 신부는 곧 깨어날 줄리엣이 있는 무덤으로 서둘러 간다."
+    },
+    {
+     "dir": "Night. Enter Paris with flowers and a torch.",
+     "ko": "밤. 패리스가 꽃과 횃불을 들고 등장."
+    },
+    {
+     "s": "PARIS",
+     "en": "Sweet flower, with flowers thy bridal bed I strew.\nO woe, thy canopy is dust and stones,",
+     "ko": "어여쁜 꽃이여, 그대 신방에 꽃을 뿌리오.\n아, 슬프다, 그대의 침대 덮개는 흙과 돌이로구나."
+    },
+    {
+     "dir": "Paris hides. Enter Romeo with a torch and a mattock.",
+     "ko": "패리스가 숨는다. 로미오가 횃불과 곡괭이를 들고 등장."
+    },
+    {
+     "s": "ROMEO",
+     "en": "Thou detestable maw, thou womb of death,\nGorg’d with the dearest morsel of the earth,\nThus I enforce thy rotten jaws to open,",
+     "ko": "이 끔찍한 아가리, 죽음의 자궁아,\n이 세상에서 가장 귀한 한 조각을 삼켜 배를 채웠구나.\n이렇게 네 썩은 턱을 억지로 벌려 주마."
+    },
+    {
+     "dir": "Breaking open the door of the monument.",
+     "ko": "납골당 문을 부수어 연다."
+    },
+    {
+     "s": "PARIS",
+     "en": "Stop thy unhallow’d toil, vile Montague.\nCan vengeance be pursu’d further than death?\nCondemned villain, I do apprehend thee.\nObey, and go with me, for thou must die.",
+     "ko": "그 불경한 짓을 멈춰라, 비열한 몬터규.\n죽음 너머까지 복수를 하겠다는 것이냐?\n사형 선고를 받은 악당, 너를 체포하겠다.\n순순히 따라와라. 너는 죽어야 한다."
+    },
+    {
+     "s": "ROMEO",
+     "en": "I must indeed; and therefore came I hither.\nGood gentle youth, tempt not a desperate man.\nFly hence and leave me.\nBy heaven I love thee better than myself;\nFor I come hither arm’d against myself.",
+     "ko": "그렇소, 죽어야 하오. 그래서 여기 왔소.\n착한 젊은이, 절망한 사람을 건드리지 마오.\n어서 여기를 떠나 나를 내버려 두오.\n하늘에 맹세코 나는 나 자신보다 그대를 더 아끼오.\n나는 나 자신을 겨누려고 무기를 들고 왔으니."
+    },
+    {
+     "dir": "They fight. Paris falls.",
+     "ko": "두 사람이 싸운다. 패리스가 쓰러진다."
+    },
+    {
+     "s": "PARIS",
+     "en": "O, I am slain!\nIf thou be merciful,\nOpen the tomb, lay me with Juliet.",
+     "ko": "아, 나는 죽는다!\n자비가 있다면\n무덤을 열고 나를 줄리엣 곁에 눕혀 다오."
+    },
+    {
+     "dir": "He dies.",
+     "ko": "패리스가 죽는다."
+    },
+    {
+     "s": "ROMEO",
+     "en": "In faith, I will. Let me peruse this face.\nMercutio’s kinsman, noble County Paris!",
+     "ko": "그러겠소. 얼굴을 좀 보자.\n머큐쇼의 친척, 고귀한 패리스 백작이로구나!"
+    },
+    {
+     "dir": "He lays Paris in the tomb, and goes to Juliet.",
+     "ko": "패리스를 무덤 안에 눕히고 줄리엣에게 다가간다."
+    },
+    {
+     "s": "ROMEO",
+     "en": "O my love, my wife,\nDeath that hath suck’d the honey of thy breath,\nHath had no power yet upon thy beauty.\nThou art not conquer’d. Beauty’s ensign yet\nIs crimson in thy lips and in thy cheeks,\nAnd death’s pale flag is not advanced there.\nAh, dear Juliet,\nWhy art thou yet so fair?\nHere, here will I remain\nWith worms that are thy chambermaids. O, here\nWill I set up my everlasting rest;\nAnd shake the yoke of inauspicious stars\nFrom this world-wearied flesh. Eyes, look your last.\nArms, take your last embrace! And, lips, O you\nThe doors of breath, seal with a righteous kiss\nA dateless bargain to engrossing death.\nHere’s to my love!",
+     "ko": "아, 내 사랑, 내 아내여,\n그대 숨결의 꿀을 빨아 간 죽음도\n그대의 아름다움에는 아직 힘을 쓰지 못했구려.\n그대는 정복당하지 않았소. 아름다움의 깃발이\n아직도 그대 입술과 뺨에 붉게 나부끼고\n죽음의 창백한 깃발은 거기까지 오지 못했소.\n아, 사랑하는 줄리엣,\n그대는 어찌 아직도 이리 아름답소?\n여기, 여기 나는 머물겠소.\n그대의 시녀인 벌레들과 함께. 아, 여기서\n나는 영원한 안식을 얻겠소.\n그리고 이 세상에 지친 몸에서\n불길한 별들의 멍에를 떨쳐 내겠소. 눈이여, 마지막으로 보아라.\n팔이여, 마지막으로 안아라! 그리고 입술이여, 숨의 문이여,\n정당한 입맞춤으로 봉인하라,\n모든 것을 삼키는 죽음과 맺는 영원한 계약을.\n내 사랑을 위하여!"
+    },
+    {
+     "dir": "Drinks.",
+     "ko": "독약을 마신다."
+    },
+    {
+     "s": "ROMEO",
+     "en": "O true apothecary!\nThy drugs are quick. Thus with a kiss I die.",
+     "ko": "아, 정직한 약제사여!\n네 약은 빠르구나. 이렇게 입맞춤하며 나는 죽는다."
+    },
+    {
+     "dir": "Dies. Enter Friar Lawrence, with a lantern, crow, and spade.",
+     "ko": "로미오가 죽는다. 로렌스 신부가 등불과 쇠지렛대, 삽을 들고 등장."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "Romeo! O, pale! Who else? What, Paris too?\nAnd steep’d in blood?\nThe lady stirs.",
+     "ko": "로미오! 아, 창백하구나! 또 누가? 아니, 패리스까지?\n피에 흠뻑 젖어서?\n아가씨가 움직이는구나."
+    },
+    {
+     "dir": "Juliet wakes and stirs.",
+     "ko": "줄리엣이 깨어나 몸을 움직인다."
+    },
+    {
+     "s": "JULIET",
+     "en": "O comfortable Friar, where is my lord?\nI do remember well where I should be,\nAnd there I am. Where is my Romeo?",
+     "ko": "아, 믿음직한 신부님, 제 남편은 어디 있어요?\n제가 어디서 깨어나야 하는지 잘 기억나요.\n바로 여기 있네요. 제 로미오는 어디 있어요?"
+    },
+    {
+     "dir": "Noise within.",
+     "ko": "멀리서 소리가 들린다."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "I hear some noise. Lady, come from that nest\nOf death, contagion, and unnatural sleep.\nThy husband in thy bosom there lies dead;\nAnd Paris too.\nCome, go, good Juliet. I dare no longer stay.",
+     "ko": "무슨 소리가 들리는구나. 아가씨, 그 죽음과 병과\n자연스럽지 않은 잠의 둥지에서 나오너라.\n네 남편은 거기 네 품에 죽어 누워 있다.\n패리스도 죽었다.\n어서, 줄리엣. 나는 더 머물 수가 없구나."
+    },
+    {
+     "s": "JULIET",
+     "en": "Go, get thee hence, for I will not away.",
+     "ko": "가세요, 어서 가세요. 저는 떠나지 않겠어요."
+    },
+    {
+     "dir": "Exit Friar Lawrence.",
+     "ko": "로렌스 신부 퇴장."
+    },
+    {
+     "s": "JULIET",
+     "en": "What’s here? A cup clos’d in my true love’s hand?\nPoison, I see, hath been his timeless end.\nO churl. Drink all, and left no friendly drop\nTo help me after? I will kiss thy lips.\nHaply some poison yet doth hang on them,\nTo make me die with a restorative.",
+     "ko": "이게 뭐지? 내 진실한 사랑의 손에 쥐어진 잔?\n이 독약 때문에 그이가 때 이르게 죽었구나.\n아, 욕심쟁이. 다 마셔 버리고 나를 도와줄\n다정한 한 방울도 남기지 않았어요? 당신 입술에 입 맞출래요.\n혹시 아직 입술에 독이 묻어 있다면\n그 회생의 약으로 나도 죽을 수 있을 테니까."
+    },
+    {
+     "dir": "Kisses him.",
+     "ko": "로미오에게 입 맞춘다."
+    },
+    {
+     "s": "JULIET",
+     "en": "Thy lips are warm!\nYea, noise? Then I’ll be brief. O happy dagger.\nThis is thy sheath.\nThere rest, and let me die.",
+     "ko": "입술이 아직 따뜻해!\n저 소리? 그럼 서둘러야지. 아, 고마운 단검.\n여기가 네 칼집이야.\n거기 머물러 나를 죽게 해 줘."
+    },
+    {
+     "dir": "Stabs herself, falls on Romeo’s body and dies. Enter the Watch, then the Prince, Capulet, Lady Capulet, Montague and others. Friar Lawrence is brought back.",
+     "ko": "줄리엣이 자기를 찌르고 로미오의 몸 위에 쓰러져 죽는다. 야경꾼들이 오고, 이어서 영주, 캐풀렛, 캐풀렛 부인, 몬터규와 사람들이 등장한다. 로렌스 신부가 붙잡혀 돌아온다."
+    },
+    {
+     "s": "PRINCE",
+     "en": "What misadventure is so early up,\nThat calls our person from our morning’s rest?",
+     "ko": "무슨 불상사가 이리 이른 시각에 일어나\n아침잠에 든 짐을 불러낸단 말이냐?"
+    },
+    {
+     "s": "CAPULET",
+     "en": "O heaven! O wife, look how our daughter bleeds!",
+     "ko": "오, 하늘이여! 여보, 보시오, 우리 딸이 피를 흘리고 있소!"
+    },
+    {
+     "s": "PRINCE",
+     "en": "Then say at once what thou dost know in this.",
+     "ko": "그대가 아는 것을 당장 모두 말하라."
+    },
+    {
+     "s": "FRIAR LAWRENCE",
+     "en": "I will be brief, for my short date of breath\nIs not so long as is a tedious tale.\nRomeo, there dead, was husband to that Juliet,\nAnd she, there dead, that Romeo’s faithful wife.\nI married them;\nAnd if ought in this\nMiscarried by my fault, let my old life\nBe sacrific’d, some hour before his time,\nUnto the rigour of severest law.",
+     "ko": "짧게 말씀드리겠습니다. 제게 남은 숨은\n지루한 이야기를 늘어놓을 만큼 길지 않으니까요.\n저기 죽어 있는 로미오는 저 줄리엣의 남편이었고\n저기 죽어 있는 줄리엣은 로미오의 충실한 아내였습니다.\n제가 두 사람을 결혼시켰습니다.\n이 일에서 무엇이든\n제 잘못으로 그르쳐졌다면, 이 늙은 목숨을\n때가 되기 조금 앞서\n가장 엄한 법의 심판에 바치겠습니다."
+    },
+    {
+     "s": "PRINCE",
+     "en": "We still have known thee for a holy man.\nWhere be these enemies? Capulet, Montague,\nSee what a scourge is laid upon your hate,\nThat heaven finds means to kill your joys with love!\nAnd I, for winking at your discords too,\nHave lost a brace of kinsmen. All are punish’d.",
+     "ko": "짐은 그대를 늘 거룩한 사람으로 알아 왔다.\n원수들은 어디 있느냐? 캐풀렛, 몬터규,\n그대들의 미움 위에 어떤 채찍이 내려졌는지 보라.\n하늘은 사랑으로 그대들의 기쁨을 죽이는 방법을 찾아냈다!\n그리고 그대들의 불화를 눈감아 준 짐도\n친척 둘을 잃었다. 모두가 벌을 받은 것이다."
+    },
+    {
+     "s": "CAPULET",
+     "en": "O brother Montague, give me thy hand.\nThis is my daughter’s jointure, for no more\nCan I demand.",
+     "ko": "아, 몬터규 형제여, 손을 주시오.\n이것이 내 딸이 받을 혼인 예물이오.\n더는 바랄 것이 없소."
+    },
+    {
+     "s": "MONTAGUE",
+     "en": "But I can give thee more,\nFor I will raise her statue in pure gold,\nThat whiles Verona by that name is known,\nThere shall no figure at such rate be set\nAs that of true and faithful Juliet.",
+     "ko": "하지만 나는 그보다 더 드릴 수 있소.\n순금으로 따님의 상을 세우겠소.\n베로나가 그 이름으로 불리는 한\n진실하고 충실한 줄리엣의 상만큼\n귀하게 여겨질 조각은 없을 것이오."
+    },
+    {
+     "s": "CAPULET",
+     "en": "As rich shall Romeo’s by his lady’s lie,\nPoor sacrifices of our enmity.",
+     "ko": "로미오의 상도 똑같이 화려하게 그 아내 곁에 누이겠소.\n우리 원한의 가련한 제물들이여."
+    },
+    {
+     "s": "PRINCE",
+     "en": "A glooming peace this morning with it brings;\nThe sun for sorrow will not show his head.\nGo hence, to have more talk of these sad things.\nSome shall be pardon’d, and some punished,\nFor never was a story of more woe\nThan this of Juliet and her Romeo.",
+     "ko": "이 아침은 어두운 평화를 가져왔구나.\n태양도 슬퍼서 얼굴을 내밀지 않는다.\n가서 이 슬픈 일들을 더 이야기해 보자.\n용서받을 자도 있고 벌을 받을 자도 있으리라.\n줄리엣과 그녀의 로미오의 이야기보다\n더 슬픈 이야기는 일찍이 없었으니."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Thou detestable maw, thou womb of death",
+     "ko": "끔찍한 아가리, 죽음의 자궁",
+     "note": "로미오는 무덤을 사람을 삼키는 괴물의 입에 빗댄다. maw는 짐승의 '위, 아가리'."
+    },
+    {
+     "en": "Eyes, look your last",
+     "ko": "눈이여, 마지막으로 보아라",
+     "note": "눈, 팔, 입술에 차례로 말을 거는 기법(돈호법). 마지막 작별을 몸의 각 부분으로 나누어 표현한다."
+    },
+    {
+     "en": "Thus with a kiss I die",
+     "ko": "이렇게 입맞춤하며 나는 죽는다",
+     "note": "1막의 첫 입맞춤과 짝을 이루는 마지막 입맞춤. 사랑과 죽음이 하나로 겹친다."
+    },
+    {
+     "en": "O happy dagger. / This is thy sheath",
+     "ko": "아, 고마운 단검. 여기가 네 칼집이야",
+     "note": "happy는 '행복한'보다 '마침 좋은, 다행스러운'이라는 뜻에 가깝다. 자신의 몸을 칼집에 빗댄 비장한 표현."
+    },
+    {
+     "en": "jointure",
+     "ko": "혼인 예물",
+     "note": "결혼할 때 남편 쪽이 아내에게 마련해 주는 재산. 캐풀렛은 화해의 악수를 딸이 받을 예물이라 부른다."
+    },
+    {
+     "en": "never was a story of more woe",
+     "ko": "이보다 슬픈 이야기는 없었다",
+     "note": "작품을 마무리하는 영주의 대사. woe는 '깊은 슬픔, 비통'. 제목의 두 이름을 넣어 이야기를 닫는다."
+    }
+   ]
+  }
+ ]
+}

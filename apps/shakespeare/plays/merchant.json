@@ -1,0 +1,1994 @@
+{
+ "id": "merchant",
+ "title": "The Merchant of Venice",
+ "ko": "베니스의 상인",
+ "genre": "희극",
+ "year": "1596~1597년 무렵",
+ "source": "pg1515",
+ "about": "베니스의 상인 안토니오는 친구 바사니오가 벨몬트의 상속녀 포샤에게 청혼할 돈을 마련해 주려고, 유대인 고리대금업자 샤일록에게 ‘기한을 어기면 살 1파운드’라는 증서를 써 주고 돈을 빌립니다. 금·은·납 세 상자로 남편을 고르는 포샤의 구혼 이야기와, 배가 모두 난파해 목숨을 잃을 처지가 된 안토니오의 재판 이야기가 나란히 흘러가다가, 법학 박사로 변장한 포샤의 ‘자비’ 연설과 ‘피는 한 방울도 안 된다’는 판결에서 하나로 만납니다. 이 각색본은 1막 세 장면, 세 상자 고르기, 「유대인은 눈이 없단 말인가?」 독백, 4막 재판 장면, 5막 달밤의 반지 소동을 중심으로 원문을 줄였고, 란슬롯 고보·아라곤 왕자 장면 등은 짧은 해설로 대신했습니다. 다만 이 작품이 샤일록을 그리는 방식, 그리고 등장인물들이 유대인에게 퍼붓는 모욕과 강제 개종 판결에는 16세기 유럽에 널리 퍼져 있던 반유대주의가 그대로 반영되어 있습니다. 오늘날에는 샤일록을 차별과 모욕 속에서 복수심을 키운 비극적 인물로 읽는 경우가 많으니, 공연과 공부를 하면서 그 시대의 편견을 함께 생각해 보기를 권합니다.",
+ "staging": "말하는 배역은 13명입니다. 모로코 왕자·투발·공작은 서로 다른 장면에만 나오므로 한 배우가 겹쳐 맡을 수 있어 11명 안팎으로도 공연할 수 있습니다. 무대는 베니스(거리·법정)와 벨몬트(포샤의 집) 두 곳을 조명이나 천 색으로만 바꾸면 충분하고, 금·은·납 세 상자와 반지 두 개, 증서·칼·저울이 핵심 소품입니다. 시간은 1막 약 17분, 2막 약 8분, 3막 약 16분, 4막 재판 약 16분, 5막 약 7분으로 잡으면 되고, 4막에서 포샤와 네리사가 법학 박사와 서기로 변장하므로 법복과 모자를 재빨리 갈아입을 수 있게 준비해 두세요.",
+ "cast": [
+  {
+   "name": "ANTONIO",
+   "ko": "안토니오",
+   "desc": "베니스의 부유한 상인, 바사니오의 친구"
+  },
+  {
+   "name": "BASSANIO",
+   "ko": "바사니오",
+   "desc": "안토니오의 친구, 포샤에게 청혼하는 젊은 귀족"
+  },
+  {
+   "name": "GRATIANO",
+   "ko": "그라시아노",
+   "desc": "바사니오의 친구, 말 많고 유쾌한 젊은이"
+  },
+  {
+   "name": "LORENZO",
+   "ko": "로렌조",
+   "desc": "바사니오의 친구, 제시카의 연인"
+  },
+  {
+   "name": "SALARINO",
+   "ko": "살라리노",
+   "desc": "안토니오의 친구"
+  },
+  {
+   "name": "SOLANIO",
+   "ko": "솔라니오",
+   "desc": "안토니오의 친구"
+  },
+  {
+   "name": "SHYLOCK",
+   "ko": "샤일록",
+   "desc": "베니스의 유대인 고리대금업자"
+  },
+  {
+   "name": "JESSICA",
+   "ko": "제시카",
+   "desc": "샤일록의 딸"
+  },
+  {
+   "name": "TUBAL",
+   "ko": "투발",
+   "desc": "샤일록의 친구, 유대인 상인"
+  },
+  {
+   "name": "PORTIA",
+   "ko": "포샤",
+   "desc": "벨몬트의 부유한 상속녀, 4막에서 법학 박사 발타자르로 변장"
+  },
+  {
+   "name": "NERISSA",
+   "ko": "네리사",
+   "desc": "포샤의 시녀, 4막에서 법률 서기로 변장"
+  },
+  {
+   "name": "MOROCCO",
+   "ko": "모로코 왕자",
+   "desc": "포샤에게 구혼하는 왕자"
+  },
+  {
+   "name": "DUKE",
+   "ko": "베니스 공작",
+   "desc": "재판을 주재하는 베니스의 통치자"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "Venice. A street.",
+   "place_ko": "베니스, 거리",
+   "summary": "까닭 모를 우울에 빠진 상인 안토니오에게 친구 바사니오가 찾아와, 벨몬트의 아름다운 상속녀 포샤에게 청혼하고 싶으니 돈을 빌려 달라고 부탁한다. 재산이 모두 바다 위 배에 실려 있는 안토니오는 자기 신용으로 돈을 구해 보라고 한다.",
+   "lines": [
+    {
+     "dir": "Enter Antonio, Salarino and Solanio.",
+     "ko": "안토니오, 살라리노, 솔라니오 등장."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "In sooth I know not why I am so sad,\nIt wearies me, you say it wearies you;\nBut how I caught it, found it, or came by it,\nWhat stuff ’tis made of, whereof it is born,\nI am to learn.\nAnd such a want-wit sadness makes of me,\nThat I have much ado to know myself.",
+     "ko": "정말이지 왜 이리 우울한지 모르겠네.\n나도 지겹고, 자네들도 지겹다고 하지.\n하지만 이걸 어디서 얻었는지, 어쩌다 걸렸는지,\n무엇으로 만들어졌고 어디서 생겨났는지\n도무지 알 수가 없어.\n이 우울 때문에 내가 얼간이가 되어서\n나 자신조차 알아보기 힘들 지경이야."
+    },
+    {
+     "s": "SALARINO",
+     "en": "But tell not me, I know Antonio\nIs sad to think upon his merchandise.",
+     "ko": "아니라고 하지 말게. 안토니오는\n자기 물건 생각에 우울한 게 틀림없어."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Believe me, no. I thank my fortune for it,\nMy ventures are not in one bottom trusted,\nNor to one place; nor is my whole estate\nUpon the fortune of this present year.\nTherefore my merchandise makes me not sad.",
+     "ko": "정말 아니야. 운이 좋게도\n내 투자는 배 한 척에만 실려 있지 않고\n한 곳에만 가 있지도 않아. 내 전 재산이\n올 한 해 운수에 걸려 있는 것도 아니고.\n그러니 물건 때문에 우울한 건 아니야."
+    },
+    {
+     "dir": "Enter Bassanio, Lorenzo and Gratiano.",
+     "ko": "바사니오, 로렌조, 그라시아노 등장."
+    },
+    {
+     "dir": "Exeunt Salarino and Solanio.",
+     "ko": "살라리노와 솔라니오 퇴장."
+    },
+    {
+     "s": "GRATIANO",
+     "en": "You look not well, Signior Antonio,\nYou have too much respect upon the world.\nThey lose it that do buy it with much care.\nBelieve me, you are marvellously chang’d.",
+     "ko": "안색이 안 좋으십니다, 안토니오 씨.\n세상일을 너무 마음에 두시는군요.\n세상을 애써 사려는 사람은 오히려 세상을 잃는 법이죠.\n정말이지 몰라보게 변하셨어요."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "I hold the world but as the world, Gratiano,\nA stage, where every man must play a part,\nAnd mine a sad one.",
+     "ko": "나는 세상을 그저 세상으로 여길 뿐이네, 그라시아노.\n누구나 한 가지 배역을 맡아야 하는 무대지.\n내 배역은 슬픈 역이고."
+    },
+    {
+     "s": "GRATIANO",
+     "en": "Let me play the fool,\nWith mirth and laughter let old wrinkles come,\nAnd let my liver rather heat with wine\nThan my heart cool with mortifying groans.\nThere are a sort of men whose visages\nDo cream and mantle like a standing pond,\nAs who should say, “I am Sir Oracle,\nAnd when I ope my lips, let no dog bark.”\nCome, good Lorenzo. Fare ye well a while.\nI’ll end my exhortation after dinner.",
+     "ko": "그럼 저는 광대 역을 맡겠습니다.\n즐거움과 웃음 속에서 주름살이 생기게 하고,\n죽을 듯한 한숨으로 심장을 식히느니\n차라리 술로 간을 데우렵니다.\n세상엔 이런 부류가 있지요. 얼굴에\n고인 연못처럼 더껑이가 덮인 채 근엄한 척하는 자들,\n마치 ‘나는 신탁 나리시다,\n내가 입을 열면 개도 짖지 마라’ 하는 듯한 자들 말입니다.\n가세, 로렌조. 잠시 안녕히 계십시오.\n설교의 나머지는 저녁 먹고 마치겠습니다."
+    },
+    {
+     "dir": "Exeunt Gratiano and Lorenzo.",
+     "ko": "그라시아노와 로렌조 퇴장."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Well, tell me now what lady is the same\nTo whom you swore a secret pilgrimage,\nThat you today promis’d to tell me of?",
+     "ko": "자, 이제 말해 보게. 자네가 남몰래\n찾아가겠다고 맹세했다는 그 아가씨가 누군지.\n오늘 말해 주겠다고 약속했잖나."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "In Belmont is a lady richly left,\nAnd she is fair, and, fairer than that word,\nOf wondrous virtues. Sometimes from her eyes\nI did receive fair speechless messages:\nHer name is Portia, nothing undervalu’d\nTo Cato’s daughter, Brutus’ Portia.\nNor is the wide world ignorant of her worth,\nFor the four winds blow in from every coast\nRenowned suitors, and her sunny locks\nHang on her temples like a golden fleece,\nWhich makes her seat of Belmont Colchos’ strond,\nAnd many Jasons come in quest of her.\nO my Antonio, had I but the means\nTo hold a rival place with one of them,\nI have a mind presages me such thrift\nThat I should questionless be fortunate.",
+     "ko": "벨몬트에 큰 재산을 물려받은 아가씨가 있네.\n아름답지. 아니, 아름답다는 말보다 더 귀한\n놀라운 덕을 지녔어. 언젠가 그 눈에서\n말없는 고운 소식을 받은 적이 있네.\n이름은 포샤. 카토의 딸이자 브루투스의 아내였던\n그 포샤에 조금도 뒤지지 않지.\n온 세상이 그녀의 값어치를 알고 있어서\n사방 바람을 타고 모든 해안에서\n이름난 구혼자들이 몰려온다네. 햇살 같은 머리카락은\n황금 양털처럼 관자놀이에 드리워 있어\n그녀가 사는 벨몬트를 콜키스 해변으로 만들고,\n수많은 이아손들이 그녀를 찾아오지.\n아, 안토니오, 내게 그들과 겨룰 만한\n밑천만 있다면,\n내 마음이 예감하건대 틀림없이\n행운을 잡을 걸세."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Thou know’st that all my fortunes are at sea;\nNeither have I money nor commodity\nTo raise a present sum, therefore go forth\nTry what my credit can in Venice do;\nThat shall be rack’d even to the uttermost,\nTo furnish thee to Belmont to fair Portia.",
+     "ko": "알다시피 내 재산은 모두 바다 위에 있네.\n당장 목돈을 마련할 현금도\n팔 물건도 없어. 그러니 가서\n베니스에서 내 신용으로 무엇을 할 수 있는지 알아보게.\n내 신용을 끝까지 쥐어짜서라도\n자네를 아름다운 포샤가 있는 벨몬트로 보내 주겠네."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "In sooth",
+     "ko": "정말로, 참으로",
+     "note": "sooth는 ‘진실’이라는 옛말. forsooth(참으로)도 같은 뿌리이다. 극의 첫 줄이 ‘이유 모를 우울’로 시작한다는 점이 유명하다."
+    },
+    {
+     "en": "A stage, where every man must play a part",
+     "ko": "누구나 배역을 맡는 무대",
+     "note": "세상을 무대에 비유하는 셰익스피어의 단골 표현. 『뜻대로 하세요』의 All the world’s a stage와 함께 자주 인용된다."
+    },
+    {
+     "en": "I am Sir Oracle, / And when I ope my lips, let no dog bark",
+     "ko": "내가 말하면 개도 짖지 마라",
+     "note": "잘난 척하며 남의 말을 막는 사람을 비꼬는 유명한 구절. Sir Oracle은 ‘신탁 나리’쯤 되는 농담 칭호이고, ope는 open의 옛말·시어이다."
+    },
+    {
+     "en": "My ventures are not in one bottom trusted",
+     "ko": "내 투자는 배 한 척에만 실려 있지 않다",
+     "note": "bottom은 여기서 ‘배(선체)’라는 뜻. 위험을 나누어 두었다는 안토니오의 자신감이 나중에 배가 모두 난파하면서 극적인 반전이 된다."
+    },
+    {
+     "en": "golden fleece ... many Jasons",
+     "ko": "황금 양털과 이아손들",
+     "note": "그리스 신화에서 영웅 이아손이 콜키스(Colchos)로 황금 양털을 찾아 떠난다. 포샤를 황금 양털에, 구혼자들을 이아손에 비유했다. strond는 strand(해변)의 옛 형태."
+    },
+    {
+     "en": "Thou know’st",
+     "ko": "자네도 알지",
+     "note": "thou는 친한 사이나 손아랫사람에게 쓰는 2인칭 ‘너’, know’st는 knowest(=know)의 줄임. 안토니오가 바사니오를 thou라 부르는 데서 두 사람의 친밀함이 드러난다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "Belmont. A room in Portia’s house.",
+   "place_ko": "벨몬트, 포샤의 집",
+   "summary": "포샤는 아버지의 유언 때문에 금·은·납 세 상자 중 옳은 것을 고르는 사람과 결혼해야 하는 처지를 한탄하며, 시녀 네리사와 함께 구혼자들을 하나씩 흉본다. 네리사가 예전에 왔던 베니스의 학자이자 군인 바사니오를 떠올리자 포샤도 그를 좋게 기억한다.",
+   "lines": [
+    {
+     "dir": "Enter Portia with her waiting-woman Nerissa.",
+     "ko": "포샤, 시녀 네리사와 함께 등장."
+    },
+    {
+     "s": "PORTIA",
+     "en": "By my troth, Nerissa, my little body is aweary of this great world.",
+     "ko": "정말이지, 네리사, 이 작은 몸이 이 큰 세상에 지쳤어."
+    },
+    {
+     "s": "NERISSA",
+     "en": "You would be, sweet madam, if your miseries were in the same abundance as your good fortunes are. And yet, for aught I see, they are as sick that surfeit with too much as they that starve with nothing. It is no mean happiness, therefore, to be seated in the mean. Superfluity come sooner by white hairs, but competency lives longer.",
+     "ko": "아씨의 불행이 아씨의 복만큼 많다면 그러시겠지요. 하지만 제가 보기엔 너무 많이 먹어 탈 난 사람이나 아무것도 없어 굶는 사람이나 병들기는 마찬가지예요. 그러니 알맞은 중간에 앉아 있는 건 결코 작은 행복이 아니지요. 넘치면 일찍 머리가 세고, 알맞으면 오래 사는 법이랍니다."
+    },
+    {
+     "s": "PORTIA",
+     "en": "If to do were as easy as to know what were good to do, chapels had been churches, and poor men’s cottages princes’ palaces.\nBut this reasoning is not in the fashion to choose me a husband. O me, the word “choose”! I may neither choose who I would nor refuse who I dislike, so is the will of a living daughter curb’d by the will of a dead father. Is it not hard, Nerissa, that I cannot choose one, nor refuse none?",
+     "ko": "무엇이 좋은지 아는 것만큼 행하기도 쉽다면, 작은 예배당은 큰 교회가 되고 가난한 사람의 오두막은 왕자의 궁전이 됐을 거야.\n하지만 이런 이치를 따져 봐야 남편 고르는 데는 아무 소용이 없어. 아, ‘고른다’는 말! 나는 좋아하는 사람을 고를 수도, 싫은 사람을 거절할 수도 없어. 살아 있는 딸의 뜻이 죽은 아버지의 유언에 꽁꽁 묶여 있으니까. 네리사, 하나도 고를 수 없고 하나도 거절할 수 없다니, 너무하지 않니?"
+    },
+    {
+     "s": "NERISSA",
+     "en": "Your father was ever virtuous, and holy men at their death have good inspirations. Therefore the lott’ry that he hath devised in these three chests of gold, silver, and lead, whereof who chooses his meaning chooses you, will no doubt never be chosen by any rightly but one who you shall rightly love. But what warmth is there in your affection towards any of these princely suitors that are already come?",
+     "ko": "돌아가신 어르신은 늘 덕이 높으셨고, 거룩한 분들은 임종 때 좋은 영감을 받는 법이에요. 금·은·납 세 상자로 만드신 이 제비뽑기도, 어르신의 뜻을 고르는 사람이 아씨를 얻게 되어 있으니, 틀림없이 아씨가 진심으로 사랑할 사람만이 바르게 고를 거예요. 그런데 벌써 와 있는 왕자님 같은 구혼자들 가운데 마음이 따뜻해지는 분이 있으세요?"
+    },
+    {
+     "s": "PORTIA",
+     "en": "I pray thee over-name them, and as thou namest them, I will describe them, and according to my description level at my affection.",
+     "ko": "어디 이름을 하나씩 불러 봐. 네가 부르면 내가 그 사람을 묘사할 테니, 그걸 듣고 내 마음이 어디로 향하는지 짐작해 봐."
+    },
+    {
+     "s": "NERISSA",
+     "en": "First, there is the Neapolitan prince.",
+     "ko": "먼저 나폴리 왕자님이 있지요."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Ay, that’s a colt indeed, for he doth nothing but talk of his horse, and he makes it a great appropriation to his own good parts that he can shoe him himself.",
+     "ko": "그래, 그 사람은 정말 망아지야. 하는 얘기라곤 자기 말 얘기뿐이고, 말 편자를 손수 박을 줄 안다는 걸 자기 큰 장점이라고 자랑하지."
+    },
+    {
+     "s": "NERISSA",
+     "en": "How like you the young German, the Duke of Saxony’s nephew?",
+     "ko": "작센 공작의 조카인 젊은 독일 귀족은 어떠세요?"
+    },
+    {
+     "s": "PORTIA",
+     "en": "Very vilely in the morning when he is sober, and most vilely in the afternoon when he is drunk: when he is best, he is a little worse than a man, and when he is worst, he is little better than a beast.",
+     "ko": "술 안 취한 아침에도 아주 고약하고, 술 취한 오후에는 더 고약해. 가장 나을 때가 사람보다 조금 못하고, 가장 못할 때는 짐승보다 조금 나을 뿐이지."
+    },
+    {
+     "s": "NERISSA",
+     "en": "Do you not remember, lady, in your father’s time, a Venetian, a scholar and a soldier, that came hither in company of the Marquis of Montferrat?",
+     "ko": "아씨, 어르신 살아 계실 때 몬페라토 후작을 모시고 여기 왔던 베니스 사람 기억나세요? 학자이면서 군인이던 분 말이에요."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Yes, yes, it was Bassanio, as I think, so was he call’d.",
+     "ko": "그래, 그래, 바사니오였지. 아마 그렇게 불렸을 거야."
+    },
+    {
+     "s": "NERISSA",
+     "en": "True, madam. He, of all the men that ever my foolish eyes look’d upon, was the best deserving a fair lady.",
+     "ko": "맞아요, 아씨. 제 어리석은 눈으로 본 모든 남자 가운데 아름다운 아가씨를 얻기에 가장 마땅한 분이었어요."
+    },
+    {
+     "s": "PORTIA",
+     "en": "I remember him well, and I remember him worthy of thy praise.",
+     "ko": "나도 잘 기억해. 네 칭찬을 받을 만한 사람이었지."
+    },
+    {
+     "dir": "A servant brings word that the Prince of Morocco will arrive tonight.",
+     "ko": "하인이 들어와 모로코 왕자가 오늘 밤 도착한다고 알린다."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Come, Nerissa.\nWhiles we shut the gate upon one wooer, another knocks at the door.",
+     "ko": "가자, 네리사.\n구혼자 하나를 내보내고 문을 닫으면, 또 하나가 문을 두드리는구나."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "By my troth",
+     "ko": "정말이지, 맹세코",
+     "note": "troth는 truth/faith(진실, 신의)의 옛말. 가벼운 맹세 표현으로 감탄사처럼 쓰였다. aweary는 weary(지친)의 옛 형태."
+    },
+    {
+     "en": "to be seated in the mean",
+     "ko": "알맞은 중간에 앉다",
+     "note": "no mean happiness(작지 않은 행복)의 mean(보잘것없는)과 the mean(중용, 중간)을 겹쳐 쓴 말장난이다."
+    },
+    {
+     "en": "If to do were as easy as to know what were good to do",
+     "ko": "아는 것만큼 행하기가 쉽다면",
+     "note": "가정법 과거(were)와 가정법 과거완료(had been)가 섞인 문장. ‘아는 것과 행하는 것은 다르다’는 뜻으로 자주 인용된다."
+    },
+    {
+     "en": "the will of a living daughter curb’d by the will of a dead father",
+     "ko": "산 딸의 뜻이 죽은 아버지의 유언에 묶이다",
+     "note": "will이 ‘의지·바람’과 ‘유언장’ 두 뜻으로 쓰인 말장난. curb’d는 curbed(억제된)이다."
+    },
+    {
+     "en": "level at my affection",
+     "ko": "내 마음을 겨누어 보다",
+     "note": "level은 ‘총이나 활로 겨누다’. 구혼자들을 묘사할 테니 그걸 듣고 내 마음이 어디를 향하는지 짐작해 보라는 뜻이다. over-name은 ‘하나하나 이름을 대다’."
+    },
+    {
+     "en": "Superfluity come sooner by white hairs, but competency lives longer",
+     "ko": "넘치면 일찍 늙고, 알맞으면 오래 산다",
+     "note": "superfluity는 ‘넘침, 지나친 부’, competency는 ‘살기에 알맞은 재산’. 지나친 부자도 가난뱅이도 아닌 중간이 가장 좋다는 네리사의 격언이다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 3,
+   "place": "Venice. A public place.",
+   "place_ko": "베니스, 광장",
+   "summary": "바사니오가 안토니오의 보증으로 샤일록에게 3천 더컷을 빌리려 한다. 오랫동안 안토니오에게 모욕당해 온 샤일록은 이자 없이 빌려주는 대신 ‘기한을 어기면 안토니오의 살 1파운드를 베어 낸다’는 ‘장난 같은’ 증서를 제안하고, 안토니오는 배가 곧 돌아온다며 서명하기로 한다.",
+   "lines": [
+    {
+     "dir": "Enter Bassanio with Shylock the Jew.",
+     "ko": "바사니오, 유대인 샤일록과 함께 등장."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Three thousand ducats, well.",
+     "ko": "3천 더컷이라, 좋소."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Ay, sir, for three months.",
+     "ko": "그렇소, 석 달 기한이오."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "For three months, well.",
+     "ko": "석 달이라, 좋소."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "For the which, as I told you, Antonio shall be bound.",
+     "ko": "말했듯이 그 보증은 안토니오가 설 거요."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Antonio shall become bound, well.",
+     "ko": "안토니오가 보증을 선다, 좋소."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "May you stead me? Will you pleasure me? Shall I know your answer?",
+     "ko": "도와주겠소? 내 청을 들어주겠소? 대답을 들을 수 있겠소?"
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Antonio is a good man.",
+     "ko": "안토니오는 좋은 사람이지요."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Have you heard any imputation to the contrary?",
+     "ko": "그렇지 않다는 비난이라도 들었소?"
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Ho, no, no, no, no: my meaning in saying he is a good man is to have you understand me that he is sufficient. Yet his means are in supposition: he hath an argosy bound to Tripolis, another to the Indies.\nBut ships are but boards, sailors but men; there be land-rats and water-rats, water-thieves and land-thieves—I mean pirates—and then there is the peril of waters, winds, and rocks. The man is, notwithstanding, sufficient. Three thousand ducats. I think I may take his bond.",
+     "ko": "아이고, 아니, 아니오. 좋은 사람이란 말은 그 사람이 돈을 갚을 능력이 충분하다는 뜻이오. 그런데 그 재산이 아직은 가정일 뿐이란 말이지. 큰 상선 한 척은 트리폴리로, 또 한 척은 인도로 가 있고.\n하지만 배는 널빤지일 뿐이고 선원은 사람일 뿐이오. 땅 쥐도 있고 물 쥐도 있고, 물 도둑도 땅 도둑도 있지요. 해적 말이오. 거기다 파도와 바람과 암초의 위험도 있고. 그래도 그 사람은 충분하오. 3천 더컷이라. 그 사람 증서라면 받아도 되겠군."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Be assured you may.",
+     "ko": "틀림없이 받아도 되오."
+    },
+    {
+     "dir": "Enter Antonio.",
+     "ko": "안토니오 등장."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "This is Signior Antonio.",
+     "ko": "이분이 안토니오 씨요."
+    },
+    {
+     "dir": "Shylock speaks aside.",
+     "ko": "샤일록, 방백."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "How like a fawning publican he looks!\nI hate him for he is a Christian,\nBut more for that in low simplicity\nHe lends out money gratis, and brings down\nThe rate of usance here with us in Venice.\nIf I can catch him once upon the hip,\nI will feed fat the ancient grudge I bear him.\nHe hates our sacred nation, and he rails,\nEven there where merchants most do congregate,\nOn me, my bargains, and my well-won thrift,\nWhich he calls interest. Cursed be my tribe\nIf I forgive him!",
+     "ko": "알랑거리는 세리처럼 생겼군!\n그리스도인이라서 밉지만,\n그보다 더 미운 건 저 어리석은 순진함으로\n돈을 이자 없이 빌려줘서\n여기 베니스의 이자율을 떨어뜨리기 때문이지.\n한 번만 저놈의 약점을 붙잡으면\n내가 품은 묵은 원한을 실컷 풀어 주리라.\n저놈은 우리 거룩한 민족을 미워하고,\n상인들이 가장 많이 모이는 바로 그곳에서\n나와 내 거래와, 정당하게 번 내 이익을\n고리대금이라 욕한다. 저놈을 용서한다면\n우리 족속이 저주를 받으리라!"
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Shylock, do you hear?",
+     "ko": "샤일록, 듣고 있소?"
+    },
+    {
+     "dir": "To Antonio.",
+     "ko": "안토니오에게."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Rest you fair, good signior,\nYour worship was the last man in our mouths.",
+     "ko": "안녕하십니까, 나리.\n마침 방금 나리 얘기를 하던 참이었습니다."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Shylock, albeit I neither lend nor borrow\nBy taking nor by giving of excess,\nYet to supply the ripe wants of my friend,\nI’ll break a custom.",
+     "ko": "샤일록, 나는 이자를 받고 빌려주지도\n이자를 주고 빌리지도 않지만,\n친구의 급한 필요를 채워 주려고\n이번만은 관례를 깨겠소."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "When Jacob graz’d his uncle Laban’s sheep,—",
+     "ko": "야곱이 외삼촌 라반의 양을 칠 때—"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "And what of him? Did he take interest?",
+     "ko": "그래서 그가 어쨌다는 거요? 그가 이자를 받았소?"
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "No, not take interest, not, as you would say,\nDirectly interest; mark what Jacob did.\nThis was a way to thrive, and he was blest;\nAnd thrift is blessing if men steal it not.",
+     "ko": "아니, 이자를 받은 건 아니오. 당신 말대로\n직접 이자를 받진 않았지. 야곱이 한 일을 보시오.\n그게 바로 불어나는 길이었고, 그는 복을 받았소.\n훔치지만 않는다면 돈을 불리는 건 축복이지요."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Mark you this, Bassanio,\nThe devil can cite Scripture for his purpose.\nO, what a goodly outside falsehood hath!",
+     "ko": "잘 봐 두게, 바사니오.\n악마도 제 목적을 위해 성경을 인용할 수 있네.\n아, 거짓은 겉모양이 얼마나 그럴듯한가!"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Well, Shylock, shall we be beholding to you?",
+     "ko": "자, 샤일록, 당신 신세를 지게 되는 거요?"
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Signior Antonio, many a time and oft\nIn the Rialto you have rated me\nAbout my moneys and my usances.\nStill have I borne it with a patient shrug,\n(For suff’rance is the badge of all our tribe.)\nYou call me misbeliever, cut-throat dog,\nAnd spet upon my Jewish gaberdine,\nAnd all for use of that which is mine own.\nWell then, it now appears you need my help.\nGo to, then, you come to me, and you say\n“Shylock, we would have moneys.” You say so:\nYou that did void your rheum upon my beard,\nAnd foot me as you spurn a stranger cur\nOver your threshold, moneys is your suit.\nWhat should I say to you? Should I not say\n“Hath a dog money? Is it possible\nA cur can lend three thousand ducats?” Or\nShall I bend low and, in a bondman’s key,\nWith bated breath and whisp’ring humbleness,\nSay this:\n“Fair sir, you spet on me on Wednesday last;\nYou spurn’d me such a day; another time\nYou call’d me dog; and for these courtesies\nI’ll lend you thus much moneys”?",
+     "ko": "안토니오 나리, 리알토에서 당신은\n몇 번이고 몇 번이고\n내 돈과 내 이자를 두고 나를 꾸짖었소.\n그래도 나는 늘 어깨만 으쓱하며 참았지.\n참는 것이 우리 족속 모두의 표지니까.\n당신은 나를 이교도라, 사람 잡는 개라 부르고\n내 유대인 외투에 침을 뱉었소.\n그것도 내 돈을 내가 굴린다는 이유 하나로.\n그런데 이제 보니 내 도움이 필요하시군.\n좋소, 그래서 당신이 나를 찾아와 말하는구려.\n‘샤일록, 돈이 좀 필요하오.’ 그렇게 말하는구려.\n내 수염에 가래침을 뱉고,\n낯선 똥개를 문지방 밖으로 차 내듯\n나를 걷어차던 당신이 돈을 청하다니.\n내가 뭐라고 대답해야겠소? 이렇게 말해야 하지 않겠소?\n‘개한테 돈이 있소? 똥개가\n3천 더컷을 빌려줄 수 있단 말이오?’ 아니면\n허리를 굽히고 종놈의 말투로\n숨죽이고 비굴하게 속삭이며\n이렇게 말해야겠소?\n‘나리, 지난 수요일엔 제게 침을 뱉으셨지요.\n어느 날은 저를 걷어차셨고, 또 어느 날은\n저를 개라고 부르셨지요. 그 친절에 보답하여\n이만큼 돈을 빌려 드리겠습니다’라고?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "I am as like to call thee so again,\nTo spet on thee again, to spurn thee too.\nIf thou wilt lend this money, lend it not\nAs to thy friends, for when did friendship take\nA breed for barren metal of his friend?\nBut lend it rather to thine enemy,\nWho if he break, thou mayst with better face\nExact the penalty.",
+     "ko": "나는 앞으로도 너를 또 그렇게 부르고\n또 침을 뱉고 또 걷어찰 거다.\n이 돈을 빌려주려거든 친구에게 빌려주듯\n하지 마라. 우정이 언제\n새끼 칠 줄 모르는 쇠붙이로 친구에게서 새끼를 받더냐?\n차라리 원수에게 빌려준다 생각하고 빌려줘라.\n그래야 그가 약속을 어길 때\n떳떳이 벌금을 받아 낼 수 있을 테니."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Why, look you how you storm!\nI would be friends with you, and have your love,\nForget the shames that you have stain’d me with,\nSupply your present wants, and take no doit\nOf usance for my moneys, and you’ll not hear me,\nThis is kind I offer.",
+     "ko": "아니, 이렇게 화를 내시다니!\n나는 당신과 친구가 되어 사랑을 얻고 싶소.\n당신이 내게 끼얹은 치욕은 잊고,\n지금 필요한 돈을 대 주고, 내 돈에 이자는\n한 푼도 받지 않겠다는데, 들으려 하지도 않는군요.\n이건 친절한 제안이오."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "This were kindness.",
+     "ko": "그렇다면 친절이겠지."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "This kindness will I show.\nGo with me to a notary, seal me there\nYour single bond; and in a merry sport,\nIf you repay me not on such a day,\nIn such a place, such sum or sums as are\nExpress’d in the condition, let the forfeit\nBe nominated for an equal pound\nOf your fair flesh, to be cut off and taken\nIn what part of your body pleaseth me.",
+     "ko": "그 친절을 보여 드리지요.\n나와 함께 공증인에게 가서\n당신 혼자 서명한 증서에 도장을 찍어 주시오. 그리고 재미 삼아,\n정해진 날 정해진 곳에서\n증서에 적힌 금액을 갚지 못하면\n그 벌금으로 당신의 고운 살\n꼭 1파운드를 정하기로 합시다.\n당신 몸 어디든 내 마음에 드는 곳에서\n베어 가기로 말이오."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Content, in faith, I’ll seal to such a bond,\nAnd say there is much kindness in the Jew.",
+     "ko": "좋소, 정말로 그런 증서에 도장을 찍겠소.\n그리고 이 유대인에게 친절이 많다고 말하겠소."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Then meet me forthwith at the notary’s,\nGive him direction for this merry bond,\nAnd I will go and purse the ducats straight,\nSee to my house left in the fearful guard\nOf an unthrifty knave, and presently\nI’ll be with you.",
+     "ko": "그럼 곧장 공증인 사무소에서 만납시다.\n이 재미있는 증서를 어떻게 쓸지 일러 두시오.\n나는 가서 당장 더컷을 자루에 담고,\n못 미더운 게으름뱅이 녀석에게 맡겨 둔\n집을 살펴본 다음\n곧 가겠소."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Hie thee, gentle Jew.",
+     "ko": "어서 가 보시오, 친절한 유대인."
+    },
+    {
+     "dir": "Exit Shylock.",
+     "ko": "샤일록 퇴장."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "This Hebrew will turn Christian; he grows kind.",
+     "ko": "저 히브리인이 그리스도인이 되려나 보군. 친절해졌어."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "I like not fair terms and a villain’s mind.",
+     "ko": "고운 말에 악당의 속셈이라니, 마음에 안 드네."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Come on; in this there can be no dismay;\nMy ships come home a month before the day.",
+     "ko": "가세. 걱정할 일은 하나도 없어.\n내 배들은 기한보다 한 달 먼저 돌아올 테니."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "ducats",
+     "ko": "더컷",
+     "note": "베니스 등 유럽에서 쓰던 금화. 3천 더컷은 당시로서는 아주 큰돈이었다."
+    },
+    {
+     "en": "catch him once upon the hip",
+     "ko": "약점을 붙잡다",
+     "note": "레슬링에서 상대의 엉덩이를 잡아 넘기는 기술에서 온 말로, ‘유리한 위치에서 꼼짝 못 하게 하다’는 뜻. 4막에서 그라시아노가 같은 표현을 샤일록에게 되돌려 쓴다."
+    },
+    {
+     "en": "The devil can cite Scripture for his purpose.",
+     "ko": "악마도 제 목적을 위해 성경을 인용한다",
+     "note": "나쁜 사람도 그럴듯한 권위를 끌어다 자기 말을 꾸민다는 뜻으로, 지금도 널리 쓰이는 유명한 구절이다."
+    },
+    {
+     "en": "suff’rance is the badge of all our tribe",
+     "ko": "참는 것이 우리 족속의 표지",
+     "note": "sufferance는 ‘인내, 참고 견딤’. 오랜 박해를 견뎌 온 유대인의 처지를 샤일록이 씁쓸하게 표현한 대목으로, 그가 받아 온 모욕을 관객이 직접 듣게 된다."
+    },
+    {
+     "en": "A breed for barren metal",
+     "ko": "새끼 칠 줄 모르는 쇠붙이의 새끼",
+     "note": "돈(쇠붙이)은 생명이 없어 새끼를 낳을 수 없다는 생각에서, 이자를 ‘새끼(breed)’라 부르며 비난한 표현. 당시 기독교 사회는 이자 받는 일을 죄로 여겼다."
+    },
+    {
+     "en": "a merry sport ... an equal pound / Of your fair flesh",
+     "ko": "재미 삼아… 살 1파운드",
+     "note": "a pound of flesh는 이 작품에서 나와 ‘가혹하게 받아 내는 정당한 몫’이라는 관용어가 되었다. merry(즐거운)라는 말이 끔찍한 내용과 대비된다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 3,
+   "place": "Venice. A room in Shylock’s house.",
+   "place_ko": "베니스, 샤일록의 집",
+   "summary": "샤일록의 딸 제시카는 아버지의 집을 지옥 같다고 여기며, 그리스도인 연인 로렌조와 함께 달아나 그의 아내가 되겠다고 결심한다.",
+   "lines": [
+    {
+     "nar": "Shylock’s servant Launcelet leaves him to serve Bassanio, carrying a secret letter from Shylock’s daughter Jessica to Lorenzo.",
+     "ko": "샤일록의 하인 란슬롯은 바사니오의 하인이 되려고 떠나면서, 샤일록의 딸 제시카가 로렌조에게 보내는 비밀 편지를 가져간다."
+    },
+    {
+     "dir": "Enter Jessica.",
+     "ko": "제시카 등장."
+    },
+    {
+     "s": "JESSICA",
+     "en": "Alack, what heinous sin is it in me\nTo be ashamed to be my father’s child!\nBut though I am a daughter to his blood,\nI am not to his manners. O Lorenzo,\nIf thou keep promise, I shall end this strife,\nBecome a Christian and thy loving wife.",
+     "ko": "아아, 아버지의 자식인 것이 부끄럽다니\n이 얼마나 끔찍한 죄인가!\n하지만 나는 아버지의 피를 받은 딸일 뿐,\n아버지의 성품까지 닮은 딸은 아니야. 오, 로렌조,\n당신이 약속만 지킨다면 이 갈등을 끝내고\n그리스도인이 되어 당신의 사랑하는 아내가 될 거예요."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Alack",
+     "ko": "아아, 슬프도다",
+     "note": "슬픔이나 유감을 나타내는 옛 감탄사. alas와 비슷하다."
+    },
+    {
+     "en": "a daughter to his blood, / I am not to his manners",
+     "ko": "피는 물려받았어도 성품은 아니다",
+     "note": "blood(혈통)와 manners(성품·행실)를 대비시켰다. 제시카가 아버지와 자신을 떼어 놓으려는 마음이 드러난다."
+    },
+    {
+     "en": "strife ... wife",
+     "ko": "갈등… 아내",
+     "note": "장면 끝을 각운(rhyming couplet)으로 마무리하는 셰익스피어의 관습. strife와 wife가 운을 맞춘다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 5,
+   "place": "Venice. Before Shylock’s house.",
+   "place_ko": "베니스, 샤일록의 집 앞",
+   "summary": "바사니오의 저녁 초대를 받은 샤일록은 불길한 꿈 이야기를 하며 마지못해 집을 나서고, 딸에게 가면 행렬 소리가 나도 창문을 꼭 닫아 두라고 당부한다. 홀로 남은 제시카는 오늘 밤 집을 떠나기로 한다.",
+   "lines": [
+    {
+     "dir": "Enter Shylock.",
+     "ko": "샤일록 등장."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Why, Jessica, I say!",
+     "ko": "얘, 제시카, 어디 있니!"
+    },
+    {
+     "dir": "Enter Jessica.",
+     "ko": "제시카 등장."
+    },
+    {
+     "s": "JESSICA",
+     "en": "Call you? What is your will?",
+     "ko": "부르셨어요? 무슨 일이세요?"
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "I am bid forth to supper, Jessica.\nThere are my keys. But wherefore should I go?\nI am not bid for love, they flatter me.\nBut yet I’ll go in hate, to feed upon\nThe prodigal Christian. Jessica, my girl,\nLook to my house. I am right loath to go;\nThere is some ill a-brewing towards my rest,\nFor I did dream of money-bags tonight.",
+     "ko": "저녁 초대를 받았다, 제시카.\n여기 열쇠다. 그런데 내가 왜 가야 하지?\n좋아서 부른 게 아니라 비위를 맞추는 거지.\n그래도 미워하는 마음으로 가서\n그 낭비벽 심한 그리스도인을 축내 주마. 얘야,\n집 잘 지켜라. 정말 가기 싫구나.\n내 평안을 해칠 무슨 나쁜 일이 꾸며지고 있어.\n간밤에 돈 자루 꿈을 꾸었거든."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Perhaps I will return immediately:\nDo as I bid you, shut doors after you,\n“Fast bind, fast find.”\nA proverb never stale in thrifty mind.",
+     "ko": "어쩌면 곧 돌아올지도 모른다.\n시키는 대로 해라. 들어가거든 문을 닫아라.\n‘단단히 묶어 두면 단단히 찾는다.’\n알뜰한 사람에겐 절대 낡지 않는 속담이지."
+    },
+    {
+     "dir": "Exit Shylock.",
+     "ko": "샤일록 퇴장."
+    },
+    {
+     "s": "JESSICA",
+     "en": "Farewell, and if my fortune be not crost,\nI have a father, you a daughter, lost.",
+     "ko": "안녕히 가세요. 내 운이 어긋나지 않는다면\n저는 아버지를, 아버지는 딸을 잃게 되겠지요."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "wherefore",
+     "ko": "왜",
+     "note": "wherefore는 ‘어디에’가 아니라 ‘왜(why)’라는 뜻의 옛말이다. 『로미오와 줄리엣』의 wherefore art thou Romeo도 ‘왜 당신은 로미오인가요’라는 뜻."
+    },
+    {
+     "en": "I did dream of money-bags tonight",
+     "ko": "간밤에 돈 자루 꿈을 꾸었다",
+     "note": "tonight은 여기서 ‘지난밤(last night)’의 뜻. 돈 자루 꿈을 불길한 징조로 여기는 샤일록의 불안이 곧 딸의 도망으로 현실이 된다."
+    },
+    {
+     "en": "casements",
+     "ko": "여닫이 창문",
+     "note": "경첩으로 여닫는 창. ‘우리 집의 귀를 막아라, 창문 말이다’라며 집을 사람처럼 표현했다."
+    },
+    {
+     "en": "Fast bind, fast find.",
+     "ko": "단단히 묶어 두면 단단히 찾는다",
+     "note": "물건을 잘 간수하면 잃어버리지 않는다는 옛 속담. fast는 ‘빠른’이 아니라 ‘단단히’라는 뜻이다."
+    },
+    {
+     "en": "crost ... lost",
+     "ko": "어긋나다… 잃다",
+     "note": "crost는 crossed(방해받은)의 옛 철자. 제시카의 마지막 각운은 아버지가 듣지 못하는 작별 인사다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 6,
+   "place": "Venice. Before Shylock’s house.",
+   "place_ko": "베니스, 샤일록의 집 앞",
+   "summary": "가면을 쓴 그라시아노와 살라리노가 기다리는 가운데 로렌조가 오고, 소년 옷을 입은 제시카가 창가에서 돈과 보석이 든 상자를 던져 준 뒤 함께 달아난다.",
+   "lines": [
+    {
+     "dir": "Enter the masquers, Gratiano and Salarino, waiting. Then enter Lorenzo.",
+     "ko": "가면을 쓴 그라시아노와 살라리노가 기다리고 있다. 로렌조 등장."
+    },
+    {
+     "s": "LORENZO",
+     "en": "Sweet friends, your patience for my long abode.\nNot I but my affairs have made you wait.\nHere dwells my father Jew. Ho! who’s within?",
+     "ko": "친구들, 오래 기다리게 해서 미안하네.\n내가 아니라 내 볼일이 자네들을 기다리게 했어.\n여기가 내 장인 될 유대인의 집이야. 여보시오! 안에 누구 있소?"
+    },
+    {
+     "dir": "Enter Jessica above, in boy’s clothes.",
+     "ko": "제시카, 소년 옷차림으로 위층 창가에 등장."
+    },
+    {
+     "s": "JESSICA",
+     "en": "Who are you? Tell me, for more certainty,\nAlbeit I’ll swear that I do know your tongue.",
+     "ko": "누구세요? 확실히 해 두게 말해 주세요.\n목소리는 분명 아는 목소리지만요."
+    },
+    {
+     "s": "LORENZO",
+     "en": "Lorenzo, and thy love.",
+     "ko": "로렌조, 그대의 사랑이오."
+    },
+    {
+     "s": "JESSICA",
+     "en": "Lorenzo certain, and my love indeed,\nFor who love I so much? And now who knows\nBut you, Lorenzo, whether I am yours?",
+     "ko": "로렌조가 확실하군요. 정말 내 사랑이에요.\n내가 이렇게 사랑하는 사람이 또 누가 있겠어요? 하지만 로렌조,\n내가 당신 것인지 아는 사람은 당신뿐이에요."
+    },
+    {
+     "s": "LORENZO",
+     "en": "Heaven and thy thoughts are witness that thou art.",
+     "ko": "하늘과 그대 마음이 증인이오. 그대는 내 사람이오."
+    },
+    {
+     "s": "JESSICA",
+     "en": "Here, catch this casket; it is worth the pains.\nI am glad ’tis night, you do not look on me,\nFor I am much asham’d of my exchange.\nBut love is blind, and lovers cannot see\nThe pretty follies that themselves commit,\nFor if they could, Cupid himself would blush\nTo see me thus transformed to a boy.",
+     "ko": "자, 이 상자를 받으세요. 수고할 만한 값어치가 있어요.\n밤이라서 다행이에요. 당신이 나를 볼 수 없으니까.\n이렇게 옷을 바꿔 입은 게 너무 부끄러워요.\n하지만 사랑은 눈이 멀어서, 연인들은\n자기가 저지르는 귀여운 어리석음을 보지 못하죠.\n볼 수 있다면 큐피드조차 얼굴을 붉힐 거예요.\n내가 이렇게 소년으로 변한 모습을 보면요."
+    },
+    {
+     "s": "LORENZO",
+     "en": "Descend, for you must be my torch-bearer.",
+     "ko": "내려와요. 그대가 내 횃불잡이가 되어야 하니까."
+    },
+    {
+     "s": "JESSICA",
+     "en": "I will make fast the doors, and gild myself\nWith some moe ducats, and be with you straight.",
+     "ko": "문을 단단히 잠그고\n더컷을 좀 더 챙겨서 곧 갈게요."
+    },
+    {
+     "dir": "Exit above.",
+     "ko": "위층에서 퇴장."
+    },
+    {
+     "dir": "Enter Jessica.",
+     "ko": "제시카 등장."
+    },
+    {
+     "s": "LORENZO",
+     "en": "What, art thou come? On, gentlemen, away!\nOur masquing mates by this time for us stay.",
+     "ko": "아, 왔구려! 자, 여러분, 갑시다!\n가면 친구들이 지금쯤 우리를 기다리고 있을 거요."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Ho! who’s within?",
+     "ko": "여보시오! 안에 누구 있소?",
+     "note": "Ho!는 사람을 부를 때 쓰는 옛 감탄사. my father Jew는 ‘장인이 될 유대인’이라는 농담 섞인 표현이다."
+    },
+    {
+     "en": "love is blind",
+     "ko": "사랑은 눈이 멀다",
+     "note": "셰익스피어가 즐겨 쓴 표현으로 오늘날까지 속담처럼 쓰인다. 눈을 가린 큐피드 그림에서 나온 생각이다."
+    },
+    {
+     "en": "moe",
+     "ko": "더 많은",
+     "note": "more의 옛 형태. gild myself(나를 금칠하다)는 ‘금화를 더 챙기다’는 농담이다."
+    },
+    {
+     "en": "torch-bearer",
+     "ko": "횃불잡이",
+     "note": "가면 행렬에서 횃불을 들고 앞장서는 시동. 제시카가 ‘내 부끄러움에 촛불을 비추란 말인가요(hold a candle)’라고 망설이는 원작의 말장난으로 이어진다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 7,
+   "place": "Belmont. A room in Portia’s house.",
+   "place_ko": "벨몬트, 포샤의 집",
+   "summary": "모로코 왕자가 세 상자의 글귀를 차례로 따져 본 뒤 ‘많은 사람이 원하는 것’이라 쓰인 금 상자를 고른다. 그러나 그 안에는 해골과 ‘반짝인다고 다 금은 아니다’라는 두루마리가 들어 있다.",
+   "lines": [
+    {
+     "dir": "Flourish of cornets. Enter Portia with the Prince of Morocco and both their trains.",
+     "ko": "나팔 소리. 포샤, 모로코 왕자, 양쪽 수행원들 등장."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Go, draw aside the curtains and discover\nThe several caskets to this noble prince.\nNow make your choice.",
+     "ko": "가서 휘장을 걷고\n이 고귀한 왕자님께 상자들을 보여 드려라.\n자, 고르세요."
+    },
+    {
+     "s": "MOROCCO",
+     "en": "The first, of gold, who this inscription bears,\n“Who chooseth me shall gain what many men desire.”\nThe second, silver, which this promise carries,\n“Who chooseth me shall get as much as he deserves.”\nThis third, dull lead, with warning all as blunt,\n“Who chooseth me must give and hazard all he hath.”\nHow shall I know if I do choose the right?",
+     "ko": "첫째는 금 상자로, 이런 글귀가 새겨져 있군.\n‘나를 고르는 자는 많은 사람이 원하는 것을 얻으리라.’\n둘째는 은 상자로, 이런 약속을 담고 있고.\n‘나를 고르는 자는 자기가 받을 만한 만큼 얻으리라.’\n셋째는 칙칙한 납 상자인데, 경고도 투박하군.\n‘나를 고르는 자는 가진 모든 것을 내주고 걸어야 하리라.’\n옳은 것을 골랐는지 어떻게 알 수 있소?"
+    },
+    {
+     "s": "PORTIA",
+     "en": "The one of them contains my picture, prince.\nIf you choose that, then I am yours withal.",
+     "ko": "그중 하나에 제 초상화가 들어 있어요, 왕자님.\n그것을 고르시면 저는 당신 것이 됩니다."
+    },
+    {
+     "s": "MOROCCO",
+     "en": "Some god direct my judgment! Let me see.\nLet’s see once more this saying grav’d in gold:\n“Who chooseth me shall gain what many men desire.”\nWhy, that’s the lady, all the world desires her.\nFrom the four corners of the earth they come\nTo kiss this shrine, this mortal breathing saint.\nOne of these three contains her heavenly picture.\nIs’t like that lead contains her? ’Twere damnation\nTo think so base a thought.\nNever so rich a gem\nWas set in worse than gold.\nBut here an angel in a golden bed\nLies all within. Deliver me the key.\nHere do I choose, and thrive I as I may.",
+     "ko": "어느 신이든 내 판단을 이끌어 주소서! 어디 보자.\n금에 새긴 이 글을 다시 한번 보자.\n‘나를 고르는 자는 많은 사람이 원하는 것을 얻으리라.’\n그래, 그게 바로 이 아가씨지. 온 세상이 그녀를 원하니까.\n세상 네 귀퉁이에서 사람들이 찾아오지.\n이 성소에, 숨 쉬는 이 살아 있는 성녀에게 입 맞추려고.\n이 셋 중 하나에 그녀의 천상 같은 초상화가 들어 있다.\n납 상자에 그녀가 들어 있을까? 그런 천한 생각을 하는 건\n지옥에 떨어질 죄다.\n그토록 귀한 보석이\n금보다 못한 것에 박힌 적은 없었지.\n그래, 여기 금 침대 안에\n천사가 누워 있으리라. 열쇠를 주시오.\n이것을 고르겠소. 잘되든 못되든!"
+    },
+    {
+     "s": "PORTIA",
+     "en": "There, take it, prince, and if my form lie there,\nThen I am yours.",
+     "ko": "여기 있어요, 왕자님. 거기 제 모습이 있다면\n저는 당신 것이에요."
+    },
+    {
+     "dir": "He unlocks the golden casket.",
+     "ko": "왕자가 금 상자를 연다."
+    },
+    {
+     "s": "MOROCCO",
+     "en": "O hell! what have we here?\nA carrion Death, within whose empty eye\nThere is a written scroll. I’ll read the writing.\nAll that glisters is not gold,\nOften have you heard that told.\nMany a man his life hath sold\nBut my outside to behold.\nGilded tombs do worms infold.\nHad you been as wise as bold,\nYoung in limbs, in judgment old,\nYour answer had not been inscroll’d,\nFare you well, your suit is cold.\nCold indeed and labour lost,\nThen farewell heat, and welcome frost.\nPortia, adieu! I have too griev’d a heart\nTo take a tedious leave. Thus losers part.",
+     "ko": "오, 지옥이로다! 이게 뭐냐?\n썩은 해골이로군. 텅 빈 눈구멍에\n두루마리가 꽂혀 있다. 읽어 보자.\n‘반짝인다고 다 금은 아니라는 말,\n너도 자주 들었으리라.\n많은 사람이 목숨을 팔았도다,\n고작 내 겉모습을 보려고.\n금칠한 무덤 속엔 구더기가 들끓는다.\n네가 대담한 만큼 지혜로웠다면,\n몸은 젊어도 판단이 노련했다면,\n이런 답장을 받지 않았으리라.\n잘 가라, 네 구혼은 식어 버렸다.’\n정말 식었구나. 헛수고였어.\n잘 있거라, 열정이여. 어서 오라, 서리여.\n포샤, 안녕히! 마음이 너무 아파\n긴 작별은 못 하겠소. 패자는 이렇게 떠나는 법이오."
+    },
+    {
+     "dir": "Exit Morocco with his train. Flourish of cornets.",
+     "ko": "모로코 왕자, 수행원들과 퇴장. 나팔 소리."
+    },
+    {
+     "s": "PORTIA",
+     "en": "A gentle riddance. Draw the curtains, go.",
+     "ko": "점잖게 떨어져 나갔구나. 휘장을 쳐라, 어서."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Who chooseth me",
+     "ko": "나를 고르는 자는",
+     "note": "chooseth는 chooses의 옛 형태. 3인칭 단수 동사 끝에 -eth를 붙였다(hath=has, doth=does)."
+    },
+    {
+     "en": "Is’t like that lead contains her?",
+     "ko": "납 상자에 그녀가 들어 있을까?",
+     "note": "Is’t like는 Is it likely(그럴 법한가)의 줄임. ’Twere는 It were(=It would be)로, 가정을 나타낸다."
+    },
+    {
+     "en": "All that glisters is not gold",
+     "ko": "반짝인다고 다 금은 아니다",
+     "note": "이 장면에서 유명해진 속담. glisters는 glitters의 옛 형태로, 오늘날에는 All that glitters is not gold로 많이 쓴다."
+    },
+    {
+     "en": "A carrion Death",
+     "ko": "썩은 해골",
+     "note": "carrion은 ‘썩은 고기’. 해골은 죽음을 상징하는 그림(memento mori)으로, 겉모습만 좇는 선택의 끝을 보여 준다."
+    },
+    {
+     "en": "Thus losers part.",
+     "ko": "패자는 이렇게 떠난다",
+     "note": "짧고 품위 있는 퇴장 대사. part는 ‘헤어지다, 떠나다’라는 뜻이다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 8,
+   "place": "Venice. A street.",
+   "place_ko": "베니스, 거리",
+   "summary": "살라리노와 솔라니오가 딸과 돈을 함께 잃고 거리에서 울부짖는 샤일록의 모습을 전하며, 영국 해협에서 베니스 배 한 척이 난파했다는 소문에 안토니오를 걱정한다.",
+   "lines": [
+    {
+     "dir": "Enter Salarino and Solanio.",
+     "ko": "살라리노와 솔라니오 등장."
+    },
+    {
+     "s": "SALARINO",
+     "en": "Why, man, I saw Bassanio under sail;\nWith him is Gratiano gone along;\nAnd in their ship I am sure Lorenzo is not.",
+     "ko": "이보게, 바사니오가 배를 타고 떠나는 걸 봤네.\n그라시아노도 함께 갔고.\n그 배에 로렌조가 없는 건 확실해."
+    },
+    {
+     "s": "SOLANIO",
+     "en": "I never heard a passion so confus’d,\nSo strange, outrageous, and so variable\nAs the dog Jew did utter in the streets.\n“My daughter! O my ducats! O my daughter!\nFled with a Christian! O my Christian ducats!\nJustice! the law! my ducats and my daughter!\nA sealed bag, two sealed bags of ducats,\nOf double ducats, stol’n from me by my daughter!\nAnd jewels, two stones, two rich and precious stones,\nStol’n by my daughter! Justice! find the girl,\nShe hath the stones upon her and the ducats.”",
+     "ko": "그 유대인 개가 거리에서 외쳐 대던 것처럼\n그렇게 뒤죽박죽이고, 괴상하고, 사납고,\n종잡을 수 없는 울부짖음은 처음 들었네.\n‘내 딸! 아, 내 더컷! 아, 내 딸!\n그리스도인과 달아났어! 아, 내 그리스도인 더컷!\n정의를! 법을! 내 더컷과 내 딸!\n봉인한 자루, 더컷이 든 봉인한 자루 두 개,\n두 배짜리 금화까지, 내 딸이 훔쳐 갔다!\n보석도, 보석 두 개, 값진 보석 두 개를\n내 딸이 훔쳐 갔다! 정의를! 그 애를 찾아라.\n보석도 더컷도 그 애가 갖고 있다!’"
+    },
+    {
+     "s": "SOLANIO",
+     "en": "I think he only loves the world for him.",
+     "ko": "안토니오는 오직 바사니오 때문에 세상을 사랑하는 것 같아."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    },
+    {
+     "nar": "At Belmont the Prince of Arragon chooses the silver casket and finds only a fool’s picture. Then Bassanio arrives to try his fortune.",
+     "ko": "벨몬트에서는 아라곤 왕자가 은 상자를 골랐다가 바보 그림만 얻고 떠난다. 그리고 마침내 바사니오가 운을 시험하러 도착한다."
+    }
+   ],
+   "notes": [
+    {
+     "en": "My daughter! O my ducats!",
+     "ko": "내 딸! 아, 내 더컷!",
+     "note": "딸과 돈을 뒤섞어 외치는 샤일록의 모습을 친구들이 조롱하듯 흉내 낸다. 무대에서 웃음거리로 그려지지만, 딸을 잃은 아버지의 고통으로 읽을 수도 있는 대목이다."
+    },
+    {
+     "en": "the dog Jew",
+     "ko": "유대인 개",
+     "note": "베니스 사람들이 샤일록을 부르는 모욕적인 말. 이런 표현이 거듭 나오는 것은 당시 사회의 반유대 정서를 그대로 보여 준다."
+    },
+    {
+     "en": "under sail",
+     "ko": "돛을 올리고, 출항하여",
+     "note": "배가 돛을 펴고 항해 중이라는 뜻의 관용 표현. 바사니오가 이미 벨몬트로 떠났음을 알려 준다."
+    },
+    {
+     "en": "I think he only loves the world for him.",
+     "ko": "오직 그 친구 때문에 세상을 사랑하는 것 같다",
+     "note": "him은 바사니오. 안토니오의 우울과 바사니오에 대한 깊은 애정을 짧게 짚어 주는 대사다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 1,
+   "place": "Venice. A street.",
+   "place_ko": "베니스, 거리",
+   "summary": "안토니오의 배가 난파했다는 소문이 돌자, 딸을 잃고 조롱당하던 샤일록은 「유대인은 눈이 없단 말인가?」라며 복수를 다짐한다. 친구 투발에게서 딸의 낭비와 안토니오의 파산 소식을 번갈아 듣고 괴로워하다 기뻐한다.",
+   "lines": [
+    {
+     "dir": "Enter Solanio and Salarino.",
+     "ko": "솔라니오와 살라리노 등장."
+    },
+    {
+     "s": "SOLANIO",
+     "en": "Now, what news on the Rialto?",
+     "ko": "그래, 리알토에는 무슨 소식이 있나?"
+    },
+    {
+     "s": "SALARINO",
+     "en": "Why, yet it lives there unchecked that Antonio hath a ship of rich lading wrack’d on the narrow seas;",
+     "ko": "안토니오의 값진 짐을 실은 배가 좁은 해협에서 난파했다는 소문이 아직도 버젓이 돌고 있네."
+    },
+    {
+     "dir": "Enter Shylock.",
+     "ko": "샤일록 등장."
+    },
+    {
+     "s": "SALARINO",
+     "en": "But tell us, do you hear whether Antonio have had any loss at sea or no?",
+     "ko": "그런데 말해 보게. 안토니오가 바다에서 손해를 봤다는 얘기 들었나?"
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "There I have another bad match, a bankrupt, a prodigal, who dare scarce show his head on the Rialto, a beggar that used to come so smug upon the mart; let him look to his bond. He was wont to call me usurer; let him look to his bond: he was wont to lend money for a Christian cur’sy; let him look to his bond.",
+     "ko": "거기서 또 한 번 손해 보는 거래를 했지. 파산자, 낭비꾼, 리알토에 고개도 못 내밀 놈, 시장에 그리 말쑥하게 드나들던 거지 놈. 증서나 잘 챙기라지. 나를 고리대금업자라 부르곤 했으니, 증서나 잘 챙기라지. 그리스도인 인정 베푼다고 돈을 거저 빌려주곤 했으니, 증서나 잘 챙기라지."
+    },
+    {
+     "s": "SALARINO",
+     "en": "Why, I am sure if he forfeit, thou wilt not take his flesh! What’s that good for?",
+     "ko": "설마 그가 기한을 어긴다고 정말 살을 베어 가진 않겠지! 그게 무슨 쓸모가 있다고?"
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "To bait fish withal; if it will feed nothing else, it will feed my revenge. He hath disgrac’d me and hind’red me half a million, laugh’d at my losses, mock’d at my gains, scorned my nation, thwarted my bargains, cooled my friends, heated mine enemies. And what’s his reason? I am a Jew. Hath not a Jew eyes? Hath not a Jew hands, organs, dimensions, senses, affections, passions? Fed with the same food, hurt with the same weapons, subject to the same diseases, healed by the same means, warmed and cooled by the same winter and summer as a Christian is? If you prick us, do we not bleed? If you tickle us, do we not laugh? If you poison us, do we not die? And if you wrong us, shall we not revenge? If we are like you in the rest, we will resemble you in that. If a Jew wrong a Christian, what is his humility? Revenge. If a Christian wrong a Jew, what should his sufferance be by Christian example? Why, revenge! The villainy you teach me I will execute, and it shall go hard but I will better the instruction.",
+     "ko": "물고기 미끼로나 쓰지. 다른 건 못 먹여도 내 복수심은 배불리 먹이겠지. 그자는 나를 망신 주고, 50만 더컷은 벌 것을 훼방 놓고, 내가 손해 보면 비웃고, 이익을 보면 조롱하고, 내 민족을 경멸하고, 내 거래를 방해하고, 내 친구들은 식게 하고 내 원수들은 달궜소. 그 이유가 뭐요? 내가 유대인이라는 것뿐이오. 유대인은 눈이 없단 말이오? 유대인은 손도, 오장육부도, 몸집도, 감각도, 감정도, 정열도 없단 말이오? 그리스도인과 똑같은 음식을 먹고, 똑같은 무기에 다치고, 똑같은 병에 걸리고, 똑같은 방법으로 낫고, 똑같은 겨울과 여름에 추위와 더위를 느끼지 않소? 당신들이 우리를 찌르면 우리는 피를 흘리지 않소? 간질이면 웃지 않소? 독을 먹이면 죽지 않소? 그러니 당신들이 우리를 해치면 우리가 복수하지 않겠소? 다른 모든 점에서 당신들과 같다면, 그 점에서도 같을 거요. 유대인이 그리스도인을 해치면 그리스도인은 어떻게 참소? 복수지. 그리스도인이 유대인을 해치면, 그리스도인의 본을 따라 유대인은 어떻게 참아야겠소? 그야 복수지! 당신들이 가르쳐 준 악행을 내가 그대로 해 주겠소. 아니, 기필코 스승보다 더 잘해 보이겠소."
+    },
+    {
+     "dir": "Exeunt Solanio and Salarino. Enter Tubal.",
+     "ko": "솔라니오와 살라리노 퇴장. 투발 등장."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "How now, Tubal, what news from Genoa? Hast thou found my daughter?",
+     "ko": "그래, 투발, 제노바에서 무슨 소식이라도? 내 딸은 찾았나?"
+    },
+    {
+     "s": "TUBAL",
+     "en": "I often came where I did hear of her, but cannot find her.",
+     "ko": "소문이 들리는 곳엔 자주 가 봤지만 찾지는 못했네."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Why there, there, there, there! A diamond gone cost me two thousand ducats in Frankfort! The curse never fell upon our nation till now, I never felt it till now. Two thousand ducats in that, and other precious, precious jewels. I would my daughter were dead at my foot, and the jewels in her ear; would she were hearsed at my foot, and the ducats in her coffin.",
+     "ko": "아이고, 저런, 저런, 저런! 프랑크푸르트에서 2천 더컷을 주고 산 다이아몬드가 없어졌는데! 우리 민족에게 저주가 내린 건 이번이 처음이야. 지금까지 이런 저주는 느껴 본 적이 없어. 그 다이아몬드 하나에 2천 더컷, 그리고 다른 귀하디귀한 보석들까지. 차라리 내 딸이 보석을 귀에 단 채 내 발치에 죽어 있으면 좋겠어. 더컷을 관에 넣은 채 내 발치에서 장례를 치르면 좋겠어."
+    },
+    {
+     "s": "TUBAL",
+     "en": "Yes, other men have ill luck too. Antonio, as I heard in Genoa—",
+     "ko": "다른 사람들도 운이 나쁘긴 마찬가지야. 제노바에서 들으니 안토니오가—"
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "What, what, what? Ill luck, ill luck?",
+     "ko": "뭐, 뭐, 뭐라고? 운이 나빠? 운이 나쁘다고?"
+    },
+    {
+     "s": "TUBAL",
+     "en": "—hath an argosy cast away coming from Tripolis.",
+     "ko": "—트리폴리에서 오던 큰 상선 한 척을 잃었다더군."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "I thank God! I thank God! Is it true, is it true?",
+     "ko": "하느님, 감사합니다! 감사합니다! 정말인가, 정말이야?"
+    },
+    {
+     "s": "TUBAL",
+     "en": "There came divers of Antonio’s creditors in my company to Venice that swear he cannot choose but break.",
+     "ko": "안토니오의 채권자 여럿이 나와 함께 베니스로 왔는데, 그가 파산할 수밖에 없다고 장담하더군."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "I am very glad of it. I’ll plague him, I’ll torture him. I am glad of it.",
+     "ko": "그거 정말 반갑군. 그놈을 괴롭혀 주겠어, 고문해 주겠어. 정말 반가워."
+    },
+    {
+     "s": "TUBAL",
+     "en": "One of them showed me a ring that he had of your daughter for a monkey.",
+     "ko": "그중 한 사람이 자네 딸한테 원숭이 한 마리를 주고 받았다는 반지를 보여 주더군."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Out upon her! Thou torturest me, Tubal. It was my turquoise, I had it of Leah when I was a bachelor. I would not have given it for a wilderness of monkeys.",
+     "ko": "몹쓸 것! 투발, 자네가 나를 고문하는군. 그건 내 터키석 반지야. 총각 때 레아에게서 받은 거라고. 원숭이를 숲 하나만큼 준대도 안 바꿨을 반지인데."
+    },
+    {
+     "s": "TUBAL",
+     "en": "But Antonio is certainly undone.",
+     "ko": "하지만 안토니오는 확실히 망했네."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Nay, that’s true, that’s very true. Go, Tubal, fee me an officer; bespeak him a fortnight before. I will have the heart of him if he forfeit.\nGo, Tubal, and meet me at our synagogue. Go, good Tubal, at our synagogue, Tubal.",
+     "ko": "그래, 그건 사실이지, 정말 사실이야. 가게, 투발, 관리 하나를 돈 주고 사 두게. 2주 전에 미리 일러 두게. 그놈이 기한을 어기면 그놈 심장을 받아 내겠어.\n가게, 투발. 회당에서 만나세. 어서 가게, 투발. 회당에서 보세, 투발."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Hath not a Jew eyes?",
+     "ko": "유대인은 눈이 없단 말인가?",
+     "note": "이 작품에서 가장 유명한 대사. 유대인도 그리스도인과 똑같은 인간임을 호소하지만, 결론은 ‘그러니 우리도 복수한다’로 이어진다. 차별이 복수를 낳는다는 점을 보여 주어, 오늘날 이 연설은 편견을 비판하는 글로 자주 읽힌다."
+    },
+    {
+     "en": "If you prick us, do we not bleed?",
+     "ko": "찌르면 피를 흘리지 않는가?",
+     "note": "같은 구조(If you ~, do we not ~?)를 되풀이하는 수사법(대구·반복)으로 감정이 점점 고조된다. 소리 내어 읽기 좋은 문장이다."
+    },
+    {
+     "en": "it shall go hard but I will better the instruction",
+     "ko": "기필코 가르침보다 더 잘해 보이겠다",
+     "note": "it shall go hard but ~은 ‘아무리 어려워도 반드시 ~하겠다’는 옛 관용 표현. better는 동사로 ‘더 낫게 하다’."
+    },
+    {
+     "en": "let him look to his bond",
+     "ko": "증서나 잘 챙기라지",
+     "note": "look to는 ‘~을 조심하다, 돌보다’. 같은 말을 세 번 되풀이하며 분노를 쌓아 가는 샤일록의 말버릇이 드러난다. was wont to는 ‘~하곤 했다’."
+    },
+    {
+     "en": "a wilderness of monkeys",
+     "ko": "원숭이 숲 하나",
+     "note": "‘엄청나게 많은 원숭이’라는 과장 표현. 아내 레아가 준 반지를 딸이 원숭이와 바꿨다는 말에 샤일록의 인간적인 슬픔이 언뜻 비친다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 2,
+   "place": "Belmont. A room in Portia’s house.",
+   "place_ko": "벨몬트, 포샤의 집",
+   "summary": "포샤는 바사니오에게 서두르지 말라고 애원하지만, 바사니오는 ‘겉모습은 속이기 마련’이라며 금과 은을 물리치고 납 상자를 골라 포샤의 초상화를 찾는다. 포샤는 자신과 모든 재산을 반지와 함께 바치고, 그라시아노와 네리사도 약혼한다. 그때 안토니오의 편지가 도착한다.",
+   "lines": [
+    {
+     "dir": "Enter Bassanio, Portia, Gratiano, Nerissa and all their trains.",
+     "ko": "바사니오, 포샤, 그라시아노, 네리사와 수행원들 등장."
+    },
+    {
+     "s": "PORTIA",
+     "en": "I pray you tarry, pause a day or two\nBefore you hazard, for in choosing wrong\nI lose your company; therefore forbear a while.\nThere’s something tells me (but it is not love)\nI would not lose you.\nBeshrew your eyes,\nThey have o’erlook’d me and divided me.\nOne half of me is yours, the other half yours,\nMine own, I would say; but if mine, then yours,\nAnd so all yours.",
+     "ko": "제발 좀 머무르세요. 운을 걸기 전에\n하루 이틀만 쉬세요. 잘못 고르시면\n당신과 함께할 수 없으니, 잠시만 참으세요.\n무언가가 제게 말해요. (사랑은 아니에요.)\n당신을 잃고 싶지 않다고.\n얄미운 당신 눈,\n그 눈이 저를 홀려서 둘로 갈라놓았어요.\n제 반쪽은 당신 것이고, 나머지 반쪽도 당신 것,\n아니, 제 것이라 해야겠지요. 하지만 제 것이면 당신 것,\n그러니 전부 당신 것이에요."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Let me choose,\nFor as I am, I live upon the rack.",
+     "ko": "고르게 해 주오.\n지금 나는 고문대 위에서 사는 것 같소."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Away, then! I am lock’d in one of them.\nIf you do love me, you will find me out.\nNerissa and the rest, stand all aloof.\nLet music sound while he doth make his choice.",
+     "ko": "그럼 가세요! 저는 저 가운데 하나에 갇혀 있어요.\n저를 사랑하신다면 찾아내실 거예요.\n네리사, 다들 물러서 있어라.\n이분이 고르시는 동안 음악을 울려라."
+    },
+    {
+     "dir": "A song, whilst Bassanio comments on the caskets to himself: “Tell me where is fancy bred, / Or in the heart or in the head? … It is engend’red in the eyes, / With gazing fed, and fancy dies / In the cradle where it lies.”",
+     "ko": "바사니오가 혼자 상자들을 살피는 동안 노래가 흐른다. ‘말해 다오, 사랑은 어디서 자라나? 가슴에서? 머리에서? … 사랑은 눈에서 생겨나 바라봄으로 자라고, 누운 요람에서 곧 죽는다네.’"
+    },
+    {
+     "s": "BASSANIO",
+     "en": "So may the outward shows be least themselves.\nThe world is still deceiv’d with ornament.\nThus ornament is but the guiled shore\nTo a most dangerous sea; the beauteous scarf\nVeiling an Indian beauty; in a word,\nThe seeming truth which cunning times put on\nTo entrap the wisest. Therefore thou gaudy gold,\nHard food for Midas, I will none of thee,\nNor none of thee, thou pale and common drudge\n’Tween man and man: but thou, thou meagre lead,\nWhich rather threaten’st than dost promise aught,\nThy palenness moves me more than eloquence,\nAnd here choose I, joy be the consequence!",
+     "ko": "그러니 겉모습은 알맹이와 가장 다를 수 있다.\n세상은 늘 꾸밈에 속는다.\n꾸밈이란 가장 위험한 바다로 이끄는\n속임수의 해안일 뿐이다. 검은 얼굴을 가린\n고운 스카프일 뿐이다. 한마디로,\n교활한 세상이 가장 지혜로운 사람마저 덫에 빠뜨리려고\n걸치는 그럴듯한 진실일 뿐이다. 그러니 번쩍이는 금아,\n미다스도 못 먹은 딱딱한 음식아, 너는 싫다.\n너도 싫다, 사람과 사람 사이를 오가는\n창백하고 흔해 빠진 일꾼 은아. 하지만 너, 볼품없는 납아,\n무엇을 약속하기보다 오히려 위협하는 너,\n너의 창백함이 어떤 웅변보다 내 마음을 움직이는구나.\n이것을 고르겠다. 기쁨이 뒤따르기를!"
+    },
+    {
+     "dir": "Bassanio opens the leaden casket.",
+     "ko": "바사니오가 납 상자를 연다."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "What find I here?\nFair Portia’s counterfeit!\nHere’s the scroll,\nThe continent and summary of my fortune.\nYou that choose not by the view\nChance as fair and choose as true!\nTurn to where your lady is,\nAnd claim her with a loving kiss.\nA gentle scroll. Fair lady, by your leave,\nI come by note to give and to receive.",
+     "ko": "여기 무엇이 있나?\n아름다운 포샤의 초상화!\n여기 두루마리가 있군.\n내 운명을 담고 요약한 글이다.\n‘겉모습으로 고르지 않은 그대여,\n운도 좋고 선택도 참되도다!\n그대의 숙녀에게로 돌아서서\n사랑의 입맞춤으로 그녀를 얻으라.’\n다정한 두루마리로다. 아름다운 아가씨, 허락해 주오.\n적힌 대로 주고받으러 왔소."
+    },
+    {
+     "dir": "He kisses her.",
+     "ko": "바사니오가 포샤에게 입 맞춘다."
+    },
+    {
+     "s": "PORTIA",
+     "en": "You see me, Lord Bassanio, where I stand,\nSuch as I am; though for myself alone\nI would not be ambitious in my wish\nTo wish myself much better, yet for you\nI would be trebled twenty times myself,\nA thousand times more fair, ten thousand times\nMore rich,\nBut now I was the lord\nOf this fair mansion, master of my servants,\nQueen o’er myself; and even now, but now,\nThis house, these servants, and this same myself\nAre yours,—my lord’s. I give them with this ring,\nWhich when you part from, lose, or give away,\nLet it presage the ruin of your love,\nAnd be my vantage to exclaim on you.",
+     "ko": "바사니오 님, 보시는 대로 저는 여기\n이런 모습으로 서 있어요. 저 혼자를 위해서라면\n지금보다 훨씬 나아지기를\n욕심내지 않겠지만, 당신을 위해서라면\n지금의 저보다 스무 곱의 세 곱은 되고 싶어요.\n천 배는 더 아름답고, 만 배는\n더 부유하고 싶어요.\n방금 전까지 저는\n이 아름다운 저택의 주인이었고, 하인들의 주인이었고,\n제 자신의 여왕이었어요. 그런데 지금, 바로 지금,\n이 집도, 이 하인들도, 이 몸도\n당신 것이에요, 제 주인님의 것이에요. 이 반지와 함께 드려요.\n이 반지를 빼놓거나 잃어버리거나 남에게 주신다면\n그건 당신 사랑이 무너질 징조이고,\n제가 당신을 꾸짖을 근거가 될 거예요."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Madam, you have bereft me of all words,\nOnly my blood speaks to you in my veins,\nBut when this ring\nParts from this finger, then parts life from hence.\nO then be bold to say Bassanio’s dead!",
+     "ko": "부인, 당신은 내게서 모든 말을 앗아 갔소.\n오직 내 혈관 속의 피만이 당신에게 말하고 있소.\n하지만 이 반지가\n이 손가락을 떠나는 날엔 내 목숨도 여기서 떠날 것이오.\n그때는 서슴없이 말하시오. 바사니오는 죽었다고!"
+    },
+    {
+     "s": "GRATIANO",
+     "en": "My Lord Bassanio, and my gentle lady,\nI wish you all the joy that you can wish;\nAnd when your honours mean to solemnize\nThe bargain of your faith, I do beseech you\nEven at that time I may be married too.",
+     "ko": "바사니오 나리, 그리고 고운 아씨,\n두 분이 바라실 수 있는 모든 기쁨을 빕니다.\n그리고 두 분이 서약의 혼례를\n올리실 때, 부탁드리건대\n저도 그때 함께 결혼하게 해 주십시오."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "With all my heart, so thou canst get a wife.",
+     "ko": "기꺼이. 자네가 아내를 구할 수만 있다면."
+    },
+    {
+     "s": "GRATIANO",
+     "en": "I thank your lordship, you have got me one.\nMy eyes, my lord, can look as swift as yours:\nYou saw the mistress, I beheld the maid.",
+     "ko": "고맙습니다, 나리 덕분에 벌써 구했지요.\n제 눈도 나리 눈만큼 재빠르거든요.\n나리는 아씨를 보셨고, 저는 시녀를 보았지요."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Is this true, Nerissa?",
+     "ko": "정말이니, 네리사?"
+    },
+    {
+     "s": "NERISSA",
+     "en": "Madam, it is, so you stand pleas’d withal.",
+     "ko": "네, 아씨. 아씨만 괜찮으시다면요."
+    },
+    {
+     "dir": "Enter Lorenzo and Jessica, with a messenger from Venice who gives Bassanio a letter. Bassanio reads it and turns pale.",
+     "ko": "로렌조와 제시카가 베니스에서 온 전령과 함께 등장. 전령이 바사니오에게 편지를 건넨다. 편지를 읽은 바사니오의 얼굴이 하얗게 질린다."
+    },
+    {
+     "s": "PORTIA",
+     "en": "There are some shrewd contents in yond same paper\nThat steals the colour from Bassanio’s cheek.\nWith leave, Bassanio, I am half yourself,\nAnd I must freely have the half of anything\nThat this same paper brings you.",
+     "ko": "저 편지에 무언가 고약한 내용이 있나 봐요.\n바사니오의 뺨에서 핏기를 앗아 가는군요.\n바사니오, 저는 당신의 반쪽이에요.\n그 편지가 당신에게 가져온 것은 무엇이든\n그 반은 제가 나눠 가져야 해요."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "O sweet Portia,\nHere are a few of the unpleasant’st words\nThat ever blotted paper.\nI have engag’d myself to a dear friend,\nEngag’d my friend to his mere enemy,\nTo feed my means. Here is a letter, lady,\nThe paper as the body of my friend,\nAnd every word in it a gaping wound\nIssuing life-blood.",
+     "ko": "오, 사랑하는 포샤,\n여기 종이를 더럽힌 말 가운데\n가장 끔찍한 말 몇 마디가 있소.\n나는 소중한 친구에게 빚을 졌고,\n그 친구를 그의 철천지원수에게 저당 잡혔소.\n내 밑천을 마련하려고. 부인, 여기 이 편지는\n종이가 곧 내 친구의 몸이고\n한 글자 한 글자가 생피를 쏟는\n벌어진 상처요."
+    },
+    {
+     "s": "PORTIA",
+     "en": "What sum owes he the Jew?",
+     "ko": "그분이 그 유대인에게 진 빚이 얼마예요?"
+    },
+    {
+     "s": "BASSANIO",
+     "en": "For me three thousand ducats.",
+     "ko": "나 때문에 3천 더컷이오."
+    },
+    {
+     "s": "PORTIA",
+     "en": "What, no more?\nPay him six thousand, and deface the bond.\nDouble six thousand, and then treble that,\nBefore a friend of this description\nShall lose a hair through Bassanio’s fault.\nFirst go with me to church and call me wife,\nAnd then away to Venice to your friend.\nBut let me hear the letter of your friend.",
+     "ko": "뭐라고요, 겨우 그거예요?\n6천을 주고 증서를 없애 버리세요.\n6천의 두 배, 그리고 또 그 세 배라도 주세요.\n그런 훌륭한 친구분이\n바사니오 때문에 머리카락 하나라도 잃기 전에요.\n먼저 저와 교회에 가서 저를 아내라 불러 주시고,\n그다음 베니스의 친구분께 달려가세요.\n그런데 친구분 편지를 들려주세요."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Sweet Bassanio, my ships have all miscarried, my creditors grow cruel, my estate is very low, my bond to the Jew is forfeit, and since in paying it, it is impossible I should live, all debts are clear’d between you and I, if I might but see you at my death. Notwithstanding, use your pleasure. If your love do not persuade you to come, let not my letter.",
+     "ko": "(편지를 읽는다) ‘사랑하는 바사니오, 내 배는 모두 난파했고, 채권자들은 사나워졌으며, 내 형편은 바닥이네. 유대인에게 써 준 증서는 기한을 넘겼고, 그것을 갚으면 나는 살 수 없으니, 내가 죽을 때 자네 얼굴만 볼 수 있다면 자네와 나 사이의 빚은 모두 청산된 걸로 하겠네. 그렇지만 자네 좋을 대로 하게. 자네의 사랑이 자네를 오게 하지 않는다면, 내 편지 때문에 오지는 말게.’"
+    },
+    {
+     "s": "PORTIA",
+     "en": "O love, dispatch all business and be gone!",
+     "ko": "오, 여보, 모든 일을 서둘러 마치고 어서 떠나세요!"
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Beshrew your eyes, / They have o’erlook’d me",
+     "ko": "얄미운 당신 눈이 저를 홀렸어요",
+     "note": "o’erlook(overlook)은 여기서 ‘못 보고 지나치다’가 아니라 ‘눈으로 마법을 걸다, 홀리다’라는 옛 뜻이다. beshrew는 가벼운 원망의 말."
+    },
+    {
+     "en": "The world is still deceiv’d with ornament.",
+     "ko": "세상은 늘 꾸밈에 속는다",
+     "note": "still은 ‘아직’이 아니라 ‘언제나(always)’라는 옛 뜻. 겉모습과 실체의 차이라는 이 작품의 핵심 주제를 담은 유명한 구절이다."
+    },
+    {
+     "en": "Hard food for Midas",
+     "ko": "미다스에게 딱딱한 음식",
+     "note": "그리스 신화의 미다스 왕은 손대는 것마다 금으로 변하게 해 달라고 빌었다가 음식까지 금이 되어 굶주렸다. 금이 결코 행복을 보장하지 않는다는 뜻이다."
+    },
+    {
+     "en": "Fair Portia’s counterfeit!",
+     "ko": "아름다운 포샤의 초상화!",
+     "note": "counterfeit는 오늘날 ‘위조품’이지만 원래 ‘모사한 것’, 곧 초상화를 뜻했다."
+    },
+    {
+     "en": "I give them with this ring",
+     "ko": "이 반지와 함께 드려요",
+     "note": "포샤의 반지는 5막의 소동으로 이어지는 중요한 소품이다. 반지를 지키는 것이 곧 사랑과 신의를 지키는 일로 약속된다."
+    },
+    {
+     "en": "between you and I",
+     "ko": "자네와 나 사이",
+     "note": "오늘날 문법으로는 between you and me가 맞지만, 셰익스피어 시대에는 이런 쓰임도 흔했다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 3,
+   "place": "Venice. A street.",
+   "place_ko": "베니스, 거리",
+   "summary": "감옥으로 끌려가는 안토니오가 말을 들어 달라고 청하지만, 샤일록은 ‘증서대로 하겠다’는 말만 되풀이한다. 안토니오는 베니스가 외국인과의 계약을 지켜야 하므로 공작도 법을 어길 수 없다며 죽음을 각오한다.",
+   "lines": [
+    {
+     "dir": "Enter Shylock, Salarino, Antonio and a Gaoler.",
+     "ko": "샤일록, 살라리노, 안토니오, 간수 등장."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Gaoler, look to him. Tell not me of mercy.\nThis is the fool that lent out money gratis.\nGaoler, look to him.",
+     "ko": "간수, 저자를 잘 지키시오. 내게 자비 따위는 말하지 마시오.\n이자가 바로 돈을 거저 빌려주던 그 바보요.\n간수, 잘 지키시오."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Hear me yet, good Shylock.",
+     "ko": "그래도 내 말 좀 들어 주오, 샤일록."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "I’ll have my bond, speak not against my bond.\nI have sworn an oath that I will have my bond.\nThou call’dst me dog before thou hadst a cause,\nBut since I am a dog, beware my fangs;\nThe Duke shall grant me justice.",
+     "ko": "증서대로 하겠소. 증서에 반대하는 말은 하지 마시오.\n증서대로 받겠다고 맹세했소.\n너는 이유도 없이 나를 개라 불렀지.\n그래, 내가 개라면 내 송곳니를 조심해라.\n공작님이 내게 정의를 베푸실 거다."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "I pray thee hear me speak.",
+     "ko": "제발 내 말 좀 들어 주오."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "I’ll have my bond. I will not hear thee speak.\nI’ll have my bond, and therefore speak no more.\nI’ll not be made a soft and dull-eyed fool,\nTo shake the head, relent, and sigh, and yield\nTo Christian intercessors. Follow not,\nI’ll have no speaking, I will have my bond.",
+     "ko": "증서대로 하겠다. 네 말은 듣지 않겠다.\n증서대로 할 테니 더는 말하지 마라.\n나는 그리스도인들이 사정한다고\n고개를 젓고 마음이 약해져 한숨 쉬며 굴복하는\n물러 터지고 눈먼 바보가 되지 않겠다. 따라오지 마라.\n말은 필요 없다. 증서대로 받겠다."
+    },
+    {
+     "dir": "Exit Shylock.",
+     "ko": "샤일록 퇴장."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "The Duke cannot deny the course of law,\nFor the commodity that strangers have\nWith us in Venice, if it be denied,\n’Twill much impeach the justice of the state,\nSince that the trade and profit of the city\nConsisteth of all nations. Therefore, go.\nThese griefs and losses have so bated me\nThat I shall hardly spare a pound of flesh\nTomorrow to my bloody creditor.\nWell, gaoler, on, pray God Bassanio come\nTo see me pay his debt, and then I care not.",
+     "ko": "공작님도 법의 흐름을 막을 수는 없네.\n외국인들이 베니스에서 우리와 똑같이 누리는\n권리를 거부한다면\n나라의 정의가 크게 손상될 거야.\n이 도시의 무역과 이익은\n모든 나라 사람들에게 달려 있으니까. 그러니 가게.\n이 슬픔과 손실로 몸이 너무 축나서\n내일 그 피에 굶주린 채권자에게\n살 1파운드도 떼어 주기 힘들겠군.\n자, 간수, 가세. 바사니오가 와서\n내가 그의 빚을 갚는 걸 보기만 하면, 더 바랄 게 없네."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Gaoler",
+     "ko": "간수",
+     "note": "jailer의 영국식 옛 철자. gaol은 jail과 발음이 같다."
+    },
+    {
+     "en": "gratis",
+     "ko": "공짜로, 무이자로",
+     "note": "라틴어에서 온 말로 지금도 ‘무료로’라는 뜻으로 쓰인다. 샤일록이 안토니오를 미워하는 실제 이유가 다시 드러난다."
+    },
+    {
+     "en": "since I am a dog, beware my fangs",
+     "ko": "내가 개라면 내 송곳니를 조심해라",
+     "note": "안토니오가 그를 ‘개’라 부르던 모욕을 그대로 되돌려 주는 말. 모욕이 복수로 바뀌는 과정을 보여 준다."
+    },
+    {
+     "en": "bootless",
+     "ko": "소용없는",
+     "note": "boot는 옛말로 ‘이익, 도움’. bootless는 ‘쓸모없는, 헛된’이라는 뜻이다."
+    },
+    {
+     "en": "The Duke cannot deny the course of law",
+     "ko": "공작도 법의 흐름을 막을 수 없다",
+     "note": "국제 무역 도시 베니스는 외국인과의 계약도 똑같이 지켜야 신용을 유지할 수 있었다. 그래서 재판에서도 법 자체를 어길 수는 없다는 점이 중요해진다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 4,
+   "place": "Belmont. A room in Portia’s house.",
+   "place_ko": "벨몬트, 포샤의 집",
+   "summary": "포샤는 집안일을 로렌조에게 맡기고 수도원에 가 있겠다고 말한다. 그러고는 하인을 파도바의 사촌 벨라리오 박사에게 보낸 뒤, 네리사에게 둘이 남자로 변장해 남편들을 만나러 가자고 한다.",
+   "lines": [
+    {
+     "dir": "Enter Portia, Nerissa, Lorenzo and Jessica.",
+     "ko": "포샤, 네리사, 로렌조, 제시카 등장."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Lorenzo, I commit into your hands\nThe husbandry and manage of my house\nUntil my lord’s return. For mine own part,\nI have toward heaven breath’d a secret vow\nTo live in prayer and contemplation,\nOnly attended by Nerissa here,\nUntil her husband and my lord’s return.",
+     "ko": "로렌조, 남편이 돌아올 때까지\n이 집의 살림과 관리를\n당신에게 맡기겠어요. 저로 말하면\n하늘을 향해 남몰래 맹세했어요.\n여기 네리사만 데리고\n기도와 묵상 속에 지내겠다고요.\n네리사의 남편과 제 남편이 돌아올 때까지."
+    },
+    {
+     "s": "LORENZO",
+     "en": "Madam, with all my heart\nI shall obey you in all fair commands.",
+     "ko": "부인, 기꺼이\n무엇이든 분부하시는 대로 따르겠습니다."
+    },
+    {
+     "dir": "Exeunt Lorenzo and Jessica. Portia sends her servant Balthazar with a letter to her cousin, Doctor Bellario of Padua.",
+     "ko": "로렌조와 제시카 퇴장. 포샤는 하인 발타자르에게 편지를 주어 파도바에 사는 사촌 벨라리오 박사에게 보낸다."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Come on, Nerissa, I have work in hand\nThat you yet know not of; we’ll see our husbands\nBefore they think of us.",
+     "ko": "자, 네리사, 네가 아직 모르는\n일을 꾸미고 있어. 우리 남편들을 만나러 가자.\n그들이 우리 생각도 하기 전에."
+    },
+    {
+     "s": "NERISSA",
+     "en": "Shall they see us?",
+     "ko": "그분들이 우리를 알아볼까요?"
+    },
+    {
+     "s": "PORTIA",
+     "en": "They shall, Nerissa, but in such a habit\nThat they shall think we are accomplished\nWith that we lack. I’ll hold thee any wager,\nWhen we are both accoutered like young men,\nI’ll prove the prettier fellow of the two,\nAnd wear my dagger with the braver grace,\nAnd speak between the change of man and boy\nWith a reed voice.\nBut come, I’ll tell thee all my whole device\nWhen I am in my coach, which stays for us\nAt the park gate; and therefore haste away,\nFor we must measure twenty miles today.",
+     "ko": "보긴 보겠지, 네리사. 하지만 이런 차림일 테니\n우리에게 없는 것을\n갖춘 줄 알 거야. 내기해도 좋아.\n우리 둘 다 젊은 남자처럼 차려입으면\n내가 둘 중 더 멋진 녀석이 될걸.\n단검도 더 늠름하게 차고,\n변성기 소년처럼\n갈라지는 목소리로 말할 거야.\n하지만 가자. 내 계획은 다\n마차에 타서 얘기해 줄게. 마차가 공원 문에서\n기다리고 있어. 그러니 서두르자.\n오늘 20마일을 가야 하니까."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "husbandry",
+     "ko": "살림, 관리",
+     "note": "husband는 원래 ‘집을 꾸리는 사람’이라는 뜻이어서, husbandry는 ‘살림살이, 절약, 농사’를 뜻한다."
+    },
+    {
+     "en": "accomplished / With that we lack",
+     "ko": "우리에게 없는 것을 갖춘",
+     "note": "‘남자에게만 있는 것을 가졌다고 생각할 것’이라는 장난스러운 농담. 남장하는 여주인공은 셰익스피어 희극의 단골 장치다."
+    },
+    {
+     "en": "accoutered",
+     "ko": "차려입은",
+     "note": "accoutre는 ‘장비·옷을 갖추다’. 지금도 accoutrements(장비, 차림새)라는 말로 남아 있다."
+    },
+    {
+     "en": "a reed voice",
+     "ko": "갈대 피리 같은 목소리",
+     "note": "변성기 소년의 가늘고 갈라지는 목소리. 당시 무대에서는 소년 배우가 여자 역을 맡았으니, 소년이 여자를 연기하고 그 여자가 다시 남자로 변장하는 재미가 있었다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 1,
+   "place": "Venice. A court of justice.",
+   "place_ko": "베니스, 법정",
+   "summary": "샤일록은 몇 배의 돈도 거절하고 증서대로 살 1파운드를 요구한다. 법학 박사로 변장한 포샤는 자비를 호소하다가, 증서에는 ‘살’만 있고 ‘피’는 없으니 피를 한 방울이라도 흘리면 재산을 몰수한다고 판결한다. 시민의 목숨을 노린 죄까지 물어 샤일록은 재산을 잃고 개종을 강요당한다. 고마워하는 바사니오에게 포샤는 그 반지를 사례로 달라고 한다.",
+   "lines": [
+    {
+     "dir": "Enter the Duke, the Magnificoes, Antonio, Bassanio, Gratiano, Salarino and others.",
+     "ko": "공작, 원로 귀족들, 안토니오, 바사니오, 그라시아노, 살라리노 등 등장."
+    },
+    {
+     "s": "DUKE",
+     "en": "What, is Antonio here?",
+     "ko": "안토니오는 와 있는가?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Ready, so please your Grace.",
+     "ko": "예, 대기하고 있습니다, 각하."
+    },
+    {
+     "dir": "Enter Shylock.",
+     "ko": "샤일록 등장."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "I have possess’d your Grace of what I purpose,\nAnd by our holy Sabbath have I sworn\nTo have the due and forfeit of my bond.\nIf you deny it, let the danger light\nUpon your charter and your city’s freedom!\nYou’ll ask me why I rather choose to have\nA weight of carrion flesh than to receive\nThree thousand ducats. I’ll not answer that,\nBut say it is my humour. Is it answer’d?\nSo can I give no reason, nor I will not,\nMore than a lodg’d hate and a certain loathing\nI bear Antonio, that I follow thus\nA losing suit against him. Are you answered?",
+     "ko": "제 뜻은 이미 각하께 아뢰었습니다.\n우리의 거룩한 안식일에 걸고 맹세했지요.\n증서에 정한 위약금을 받겠다고.\n이를 거부하신다면 그 화가\n이 도시의 헌장과 자유에 떨어지리다!\n각하께서는 왜 3천 더컷을 받지 않고\n썩은 살덩이를 택하느냐고 물으시겠지요.\n그건 대답하지 않겠습니다.\n그저 제 기분이라고 해 두지요. 대답이 됐습니까?\n그러니 저는 아무 이유도 댈 수 없고, 대지도 않겠습니다.\n안토니오에게 품은 뿌리 깊은 증오와 혐오,\n그것 말고는. 그래서 이렇게\n손해 보는 소송을 하는 겁니다. 대답이 됐습니까?"
+    },
+    {
+     "s": "BASSANIO",
+     "en": "For thy three thousand ducats here is six.",
+     "ko": "네 3천 더컷 대신 여기 6천이 있다."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "If every ducat in six thousand ducats\nWere in six parts, and every part a ducat,\nI would not draw them, I would have my bond.",
+     "ko": "6천 더컷의 한 닢 한 닢이\n여섯 조각으로 나뉘고, 그 조각마다 한 더컷이 된다 해도\n안 받겠소. 나는 증서대로 하겠소."
+    },
+    {
+     "s": "DUKE",
+     "en": "How shalt thou hope for mercy, rend’ring none?",
+     "ko": "자비를 베풀지 않으면서 어찌 자비를 바라는가?"
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "What judgment shall I dread, doing no wrong?\nI stand for judgment. Answer; shall I have it?",
+     "ko": "잘못한 게 없는데 무슨 심판을 두려워하겠습니까?\n저는 판결을 원합니다. 대답하십시오. 받을 수 있습니까?"
+    },
+    {
+     "dir": "Nerissa, dressed as a lawyer’s clerk, brings the Duke a letter from Doctor Bellario. Shylock whets his knife on his shoe.",
+     "ko": "법률 서기로 변장한 네리사가 벨라리오 박사의 편지를 공작에게 전한다. 샤일록은 구두 바닥에 칼을 간다."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Why dost thou whet thy knife so earnestly?",
+     "ko": "왜 그렇게 열심히 칼을 가느냐?"
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "To cut the forfeiture from that bankrupt there.",
+     "ko": "저 파산자에게서 위약금을 베어 내려고."
+    },
+    {
+     "s": "GRATIANO",
+     "en": "Not on thy sole but on thy soul, harsh Jew,\nThou mak’st thy knife keen.",
+     "ko": "모진 유대인 놈, 네가 칼을 가는 건\n구두 바닥이 아니라 네 영혼 바닥이다."
+    },
+    {
+     "dir": "Enter Portia, dressed like a doctor of laws.",
+     "ko": "포샤, 법학 박사 차림으로 등장."
+    },
+    {
+     "s": "PORTIA",
+     "en": "I am informed throughly of the cause.\nWhich is the merchant here? And which the Jew?",
+     "ko": "사건에 대해서는 충분히 들었습니다.\n어느 쪽이 상인이고, 어느 쪽이 유대인입니까?"
+    },
+    {
+     "s": "DUKE",
+     "en": "Antonio and old Shylock, both stand forth.",
+     "ko": "안토니오와 샤일록 노인, 둘 다 앞으로 나오라."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Is your name Shylock?",
+     "ko": "당신 이름이 샤일록이오?"
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Shylock is my name.",
+     "ko": "샤일록이 제 이름입니다."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Of a strange nature is the suit you follow,\nYet in such rule that the Venetian law\nCannot impugn you as you do proceed.\nYou stand within his danger, do you not?",
+     "ko": "당신이 낸 소송은 참으로 기이하지만\n규칙에 맞게 되어 있어서, 베니스의 법으로는\n당신이 진행하는 것을 막을 수 없소.\n(안토니오에게) 당신은 이 사람 손아귀에 있지요?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Ay, so he says.",
+     "ko": "네, 그 사람 말로는요."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Do you confess the bond?",
+     "ko": "증서를 인정하오?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "I do.",
+     "ko": "인정합니다."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Then must the Jew be merciful.",
+     "ko": "그렇다면 유대인이 자비를 베풀어야겠군요."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "On what compulsion must I? Tell me that.",
+     "ko": "무슨 강제로 제가 그래야 합니까? 말씀해 보시지요."
+    },
+    {
+     "s": "PORTIA",
+     "en": "The quality of mercy is not strain’d,\nIt droppeth as the gentle rain from heaven\nUpon the place beneath. It is twice blest,\nIt blesseth him that gives and him that takes.\n’Tis mightiest in the mightiest; it becomes\nThe throned monarch better than his crown.\nHis sceptre shows the force of temporal power,\nThe attribute to awe and majesty,\nWherein doth sit the dread and fear of kings;\nBut mercy is above this sceptred sway,\nIt is enthroned in the hearts of kings,\nIt is an attribute to God himself;\nAnd earthly power doth then show likest God’s\nWhen mercy seasons justice. Therefore, Jew,\nThough justice be thy plea, consider this,\nThat in the course of justice none of us\nShould see salvation. We do pray for mercy,\nAnd that same prayer doth teach us all to render\nThe deeds of mercy. I have spoke thus much\nTo mitigate the justice of thy plea,\nWhich if thou follow, this strict court of Venice\nMust needs give sentence ’gainst the merchant there.",
+     "ko": "자비란 억지로 짜내는 것이 아니오.\n하늘에서 땅 위로 내리는 부드러운 비처럼\n떨어지는 것이지. 자비는 두 번 복되니,\n베푸는 사람과 받는 사람을 함께 축복하오.\n가장 힘 있는 사람에게서 가장 힘이 있고,\n왕좌의 군주에게 왕관보다 더 잘 어울리지요.\n왕의 홀은 세속 권력의 힘,\n경외와 위엄의 상징이며,\n그 안에 왕에 대한 두려움이 깃들어 있소.\n그러나 자비는 이 홀의 권세보다 위에 있으니,\n왕들의 마음속에 왕좌를 두고 있고,\n하느님 자신의 속성이오.\n그리고 세상의 권력은 자비가 정의를\n부드럽게 할 때 가장 하느님을 닮게 되오. 그러니 유대인이여,\n당신이 정의를 내세운다 해도 이것을 생각해 보오.\n정의대로만 따진다면 우리 가운데 누구도\n구원받지 못할 것이오. 우리는 자비를 구하는 기도를 드리고,\n바로 그 기도가 우리에게 자비를 베풀라고\n가르치지요. 내가 이렇게 길게 말한 것은\n당신의 정의로운 주장을 누그러뜨리기 위해서요.\n당신이 끝까지 그 주장을 고집한다면, 엄격한 베니스 법정은\n저 상인에게 불리한 판결을 내릴 수밖에 없소."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "My deeds upon my head! I crave the law,\nThe penalty and forfeit of my bond.",
+     "ko": "제 행위의 책임은 제가 지겠습니다! 저는 법대로,\n증서에 적힌 벌과 위약금을 원합니다."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Is he not able to discharge the money?",
+     "ko": "이 사람은 돈을 갚을 능력이 없소?"
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Yes, here I tender it for him in the court,\nYea, twice the sum.\nWrest once the law to your authority.\nTo do a great right, do a little wrong,\nAnd curb this cruel devil of his will.",
+     "ko": "있습니다. 여기 법정에서 그를 대신해 내놓겠습니다.\n그 두 배라도 내겠습니다.\n부디 이번 한 번만 박사님 권한으로 법을 굽혀 주십시오.\n큰 옳음을 위해 작은 잘못을 하시어\n이 잔인한 악마의 뜻을 꺾어 주십시오."
+    },
+    {
+     "s": "PORTIA",
+     "en": "It must not be, there is no power in Venice\nCan alter a decree established;\n’Twill be recorded for a precedent,\nAnd many an error by the same example\nWill rush into the state. It cannot be.",
+     "ko": "그럴 수는 없소. 베니스의 어떤 권력도\n정해진 법령을 바꿀 수 없소.\n그것이 선례로 기록되면\n같은 본보기를 따라 수많은 잘못이\n나라 안에 밀려들 것이오. 그럴 수는 없소."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "A Daniel come to judgment! Yea, a Daniel!\nO wise young judge, how I do honour thee!",
+     "ko": "다니엘이 재판하러 오셨구나! 그래, 다니엘이야!\n오, 지혜로운 젊은 재판관님, 정말 존경합니다!"
+    },
+    {
+     "s": "PORTIA",
+     "en": "Shylock, there’s thrice thy money offered thee.",
+     "ko": "샤일록, 당신 돈의 세 배를 주겠다고 하오."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "An oath, an oath! I have an oath in heaven.\nShall I lay perjury upon my soul?\nNo, not for Venice.",
+     "ko": "맹세, 맹세가 있습니다! 하늘에 맹세했어요.\n제 영혼에 거짓 맹세의 죄를 지우란 말입니까?\n안 됩니다. 베니스를 다 준대도."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Why, this bond is forfeit,\nAnd lawfully by this the Jew may claim\nA pound of flesh, to be by him cut off\nNearest the merchant’s heart. Be merciful,\nTake thrice thy money; bid me tear the bond.",
+     "ko": "그렇다면 이 증서는 기한을 넘겼으니\n이에 따라 유대인은 합법적으로\n상인의 심장 가장 가까운 곳에서\n살 1파운드를 베어 갈 수 있소. 자비를 베푸시오.\n돈을 세 배로 받고, 내게 증서를 찢으라고 하시오."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Most heartily I do beseech the court\nTo give the judgment.",
+     "ko": "부디 법정은 판결을\n내려 주십시오."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Why then, thus it is:\nYou must prepare your bosom for his knife.",
+     "ko": "그렇다면 이렇게 되오.\n(안토니오에게) 저 사람의 칼을 받을 가슴을 준비하시오."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "O noble judge! O excellent young man!",
+     "ko": "오, 고귀한 재판관님! 오, 훌륭한 젊은이!"
+    },
+    {
+     "s": "PORTIA",
+     "en": "Therefore lay bare your bosom.",
+     "ko": "그러니 가슴을 드러내시오."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Ay, his breast\nSo says the bond, doth it not, noble judge?\n“Nearest his heart”: those are the very words.",
+     "ko": "그렇지요, 가슴이지요.\n증서에 그렇게 적혀 있지 않습니까, 재판관님?\n‘심장에 가장 가까운 곳.’ 바로 그 말 그대로입니다."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Have by some surgeon, Shylock, on your charge,\nTo stop his wounds, lest he do bleed to death.",
+     "ko": "샤일록, 당신 비용으로 외과 의사를 곁에 두시오.\n저 사람이 피를 흘려 죽지 않게 상처를 막도록."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Is it so nominated in the bond?",
+     "ko": "증서에 그렇게 적혀 있습니까?"
+    },
+    {
+     "s": "PORTIA",
+     "en": "It is not so express’d, but what of that?\n’Twere good you do so much for charity.",
+     "ko": "그렇게 적혀 있지는 않지만, 그게 무슨 상관이오?\n자선으로 그 정도는 해 주는 게 좋겠지."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "I cannot find it; ’tis not in the bond.",
+     "ko": "찾을 수가 없군요. 증서에 없습니다."
+    },
+    {
+     "s": "PORTIA",
+     "en": "You, merchant, have you anything to say?",
+     "ko": "상인, 할 말이 있소?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "But little. I am arm’d and well prepar’d.\nGive me your hand, Bassanio. Fare you well,\nGrieve not that I am fallen to this for you,\nCommend me to your honourable wife,\nTell her the process of Antonio’s end,\nSay how I lov’d you, speak me fair in death.\nAnd when the tale is told, bid her be judge\nWhether Bassanio had not once a love.",
+     "ko": "조금뿐입니다. 저는 각오가 되어 있습니다.\n손을 주게, 바사니오. 잘 있게.\n자네 때문에 이 지경이 되었다고 슬퍼하지 말게.\n훌륭한 자네 부인께 안부 전해 주게.\n안토니오가 어떻게 죽었는지 이야기해 드리고,\n내가 자네를 얼마나 사랑했는지, 죽을 때 나를 좋게 말해 주게.\n그리고 이야기가 끝나면, 부인께 판단해 보시라 하게.\n바사니오에게 한때 진정한 벗이 있지 않았느냐고."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Antonio, I am married to a wife\nWhich is as dear to me as life itself,\nBut life itself, my wife, and all the world,\nAre not with me esteem’d above thy life.\nI would lose all, ay, sacrifice them all\nHere to this devil, to deliver you.",
+     "ko": "안토니오, 나는 내 목숨처럼\n소중한 아내와 결혼했네.\n하지만 목숨도, 아내도, 온 세상도\n자네 목숨보다 귀하지는 않네.\n자네를 구할 수만 있다면 모든 것을 잃어도,\n그래, 이 악마에게 모두 바쳐도 좋네."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Your wife would give you little thanks for that\nIf she were by to hear you make the offer.",
+     "ko": "부인이 곁에서 그 말을 들었다면\n별로 고마워하지 않겠군요."
+    },
+    {
+     "s": "PORTIA",
+     "en": "A pound of that same merchant’s flesh is thine,\nThe court awards it and the law doth give it.",
+     "ko": "저 상인의 살 1파운드는 당신 것이오.\n법정이 그것을 인정하고 법이 그것을 주오."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Most rightful judge!",
+     "ko": "참으로 공정한 재판관님!"
+    },
+    {
+     "s": "PORTIA",
+     "en": "And you must cut this flesh from off his breast.\nThe law allows it and the court awards it.",
+     "ko": "그리고 당신은 그 살을 저 사람 가슴에서 베어 내야 하오.\n법이 허락하고 법정이 인정하오."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Most learned judge! A sentence! Come, prepare.",
+     "ko": "참으로 박식한 재판관님! 판결이 났다! 자, 준비해라."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Tarry a little, there is something else.\nThis bond doth give thee here no jot of blood.\nThe words expressly are “a pound of flesh”:\nTake then thy bond, take thou thy pound of flesh,\nBut in the cutting it, if thou dost shed\nOne drop of Christian blood, thy lands and goods\nAre, by the laws of Venice, confiscate\nUnto the state of Venice.",
+     "ko": "잠깐 기다리시오. 또 하나가 있소.\n이 증서는 당신에게 피는 한 방울도 주지 않소.\n분명히 ‘살 1파운드’라고 적혀 있소.\n그러니 증서대로 살 1파운드를 가져가시오.\n하지만 베다가 그리스도인의 피를\n한 방울이라도 흘린다면, 당신의 땅과 재산은\n베니스 법에 따라 몰수되어\n베니스 국가에 귀속될 것이오."
+    },
+    {
+     "s": "GRATIANO",
+     "en": "O upright judge! Mark, Jew. O learned judge!",
+     "ko": "오, 공정한 재판관님! 잘 들어라, 유대인. 오, 박식한 재판관님!"
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Is that the law?",
+     "ko": "그게 법입니까?"
+    },
+    {
+     "s": "PORTIA",
+     "en": "Thyself shalt see the act.\nFor, as thou urgest justice, be assur’d\nThou shalt have justice more than thou desir’st.",
+     "ko": "법조문을 직접 보시오.\n당신이 정의를 요구했으니, 장담하건대\n당신은 바라는 것보다 더 많은 정의를 얻게 될 것이오."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "I take this offer then. Pay the bond thrice\nAnd let the Christian go.",
+     "ko": "그럼 그 제안을 받겠습니다. 증서 금액의 세 배를 주시고\n그리스도인을 풀어 주십시오."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Here is the money.",
+     "ko": "여기 돈이 있다."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Soft!\nThe Jew shall have all justice. Soft! no haste!\nHe shall have nothing but the penalty.\nTherefore prepare thee to cut off the flesh.\nShed thou no blood, nor cut thou less nor more,\nBut just a pound of flesh: if thou tak’st more\nOr less than a just pound, be it but so much\nAs makes it light or heavy in the substance,\nOr the division of the twentieth part\nOf one poor scruple, nay, if the scale do turn\nBut in the estimation of a hair,\nThou diest, and all thy goods are confiscate.",
+     "ko": "잠깐!\n유대인은 완전한 정의를 받아야 하오. 잠깐, 서두르지 마시오!\n그는 위약금 말고는 아무것도 받지 못하오.\n그러니 살을 베어 낼 준비를 하시오.\n피를 흘리지 말고, 더도 덜도 말고\n꼭 1파운드만 베시오. 꼭 1파운드에서\n조금이라도 더하거나 덜하면, 그것이\n무게를 가볍게 하거나 무겁게 하는 정도라도,\n아니 1스크루플의 20분의 1만큼이라도,\n아니, 저울이 머리카락 한 올만큼이라도\n기운다면,\n당신은 죽고 재산은 모두 몰수될 것이오."
+    },
+    {
+     "s": "GRATIANO",
+     "en": "A second Daniel, a Daniel, Jew!\nNow, infidel, I have you on the hip.",
+     "ko": "제2의 다니엘이다, 다니엘이야, 유대인아!\n이제 이교도 놈, 네 약점을 잡았다."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Give me my principal, and let me go.",
+     "ko": "원금만 주시오. 그리고 가게 해 주시오."
+    },
+    {
+     "s": "PORTIA",
+     "en": "He hath refus’d it in the open court,\nHe shall have merely justice and his bond.",
+     "ko": "그는 공개 법정에서 그것을 거절했소.\n그는 오직 정의와 증서만 받을 것이오."
+    },
+    {
+     "dir": "Shylock turns to leave.",
+     "ko": "샤일록이 돌아서서 나가려 한다."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Tarry, Jew.\nThe law hath yet another hold on you.\nIt is enacted in the laws of Venice,\nIf it be proved against an alien\nThat by direct or indirect attempts\nHe seek the life of any citizen,\nThe party ’gainst the which he doth contrive\nShall seize one half his goods; the other half\nComes to the privy coffer of the state,\nAnd the offender’s life lies in the mercy\nOf the Duke only, ’gainst all other voice.\nDown, therefore, and beg mercy of the Duke.",
+     "ko": "기다리시오, 유대인.\n법은 아직 당신을 붙잡고 있소.\n베니스 법에 이렇게 정해져 있소.\n외국인이 직접적으로든 간접적으로든\n어떤 시민의 목숨을 노렸다는 것이\n증명되면, 그 피해자가\n범인 재산의 절반을 차지하고, 나머지 절반은\n국고로 들어가며,\n범인의 목숨은 다른 누구의 말도 아닌\n오직 공작님의 자비에 달려 있다고.\n그러니 무릎을 꿇고 공작님께 자비를 비시오."
+    },
+    {
+     "s": "DUKE",
+     "en": "That thou shalt see the difference of our spirit,\nI pardon thee thy life before thou ask it.\nFor half thy wealth, it is Antonio’s;\nThe other half comes to the general state,\nWhich humbleness may drive unto a fine.",
+     "ko": "우리 마음이 너와 어떻게 다른지 보여 주려고\n네가 빌기도 전에 목숨은 살려 주마.\n네 재산의 절반은 안토니오의 것이고,\n나머지 절반은 국가에 귀속되지만,\n네가 겸손히 굴면 벌금으로 줄여 줄 수도 있다."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "Nay, take my life and all, pardon not that.\nYou take my house when you do take the prop\nThat doth sustain my house; you take my life\nWhen you do take the means whereby I live.",
+     "ko": "아니오, 목숨까지 다 가져가시오. 용서는 필요 없소.\n내 집을 떠받치는 기둥을 가져가면\n내 집을 가져가는 것이고,\n내가 살아갈 수단을 가져가면\n내 목숨을 가져가는 것이오."
+    },
+    {
+     "s": "PORTIA",
+     "en": "What mercy can you render him, Antonio?",
+     "ko": "안토니오, 당신은 이 사람에게 어떤 자비를 베풀겠소?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "So please my lord the Duke and all the court\nTo quit the fine for one half of his goods,\nI am content, so he will let me have\nThe other half in use, to render it\nUpon his death unto the gentleman\nThat lately stole his daughter.\nTwo things provided more, that for this favour,\nHe presently become a Christian;\nThe other, that he do record a gift,\nHere in the court, of all he dies possess’d\nUnto his son Lorenzo and his daughter.",
+     "ko": "공작님과 법정이 허락하신다면,\n그의 재산 절반에 대한 벌금은 면해 주시고,\n나머지 절반은 제가 맡아 관리하다가\n그가 죽으면 얼마 전 그의 딸을 데려간\n그 신사에게 넘겨주는 것으로\n만족하겠습니다.\n다만 두 가지 조건을 더 붙이겠습니다. 이 은혜의 대가로\n그가 곧 그리스도인이 될 것,\n그리고 그가 죽을 때 가진 모든 것을\n사위 로렌조와 딸에게 준다는 증서를\n이 법정에서 작성할 것."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Art thou contented, Jew? What dost thou say?",
+     "ko": "만족하오, 유대인? 뭐라고 하겠소?"
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "I am content.",
+     "ko": "만족합니다."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Clerk, draw a deed of gift.",
+     "ko": "서기, 증여 증서를 작성하라."
+    },
+    {
+     "s": "SHYLOCK",
+     "en": "I pray you give me leave to go from hence;\nI am not well; send the deed after me\nAnd I will sign it.",
+     "ko": "제발 여기서 나가게 해 주십시오.\n몸이 좋지 않습니다. 증서는 뒤에 보내 주시면\n서명하겠습니다."
+    },
+    {
+     "s": "DUKE",
+     "en": "Get thee gone, but do it.",
+     "ko": "가거라. 하지만 반드시 서명해야 한다."
+    },
+    {
+     "dir": "Exit Shylock. Exeunt Duke and his train.",
+     "ko": "샤일록 퇴장. 공작과 수행원들 퇴장."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Dear sir, of force I must attempt you further.\nTake some remembrance of us as a tribute,\nNot as fee.",
+     "ko": "박사님, 저희를 구해 주셨으니 무엇이든 사례하고 싶습니다.\n보수가 아니라 감사의 표시로\n저희 기념품이라도 받아 주십시오."
+    },
+    {
+     "s": "PORTIA",
+     "en": "You press me far, and therefore I will yield.\nAnd, for your love, I’ll take this ring from you.\nDo not draw back your hand; I’ll take no more,\nAnd you in love shall not deny me this.",
+     "ko": "그렇게까지 조르시니 받겠소.\n(바사니오에게) 그대의 우정의 표시로 이 반지를 받겠소.\n손을 빼지 마시오. 이것 말고는 아무것도 받지 않겠소.\n우정이 있다면 이것을 거절하지는 않겠지요."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Good sir, this ring was given me by my wife,\nAnd when she put it on, she made me vow\nThat I should neither sell, nor give, nor lose it.",
+     "ko": "박사님, 이 반지는 아내가 준 것입니다.\n아내가 끼워 주며 맹세하게 했습니다.\n절대 팔지도, 주지도, 잃어버리지도 않겠다고."
+    },
+    {
+     "s": "PORTIA",
+     "en": "That ’scuse serves many men to save their gifts.\nAnd if your wife be not a mad-woman,\nAnd know how well I have deserv’d this ring,\nShe would not hold out enemy for ever\nFor giving it to me. Well, peace be with you!",
+     "ko": "그 핑계로 선물을 아끼는 남자가 많지요.\n부인이 미친 여자가 아니고,\n내가 이 반지를 받을 만한 일을 했다는 걸 안다면\n그것을 내게 주었다고 해서\n평생 원수처럼 굴지는 않을 텐데. 그럼, 평안하시오!"
+    },
+    {
+     "dir": "Exeunt Portia and Nerissa.",
+     "ko": "포샤와 네리사 퇴장."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "My Lord Bassanio, let him have the ring.\nLet his deservings and my love withal\nBe valued ’gainst your wife’s commandment.",
+     "ko": "바사니오, 그분께 반지를 드리게.\n그분의 공로와 나에 대한 우정을\n부인의 당부와 견주어 보게."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Go, Gratiano, run and overtake him;\nGive him the ring, and bring him if thou canst\nUnto Antonio’s house. Away, make haste.",
+     "ko": "가게, 그라시아노, 달려가서 그분을 따라잡게.\n반지를 드리고, 할 수 있으면\n안토니오의 집으로 모시고 오게. 어서, 서두르게."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    },
+    {
+     "nar": "Gratiano gives Bassanio’s ring to the young doctor, and Nerissa, still dressed as the clerk, wins her own ring from Gratiano as well. The two ladies hurry home to Belmont.",
+     "ko": "그라시아노는 바사니오의 반지를 젊은 박사에게 건네고, 아직 서기 차림인 네리사도 그라시아노에게서 자기가 준 반지를 받아 낸다. 두 여인은 서둘러 벨몬트로 돌아간다."
+    }
+   ],
+   "notes": [
+    {
+     "en": "The quality of mercy is not strain’d",
+     "ko": "자비란 억지로 짜내는 것이 아니다",
+     "note": "포샤의 유명한 ‘자비’ 연설 첫 줄. strain’d는 ‘강요된, 억지로 짜낸’이라는 뜻으로, 앞서 샤일록이 ‘무슨 강제로(compulsion)?’라고 물은 데 대한 대답이다."
+    },
+    {
+     "en": "It is twice blest",
+     "ko": "두 번 복되다",
+     "note": "자비는 베푸는 사람과 받는 사람을 모두 축복한다는 뜻. blest는 blessed의 시적 형태이고, droppeth·blesseth는 drops·blesses의 옛 형태이다."
+    },
+    {
+     "en": "A Daniel come to judgment!",
+     "ko": "다니엘이 재판하러 오셨다!",
+     "note": "구약 외경의 「수산나 이야기」에서 젊은 다니엘은 지혜로운 재판으로 억울한 여인을 구한다. 샤일록이 처음 한 이 말을 나중에 그라시아노가 조롱하며 되돌려 쓴다."
+    },
+    {
+     "en": "no jot of blood",
+     "ko": "피는 한 방울도",
+     "note": "jot는 ‘아주 조금’. 증서의 문구를 글자 그대로 해석해 상대를 꼼짝 못 하게 하는 이 판결은 ‘법의 글자와 정신’에 대한 토론 주제로 자주 쓰인다."
+    },
+    {
+     "en": "I have you on the hip",
+     "ko": "네 약점을 잡았다",
+     "note": "1막 3장에서 샤일록이 안토니오에게 쓴 표현을 그라시아노가 되갚는다. 이 장면에서는 Daniel, hip 등 샤일록의 말이 그에게 그대로 되돌아온다."
+    },
+    {
+     "en": "He presently become a Christian",
+     "ko": "그가 곧 그리스도인이 될 것",
+     "note": "presently는 옛 영어에서 ‘곧바로, 즉시’라는 뜻. 강제 개종 조건은 당시 관객에게는 ‘자비’로 여겨졌을지 모르나, 오늘날에는 종교적 박해로 보는 시각이 많아 이 극을 둘러싼 논쟁의 핵심이 된다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 1,
+   "place": "Belmont. The avenue to Portia’s house.",
+   "place_ko": "벨몬트, 포샤의 집으로 가는 길",
+   "summary": "달밤에 로렌조와 제시카가 사랑과 음악을 이야기하는 사이 포샤와 네리사가 먼저 돌아온다. 뒤이어 도착한 남편들이 반지를 남에게 준 사실이 드러나 한바탕 소동이 벌어지지만, 포샤가 자신이 바로 그 박사였음을 밝히고 안토니오의 배가 무사히 돌아왔다는 소식까지 전하며 모두 화해한다.",
+   "lines": [
+    {
+     "dir": "Enter Lorenzo and Jessica.",
+     "ko": "로렌조와 제시카 등장."
+    },
+    {
+     "s": "LORENZO",
+     "en": "The moon shines bright. In such a night as this,\nWhen the sweet wind did gently kiss the trees,\nAnd they did make no noise, in such a night,\nTroilus methinks mounted the Trojan walls,\nAnd sigh’d his soul toward the Grecian tents\nWhere Cressid lay that night.",
+     "ko": "달이 밝구려. 오늘 같은 밤,\n부드러운 바람이 나무에 살며시 입 맞추고\n나무들은 소리 하나 내지 않던 이런 밤에,\n트로일루스는 트로이 성벽에 올라\n크레시다가 머물던 그리스 진영의 막사를 향해\n영혼을 다해 한숨지었겠지."
+    },
+    {
+     "s": "LORENZO",
+     "en": "In such a night\nDid Jessica steal from the wealthy Jew,\nAnd with an unthrift love did run from Venice\nAs far as Belmont.",
+     "ko": "이런 밤에\n제시카는 부자 유대인에게서 몰래 빠져나와\n돈 한 푼 없는 연인과 함께 베니스에서\n벨몬트까지 달아났지."
+    },
+    {
+     "s": "JESSICA",
+     "en": "In such a night\nDid young Lorenzo swear he loved her well,\nStealing her soul with many vows of faith,\nAnd ne’er a true one.",
+     "ko": "이런 밤에\n젊은 로렌조는 그녀를 사랑한다고 맹세했지요.\n수많은 사랑의 맹세로 그녀의 영혼을 훔쳤지만\n참된 맹세는 하나도 없었죠."
+    },
+    {
+     "dir": "A servant brings word that Portia will be home before daybreak, and that Bassanio is on his way.",
+     "ko": "하인이 와서 포샤가 날이 밝기 전에 돌아오고 바사니오도 오는 중이라고 알린다."
+    },
+    {
+     "s": "LORENZO",
+     "en": "How sweet the moonlight sleeps upon this bank!\nHere will we sit and let the sounds of music\nCreep in our ears; soft stillness and the night\nBecome the touches of sweet harmony.\nSit, Jessica. Look how the floor of heaven\nIs thick inlaid with patens of bright gold.\nThere’s not the smallest orb which thou behold’st\nBut in his motion like an angel sings,\nStill quiring to the young-eyed cherubins;\nSuch harmony is in immortal souls,\nBut whilst this muddy vesture of decay\nDoth grossly close it in, we cannot hear it.",
+     "ko": "달빛이 이 언덕 위에 얼마나 달콤하게 잠들어 있는지!\n여기 앉아 음악 소리가\n귀에 스며들게 합시다. 부드러운 고요와 밤은\n감미로운 화음과 잘 어울리지.\n앉아요, 제시카. 보시오, 하늘 마루에\n빛나는 금접시가 빽빽이 박혀 있는 것을.\n그대 눈에 보이는 가장 작은 별 하나도\n움직이며 천사처럼 노래하고 있소.\n맑은 눈의 아기 천사들에게 늘 화음을 맞추어.\n불멸의 영혼 속에도 그런 화음이 있지만,\n썩어 갈 이 흙의 옷이\n그것을 둔하게 감싸고 있는 동안에는 우리가 들을 수 없지."
+    },
+    {
+     "dir": "Music.",
+     "ko": "음악."
+    },
+    {
+     "dir": "Enter Portia and Nerissa.",
+     "ko": "포샤와 네리사 등장."
+    },
+    {
+     "s": "PORTIA",
+     "en": "That light we see is burning in my hall.\nHow far that little candle throws his beams!\nSo shines a good deed in a naughty world.",
+     "ko": "저기 보이는 불빛이 우리 집 대청에서 타고 있구나.\n저 작은 촛불이 얼마나 멀리까지 빛을 던지는지!\n착한 행실도 이 험한 세상에서 저렇게 빛나는 법이지."
+    },
+    {
+     "dir": "A trumpet sounds. Enter Bassanio, Antonio, Gratiano and their followers.",
+     "ko": "나팔 소리. 바사니오, 안토니오, 그라시아노와 수행원들 등장."
+    },
+    {
+     "s": "PORTIA",
+     "en": "You are welcome home, my lord.",
+     "ko": "어서 오세요, 여보."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "I thank you, madam. Give welcome to my friend.\nThis is the man, this is Antonio,\nTo whom I am so infinitely bound.",
+     "ko": "고맙소, 부인. 내 친구를 맞아 주오.\n이 사람이오. 이 사람이 안토니오요.\n내가 한없이 은혜를 입은 친구요."
+    },
+    {
+     "s": "GRATIANO",
+     "en": "By yonder moon I swear you do me wrong,\nIn faith, I gave it to the judge’s clerk.",
+     "ko": "(네리사에게) 저 달에 맹세코 당신이 날 오해하는 거야.\n정말로 그건 재판관의 서기에게 줬다니까."
+    },
+    {
+     "s": "PORTIA",
+     "en": "A quarrel, ho, already! What’s the matter?",
+     "ko": "아니, 벌써 말다툼이야! 무슨 일이니?"
+    },
+    {
+     "s": "GRATIANO",
+     "en": "About a hoop of gold, a paltry ring\nThat she did give me, whose posy was\nFor all the world like cutlers’ poetry\nUpon a knife, “Love me, and leave me not.”",
+     "ko": "금테 하나 때문이에요. 이 사람이 준\n하찮은 반지인데, 새겨진 글귀라는 게\n칼 장수가 칼에 새기는 시처럼\n‘나를 사랑하고 떠나지 마세요’ 따위였지요."
+    },
+    {
+     "s": "NERISSA",
+     "en": "What talk you of the posy, or the value?\nYou swore to me when I did give it you,\nThat you would wear it till your hour of death,\nAnd that it should lie with you in your grave.",
+     "ko": "글귀나 값어치 얘기는 왜 해요?\n내가 그 반지를 줄 때 당신은 맹세했잖아요.\n죽는 날까지 끼고 있겠다고,\n무덤에까지 가져가겠다고요."
+    },
+    {
+     "s": "GRATIANO",
+     "en": "My Lord Bassanio gave his ring away\nUnto the judge that begg’d it, and indeed\nDeserv’d it too. And then the boy, his clerk,\nThat took some pains in writing, he begg’d mine,\nAnd neither man nor master would take aught\nBut the two rings.",
+     "ko": "바사니오 나리도 반지를\n달라고 조르는 재판관에게 주셨는걸요. 사실\n받을 자격도 있었고요. 그러자 서류 쓰느라\n수고한 그 서기 녀석이 제 반지를 달라고 했지요.\n주인이나 하인이나 반지 두 개 말고는\n아무것도 받으려 하지 않았어요."
+    },
+    {
+     "s": "PORTIA",
+     "en": "What ring gave you, my lord?\nNot that, I hope, which you receiv’d of me.",
+     "ko": "여보, 어떤 반지를 주셨어요?\n설마 제가 드린 그 반지는 아니겠지요."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "If I could add a lie unto a fault,\nI would deny it, but you see my finger\nHath not the ring upon it, it is gone.",
+     "ko": "잘못에 거짓말까지 보탤 수 있다면\n아니라고 하겠지만, 보다시피 내 손가락에\n반지가 없소. 없어졌소."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Even so void is your false heart of truth.\nBy heaven, I will ne’er come in your bed\nUntil I see the ring.",
+     "ko": "당신의 거짓된 마음도 그렇게 진실이 텅 비었군요.\n하늘에 맹세코, 그 반지를 다시 볼 때까지\n당신 침실에는 절대 들어가지 않겠어요."
+    },
+    {
+     "s": "NERISSA",
+     "en": "Nor I in yours\nTill I again see mine!",
+     "ko": "저도 제 반지를 다시 볼 때까지\n당신 침실에 안 들어가요!"
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Sweet Portia,\nIf you did know to whom I gave the ring,\nIf you did know for whom I gave the ring,\nAnd would conceive for what I gave the ring,\nAnd how unwillingly I left the ring,\nWhen nought would be accepted but the ring,\nYou would abate the strength of your displeasure.",
+     "ko": "사랑하는 포샤,\n내가 그 반지를 누구에게 주었는지 안다면,\n누구를 위해 그 반지를 주었는지 안다면,\n무엇 때문에 그 반지를 주었는지 헤아린다면,\n얼마나 마지못해 그 반지를 내주었는지,\n그 반지 말고는 아무것도 받으려 하지 않았다는 걸 안다면\n당신 노여움도 조금은 누그러질 것이오."
+    },
+    {
+     "s": "PORTIA",
+     "en": "If you had known the virtue of the ring,\nOr half her worthiness that gave the ring,\nOr your own honour to contain the ring,\nYou would not then have parted with the ring.",
+     "ko": "당신이 그 반지의 값어치를 알았다면,\n그 반지를 준 여자의 가치를 반만이라도 알았다면,\n그 반지를 지키는 것이 당신의 명예임을 알았다면,\n그 반지를 내주지 않았을 거예요."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "I once did lend my body for his wealth,\nWhich but for him that had your husband’s ring\nHad quite miscarried. I dare be bound again,\nMy soul upon the forfeit, that your lord\nWill never more break faith advisedly.",
+     "ko": "저는 한때 이 친구의 재산을 위해 제 몸을 담보로 잡혔고,\n부군의 반지를 받은 그분이 아니었다면\n그 몸을 아주 잃을 뻔했습니다. 이번에는 제 영혼을\n담보로 걸고 다시 보증을 서겠습니다.\n부군께서 다시는 일부러 신의를 저버리지 않으실 거라고."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Then you shall be his surety. Give him this,\nAnd bid him keep it better than the other.",
+     "ko": "그럼 그분의 보증인이 되어 주세요. 이걸 그이에게 주시고\n지난번 것보다 더 잘 간수하라고 해 주세요."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Here, Lord Bassanio, swear to keep this ring.",
+     "ko": "자, 바사니오, 이 반지를 지키겠다고 맹세하게."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "By heaven, it is the same I gave the doctor!",
+     "ko": "맙소사, 내가 박사에게 준 바로 그 반지잖아!"
+    },
+    {
+     "s": "PORTIA",
+     "en": "I had it of him: pardon me, Bassanio,\nFor by this ring, the doctor lay with me.",
+     "ko": "그분한테서 받았어요. 용서하세요, 바사니오.\n이 반지 덕분에 그 박사가 저와 함께 밤을 보냈거든요."
+    },
+    {
+     "s": "PORTIA",
+     "en": "Here is a letter; read it at your leisure.\nIt comes from Padua from Bellario.\nThere you shall find that Portia was the doctor,\nNerissa there, her clerk.\nAntonio, you are welcome,\nAnd I have better news in store for you\nThan you expect: unseal this letter soon.\nThere you shall find three of your argosies\nAre richly come to harbour suddenly.",
+     "ko": "여기 편지가 있어요. 천천히 읽어 보세요.\n파도바의 벨라리오 박사님이 보낸 거예요.\n거기 보시면 그 박사가 바로 포샤였고,\n네리사가 그 서기였다는 걸 아실 거예요.\n안토니오 님, 잘 오셨어요.\n그리고 기대하시는 것보다 더 좋은 소식이\n있어요. 이 편지를 어서 열어 보세요.\n상선 세 척이 값진 짐을 싣고\n갑자기 항구에 들어왔다는 소식이 있을 거예요."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "I am dumb.",
+     "ko": "말문이 막히는군요."
+    },
+    {
+     "s": "BASSANIO",
+     "en": "Were you the doctor, and I knew you not?",
+     "ko": "당신이 그 박사였는데 내가 몰라봤단 말이오?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Sweet lady, you have given me life and living;\nFor here I read for certain that my ships\nAre safely come to road.",
+     "ko": "부인, 당신은 제게 목숨과 살림을 함께 주셨습니다.\n여기 분명히 적혀 있군요. 제 배들이\n무사히 항구에 들어왔다고."
+    },
+    {
+     "s": "NERISSA",
+     "en": "There do I give to you and Jessica,\nFrom the rich Jew, a special deed of gift,\nAfter his death, of all he dies possess’d of.",
+     "ko": "(로렌조에게) 당신과 제시카에게 이걸 드려요.\n부자 유대인이 죽은 뒤 그가 남긴 모든 것을\n두 분께 준다는 특별 증여 증서예요."
+    },
+    {
+     "s": "LORENZO",
+     "en": "Fair ladies, you drop manna in the way\nOf starved people.",
+     "ko": "아름다운 부인들, 굶주린 사람들 앞길에\n만나를 내려 주시는군요."
+    },
+    {
+     "s": "GRATIANO",
+     "en": "Well, while I live, I’ll fear no other thing\nSo sore as keeping safe Nerissa’s ring.",
+     "ko": "좋아, 살아 있는 동안 내가 가장 두려워할 일은\n네리사의 반지를 잘 지키는 것뿐이로다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "In such a night",
+     "ko": "이런 밤에",
+     "note": "로렌조와 제시카가 같은 구절로 시작하는 대사를 주고받으며 옛 사랑 이야기(트로일루스와 크레시다, 피라무스와 티스베)를 떠올린다. 반복이 시의 후렴처럼 리듬을 만든다."
+    },
+    {
+     "en": "How sweet the moonlight sleeps upon this bank!",
+     "ko": "달빛이 언덕 위에 얼마나 달콤하게 잠들어 있는가!",
+     "note": "달빛이 ‘잠든다’는 의인법. 뒤이어 별들이 움직이며 노래한다는 ‘천체의 음악(music of the spheres)’이라는 옛 우주관이 나온다. patens는 성찬식 때 쓰는 금접시이다."
+    },
+    {
+     "en": "this muddy vesture of decay",
+     "ko": "썩어 갈 흙의 옷",
+     "note": "사람의 육체를 영혼이 입은 ‘흙으로 된 옷’에 비유했다. 육체에 갇혀 있는 동안에는 별들이 내는 천상의 음악을 들을 수 없다는 뜻이다."
+    },
+    {
+     "en": "So shines a good deed in a naughty world.",
+     "ko": "착한 행실은 험한 세상에서 저렇게 빛난다",
+     "note": "naughty는 오늘날 ‘버릇없는’이지만 옛말로는 ‘악한, 쓸모없는(naught)’이라는 뜻이었다. 촛불과 선행을 비교한 유명한 구절."
+    },
+    {
+     "en": "If you did know to whom I gave the ring",
+     "ko": "내가 누구에게 반지를 주었는지 안다면",
+     "note": "바사니오와 포샤가 모든 줄을 the ring으로 끝내며 말싸움을 벌인다. 같은 낱말로 줄을 맺는 반복이 희극적인 리듬을 만든다."
+    },
+    {
+     "en": "the doctor lay with me",
+     "ko": "그 박사가 저와 함께 밤을 보냈다",
+     "note": "포샤가 일부러 남편을 놀리는 농담. 그 박사가 바로 포샤 자신이니 거짓말은 아닌 셈이다. 이어 편지로 모든 비밀이 풀린다."
+    }
+   ]
+  }
+ ]
+}

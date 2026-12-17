@@ -1,0 +1,2131 @@
+{
+ "id": "dream",
+ "title": "A Midsummer Night's Dream",
+ "ko": "한여름 밤의 꿈",
+ "genre": "희극",
+ "year": "1595년 무렵",
+ "source": "pg1514",
+ "about": "아테네 공작 테세우스의 결혼을 앞둔 어느 여름밤, 사랑에 얽힌 네 젊은이와 연극 연습을 하는 장인들, 다투는 요정 왕 부부가 한 숲에서 뒤엉킨다. 장난꾸러기 요정 퍽이 사랑의 꽃즙을 엉뚱한 눈에 바르면서 연인들의 짝이 뒤바뀌고, 요정 여왕은 당나귀 머리가 된 직조공 보텀에게 반해 버린다. 셰익스피어 희극 가운데 가장 많이 공연되는 작품으로, '참된 사랑의 길은 순탄했던 적이 없다', '인간들이란 어찌 이리 바보일까!' 같은 명대사가 가득하다. 이 각색본은 원작의 다섯 막 아홉 장면을 모두 살리되 대사를 줄여 약 한 시간에 맞췄다. 사랑의 뒤죽박죽, 요정 세계, 장인들의 엉터리 연극 「피라머스와 티스비」라는 세 줄기 이야기를 고루 남겼고, 퍽의 마지막 인사로 막을 내린다.",
+ "staging": "대사가 있는 배역은 17명이지만, 전통대로 테세우스와 오베론, 히폴리타와 티타니아를 한 배우가 겹쳐 맡고 요정과 피스블로섬을 한 사람이 하면 14명으로 공연할 수 있다(4막 1장에서 요정들이 퇴장하고 공작 일행이 들어오는 사이에는 사냥 뿔피리 소리와 조명 전환으로 옷 갈아입을 시간을 번다). 무대는 궁전과 숲 두 곳이면 충분하며, 천과 조명으로 숲을 꾸미고 당나귀 머리 탈 하나만 잘 준비하면 된다. 시간은 1막 약 12분, 2막 약 13분, 3막 약 17분, 4막 약 10분, 5막 약 11분으로 잡으면 알맞다. 5막의 극중극은 일부러 서툴고 과장되게 연기할수록 웃음이 커진다.",
+ "cast": [
+  {
+   "name": "THESEUS",
+   "ko": "테세우스",
+   "desc": "아테네의 공작"
+  },
+  {
+   "name": "HIPPOLYTA",
+   "ko": "히폴리타",
+   "desc": "아마존의 여왕, 테세우스의 약혼녀"
+  },
+  {
+   "name": "EGEUS",
+   "ko": "이지어스",
+   "desc": "허미아의 아버지"
+  },
+  {
+   "name": "HERMIA",
+   "ko": "허미아",
+   "desc": "이지어스의 딸, 라이샌더를 사랑함"
+  },
+  {
+   "name": "LYSANDER",
+   "ko": "라이샌더",
+   "desc": "허미아를 사랑하는 젊은이"
+  },
+  {
+   "name": "DEMETRIUS",
+   "ko": "드미트리어스",
+   "desc": "허미아에게 구혼하는 젊은이"
+  },
+  {
+   "name": "HELENA",
+   "ko": "헬레나",
+   "desc": "드미트리어스를 사랑하는 아가씨, 허미아의 옛 친구"
+  },
+  {
+   "name": "OBERON",
+   "ko": "오베론",
+   "desc": "요정의 왕"
+  },
+  {
+   "name": "TITANIA",
+   "ko": "티타니아",
+   "desc": "요정의 여왕"
+  },
+  {
+   "name": "PUCK",
+   "ko": "퍽",
+   "desc": "로빈 굿펠로라고도 불리는 장난꾸러기 요정, 오베론의 심부름꾼"
+  },
+  {
+   "name": "FAIRY",
+   "ko": "요정",
+   "desc": "티타니아를 모시는 요정"
+  },
+  {
+   "name": "PEASEBLOSSOM",
+   "ko": "피스블로섬",
+   "desc": "티타니아의 요정 시종 '완두꽃'"
+  },
+  {
+   "name": "QUINCE",
+   "ko": "퀸스",
+   "desc": "목수, 장인 극단의 연출가이자 해설자(프롤로그)"
+  },
+  {
+   "name": "BOTTOM",
+   "ko": "보텀",
+   "desc": "직조공, 극중극의 피라머스"
+  },
+  {
+   "name": "FLUTE",
+   "ko": "플루트",
+   "desc": "풀무 수선공, 극중극의 티스비"
+  },
+  {
+   "name": "SNOUT",
+   "ko": "스나우트",
+   "desc": "땜장이, 극중극의 벽"
+  },
+  {
+   "name": "SNUG",
+   "ko": "스너그",
+   "desc": "소목장, 극중극의 사자"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "Athens. A room in the Palace of Theseus.",
+   "place_ko": "아테네, 테세우스의 궁전",
+   "summary": "결혼을 나흘 앞둔 테세우스 공작 앞에 이지어스가 딸 허미아를 고발한다. 허미아는 아버지가 정한 드미트리어스 대신 라이샌더를 사랑하고, 두 연인은 숲으로 달아나기로 한다. 드미트리어스를 짝사랑하는 헬레나는 이 비밀을 그에게 알리기로 마음먹는다.",
+   "lines": [
+    {
+     "dir": "Enter Theseus, Hippolyta and Attendants.",
+     "ko": "테세우스, 히폴리타, 시종들 등장."
+    },
+    {
+     "s": "THESEUS",
+     "en": "Now, fair Hippolyta, our nuptial hour\nDraws on apace; four happy days bring in\nAnother moon; but oh, methinks, how slow\nThis old moon wanes! She lingers my desires,\nLike to a step-dame or a dowager,\nLong withering out a young man's revenue.",
+     "ko": "자, 아름다운 히폴리타, 우리 혼례 시각이\n성큼 다가오는구려. 행복한 나흘이 지나면\n새 달이 뜨지. 그런데 아, 저 묵은 달은\n어찌 이리 더디 이우는지! 내 소망을 붙잡아 늘이는구려,\n젊은이의 재산을 야금야금 갉아먹는\n계모나 과부처럼."
+    },
+    {
+     "s": "HIPPOLYTA",
+     "en": "Four days will quickly steep themselves in night;\nFour nights will quickly dream away the time;\nAnd then the moon, like to a silver bow\nNew bent in heaven, shall behold the night\nOf our solemnities.",
+     "ko": "나흘 낮은 금세 밤 속에 잠기고\n나흘 밤은 금세 꿈결처럼 흘러갈 거예요.\n그러면 하늘에 새로 당긴\n은빛 활 같은 달이\n우리 혼례의 밤을 내려다보겠지요."
+    },
+    {
+     "dir": "Enter Egeus, Hermia, Lysander and Demetrius.",
+     "ko": "이지어스, 허미아, 라이샌더, 드미트리어스 등장."
+    },
+    {
+     "s": "EGEUS",
+     "en": "Happy be Theseus, our renownèd Duke!",
+     "ko": "이름 높으신 우리 공작 테세우스께 복이 있으시길!"
+    },
+    {
+     "s": "THESEUS",
+     "en": "Thanks, good Egeus. What's the news with thee?",
+     "ko": "고맙소, 이지어스. 무슨 일이오?"
+    },
+    {
+     "s": "EGEUS",
+     "en": "Full of vexation come I, with complaint\nAgainst my child, my daughter Hermia.\nStand forth, Demetrius. My noble lord,\nThis man hath my consent to marry her.\nStand forth, Lysander. And, my gracious Duke,\nThis man hath bewitch'd the bosom of my child.\nI beg the ancient privilege of Athens:\nAs she is mine I may dispose of her;\nWhich shall be either to this gentleman\nOr to her death, according to our law.",
+     "ko": "속이 끓어 찾아왔습니다. 제 자식,\n제 딸 허미아를 고발하러 왔습니다.\n드미트리어스, 앞으로 나서게. 공작님,\n이 사람에게 딸을 주기로 제가 허락했습니다.\n라이샌더, 자네도 나서게. 자비로운 공작님,\n이 자가 제 딸의 마음을 홀려 놓았습니다.\n그러니 아테네의 오랜 특권을 청하옵니다.\n제 딸은 제 것이니 제 뜻대로 처분할 수 있지요.\n곧 이 신사에게 시집보내든지,\n아니면 우리 법대로 죽음에 넘기든지 말입니다."
+    },
+    {
+     "s": "THESEUS",
+     "en": "What say you, Hermia? Be advis'd, fair maid.\nTo you your father should be as a god;\nDemetrius is a worthy gentleman.",
+     "ko": "허미아, 할 말이 있느냐? 잘 생각하거라, 아가씨.\n너에게 아버지는 신과 같은 분이어야 한다.\n드미트리어스는 훌륭한 젊은이다."
+    },
+    {
+     "s": "HERMIA",
+     "en": "So is Lysander.",
+     "ko": "라이샌더도 그렇습니다."
+    },
+    {
+     "s": "THESEUS",
+     "en": "In himself he is.\nBut in this kind, wanting your father's voice,\nThe other must be held the worthier.",
+     "ko": "그 사람 자체로는 그렇지.\n하지만 이 일에서는 아버지의 허락이 없으니\n다른 쪽을 더 낫다고 보아야 한다."
+    },
+    {
+     "s": "HERMIA",
+     "en": "I would my father look'd but with my eyes.",
+     "ko": "아버지께서 제 눈으로 보아 주신다면 좋으련만."
+    },
+    {
+     "s": "THESEUS",
+     "en": "Rather your eyes must with his judgment look.",
+     "ko": "오히려 네 눈이 아버지의 판단으로 보아야지."
+    },
+    {
+     "s": "HERMIA",
+     "en": "But I beseech your Grace that I may know\nThe worst that may befall me in this case,\nIf I refuse to wed Demetrius.",
+     "ko": "공작님, 여쭙고 싶습니다.\n제가 드미트리어스와의 혼인을 거절하면\n제게 닥칠 가장 나쁜 일이 무엇인지요."
+    },
+    {
+     "s": "THESEUS",
+     "en": "Either to die the death, or to abjure\nFor ever the society of men.\nTherefore, fair Hermia, question your desires,\nWhether, if you yield not to your father's choice,\nYou can endure the livery of a nun,\nFor aye to be in shady cloister mew'd,\nChanting faint hymns to the cold fruitless moon.",
+     "ko": "사형을 당하든지, 아니면\n평생 남자들과의 교제를 끊어야 한다.\n그러니 허미아, 네 마음에 물어보아라.\n아버지의 뜻을 따르지 않는다면\n수녀의 옷을 견딜 수 있겠느냐?\n그늘진 수도원에 영원히 갇혀\n차갑고 열매 없는 달을 향해 힘없는 찬송을 부르며 말이다."
+    },
+    {
+     "s": "HERMIA",
+     "en": "So will I grow, so live, so die, my lord,\nEre I will yield my virgin patent up\nUnto his lordship, whose unwishèd yoke\nMy soul consents not to give sovereignty.",
+     "ko": "그렇게 자라고, 그렇게 살다, 그렇게 죽겠습니다, 공작님.\n원치도 않는 멍에를 진 채\n제 영혼이 섬길 마음도 없는 저분에게\n처녀의 권리를 넘겨주느니 차라리 그러겠습니다."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "Relent, sweet Hermia; and, Lysander, yield\nThy crazèd title to my certain right.",
+     "ko": "마음을 돌려요, 허미아. 라이샌더, 자네도\n그 허술한 주장을 거두고 내 확실한 권리에 양보하게."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "You have her father's love, Demetrius.\nLet me have Hermia's. Do you marry him.\nDemetrius, I'll avouch it to his head,\nMade love to Nedar's daughter, Helena,\nAnd won her soul; and she, sweet lady, dotes,\nDevoutly dotes, dotes in idolatry,\nUpon this spotted and inconstant man.",
+     "ko": "자네는 아버님의 사랑을 받았잖나, 드미트리어스.\n허미아의 사랑은 내게 넘기고, 자네는 아버님하고 결혼하게.\n드미트리어스는, 면전에서라도 말하겠습니다만,\n네다의 딸 헬레나에게 사랑을 고백해\n그 마음을 얻었습니다. 그 가엾은 아가씨는\n이 얼룩지고 변덕스러운 사내를\n아직도 넋을 잃고, 우러르듯 사모하고 있습니다."
+    },
+    {
+     "s": "THESEUS",
+     "en": "For you, fair Hermia, look you arm yourself\nTo fit your fancies to your father's will,\nOr else the law of Athens yields you up\nTo death, or to a vow of single life.\nCome, my Hippolyta.\nDemetrius and Egeus, go along.",
+     "ko": "허미아, 너는 마음을 단단히 먹고\n네 사랑을 아버지 뜻에 맞추도록 하여라.\n그러지 않으면 아테네 법이 너를\n죽음이나 독신의 서약에 넘길 것이다.\n갑시다, 히폴리타.\n드미트리어스와 이지어스도 따라오시오."
+    },
+    {
+     "dir": "Exeunt all but Lysander and Hermia.",
+     "ko": "라이샌더와 허미아만 남고 모두 퇴장."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "How now, my love? Why is your cheek so pale?\nHow chance the roses there do fade so fast?",
+     "ko": "왜 그래요, 내 사랑? 뺨이 왜 이리 창백해요?\n거기 핀 장미가 어쩌다 이리 빨리 시들었소?"
+    },
+    {
+     "s": "HERMIA",
+     "en": "Belike for want of rain, which I could well\nBeteem them from the tempest of my eyes.",
+     "ko": "비가 모자라서겠지요. 그 비라면\n폭풍 같은 제 눈물로 넉넉히 줄 수 있는데."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Ay me! For aught that I could ever read,\nCould ever hear by tale or history,\nThe course of true love never did run smooth.\nBut either it was different in blood—",
+     "ko": "아아! 내가 읽은 어떤 책에서도,\n이야기나 역사로 들은 어떤 것에서도\n참된 사랑의 길은 순탄했던 적이 없었소.\n신분이 서로 다르거나—"
+    },
+    {
+     "s": "HERMIA",
+     "en": "O cross! Too high to be enthrall'd to low.",
+     "ko": "아, 괴로워라! 높은 이가 낮은 이에게 매이다니."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Or else misgraffèd in respect of years—",
+     "ko": "아니면 나이가 어긋나게 맺어졌거나—"
+    },
+    {
+     "s": "HERMIA",
+     "en": "O spite! Too old to be engag'd to young.",
+     "ko": "아, 얄궂어라! 늙은이가 젊은이와 약혼하다니."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Or else it stood upon the choice of friends—",
+     "ko": "아니면 집안 어른들이 짝을 정했거나—"
+    },
+    {
+     "s": "HERMIA",
+     "en": "O hell! to choose love by another's eyes!",
+     "ko": "아, 지옥이야! 남의 눈으로 사랑을 고르다니!"
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Or, if there were a sympathy in choice,\nWar, death, or sickness did lay siege to it,\nMaking it momentany as a sound,\nSwift as a shadow, short as any dream,\nBrief as the lightning in the collied night\nThat, in a spleen, unfolds both heaven and earth,\nAnd, ere a man hath power to say, 'Behold!'\nThe jaws of darkness do devour it up:\nSo quick bright things come to confusion.\nI have a widow aunt, a dowager\nOf great revenue, and she hath no child.\nFrom Athens is her house remote seven leagues,\nThere, gentle Hermia, may I marry thee,\nAnd to that place the sharp Athenian law\nCannot pursue us. If thou lovest me then,\nSteal forth thy father's house tomorrow night;\nAnd in the wood, a league without the town,\nThere will I stay for thee.",
+     "ko": "설령 서로 마음이 맞았다 해도\n전쟁이나 죽음이나 병이 사랑을 에워싸\n소리처럼 덧없고\n그림자처럼 빠르고 꿈처럼 짧게 만들어 버렸지.\n캄캄한 밤의 번개처럼,\n한순간 하늘과 땅을 환히 드러내지만\n사람이 '저것 봐!' 하고 말하기도 전에\n어둠의 아가리가 삼켜 버리는 번개처럼.\n그렇게 빛나는 것들은 순식간에 무너지고 마오.\n내게 과부가 된 이모가 한 분 계신데\n재산이 많고 자식이 없소.\n그 댁은 아테네에서 칠 리그 떨어져 있지.\n거기서라면, 허미아, 당신과 혼인할 수 있소.\n아테네의 가혹한 법도\n그곳까지는 쫓아오지 못하니까. 나를 사랑한다면\n내일 밤 아버님 집을 몰래 빠져나와요.\n성 밖 일 리그 떨어진 숲에서\n내가 기다리겠소."
+    },
+    {
+     "s": "HERMIA",
+     "en": "My good Lysander!\nI swear to thee by Cupid's strongest bow,\nBy his best arrow with the golden head,\nIn that same place thou hast appointed me,\nTomorrow truly will I meet with thee.",
+     "ko": "내 좋은 라이샌더!\n큐피드의 가장 센 활에 걸고,\n황금 촉이 달린 그의 가장 좋은 화살에 걸고,\n당신이 정한 바로 그곳에서\n내일 꼭 당신을 만나겠어요."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Keep promise, love. Look, here comes Helena.",
+     "ko": "약속 지켜요, 내 사랑. 저기 헬레나가 오네."
+    },
+    {
+     "dir": "Enter Helena.",
+     "ko": "헬레나 등장."
+    },
+    {
+     "s": "HERMIA",
+     "en": "God speed fair Helena! Whither away?",
+     "ko": "어여쁜 헬레나, 안녕! 어디 가니?"
+    },
+    {
+     "s": "HELENA",
+     "en": "Call you me fair? That fair again unsay.\nDemetrius loves your fair. O happy fair!\nO, teach me how you look, and with what art\nYou sway the motion of Demetrius' heart!",
+     "ko": "날 보고 어여쁘다고? 그 말 거둬.\n드미트리어스는 네 어여쁨을 사랑해. 아, 행복한 어여쁨이여!\n아, 가르쳐 줘, 어떤 눈길로, 무슨 재주로\n드미트리어스의 마음을 움직이는지!"
+    },
+    {
+     "s": "HERMIA",
+     "en": "I frown upon him, yet he loves me still.",
+     "ko": "얼굴을 찌푸려도 그는 날 사랑해."
+    },
+    {
+     "s": "HELENA",
+     "en": "O that your frowns would teach my smiles such skill!",
+     "ko": "아, 네 찌푸림이 내 미소에게 그 솜씨를 가르쳐 준다면!"
+    },
+    {
+     "s": "HERMIA",
+     "en": "The more I hate, the more he follows me.",
+     "ko": "내가 미워할수록 그는 더 따라와."
+    },
+    {
+     "s": "HELENA",
+     "en": "The more I love, the more he hateth me.",
+     "ko": "내가 사랑할수록 그는 더 날 미워해."
+    },
+    {
+     "s": "HERMIA",
+     "en": "Take comfort: he no more shall see my face;\nLysander and myself will fly this place.\nFarewell, sweet playfellow. Pray thou for us,\nAnd good luck grant thee thy Demetrius!",
+     "ko": "힘내. 그는 이제 내 얼굴을 못 볼 거야.\n라이샌더와 나는 이곳을 떠날 거거든.\n잘 있어, 다정한 내 소꿉친구. 우릴 위해 기도해 줘.\n너도 행운이 따라 드미트리어스를 얻기를!"
+    },
+    {
+     "dir": "Exeunt Hermia and Lysander.",
+     "ko": "허미아와 라이샌더 퇴장."
+    },
+    {
+     "s": "HELENA",
+     "en": "How happy some o'er other some can be!\nThrough Athens I am thought as fair as she.\nLove looks not with the eyes, but with the mind;\nAnd therefore is wing'd Cupid painted blind.\nI will go tell him of fair Hermia's flight.\nThen to the wood will he tomorrow night\nPursue her; and for this intelligence\nIf I have thanks, it is a dear expense.",
+     "ko": "어떤 사람은 다른 사람보다 어쩌면 이리도 행복할까!\n아테네에서는 나도 그 애만큼 예쁘다고들 하는데.\n사랑은 눈으로 보지 않고 마음으로 보니까.\n그래서 날개 달린 큐피드를 눈먼 아이로 그리는 거야.\n그 사람에게 가서 허미아가 달아난다고 알려 줘야지.\n그러면 내일 밤 그는 숲으로\n그 애를 쫓아가겠지. 이걸 알려 주고\n고맙다는 말을 듣는대도 비싼 대가를 치르는 셈이야."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "The course of true love never did run smooth.",
+     "ko": "참된 사랑의 길은 순탄했던 적이 없다.",
+     "note": "작품에서 가장 유명한 구절로, 오늘날에도 연애가 꼬일 때 속담처럼 쓴다. course는 '물길, 흐름'이라 run smooth(매끄럽게 흐르다)와 짝을 이룬다."
+    },
+    {
+     "en": "Love looks not with the eyes, but with the mind",
+     "ko": "사랑은 눈이 아니라 마음으로 본다",
+     "note": "헬레나의 독백. 사랑은 외모가 아니라 상상으로 상대를 바꿔 본다는 뜻이며, 뒤 줄 '그래서 큐피드는 눈먼 아이로 그린다'와 이어진다. 이 극 전체의 주제이기도 하다."
+    },
+    {
+     "en": "methinks / I would ...",
+     "ko": "~인 것 같다 / ~라면 좋겠다",
+     "note": "methinks는 'it seems to me'의 옛말. I would my father look'd ...의 I would는 'I wish'의 뜻으로 소원을 나타낸다."
+    },
+    {
+     "en": "thou / thee / thy / hast / doth",
+     "ko": "너 / 너를 / 너의 / have / does",
+     "note": "thou는 친한 사이나 아랫사람에게 쓰는 2인칭이고, 높일 때는 you를 쓴다. hast·doth처럼 thou나 3인칭과 어울리는 옛 동사형도 함께 익혀 두자."
+    },
+    {
+     "en": "Do you marry him.",
+     "ko": "자네가 그분과 결혼하게.",
+     "note": "'아버지의 사랑은 네가 받았으니 아버지와 결혼하라'는 라이샌더의 재치 있는 빈정거림이다. Do you ...는 명령문을 강조하는 옛 어순."
+    },
+    {
+     "en": "Whither away?",
+     "ko": "어디 가니?",
+     "note": "whither는 'to where'의 옛말. 'Where are you going?'에 해당하는 옛 인사말이다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "Athens. A room in a cottage.",
+   "place_ko": "아테네, 어느 오두막",
+   "summary": "아테네의 장인들이 공작의 결혼식 축하연에서 올릴 연극 「피라머스와 티스비」의 배역을 나눈다. 직조공 보텀은 모든 역을 다 하고 싶어 안달이다.",
+   "lines": [
+    {
+     "dir": "Enter Quince, Snug, Bottom, Flute and Snout.",
+     "ko": "퀸스, 스너그, 보텀, 플루트, 스나우트 등장."
+    },
+    {
+     "s": "QUINCE",
+     "en": "Is all our company here?",
+     "ko": "우리 단원 다 모였나?"
+    },
+    {
+     "s": "BOTTOM",
+     "en": "You were best to call them generally, man by man, according to the scrip.",
+     "ko": "명단대로 한 사람씩 '통틀어서' 불러 보는 게 제일 좋겠소."
+    },
+    {
+     "s": "QUINCE",
+     "en": "Marry, our play is The most lamentable comedy and most cruel death of Pyramus and Thisbe.\nAnswer, as I call you. Nick Bottom, the weaver.",
+     "ko": "자, 우리 연극은 「피라머스와 티스비의 가장 슬픈 희극과 가장 잔인한 죽음」일세.\n부르면 대답하게. 직조공 닉 보텀."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "Ready. Name what part I am for, and proceed.",
+     "ko": "여기! 내가 무슨 역인지 말하고 계속하게."
+    },
+    {
+     "s": "QUINCE",
+     "en": "You, Nick Bottom, are set down for Pyramus.",
+     "ko": "닉 보텀, 자네는 피라머스 역이야."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "What is Pyramus—a lover, or a tyrant?",
+     "ko": "피라머스가 뭔데? 연인이야, 폭군이야?"
+    },
+    {
+     "s": "QUINCE",
+     "en": "A lover, that kills himself most gallantly for love.",
+     "ko": "연인이지. 사랑 때문에 아주 멋지게 자결하는."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "That will ask some tears in the true performing of it. If I do it, let the audience look to their eyes. I will move storms; I will condole in some measure. To the rest—yet my chief humour is for a tyrant. I could play Ercles rarely, or a part to tear a cat in, to make all split.",
+     "ko": "그걸 제대로 하려면 눈물깨나 흘려야겠군. 내가 하면 관객들은 눈물 단속 좀 해야 할걸. 폭풍을 일으키고, 제법 구슬프게 울어 주지. 다음 사람— 그래도 내 장기는 폭군이야. 헤라클레스 같은 역은 기막히게 해낼 수 있지. 고양이를 찢어발길 듯, 무대가 쪼개지도록 고래고래 소리치는 역 말이야."
+    },
+    {
+     "s": "QUINCE",
+     "en": "Francis Flute, the bellows-mender.",
+     "ko": "풀무 수선공 프랜시스 플루트."
+    },
+    {
+     "s": "FLUTE",
+     "en": "Here, Peter Quince.",
+     "ko": "여기 있소, 피터 퀸스."
+    },
+    {
+     "s": "QUINCE",
+     "en": "Flute, you must take Thisbe on you.",
+     "ko": "플루트, 자네가 티스비를 맡게."
+    },
+    {
+     "s": "FLUTE",
+     "en": "What is Thisbe? A wandering knight?",
+     "ko": "티스비가 뭔데? 떠돌이 기사야?"
+    },
+    {
+     "s": "QUINCE",
+     "en": "It is the lady that Pyramus must love.",
+     "ko": "피라머스가 사랑해야 하는 아가씨지."
+    },
+    {
+     "s": "FLUTE",
+     "en": "Nay, faith, let not me play a woman. I have a beard coming.",
+     "ko": "아이고, 여자 역은 싫어. 나 수염 나기 시작했단 말이야."
+    },
+    {
+     "s": "QUINCE",
+     "en": "That's all one. You shall play it in a mask, and you may speak as small as you will.\nTom Snout, the tinker.",
+     "ko": "상관없어. 가면 쓰고 하면 되고, 목소리는 마음껏 가늘게 내면 돼.\n땜장이 톰 스나우트."
+    },
+    {
+     "s": "SNOUT",
+     "en": "Here, Peter Quince.",
+     "ko": "여기 있소, 피터 퀸스."
+    },
+    {
+     "s": "QUINCE",
+     "en": "Snug, the joiner, you, the lion's part. And, I hope here is a play fitted.",
+     "ko": "소목장 스너그, 자네는 사자 역. 이만하면 배역이 딱 맞게 짜였겠지."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "Let me play the lion too. I will roar that I will do any man's heart good to hear me. I will roar that I will make the Duke say 'Let him roar again, let him roar again.'",
+     "ko": "사자도 내가 하게 해 줘. 누구든 듣기만 하면 속이 다 후련하게 으르렁대 주지. 공작님이 '한 번 더 으르렁대게 하라, 한 번 더!' 하실 만큼 말이야."
+    },
+    {
+     "s": "QUINCE",
+     "en": "If you should do it too terribly, you would fright the Duchess and the ladies, that they would shriek; and that were enough to hang us all.",
+     "ko": "너무 무섭게 하면 공작부인과 귀부인들이 놀라서 비명을 지를 테고, 그러면 우리 모두 교수형감이야."
+    },
+    {
+     "s": "ALL",
+     "en": "That would hang us every mother's son.",
+     "ko": "그럼 우리 어미 자식 하나 빠짐없이 다 매달리겠네."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "But I will aggravate my voice so, that I will roar you as gently as any sucking dove; I will roar you an 'twere any nightingale.",
+     "ko": "그렇다면 목소리를 '키워서' 젖먹이 비둘기처럼 부드럽게 으르렁대 주지. 나이팅게일처럼 으르렁대 주겠네."
+    },
+    {
+     "s": "QUINCE",
+     "en": "But, masters, here are your parts, and I am to entreat you, request you, and desire you, to con them by tomorrow night; and meet me in the palace wood, a mile without the town, by moonlight; there will we rehearse.",
+     "ko": "자, 여러분, 여기 각자 대본이 있네. 부탁하고, 요청하고, 바라건대 내일 밤까지 외워 오게. 그리고 달밤에 성 밖 일 마일, 궁전 숲에서 만나세. 거기서 연습하는 거야."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "We will meet, and there we may rehearse most obscenely and courageously. Take pains, be perfect; adieu.",
+     "ko": "만나세. 거기서 아주 '외설스럽게', 용감하게 연습하자고. 애써서 완벽하게 외워 오게. 그럼 안녕."
+    },
+    {
+     "s": "QUINCE",
+     "en": "At the Duke's oak we meet.",
+     "ko": "공작님의 참나무에서 만나는 거야."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "generally / aggravate / obscenely",
+     "ko": "말을 잘못 쓰는 보텀",
+     "note": "보텀은 유식한 척하다가 단어를 엉뚱하게 쓴다. generally(통틀어)는 severally(한 사람씩), aggravate(키우다)는 moderate(누그러뜨리다), obscenely(외설스럽게)는 seemly(점잖게)쯤을 말하려던 것이다. 이런 말실수를 malapropism이라 한다."
+    },
+    {
+     "en": "Marry",
+     "ko": "자, 글쎄, 정말이지",
+     "note": "'결혼하다'가 아니라 성모 마리아(Mary)에 맹세하던 감탄사. 'well, indeed'처럼 말을 꺼낼 때 쓴다."
+    },
+    {
+     "en": "a part to tear a cat in, to make all split",
+     "ko": "고래고래 소리치는 역",
+     "note": "과장된 연기로 무대를 쪼갤 듯 날뛰는 배역을 뜻하는 당시 배우들의 관용 표현이다."
+    },
+    {
+     "en": "every mother's son",
+     "ko": "한 사람도 빠짐없이",
+     "note": "'어머니의 아들 모두'란 뜻의 관용구로, 지금도 every mother's son으로 쓴다."
+    },
+    {
+     "en": "an 'twere",
+     "ko": "마치 ~인 것처럼",
+     "note": "an은 if, 'twere는 it were의 줄임. 'as if it were'의 뜻이다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 1,
+   "place": "A wood near Athens.",
+   "place_ko": "아테네 근처의 숲",
+   "summary": "요정 왕 오베론과 여왕 티타니아가 인도 소년을 두고 다툰다. 오베론은 퍽에게 사랑의 묘약이 든 꽃을 가져오게 하고, 드미트리어스를 쫓아다니는 헬레나를 엿보고는 그녀를 도와주기로 한다.",
+   "lines": [
+    {
+     "dir": "Enter a Fairy at one door, and Puck at another.",
+     "ko": "한쪽 문으로 요정 하나가, 다른 쪽 문으로 퍽이 등장."
+    },
+    {
+     "s": "PUCK",
+     "en": "How now, spirit! Whither wander you?",
+     "ko": "이봐, 요정! 어디로 떠도는 중이야?"
+    },
+    {
+     "s": "FAIRY",
+     "en": "Over hill, over dale,\nThorough bush, thorough brier,\nOver park, over pale,\nThorough flood, thorough fire,\nI do wander everywhere,\nSwifter than the moon's sphere;\nAnd I serve the Fairy Queen,\nTo dew her orbs upon the green.\nOur Queen and all her elves come here anon.",
+     "ko": "언덕 넘고 골짜기 넘고\n덤불 지나 가시밭 지나\n동산 넘고 울타리 넘고\n물을 지나 불을 지나\n어디든지 나는 떠돌아,\n달님 도는 것보다 빠르게.\n나는 요정 여왕님을 모시고\n풀밭의 요정 고리에 이슬을 뿌린다네.\n여왕님과 요정들이 곧 이리 오실 거야."
+    },
+    {
+     "s": "PUCK",
+     "en": "The King doth keep his revels here tonight;\nTake heed the Queen come not within his sight,\nFor Oberon is passing fell and wrath,\nBecause that she, as her attendant, hath\nA lovely boy, stol'n from an Indian king;\nShe never had so sweet a changeling.",
+     "ko": "오늘 밤 여기서 임금님이 잔치를 여셔.\n여왕님이 임금님 눈에 띄지 않게 조심해.\n오베론 님은 지금 몹시 사납고 화가 나 계시거든.\n여왕님이 인도 왕에게서 훔쳐 온\n어여쁜 사내아이를 시종으로 데리고 계시는데\n그렇게 귀여운 바꿔치기 아이는 처음이래."
+    },
+    {
+     "s": "FAIRY",
+     "en": "Either I mistake your shape and making quite,\nOr else you are that shrewd and knavish sprite\nCall'd Robin Goodfellow. Are not you he?",
+     "ko": "내가 생김새를 아주 잘못 본 게 아니라면\n너는 그 영악하고 장난꾸러기인 요정,\n로빈 굿펠로구나. 너 그 녀석 맞지?"
+    },
+    {
+     "s": "PUCK",
+     "en": "Thou speak'st aright;\nI am that merry wanderer of the night.\nI jest to Oberon, and make him smile.\nBut room, fairy. Here comes Oberon.",
+     "ko": "제대로 봤어.\n내가 바로 그 밤의 유쾌한 떠돌이야.\n오베론 님께 농담을 해서 웃게 해 드리지.\n그런데 비켜, 요정. 오베론 님이 오신다."
+    },
+    {
+     "dir": "Enter Oberon at one door, with his Train, and Titania at another, with hers.",
+     "ko": "오베론이 수행원들과 한쪽 문으로, 티타니아가 수행원들과 다른 쪽 문으로 등장."
+    },
+    {
+     "s": "OBERON",
+     "en": "Ill met by moonlight, proud Titania.",
+     "ko": "달빛 아래 반갑지 않은 만남이로군, 오만한 티타니아."
+    },
+    {
+     "s": "TITANIA",
+     "en": "What, jealous Oberon! Fairies, skip hence;\nI have forsworn his bed and company.",
+     "ko": "어머, 질투쟁이 오베론! 요정들아, 저리 가자.\n난 저이의 잠자리도, 곁에 있는 것도 끊기로 맹세했어."
+    },
+    {
+     "s": "OBERON",
+     "en": "Tarry, rash wanton; am not I thy lord?",
+     "ko": "기다려, 이 성급한 말괄량이. 내가 당신 남편 아니오?"
+    },
+    {
+     "s": "TITANIA",
+     "en": "Then I must be thy lady.\nThese are the forgeries of jealousy:\nAnd never, since the middle summer's spring,\nMet we on hill, in dale, forest, or mead,\nBut with thy brawls thou hast disturb'd our sport.\nThe seasons alter: hoary-headed frosts\nFall in the fresh lap of the crimson rose;\nAnd this same progeny of evils comes\nFrom our debate, from our dissension;\nWe are their parents and original.",
+     "ko": "그럼 나도 당신 아내여야겠지요.\n다 질투가 지어낸 거짓말이에요.\n한여름이 시작된 뒤로 우리가\n언덕에서, 골짜기에서, 숲이나 풀밭에서 만날 때마다\n당신은 소란을 피워 우리 놀이를 망쳐 놓았지요.\n그래서 계절이 뒤바뀌었어요. 흰 머리 서리가\n붉은 장미의 싱싱한 품에 내려앉는답니다.\n이 모든 재앙의 자손은\n우리의 말다툼, 우리의 불화에서 나왔어요.\n우리가 그 부모요, 근원이에요."
+    },
+    {
+     "s": "OBERON",
+     "en": "Do you amend it, then. It lies in you.\nWhy should Titania cross her Oberon?\nI do but beg a little changeling boy\nTo be my henchman.",
+     "ko": "그럼 당신이 바로잡으시오. 당신 손에 달렸소.\n티타니아가 왜 오베론을 거스르는 거요?\n나는 그저 그 바꿔치기 꼬마를\n내 시동으로 달라는 것뿐이오."
+    },
+    {
+     "s": "TITANIA",
+     "en": "Set your heart at rest;\nThe fairyland buys not the child of me.\nHis mother was a vot'ress of my order,\nBut she, being mortal, of that boy did die;\nAnd for her sake do I rear up her boy,\nAnd for her sake I will not part with him.",
+     "ko": "마음 푹 놓으세요.\n요정 나라를 다 준대도 그 아이는 안 팔아요.\n그 애 어머니는 나를 섬기던 신도였어요.\n하지만 인간이라 그 아이를 낳다 죽었지요.\n그녀를 위해 내가 그 아이를 기르고,\n그녀를 위해 그 아이를 내주지 않을 거예요."
+    },
+    {
+     "s": "OBERON",
+     "en": "Give me that boy and I will go with thee.",
+     "ko": "그 아이를 주면 당신과 함께 가리다."
+    },
+    {
+     "s": "TITANIA",
+     "en": "Not for thy fairy kingdom. Fairies, away.\nWe shall chide downright if I longer stay.",
+     "ko": "당신 요정 왕국을 다 준대도 안 돼요. 요정들아, 가자.\n더 있다가는 정말 크게 싸우겠어."
+    },
+    {
+     "dir": "Exit Titania with her Train.",
+     "ko": "티타니아, 수행원들과 함께 퇴장."
+    },
+    {
+     "s": "OBERON",
+     "en": "Well, go thy way. Thou shalt not from this grove\nTill I torment thee for this injury.—\nMy gentle Puck, come hither.\nYet mark'd I where the bolt of Cupid fell:\nIt fell upon a little western flower,\nBefore milk-white, now purple with love's wound,\nAnd maidens call it love-in-idleness.\nFetch me that flower, the herb I showed thee once:\nThe juice of it on sleeping eyelids laid\nWill make or man or woman madly dote\nUpon the next live creature that it sees.\nFetch me this herb, and be thou here again\nEre the leviathan can swim a league.",
+     "ko": "그래, 마음대로 가시오. 이 모욕의 값을 치르게 하기 전엔\n이 숲을 떠나지 못할 거요.—\n내 귀여운 퍽, 이리 오너라.\n언젠가 나는 큐피드의 화살이 떨어진 곳을 보아 두었다.\n서쪽의 작은 꽃 위에 떨어졌는데\n본래 우윳빛이던 꽃이 사랑의 상처로 보랏빛이 되었다.\n처녀들은 그 꽃을 '사랑의 한숨꽃'이라 부르지.\n전에 보여 준 그 꽃을 가져오너라.\n그 즙을 잠든 눈꺼풀에 바르면\n남자든 여자든 눈을 떠서 처음 보는\n살아 있는 것에 미친 듯이 반하게 된다.\n그 풀을 가져와라. 고래가 일 리그를 헤엄치기 전에\n돌아와야 한다."
+    },
+    {
+     "s": "PUCK",
+     "en": "I'll put a girdle round about the earth\nIn forty minutes.",
+     "ko": "사십 분이면 지구를 한 바퀴\n허리띠처럼 휘감고 오겠습니다."
+    },
+    {
+     "dir": "Exit Puck.",
+     "ko": "퍽 퇴장."
+    },
+    {
+     "s": "OBERON",
+     "en": "Having once this juice,\nI'll watch Titania when she is asleep,\nAnd drop the liquor of it in her eyes:\nThe next thing then she waking looks upon\nShe shall pursue it with the soul of love.\nI'll make her render up her page to me.",
+     "ko": "이 즙을 손에 넣으면\n티타니아가 잠들 때를 기다렸다가\n그 눈에 떨어뜨려야지.\n그러면 깨어나 처음 보는 것이\n온 마음을 다해 그걸 쫓아다니겠지.\n그사이에 그 시동을 내게 넘기게 만들 테다."
+    },
+    {
+     "dir": "Oberon stands aside, invisible. Enter Demetrius, Helena following him.",
+     "ko": "오베론은 모습을 감추고 한쪽에 선다. 드미트리어스 등장. 헬레나가 뒤따른다."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "I love thee not, therefore pursue me not.\nWhere is Lysander and fair Hermia?\nThe one I'll slay, the other slayeth me.\nHence, get thee gone, and follow me no more.",
+     "ko": "난 당신을 사랑하지 않아. 그러니 따라오지 마.\n라이샌더와 어여쁜 허미아는 어디 있지?\n한 놈은 내가 죽이고, 다른 한 사람은 날 죽이는구나.\n저리 가. 더는 따라오지 마."
+    },
+    {
+     "s": "HELENA",
+     "en": "And even for that do I love you the more.\nI am your spaniel; and, Demetrius,\nThe more you beat me, I will fawn on you.\nUse me but as your spaniel, spurn me, strike me,\nNeglect me, lose me; only give me leave,\nUnworthy as I am, to follow you.",
+     "ko": "바로 그래서 더 사랑하는 거예요.\n난 당신의 스패니얼 강아지예요. 드미트리어스,\n당신이 때릴수록 나는 더 꼬리를 칠 거예요.\n나를 강아지처럼 대해요. 걷어차고, 때리고,\n본체만체하고, 내버려요. 다만 허락해 줘요,\n보잘것없는 나지만 당신을 따라가는 것만은."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "Tempt not too much the hatred of my spirit;\nFor I am sick when I do look on thee.",
+     "ko": "내 증오를 너무 건드리지 마.\n당신을 보기만 해도 속이 메스꺼우니까."
+    },
+    {
+     "s": "HELENA",
+     "en": "And I am sick when I look not on you.",
+     "ko": "나는 당신을 보지 못하면 병이 나요."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "I will not stay thy questions. Let me go,\nOr if thou follow me, do not believe\nBut I shall do thee mischief in the wood.",
+     "ko": "당신 말 더는 못 들어 주겠어. 날 보내 줘.\n계속 따라온다면, 이 숲에서\n내가 당신을 해칠지도 모른다는 걸 알아 둬."
+    },
+    {
+     "s": "HELENA",
+     "en": "Ay, in the temple, in the town, the field,\nYou do me mischief. Fie, Demetrius!\nYour wrongs do set a scandal on my sex.\nWe cannot fight for love as men may do.\nWe should be woo'd, and were not made to woo.",
+     "ko": "그래요, 신전에서도, 마을에서도, 들판에서도\n당신은 날 해치고 있어요. 부끄러운 줄 알아요, 드미트리어스!\n당신의 못된 짓이 우리 여자들을 웃음거리로 만들어요.\n우리는 남자들처럼 사랑을 위해 싸울 수 없어요.\n구애를 받아야지, 구애하라고 태어나진 않았으니까요."
+    },
+    {
+     "dir": "Exit Demetrius.",
+     "ko": "드미트리어스 퇴장."
+    },
+    {
+     "s": "HELENA",
+     "en": "I'll follow thee, and make a heaven of hell,\nTo die upon the hand I love so well.",
+     "ko": "따라가겠어요. 이 지옥을 천국으로 만들겠어요.\n그토록 사랑하는 손에 죽는다면."
+    },
+    {
+     "dir": "Exit Helena.",
+     "ko": "헬레나 퇴장."
+    },
+    {
+     "dir": "Enter Puck.",
+     "ko": "퍽 등장."
+    },
+    {
+     "s": "OBERON",
+     "en": "Hast thou the flower there? Welcome, wanderer.",
+     "ko": "꽃을 가져왔느냐? 잘 왔다, 떠돌이야."
+    },
+    {
+     "s": "PUCK",
+     "en": "Ay, there it is.",
+     "ko": "예, 여기 있습니다."
+    },
+    {
+     "s": "OBERON",
+     "en": "I pray thee give it me.\nI know a bank where the wild thyme blows,\nWhere oxlips and the nodding violet grows,\nQuite over-canopied with luscious woodbine,\nWith sweet musk-roses, and with eglantine.\nThere sleeps Titania sometime of the night,\nLull'd in these flowers with dances and delight;\nTake thou some of it, and seek through this grove:\nA sweet Athenian lady is in love\nWith a disdainful youth. Anoint his eyes;\nBut do it when the next thing he espies\nMay be the lady. Thou shalt know the man\nBy the Athenian garments he hath on.",
+     "ko": "어서 이리 다오.\n나는 야생 백리향이 피어나는 둔덕을 안다.\n앵초와 고개 숙인 제비꽃이 자라고\n향기로운 인동덩굴이\n달콤한 사향장미, 들장미와 함께 지붕처럼 덮인 곳.\n티타니아는 밤이면 가끔 그곳에서\n춤과 즐거움에 겨워 꽃 속에 잠들지.\n너도 좀 가지고 이 숲을 뒤져 보아라.\n어여쁜 아테네 아가씨가\n쌀쌀맞은 젊은이를 사랑하고 있다. 그 녀석 눈에 발라라.\n다만 그가 눈을 떠서 처음 볼 것이\n그 아가씨가 되도록 해야 한다. 그 사내는\n아테네 옷차림을 보면 알 수 있을 게다."
+    },
+    {
+     "s": "PUCK",
+     "en": "Fear not, my lord, your servant shall do so.",
+     "ko": "걱정 마십시오, 임금님. 분부대로 하겠습니다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Ill met by moonlight, proud Titania.",
+     "ko": "달빛 아래 반갑지 않은 만남이로군.",
+     "note": "인사말 'Well met(잘 만났다)'을 뒤집은 표현. 요정 부부의 다툼을 여는 유명한 첫 대사다."
+    },
+    {
+     "en": "I'll put a girdle round about the earth / In forty minutes.",
+     "ko": "사십 분이면 지구를 한 바퀴 돌겠습니다.",
+     "note": "girdle은 허리띠. 지구에 허리띠를 두르듯 한 바퀴 돈다는 뜻으로, 퍽의 빠르기를 자랑하는 유명한 대사다."
+    },
+    {
+     "en": "love-in-idleness",
+     "ko": "팬지(삼색제비꽃)의 옛 이름",
+     "note": "'괜히 하는 사랑'이란 뜻이 담긴 이름이다. 극에서는 큐피드의 화살을 맞아 사랑의 묘약이 된 꽃으로 나온다."
+    },
+    {
+     "en": "I know a bank where the wild thyme blows",
+     "ko": "야생 백리향이 피어나는 둔덕을 안다",
+     "note": "오베론의 아름다운 꽃 목록 대사. blows는 '불다'가 아니라 '꽃이 피다'라는 옛 뜻이다."
+    },
+    {
+     "en": "I am your spaniel",
+     "ko": "나는 당신의 스패니얼 강아지예요",
+     "note": "스패니얼은 주인에게 충성스러운 사냥개다. 헬레나는 '때릴수록 더 꼬리를 친다'며 자신을 개에 빗대어, 짝사랑의 비참함을 과장되게 드러낸다."
+    },
+    {
+     "en": "Whither / Thorough / anon",
+     "ko": "어디로 / ~을 지나 / 곧",
+     "note": "thorough는 through의 옛 형태로, 운율에 맞춰 두 음절로 읽는다. anon은 'soon, shortly'의 뜻."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 2,
+   "place": "Another part of the wood.",
+   "place_ko": "숲의 다른 곳",
+   "summary": "오베론은 잠든 티타니아의 눈에 꽃즙을 바른다. 퍽은 라이샌더를 드미트리어스로 착각해 그의 눈에 즙을 바르고, 깨어난 라이샌더는 헬레나에게 반해 허미아를 버리고 떠난다.",
+   "lines": [
+    {
+     "dir": "Enter Titania with her Train. She lies down, and the Fairies sing.",
+     "ko": "티타니아, 수행 요정들과 함께 등장. 티타니아가 눕자 요정들이 노래한다."
+    },
+    {
+     "s": "FAIRY",
+     "en": "You spotted snakes with double tongue,\nThorny hedgehogs, be not seen;\nNewts and blind-worms do no wrong,\nCome not near our Fairy Queen.",
+     "ko": "혀가 둘로 갈라진 얼룩뱀아,\n가시 돋친 고슴도치야, 나오지 마라.\n도롱뇽아, 장님도마뱀아, 해코지 말고\n우리 요정 여왕님 곁에 오지 마라."
+    },
+    {
+     "s": "ALL",
+     "en": "Philomel, with melody,\nSing in our sweet lullaby:\nLulla, lulla, lullaby; lulla, lulla, lullaby.\nNever harm, nor spell, nor charm,\nCome our lovely lady nigh;\nSo good night, with lullaby.",
+     "ko": "나이팅게일아, 고운 가락으로\n우리 자장가에 함께 노래하렴.\n자장, 자장, 자장가, 자장, 자장, 자장가.\n어떤 해코지도, 주문도, 마법도\n우리 고운 여왕님 곁에 오지 말기를.\n자, 잘 자요, 자장가와 함께."
+    },
+    {
+     "dir": "Exeunt Fairies. Titania sleeps. Enter Oberon.",
+     "ko": "요정들 퇴장. 티타니아 잠든다. 오베론 등장."
+    },
+    {
+     "s": "OBERON",
+     "en": "What thou seest when thou dost wake,\nDo it for thy true love take;\nLove and languish for his sake.\nIn thy eye that shall appear\nWhen thou wak'st, it is thy dear.\nWake when some vile thing is near.",
+     "ko": "깨어나서 무엇을 보든\n그것을 참된 사랑으로 여겨라.\n그를 사랑하고 그리워 애태워라.\n깨어날 때 네 눈에 보이는 것,\n그것이 바로 네 님이다.\n흉측한 것이 곁에 있을 때 깨어나라."
+    },
+    {
+     "dir": "He squeezes the flower on Titania's eyelids, and exits. Enter Lysander and Hermia.",
+     "ko": "티타니아의 눈꺼풀에 꽃즙을 짜 넣고 퇴장. 라이샌더와 허미아 등장."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Fair love, you faint with wand'ring in the wood.\nAnd, to speak troth, I have forgot our way.\nWe'll rest us, Hermia, if you think it good,\nAnd tarry for the comfort of the day.",
+     "ko": "사랑하는 이여, 숲속을 헤매느라 지쳤구려.\n사실을 말하자면, 나도 길을 잃었소.\n괜찮다면 여기서 쉬어 갑시다, 허미아.\n날이 밝아 올 때까지 기다리기로 해요."
+    },
+    {
+     "s": "HERMIA",
+     "en": "Be it so, Lysander: find you out a bed,\nFor I upon this bank will rest my head.",
+     "ko": "그래요, 라이샌더. 당신은 잠자리를 찾아요.\n나는 이 둔덕에 머리를 누일게요."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "One turf shall serve as pillow for us both;\nOne heart, one bed, two bosoms, and one troth.",
+     "ko": "잔디 한 자락이면 우리 둘의 베개로 충분하오.\n한마음, 한 잠자리, 두 가슴에 한 언약."
+    },
+    {
+     "s": "HERMIA",
+     "en": "Nay, good Lysander; for my sake, my dear,\nLie further off yet, do not lie so near.\nSo far be distant; and good night, sweet friend:\nThy love ne'er alter till thy sweet life end!",
+     "ko": "안 돼요, 라이샌더. 나를 위해서, 내 사랑,\n좀 더 떨어져 누워요, 그렇게 가까이 말고요.\n그만큼만 떨어져요. 잘 자요, 내 사랑.\n당신 생명이 다할 때까지 그 사랑 변치 않기를!"
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Amen, amen, to that fair prayer say I;\nAnd then end life when I end loyalty!\nHere is my bed. Sleep give thee all his rest!",
+     "ko": "아멘, 아멘, 그 고운 기도에 나도 아멘이오.\n내 사랑이 끝나는 날 내 목숨도 끝나기를!\n여기가 내 잠자리요. 잠이 당신에게 온갖 안식을 주기를!"
+    },
+    {
+     "dir": "They sleep. Enter Puck.",
+     "ko": "두 사람 잠든다. 퍽 등장."
+    },
+    {
+     "s": "PUCK",
+     "en": "Through the forest have I gone,\nBut Athenian found I none,\nNight and silence! Who is here?\nWeeds of Athens he doth wear:\nThis is he, my master said,\nDespisèd the Athenian maid;\nChurl, upon thy eyes I throw\nAll the power this charm doth owe;\nSo awake when I am gone;\nFor I must now to Oberon.",
+     "ko": "숲을 온통 헤매고 다녔지만\n아테네 사람은 하나도 못 찾았네.\n밤이로다, 고요하구나! 여기 누구지?\n아테네 옷을 입었네.\n이 녀석이구나, 임금님 말씀대로\n아테네 아가씨를 업신여긴 놈이.\n이 무뢰한아, 네 눈에\n이 마법의 힘을 몽땅 뿌려 주마.\n내가 가고 나면 깨어나거라.\n나는 이제 오베론 님께 가야 하니까."
+    },
+    {
+     "dir": "Exit. Enter Demetrius and Helena, running.",
+     "ko": "퍽 퇴장. 드미트리어스와 헬레나가 달려 들어온다."
+    },
+    {
+     "s": "HELENA",
+     "en": "Stay, though thou kill me, sweet Demetrius.",
+     "ko": "멈춰요, 날 죽여도 좋으니, 드미트리어스."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "I charge thee, hence, and do not haunt me thus.",
+     "ko": "명령이야, 저리 가. 이렇게 졸졸 따라다니지 마."
+    },
+    {
+     "s": "HELENA",
+     "en": "O, wilt thou darkling leave me? Do not so.",
+     "ko": "아, 이 어둠 속에 날 버리고 가요? 그러지 마요."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "Stay, on thy peril; I alone will go.",
+     "ko": "남든지 말든지 알아서 해. 난 혼자 가겠어."
+    },
+    {
+     "dir": "Exit Demetrius.",
+     "ko": "드미트리어스 퇴장."
+    },
+    {
+     "s": "HELENA",
+     "en": "O, I am out of breath in this fond chase!\nThe more my prayer, the lesser is my grace.\nBut who is here? Lysander, on the ground!\nDead or asleep? I see no blood, no wound.\nLysander, if you live, good sir, awake.",
+     "ko": "아, 이 어리석은 뒤쫓기에 숨이 차.\n애원할수록 받는 사랑은 줄어들기만 하네.\n그런데 여기 누구지? 라이샌더가 땅바닥에!\n죽었나, 잠들었나? 피도 상처도 안 보이는데.\n라이샌더, 살아 있다면 일어나세요."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "And run through fire I will for thy sweet sake.\nTransparent Helena! Nature shows art,\nThat through thy bosom makes me see thy heart.\nWhere is Demetrius? O, how fit a word\nIs that vile name to perish on my sword!",
+     "ko": "그대를 위해서라면 불 속이라도 뛰어들겠소.\n투명한 헬레나! 자연이 솜씨를 부려\n그대 가슴 너머로 그대 마음을 보여 주는구려.\n드미트리어스는 어디 있소? 아, 그 더러운 이름은\n내 칼에 맞아 죽기에 딱 알맞은 이름이지!"
+    },
+    {
+     "s": "HELENA",
+     "en": "Do not say so, Lysander, say not so.\nWhat though he love your Hermia? Lord, what though?\nYet Hermia still loves you. Then be content.",
+     "ko": "그런 말 마세요, 라이샌더, 그러지 마세요.\n그가 당신의 허미아를 사랑한들 어때요? 그게 뭐 어때서요?\n허미아는 여전히 당신을 사랑하잖아요. 그러니 만족하세요."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Content with Hermia? No, I do repent\nThe tedious minutes I with her have spent.\nNot Hermia, but Helena I love.\nWho will not change a raven for a dove?",
+     "ko": "허미아로 만족하라고? 아니오, 나는 후회하오,\n그녀와 보낸 지루한 시간들을.\n내가 사랑하는 건 허미아가 아니라 헬레나요.\n까마귀를 비둘기와 바꾸지 않을 사람이 어디 있겠소?"
+    },
+    {
+     "s": "HELENA",
+     "en": "Wherefore was I to this keen mockery born?\nWhen at your hands did I deserve this scorn?\nBut fare you well; perforce I must confess,\nI thought you lord of more true gentleness.",
+     "ko": "내가 왜 이런 지독한 조롱을 받으려고 태어났지?\n내가 언제 당신한테 이런 멸시를 받을 짓을 했나요?\n그럼 잘 있어요. 솔직히 말하자면\n당신은 좀 더 점잖은 분인 줄 알았어요."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "헬레나 퇴장."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "She sees not Hermia. Hermia, sleep thou there,\nAnd never mayst thou come Lysander near!\nAnd, all my powers, address your love and might\nTo honour Helen, and to be her knight!",
+     "ko": "헬레나는 허미아를 못 봤구나. 허미아, 거기서 자고 있어라.\n다시는 라이샌더 곁에 오지 마라!\n내 모든 힘이여, 사랑과 기운을 다 바쳐\n헬레나를 받들고 그녀의 기사가 되어라!"
+    },
+    {
+     "dir": "Exit.",
+     "ko": "라이샌더 퇴장."
+    },
+    {
+     "s": "HERMIA",
+     "en": "Help me, Lysander, help me! Do thy best\nTo pluck this crawling serpent from my breast!\nAy me, for pity! What a dream was here!\nLysander, look how I do quake with fear.\nLysander! What, removed? Lysander! lord!\nWhat, out of hearing? Gone? No sound, no word?\nEither death or you I'll find immediately.",
+     "ko": "도와줘요, 라이샌더, 도와줘요! 어서\n내 가슴에서 이 기어 다니는 뱀을 떼어 내 줘요!\n아, 가엾어라! 이게 무슨 꿈이람!\n라이샌더, 봐요, 무서워서 이렇게 떨고 있어요.\n라이샌더! 어머, 가 버렸어? 라이샌더! 여보!\n안 들려요? 가 버렸나요? 아무 소리도, 대답도 없어?\n당장 당신을 찾든지, 아니면 죽음을 찾겠어요."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "허미아 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Lulla, lulla, lullaby",
+     "ko": "자장, 자장, 자장가",
+     "note": "lullaby(자장가)는 아기를 재울 때 내는 소리 'lulla'에서 나온 말이다. 요정들의 자장가는 노래로 부르는 장면이다."
+    },
+    {
+     "en": "troth",
+     "ko": "진실, 언약",
+     "note": "truth의 옛 형태. to speak troth는 '사실대로 말하면', one troth는 '하나의 굳은 약속'이다. betroth(약혼하다)도 같은 뿌리다."
+    },
+    {
+     "en": "Who will not change a raven for a dove?",
+     "ko": "까마귀를 비둘기와 바꾸지 않을 사람이 있으랴?",
+     "note": "검은 머리의 허미아를 까마귀에, 흰 피부의 헬레나를 비둘기에 견준 말이다. 꽃즙 때문에 하루아침에 마음이 뒤집힌 라이샌더의 말이라 관객에게는 우습게 들린다."
+    },
+    {
+     "en": "Wherefore",
+     "ko": "왜",
+     "note": "wherefore는 'where(어디)'가 아니라 'why(왜)'다. Wherefore was I ... born?은 '내가 왜 ~하려고 태어났나?'라는 뜻."
+    },
+    {
+     "en": "darkling",
+     "ko": "어둠 속에서",
+     "note": "'어둠 속에(in the dark)'라는 뜻의 옛 부사. 시적인 말로 지금도 가끔 쓴다."
+    },
+    {
+     "en": "Ay me",
+     "ko": "아아, 가엾어라",
+     "note": "슬픔이나 놀람을 나타내는 옛 감탄사로, 'Oh dear!'나 'Alas!'와 비슷하다. 악몽에서 깬 허미아가 외치는 말이다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 1,
+   "place": "The wood. Titania lying asleep.",
+   "place_ko": "숲, 티타니아가 잠들어 있다",
+   "summary": "장인들이 숲에서 연극 연습을 하는데, 퍽이 보텀의 머리를 당나귀 머리로 바꿔 놓는다. 동료들은 기겁해 달아나고, 노랫소리에 깨어난 티타니아는 당나귀 머리 보텀에게 첫눈에 반한다.",
+   "lines": [
+    {
+     "dir": "Enter Bottom, Quince, Snout, Snug and Flute.",
+     "ko": "보텀, 퀸스, 스나우트, 스너그, 플루트 등장."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "Are we all met?",
+     "ko": "다들 모였나?"
+    },
+    {
+     "s": "QUINCE",
+     "en": "Pat, pat; and here's a marvellous convenient place for our rehearsal. This green plot shall be our stage, this hawthorn brake our tiring-house.",
+     "ko": "딱 맞춰 왔지. 여기 연습하기에 기막히게 좋은 장소가 있네. 이 풀밭이 무대고, 이 산사나무 덤불이 분장실이야."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "There are things in this comedy of Pyramus and Thisbe that will never please. First, Pyramus must draw a sword to kill himself; which the ladies cannot abide. How answer you that?",
+     "ko": "이 「피라머스와 티스비」라는 희극에는 절대 좋은 소리 못 들을 대목이 있어. 우선 피라머스가 자결하려고 칼을 빼야 하는데, 귀부인들이 그걸 못 견딜 거야. 그건 어떻게 할 텐가?"
+    },
+    {
+     "s": "SNOUT",
+     "en": "By'r lakin, a parlous fear.",
+     "ko": "성모님 맙소사, 그거 참 큰일이로군."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "Not a whit; I have a device to make all well. Write me a prologue, and let the prologue seem to say we will do no harm with our swords, and that Pyramus is not killed indeed; and for the more better assurance, tell them that I Pyramus am not Pyramus but Bottom the weaver. This will put them out of fear.",
+     "ko": "천만에. 다 잘되게 할 묘안이 있지. 서막을 하나 써서, 우리는 칼로 아무도 해치지 않고 피라머스도 정말 죽는 게 아니라고 말하게 하는 거야. 더더욱 확실하게 하려면 나 피라머스는 피라머스가 아니라 직조공 보텀이라고 일러 주고. 그러면 안심할 거야."
+    },
+    {
+     "s": "QUINCE",
+     "en": "Well, it shall be so.\nCome, sit down, every mother's son, and rehearse your parts. Pyramus, you begin: when you have spoken your speech, enter into that brake; and so everyone according to his cue.",
+     "ko": "좋아, 그렇게 하지. 자, 모두 앉아서 각자 대사를 연습하세. 피라머스, 자네가 먼저 시작해. 대사를 다 하고 나면 저 덤불로 들어가. 다들 자기 신호에 맞춰서 하는 거야."
+    },
+    {
+     "dir": "Enter Puck behind.",
+     "ko": "퍽, 뒤쪽에서 등장."
+    },
+    {
+     "s": "PUCK",
+     "en": "What hempen homespuns have we swaggering here,\nSo near the cradle of the Fairy Queen?\nWhat, a play toward? I'll be an auditor;\nAn actor too perhaps, if I see cause.",
+     "ko": "이 무슨 거친 베옷 차림의 촌뜨기들이 으스대고 있지?\n요정 여왕님의 잠자리 바로 옆에서?\n뭐야, 연극을 하려고? 그럼 구경꾼이 되어 주지.\n내킨다면 배우 노릇도 좀 하고."
+    },
+    {
+     "s": "QUINCE",
+     "en": "Speak, Pyramus.—Thisbe, stand forth.",
+     "ko": "말하게, 피라머스.— 티스비, 앞으로 나와."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "Thisbe, the flowers of odious savours sweet",
+     "ko": "티스비, 꽃들은 고약한 향기가 달콤하듯이—"
+    },
+    {
+     "s": "QUINCE",
+     "en": "Odours, odours.",
+     "ko": "향긋한, 향긋한이라니까."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "odours savours sweet.\nSo hath thy breath, my dearest Thisbe dear.\nBut hark, a voice! Stay thou but here awhile,\nAnd by and by I will to thee appear.",
+     "ko": "—향긋한 향기가 달콤하듯이,\n그대 숨결도 그러하오, 사랑하는 내 사랑 티스비.\n그런데 들어 보오, 무슨 소리가! 잠깐만 여기 있어 주오,\n곧 그대 앞에 다시 나타나리니."
+    },
+    {
+     "dir": "Exit Bottom.",
+     "ko": "보텀 퇴장."
+    },
+    {
+     "s": "PUCK",
+     "en": "A stranger Pyramus than e'er played here!",
+     "ko": "여태껏 본 적 없는 괴상한 피라머스로 만들어 주지!"
+    },
+    {
+     "dir": "Exit Puck.",
+     "ko": "퍽 퇴장."
+    },
+    {
+     "s": "FLUTE",
+     "en": "Most radiant Pyramus, most lily-white of hue,\nOf colour like the red rose on triumphant brier,\nAs true as truest horse, that yet would never tire,\nI'll meet thee, Pyramus, at Ninny's tomb.",
+     "ko": "더없이 빛나는 피라머스, 백합처럼 새하얀 그대,\n의기양양한 들장미에 핀 붉은 장미 같은 빛깔,\n결코 지치지 않는 가장 진실한 말처럼 진실한 그대,\n피라머스, 니니의 무덤에서 만나요."
+    },
+    {
+     "s": "QUINCE",
+     "en": "Ninus' tomb, man! Why, you must not speak that yet.\nPyramus enter! Your cue is past; it is 'never tire.'",
+     "ko": "니누스의 무덤이야, 이 사람아! 그리고 그건 아직 말하면 안 돼.\n피라머스, 등장! 자네 신호 지나갔어. '결코 지치지 않는'이 신호라고."
+    },
+    {
+     "s": "FLUTE",
+     "en": "As true as truest horse, that yet would never tire.",
+     "ko": "결코 지치지 않는 가장 진실한 말처럼 진실한 그대."
+    },
+    {
+     "dir": "Enter Puck, and Bottom with an ass's head.",
+     "ko": "퍽, 그리고 당나귀 머리를 한 보텀 등장."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "If I were fair, Thisbe, I were only thine.",
+     "ko": "내가 잘생겼다면, 티스비, 오직 그대의 것이 되리라."
+    },
+    {
+     "s": "QUINCE",
+     "en": "O monstrous! O strange! We are haunted. Pray, masters, fly, masters! Help!",
+     "ko": "아이고, 괴물이다! 이상해! 귀신에 홀렸어. 여러분, 도망쳐, 도망쳐! 사람 살려!"
+    },
+    {
+     "dir": "Exeunt Quince, Snug and Flute.",
+     "ko": "퀸스, 스너그, 플루트 달아난다."
+    },
+    {
+     "s": "PUCK",
+     "en": "I'll follow you. I'll lead you about a round,\nThrough bog, through bush, through brake, through brier;\nSometime a horse I'll be, sometime a hound,\nA hog, a headless bear, sometime a fire;\nAnd neigh, and bark, and grunt, and roar, and burn,\nLike horse, hound, hog, bear, fire, at every turn.",
+     "ko": "따라가 주마. 빙빙 돌려 끌고 다녀 주지.\n늪으로, 덤불로, 수풀로, 가시밭으로.\n때로는 말이 되고, 때로는 사냥개가 되고,\n돼지, 머리 없는 곰, 때로는 도깨비불이 되어\n히힝, 멍멍, 꿀꿀, 으르렁, 활활,\n말처럼, 개처럼, 돼지처럼, 곰처럼, 불처럼, 굽이마다!"
+    },
+    {
+     "dir": "Exit Puck.",
+     "ko": "퍽 퇴장."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "Why do they run away? This is a knavery of them to make me afeard.",
+     "ko": "왜들 도망가지? 날 겁주려고 수작을 부리는 거로군."
+    },
+    {
+     "dir": "Enter Quince.",
+     "ko": "퀸스 등장."
+    },
+    {
+     "s": "QUINCE",
+     "en": "Bless thee, Bottom! bless thee! Thou art translated.",
+     "ko": "하느님 맙소사, 보텀! 맙소사! 자네 둔갑했어."
+    },
+    {
+     "dir": "Exit Quince.",
+     "ko": "퀸스 퇴장."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "I see their knavery. This is to make an ass of me, to fright me, if they could. But I will not stir from this place, do what they can. I will walk up and down here, and I will sing, that they shall hear I am not afraid.\nThe ousel cock, so black of hue,\nWith orange-tawny bill,\nThe throstle with his note so true,\nThe wren with little quill.",
+     "ko": "이놈들 수작 다 알지. 날 바보 당나귀로 만들고, 할 수만 있으면 겁주려는 거야. 하지만 무슨 짓을 하든 난 여기서 꼼짝 안 할 거야. 여기서 왔다 갔다 하면서 노래를 불러야지. 내가 하나도 안 무서워한다는 걸 저놈들이 듣게.\n새까만 수컷 지빠귀,\n주황빛 부리를 하고,\n노랫가락 고운 개똥지빠귀,\n작은 피리 부는 굴뚝새."
+    },
+    {
+     "s": "TITANIA",
+     "en": "What angel wakes me from my flowery bed?\nI pray thee, gentle mortal, sing again.\nMine ear is much enamour'd of thy note.\nSo is mine eye enthrallèd to thy shape;\nAnd thy fair virtue's force perforce doth move me,\nOn the first view, to say, to swear, I love thee.",
+     "ko": "어떤 천사가 꽃 침상에서 나를 깨우는 걸까?\n부탁이에요, 다정한 인간이여, 다시 노래해 줘요.\n내 귀가 그대 노랫소리에 흠뻑 반했어요.\n내 눈도 그대 모습에 사로잡혔고요.\n그대의 빼어난 매력이 어쩔 수 없이 나를 움직여\n첫눈에 말하게 하네요, 맹세하게 하네요, 사랑한다고."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "Methinks, mistress, you should have little reason for that. And yet, to say the truth, reason and love keep little company together nowadays.",
+     "ko": "제 생각엔, 마님, 그러실 이유가 별로 없을 것 같은데요. 하긴 솔직히 말해서 요즘엔 이성과 사랑이 같이 다니는 일이 별로 없지요."
+    },
+    {
+     "s": "TITANIA",
+     "en": "Thou art as wise as thou art beautiful.",
+     "ko": "그대는 아름다운 만큼 지혜롭기도 하군요."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "Not so, neither; but if I had wit enough to get out of this wood, I have enough to serve mine own turn.",
+     "ko": "그렇지도 않습니다. 이 숲에서 빠져나갈 만한 꾀만 있다면 제 앞가림은 충분히 하겠지만요."
+    },
+    {
+     "s": "TITANIA",
+     "en": "Out of this wood do not desire to go.\nThou shalt remain here whether thou wilt or no.\nI am a spirit of no common rate.\nI'll give thee fairies to attend on thee;\nAnd I will purge thy mortal grossness so\nThat thou shalt like an airy spirit go.—\nPeaseblossom! Cobweb! Moth! and Mustardseed!",
+     "ko": "이 숲에서 나갈 생각은 하지 말아요.\n원하든 원치 않든 그대는 여기 머물러야 해요.\n나는 예사롭지 않은 요정이에요.\n그대를 모실 요정들을 붙여 줄게요.\n그리고 그대의 무거운 인간의 몸을 맑게 씻어\n공기 같은 요정처럼 가볍게 다니게 해 줄게요.—\n피스블로섬! 코브웹! 모스! 머스터드시드!"
+    },
+    {
+     "dir": "Enter four Fairies.",
+     "ko": "요정 넷 등장."
+    },
+    {
+     "s": "PEASEBLOSSOM",
+     "en": "Ready.",
+     "ko": "여기 있어요."
+    },
+    {
+     "s": "ALL",
+     "en": "Where shall we go?",
+     "ko": "어디로 갈까요?"
+    },
+    {
+     "s": "TITANIA",
+     "en": "Be kind and courteous to this gentleman;\nHop in his walks and gambol in his eyes;\nNod to him, elves, and do him courtesies.",
+     "ko": "이 신사분께 친절하고 공손히 대하거라.\n가시는 길에 깡충깡충, 눈앞에서 폴짝폴짝 뛰놀고,\n요정들아, 고개 숙여 정중히 인사드려라."
+    },
+    {
+     "s": "PEASEBLOSSOM",
+     "en": "Hail, mortal!",
+     "ko": "안녕하세요, 인간님!"
+    },
+    {
+     "s": "BOTTOM",
+     "en": "I cry your worships mercy, heartily.—I beseech your worship's name.",
+     "ko": "황송하옵니다, 진심으로요.— 나리 존함을 여쭤봐도 될까요?"
+    },
+    {
+     "s": "PEASEBLOSSOM",
+     "en": "Peaseblossom.",
+     "ko": "피스블로섬이에요."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "I pray you, commend me to Mistress Squash, your mother, and to Master Peascod, your father. Good Master Peaseblossom, I shall desire you of more acquaintance too.",
+     "ko": "어머님 애호박 마님과 아버님 완두깍지 나리께 안부 전해 주시오. 피스블로섬 나리, 앞으로 더 친하게 지냅시다."
+    },
+    {
+     "s": "TITANIA",
+     "en": "Come, wait upon him; lead him to my bower.\nTie up my love's tongue, bring him silently.",
+     "ko": "자, 이분을 모시고 내 정자로 안내하거라.\n내 님의 혀를 묶어서 조용히 모셔 오너라."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Thou art translated.",
+     "ko": "자네 둔갑했어.",
+     "note": "translate는 오늘날 '번역하다'지만 원래 '다른 모습으로 옮기다, 바꾸다'라는 뜻이었다. 당나귀 머리로 변한 보텀을 두고 하는 말이라 우스꽝스럽다."
+    },
+    {
+     "en": "This is to make an ass of me",
+     "ko": "날 바보로 만들려는 수작이야",
+     "note": "make an ass of someone은 '~를 바보로 만들다'라는 관용구다. 정작 보텀은 정말로 당나귀(ass) 머리를 하고 있어서 관객은 크게 웃게 된다."
+    },
+    {
+     "en": "odious savours sweet",
+     "ko": "고약한 향기가 달콤하다",
+     "note": "보텀은 odorous(향기로운)를 odious(고약한)로 잘못 말한다. 퀸스가 Odours(향기)라고 바로잡아 주는 말실수 개그다."
+    },
+    {
+     "en": "reason and love keep little company together nowadays",
+     "ko": "요즘엔 이성과 사랑이 함께 다니는 일이 드물다",
+     "note": "바보 같은 보텀이 극의 주제를 정확히 짚는 재미있는 대사다. keep company는 '함께 지내다, 어울리다'."
+    },
+    {
+     "en": "By'r lakin / a parlous fear",
+     "ko": "성모님 맙소사 / 아주 위험한 걱정",
+     "note": "By'r lakin은 'by our Ladykin(성모 마리아께 맹세코)'의 줄임말이고, parlous는 perilous(위험한)의 사투리다."
+    },
+    {
+     "en": "Peaseblossom / Squash / Peascod",
+     "ko": "완두꽃 / 애호박 / 완두깍지",
+     "note": "요정 이름이 완두꽃이라서 보텀은 그 어머니를 애호박, 아버지를 완두깍지라고 부르며 말장난을 한다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 2,
+   "place": "Another part of the wood.",
+   "place_ko": "숲의 다른 곳",
+   "summary": "퍽의 실수를 알게 된 오베론은 드미트리어스의 눈에도 꽃즙을 바른다. 이제 두 남자가 모두 헬레나를 사랑하자 헬레나는 놀림받는다고 여기고, 허미아와 헬레나의 우정은 큰 싸움으로 번진다. 오베론의 명령으로 퍽은 안개를 깔아 네 사람을 지쳐 잠들게 하고, 라이샌더의 눈을 되돌려 놓는다.",
+   "lines": [
+    {
+     "dir": "Enter Oberon, then Puck.",
+     "ko": "오베론 등장, 이어서 퍽 등장."
+    },
+    {
+     "s": "OBERON",
+     "en": "Here comes my messenger. How now, mad spirit?\nWhat night-rule now about this haunted grove?",
+     "ko": "내 심부름꾼이 오는구나. 어떠냐, 이 미친 요정아?\n이 홀린 숲에서 오늘 밤 무슨 소동이 있었느냐?"
+    },
+    {
+     "s": "PUCK",
+     "en": "My mistress with a monster is in love.\nA crew of patches, rude mechanicals,\nThat work for bread upon Athenian stalls,\nAn ass's nole I fixed on his head.\nWhen in that moment, so it came to pass,\nTitania wak'd, and straightway lov'd an ass.",
+     "ko": "여왕님께서 괴물한테 반하셨습니다.\n아테네 가게에서 밥벌이하는\n누더기 차림의 무지렁이 장인 패거리 가운데\n한 놈 머리에 제가 당나귀 대가리를 씌워 놓았지요.\n바로 그 순간, 일이 그렇게 되려고\n티타니아 님이 깨어나셔서 당장 당나귀에게 반하셨습니다."
+    },
+    {
+     "s": "OBERON",
+     "en": "This falls out better than I could devise.\nBut hast thou yet latch'd the Athenian's eyes\nWith the love-juice, as I did bid thee do?",
+     "ko": "내가 꾀한 것보다 더 잘 되었구나.\n그런데 내가 시킨 대로 그 아테네 녀석의 눈에\n사랑의 즙을 발랐느냐?"
+    },
+    {
+     "s": "PUCK",
+     "en": "I took him sleeping—that is finish'd too—\nAnd the Athenian woman by his side,\nThat, when he wak'd, of force she must be ey'd.",
+     "ko": "자고 있을 때 발랐습니다. 그것도 끝냈지요.\n아테네 여자가 곁에 있었으니\n깨어나면 틀림없이 그 여자를 보게 될 겁니다."
+    },
+    {
+     "dir": "Enter Demetrius and Hermia.",
+     "ko": "드미트리어스와 허미아 등장."
+    },
+    {
+     "s": "OBERON",
+     "en": "Stand close. This is the same Athenian.",
+     "ko": "숨어라. 바로 그 아테네 녀석이다."
+    },
+    {
+     "s": "PUCK",
+     "en": "This is the woman, but not this the man.",
+     "ko": "여자는 저 여자가 맞는데, 남자는 저 녀석이 아닌데요."
+    },
+    {
+     "s": "HERMIA",
+     "en": "If thou hast slain Lysander in his sleep,\nBeing o'er shoes in blood, plunge in the deep,\nAnd kill me too.",
+     "ko": "네가 잠든 라이샌더를 죽였다면\n이왕 피에 발을 담근 김에 아예 깊이 뛰어들어\n나도 죽여라."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "You spend your passion on a mispris'd mood:\nI am not guilty of Lysander's blood;\nNor is he dead, for aught that I can tell.",
+     "ko": "괜한 오해로 화를 내고 있군.\n나는 라이샌더를 죽이지 않았어.\n내가 아는 한 그는 죽지도 않았고."
+    },
+    {
+     "s": "HERMIA",
+     "en": "And from thy hated presence part I so:\nSee me no more, whether he be dead or no.",
+     "ko": "그럼 이 꼴 보기 싫은 너를 떠나겠어.\n그이가 죽었든 살았든, 다시는 날 보지 마."
+    },
+    {
+     "dir": "Exit Hermia.",
+     "ko": "허미아 퇴장."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "There is no following her in this fierce vein.\nHere, therefore, for a while I will remain.",
+     "ko": "이렇게 사나울 때는 따라가 봐야 소용없지.\n그러니 여기서 잠시 쉬어야겠다."
+    },
+    {
+     "dir": "He lies down and sleeps.",
+     "ko": "드미트리어스, 누워서 잠든다."
+    },
+    {
+     "s": "OBERON",
+     "en": "What hast thou done? Thou hast mistaken quite,\nAnd laid the love-juice on some true-love's sight.\nAbout the wood go swifter than the wind,\nAnd Helena of Athens look thou find.\nBy some illusion see thou bring her here;\nI'll charm his eyes against she do appear.",
+     "ko": "무슨 짓을 한 게냐? 완전히 잘못 짚었구나.\n진실한 연인의 눈에 사랑의 즙을 발랐어.\n바람보다 빠르게 숲을 돌아다니며\n아테네의 헬레나를 찾아내라.\n무슨 환영을 써서라도 그녀를 이리 데려오너라.\n그녀가 나타날 때를 맞춰 이 녀석 눈에 마법을 걸어 두마."
+    },
+    {
+     "s": "PUCK",
+     "en": "I go, I go; look how I go,\nSwifter than arrow from the Tartar's bow.",
+     "ko": "갑니다, 갑니다. 보세요, 제가 가는 걸.\n타타르인의 활에서 날아간 화살보다 더 빠르게."
+    },
+    {
+     "dir": "Exit Puck.",
+     "ko": "퍽 퇴장."
+    },
+    {
+     "s": "OBERON",
+     "en": "Flower of this purple dye,\nHit with Cupid's archery,\nSink in apple of his eye.\nWhen his love he doth espy,\nLet her shine as gloriously\nAs the Venus of the sky.",
+     "ko": "큐피드의 화살을 맞은\n보랏빛 꽃이여,\n이 녀석 눈동자 속으로 스며들어라.\n제 사랑을 보게 되거든\n그녀가 하늘의 금성처럼\n찬란하게 빛나 보이게 하라."
+    },
+    {
+     "dir": "He squeezes the flower on Demetrius' eyes. Enter Puck.",
+     "ko": "드미트리어스의 눈에 꽃즙을 짠다. 퍽 등장."
+    },
+    {
+     "s": "PUCK",
+     "en": "Captain of our fairy band,\nHelena is here at hand,\nAnd the youth mistook by me,\nPleading for a lover's fee.\nShall we their fond pageant see?\nLord, what fools these mortals be!",
+     "ko": "우리 요정 무리의 대장님,\n헬레나가 바로 가까이 왔어요.\n제가 잘못 본 그 젊은이도\n사랑을 달라고 애걸하며 따라오고요.\n저들의 어리석은 구경거리를 볼까요?\n세상에, 인간들이란 어찌 이리 바보일까!"
+    },
+    {
+     "dir": "Enter Lysander and Helena.",
+     "ko": "라이샌더와 헬레나 등장."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Why should you think that I should woo in scorn?\nScorn and derision never come in tears.\nLook when I vow, I weep.",
+     "ko": "어째서 내가 놀리려고 구애한다고 생각하오?\n조롱과 비웃음은 눈물을 흘리지 않소.\n보시오, 나는 맹세하며 울고 있잖소."
+    },
+    {
+     "s": "HELENA",
+     "en": "These vows are Hermia's: will you give her o'er?",
+     "ko": "그 맹세는 허미아의 것이에요. 그 애를 버리려고요?"
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Demetrius loves her, and he loves not you.",
+     "ko": "드미트리어스는 허미아를 사랑하지, 당신은 사랑하지 않소."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "O Helen, goddess, nymph, perfect, divine!\nTo what, my love, shall I compare thine eyne?\nCrystal is muddy. O how ripe in show\nThy lips, those kissing cherries, tempting grow!",
+     "ko": "오 헬레나, 여신이여, 요정이여, 완벽하고 거룩한 이여!\n내 사랑, 그대의 눈을 무엇에 견줄까?\n수정도 그에 비하면 흐린 흙탕물. 아, 그대 입술은\n입 맞추고 싶은 앵두처럼 어찌 이리 탐스럽게 무르익었는지!"
+    },
+    {
+     "s": "HELENA",
+     "en": "O spite! O hell! I see you all are bent\nTo set against me for your merriment.\nYou both are rivals, and love Hermia;\nAnd now both rivals, to mock Helena.",
+     "ko": "아, 지독해! 아, 지옥이야! 다들 작정했군요,\n재미 삼아 나를 괴롭히기로.\n당신들 둘은 허미아를 두고 다투는 연적이면서\n이제는 헬레나를 놀리는 데서도 서로 겨루는군요."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "Lysander, keep thy Hermia; I will none.\nIf e'er I lov'd her, all that love is gone.\nLook where thy love comes; yonder is thy dear.",
+     "ko": "라이샌더, 자네 허미아는 자네가 가지게. 난 필요 없어.\n내가 그녀를 사랑한 적이 있다 해도, 그 사랑은 다 사라졌어.\n저기 자네 연인이 오는군. 저기 자네 님이 있어."
+    },
+    {
+     "dir": "Enter Hermia.",
+     "ko": "허미아 등장."
+    },
+    {
+     "s": "HERMIA",
+     "en": "But why unkindly didst thou leave me so?",
+     "ko": "라이샌더, 왜 그렇게 매정하게 나를 두고 갔어요?"
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Why seek'st thou me? Could not this make thee know\nThe hate I bare thee made me leave thee so?",
+     "ko": "왜 나를 찾아다니오? 이래도 모르겠소?\n내가 당신을 미워해서 그렇게 두고 떠났다는 걸."
+    },
+    {
+     "s": "HERMIA",
+     "en": "You speak not as you think; it cannot be.",
+     "ko": "속마음과 다른 말을 하는 거죠. 그럴 리가 없어요."
+    },
+    {
+     "s": "HELENA",
+     "en": "Lo, she is one of this confederacy!\nInjurious Hermia, most ungrateful maid!\nIs all the counsel that we two have shar'd,\nThe sisters' vows, the hours that we have spent,\nWhen we have chid the hasty-footed time\nFor parting us—O, is all forgot?\nAll school-days' friendship, childhood innocence?\nSo we grew together,\nLike to a double cherry, seeming parted,\nBut yet a union in partition,\nTwo lovely berries moulded on one stem.\nAnd will you rent our ancient love asunder,\nTo join with men in scorning your poor friend?\nIt is not friendly, 'tis not maidenly.",
+     "ko": "봐, 저 애도 한패야!\n못된 허미아, 이 배은망덕한 계집애!\n우리 둘이 나눈 그 모든 속마음,\n자매처럼 한 맹세, 함께 보낸 시간들,\n우리를 떼어 놓는다고 발 빠른 시간을\n원망하던 그때를— 아, 다 잊었니?\n학교 시절의 우정, 어린 시절의 순수함을?\n그렇게 우리는 함께 자랐지.\n떨어져 보여도 하나로 붙은\n쌍둥이 앵두처럼,\n한 꼭지에 맺힌 고운 열매 두 알처럼.\n그런데 우리의 오랜 우정을 갈기갈기 찢고\n남자들과 한패가 되어 가엾은 친구를 비웃는 거니?\n그건 친구의 도리도, 여자의 도리도 아니야."
+    },
+    {
+     "s": "HERMIA",
+     "en": "I am amazèd at your passionate words:\nI scorn you not; it seems that you scorn me.",
+     "ko": "네가 그렇게 격하게 말하니 어리둥절하다.\n난 널 비웃지 않아. 오히려 네가 날 비웃는 것 같은데."
+    },
+    {
+     "s": "HELENA",
+     "en": "But fare ye well. 'Tis partly my own fault,\nWhich death, or absence, soon shall remedy.",
+     "ko": "그럼 잘들 있어. 내 잘못도 조금은 있으니\n죽든지 떠나든지 하면 곧 해결되겠지."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Helen, I love thee, by my life I do.",
+     "ko": "헬레나, 사랑하오. 목숨을 걸고 사랑하오."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "I say I love thee more than he can do.",
+     "ko": "나는 저 녀석보다 더 그대를 사랑하오."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "If thou say so, withdraw, and prove it too.",
+     "ko": "그렇게 말한다면 저리 나가서 증명해 봐라."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "Quick, come.",
+     "ko": "좋아, 어서 와."
+    },
+    {
+     "s": "HERMIA",
+     "en": "Lysander, whereto tends all this?\nAm not I Hermia? Are not you Lysander?\nI am as fair now as I was erewhile.\nSince night you lov'd me; yet since night you left me.",
+     "ko": "라이샌더, 이게 다 무슨 일이에요?\n나는 허미아가 아닌가요? 당신은 라이샌더가 아닌가요?\n나는 아까와 똑같이 예뻐요.\n밤이 되기 전엔 날 사랑했는데, 밤이 된 뒤로 날 버렸어요."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Be certain, nothing truer; 'tis no jest\nThat I do hate thee and love Helena.",
+     "ko": "이보다 더 확실한 건 없으니 믿어라. 농담이 아니다.\n나는 너를 미워하고 헬레나를 사랑한다."
+    },
+    {
+     "s": "HERMIA",
+     "en": "O me! You juggler! You cankerblossom!\nYou thief of love! What! have you come by night\nAnd stol'n my love's heart from him?",
+     "ko": "아아! 이 사기꾼! 이 꽃봉오리 갉아먹는 벌레!\n이 사랑 도둑! 뭐야! 밤에 몰래 와서\n내 님의 마음을 훔쳐 갔구나?"
+    },
+    {
+     "s": "HELENA",
+     "en": "Fine, i' faith!\nFie, fie, you counterfeit, you puppet, you!",
+     "ko": "참 잘하는구나!\n쳇, 이 가짜, 이 꼭두각시 같은 것!"
+    },
+    {
+     "s": "HERMIA",
+     "en": "Puppet! Why so? Ay, that way goes the game.\nNow I perceive that she hath made compare\nBetween our statures; she hath urg'd her height.\nHow low am I, thou painted maypole? Speak,\nHow low am I? I am not yet so low\nBut that my nails can reach unto thine eyes.",
+     "ko": "꼭두각시! 왜? 아하, 그렇게 나오시겠다.\n이제 알겠어, 저 애가 우리 키를\n견주어 보였구나. 자기 큰 키를 내세웠어.\n내가 얼마나 작은데, 이 색칠한 오월제 기둥아? 말해 봐,\n내가 얼마나 작은데? 그래도 내 손톱이\n네 눈알에 못 닿을 만큼 작지는 않다!"
+    },
+    {
+     "s": "HELENA",
+     "en": "I pray you, though you mock me, gentlemen,\nLet her not hurt me. I was never curst.\nO, when she's angry, she is keen and shrewd.\nShe was a vixen when she went to school,\nAnd though she be but little, she is fierce.",
+     "ko": "신사분들, 날 놀리더라도 제발\n저 애가 날 때리지 못하게 해 줘요. 나는 싸움이라곤 몰라요.\n아, 저 애는 화가 나면 사납고 독해요.\n학교 다닐 때도 암여우 같았어요.\n몸집은 작아도 아주 사나워요."
+    },
+    {
+     "s": "HERMIA",
+     "en": "Little again! Nothing but low and little?\nLet me come to her.",
+     "ko": "또 작대! 작다, 작다, 그 소리밖에 없어?\n저 애한테 가게 해 줘요."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Now follow, if thou dar'st, to try whose right,\nOf thine or mine, is most in Helena.",
+     "ko": "이제 따라와라, 배짱이 있다면. 헬레나를 차지할 권리가\n네게 있는지 내게 있는지 겨뤄 보자."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "Follow! Nay, I'll go with thee, cheek by jole.",
+     "ko": "따라오라고? 천만에, 뺨을 맞대고 나란히 가 주마."
+    },
+    {
+     "dir": "Exeunt Lysander and Demetrius.",
+     "ko": "라이샌더와 드미트리어스 퇴장."
+    },
+    {
+     "s": "HELENA",
+     "en": "Your hands than mine are quicker for a fray.\nMy legs are longer though, to run away.",
+     "ko": "싸움에는 네 손이 내 손보다 빠르겠지만\n달아나는 데는 내 다리가 더 길거든."
+    },
+    {
+     "dir": "Exit Helena.",
+     "ko": "헬레나 퇴장."
+    },
+    {
+     "s": "HERMIA",
+     "en": "I am amaz'd, and know not what to say.",
+     "ko": "기가 막혀서 무슨 말을 해야 할지 모르겠네."
+    },
+    {
+     "dir": "Exit, pursuing Helena.",
+     "ko": "허미아, 헬레나를 쫓아 퇴장."
+    },
+    {
+     "s": "OBERON",
+     "en": "Thou seest these lovers seek a place to fight.\nHie therefore, Robin, overcast the night;\nThe starry welkin cover thou anon\nWith drooping fog, as black as Acheron,\nAnd lead these testy rivals so astray\nAs one come not within another's way.\nThen crush this herb into Lysander's eye,\nWhen they next wake, all this derision\nShall seem a dream and fruitless vision.",
+     "ko": "보다시피 저 연인들은 싸울 곳을 찾고 있다.\n그러니 서둘러라, 로빈. 밤을 어둡게 덮어라.\n별이 총총한 하늘을 곧장\n저승의 강처럼 시커먼 안개로 덮고\n성난 두 연적이 서로 마주치지 못하게\n엉뚱한 길로 이끌어라.\n그런 다음 이 풀을 라이샌더의 눈에 짜 넣어라.\n저들이 다음에 깨어나면 이 모든 소동은\n한낱 꿈이요 헛된 환영처럼 여겨지리라."
+    },
+    {
+     "s": "PUCK",
+     "en": "Up and down, up and down,\nI will lead them up and down.\nI am fear'd in field and town.\nGoblin, lead them up and down.",
+     "ko": "이리저리, 이리저리,\n저들을 이리저리 끌고 다니리.\n들에서도 마을에서도 나는 무서운 존재,\n도깨비야, 저들을 이리저리 끌고 다녀라."
+    },
+    {
+     "dir": "The night grows dark. Puck, imitating their voices, leads Lysander and Demetrius astray until each lies down, exhausted, and sleeps. Helena and Hermia, wandering, do the same.",
+     "ko": "밤이 어두워진다. 퍽이 두 사람의 목소리를 흉내 내며 라이샌더와 드미트리어스를 엉뚱한 곳으로 끌고 다니자, 둘은 지쳐 쓰러져 잠든다. 헤매던 헬레나와 허미아도 차례로 잠든다."
+    },
+    {
+     "s": "HELENA",
+     "en": "O weary night, O long and tedious night,\nAnd sleep, that sometimes shuts up sorrow's eye,\nSteal me awhile from mine own company.",
+     "ko": "아, 지친 밤, 길고 지루한 밤아,\n때로 슬픔의 눈을 감겨 주는 잠이여,\n잠시만 나를 나 자신에게서 훔쳐 가 다오."
+    },
+    {
+     "s": "HERMIA",
+     "en": "Never so weary, never so in woe,\nI can no further crawl, no further go;\nHeavens shield Lysander, if they mean a fray!",
+     "ko": "이렇게 지친 적도, 이렇게 괴로운 적도 없어.\n더는 기어갈 수도, 걸어갈 수도 없어.\n저들이 정말 싸울 작정이라면, 하늘이여, 라이샌더를 지켜 주소서!"
+    },
+    {
+     "s": "PUCK",
+     "en": "On the ground\nSleep sound.\nI'll apply\nTo your eye,\nGentle lover, remedy.",
+     "ko": "땅 위에서\n푹 자거라.\n네 눈에\n발라 주마,\n착한 연인아, 치료약을."
+    },
+    {
+     "dir": "He squeezes the juice on Lysander's eye.",
+     "ko": "라이샌더의 눈에 즙을 짜 넣는다."
+    },
+    {
+     "s": "PUCK",
+     "en": "Jack shall have Jill;\nNought shall go ill;\nThe man shall have his mare again, and all shall be well.",
+     "ko": "잭은 질을 얻고\n아무 탈 없으리.\n사내는 제 암말을 되찾고, 모든 게 잘되리라."
+    },
+    {
+     "dir": "Exit Puck.",
+     "ko": "퍽 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Lord, what fools these mortals be!",
+     "ko": "세상에, 인간들이란 어찌 이리 바보일까!",
+     "note": "퍽의 가장 유명한 대사로, 사랑에 빠져 허둥대는 인간을 요정의 눈으로 비웃는 말이다. be는 are의 옛 용법."
+    },
+    {
+     "en": "thou painted maypole",
+     "ko": "이 색칠한 오월제 기둥아",
+     "note": "키 큰 헬레나를 화장한(painted) 키다리 기둥에 빗댄 허미아의 욕이다. 메이폴은 오월제에 세우는 장식 기둥이다."
+    },
+    {
+     "en": "double cherry ... a union in partition",
+     "ko": "쌍둥이 앵두, 나뉘어 있으나 하나",
+     "note": "헬레나가 허미아와의 우정을 꼭지 하나에 달린 두 앵두에 비유한 구절이다. 나뉨(partition) 속의 하나 됨(union)이라는 역설이 아름답다."
+    },
+    {
+     "en": "Jack shall have Jill",
+     "ko": "잭은 질을 얻으리",
+     "note": "'남자는 제짝을 만난다'는 옛 속담. 동요 'Jack and Jill'처럼 잭과 질은 평범한 남녀의 대명사다."
+    },
+    {
+     "en": "cheek by jole",
+     "ko": "뺨을 맞대고, 바짝 붙어서",
+     "note": "jole은 jowl(턱, 뺨)의 옛 철자. 지금도 cheek by jowl은 '아주 가까이 붙어서'라는 관용구로 쓴다."
+    },
+    {
+     "en": "eyne / o'er / erewhile",
+     "ko": "눈들 / over / 조금 전에",
+     "note": "eyne은 eyes의 옛 복수형으로 운을 맞출 때 쓴다. erewhile은 '아까, 조금 전'이라는 뜻."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 1,
+   "place": "The wood. The four lovers still asleep.",
+   "place_ko": "숲, 네 연인이 아직 잠들어 있다",
+   "summary": "인도 소년을 얻은 오베론은 티타니아의 마법을 풀고 화해한다. 사냥을 나온 테세우스 일행이 잠든 연인들을 발견하고, 드미트리어스가 헬레나를 사랑하게 되었으므로 공작은 두 쌍의 혼인을 허락한다. 홀로 깨어난 보텀은 자기가 꾼 '꿈'에 어리둥절해한다.",
+   "lines": [
+    {
+     "dir": "Enter Titania and Bottom, with Peaseblossom and other Fairies attending; Oberon behind, unseen.",
+     "ko": "티타니아와 보텀 등장. 피스블로섬과 요정들이 시중든다. 오베론은 뒤에서 몰래 지켜본다."
+    },
+    {
+     "s": "TITANIA",
+     "en": "Come, sit thee down upon this flowery bed,\nWhile I thy amiable cheeks do coy,\nAnd stick musk-roses in thy sleek smooth head,\nAnd kiss thy fair large ears, my gentle joy.",
+     "ko": "자, 이 꽃 침상에 앉아요.\n그대의 사랑스러운 뺨을 어루만지고\n매끈하고 보드라운 머리에 사향장미를 꽂아 주고\n그 커다랗고 멋진 귀에 입 맞출게요, 내 기쁨이여."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "Where's Peaseblossom?",
+     "ko": "피스블로섬은 어디 있나?"
+    },
+    {
+     "s": "PEASEBLOSSOM",
+     "en": "Ready.",
+     "ko": "여기 있어요."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "Scratch my head, Peaseblossom.\nI must to the barber's, monsieur, for methinks I am marvellous hairy about the face; and I am such a tender ass, if my hair do but tickle me, I must scratch.\nBut, I pray you, let none of your people stir me; I have an exposition of sleep come upon me.",
+     "ko": "내 머리 좀 긁어 주게, 피스블로섬.\n이발소에 좀 가 봐야겠소, 무슈. 아무래도 얼굴에 털이 기막히게 많이 난 것 같거든. 내가 워낙 예민한 당나귀라 털이 조금만 간지러워도 긁어야 한단 말이야.\n그런데 부탁인데, 아무도 날 건드리지 못하게 해 주시오. 잠이 '해설'처럼 쏟아지는구려."
+    },
+    {
+     "s": "TITANIA",
+     "en": "Sleep thou, and I will wind thee in my arms.\nFairies, be gone, and be all ways away.\nO, how I love thee! How I dote on thee!",
+     "ko": "주무세요. 내 팔로 그대를 감싸 안을게요.\n요정들아, 물러가거라, 모두 멀리 가 있어라.\n아, 얼마나 그대를 사랑하는지! 얼마나 그대에게 빠져 있는지!"
+    },
+    {
+     "dir": "They sleep. Oberon advances. Enter Puck.",
+     "ko": "두 사람 잠든다. 오베론이 앞으로 나온다. 퍽 등장."
+    },
+    {
+     "s": "OBERON",
+     "en": "Welcome, good Robin. Seest thou this sweet sight?\nHer dotage now I do begin to pity.\nI then did ask of her her changeling child;\nWhich straight she gave me, and her fairy sent\nTo bear him to my bower in fairyland.\nAnd now I have the boy, I will undo\nThis hateful imperfection of her eyes.\nAnd, gentle Puck, take this transformèd scalp\nFrom off the head of this Athenian swain,\nBut first I will release the Fairy Queen.",
+     "ko": "잘 왔다, 로빈. 이 어여쁜 광경이 보이느냐?\n이제는 그녀의 홀림이 가엾어지기 시작하는구나.\n내가 그녀에게 그 바꿔치기 아이를 달라고 했더니\n당장 내주고는 요정을 시켜\n요정 나라 내 정자로 데려가게 했다.\n이제 그 아이를 얻었으니\n그녀 눈의 이 끔찍한 결함을 풀어 주마.\n그리고 퍽, 이 아테네 촌뜨기의 머리에서\n둔갑한 탈을 벗겨 주어라.\n하지만 먼저 요정 여왕을 풀어 주어야지."
+    },
+    {
+     "dir": "He touches her eyes with an herb.",
+     "ko": "약초로 티타니아의 눈을 건드린다."
+    },
+    {
+     "s": "OBERON",
+     "en": "Be as thou wast wont to be;\nSee as thou was wont to see.\nDian's bud o'er Cupid's flower\nHath such force and blessed power.\nNow, my Titania, wake you, my sweet queen.",
+     "ko": "예전의 너로 돌아가라.\n예전처럼 보아라.\n다이애나의 꽃봉오리는 큐피드의 꽃을 이기는\n그런 힘과 복된 능력이 있으니.\n자, 나의 티타니아, 깨어나시오, 내 사랑스러운 왕비여."
+    },
+    {
+     "s": "TITANIA",
+     "en": "My Oberon, what visions have I seen!\nMethought I was enamour'd of an ass.",
+     "ko": "나의 오베론, 내가 무슨 환영을 보았을까요!\n당나귀한테 반한 것 같았어요."
+    },
+    {
+     "s": "OBERON",
+     "en": "There lies your love.",
+     "ko": "저기 당신 사랑이 누워 있소."
+    },
+    {
+     "s": "TITANIA",
+     "en": "How came these things to pass?\nO, how mine eyes do loathe his visage now!",
+     "ko": "어쩌다 이런 일이 생겼죠?\n아, 이제는 저 얼굴이 보기도 싫어요!"
+    },
+    {
+     "s": "OBERON",
+     "en": "Silence awhile.—Robin, take off this head.",
+     "ko": "잠시 조용히.— 로빈, 저 머리를 벗겨라."
+    },
+    {
+     "s": "PUCK",
+     "en": "Now when thou wak'st, with thine own fool's eyes peep.",
+     "ko": "이제 깨어나면 네 바보 눈으로 세상을 보거라."
+    },
+    {
+     "s": "OBERON",
+     "en": "Come, my queen, take hands with me,\nAnd rock the ground whereon these sleepers be.\nNow thou and I are new in amity,",
+     "ko": "자, 왕비여, 내 손을 잡으시오.\n이 잠든 이들이 누운 땅을 흔들며 춤춥시다.\n이제 당신과 나는 다시 사이좋게 되었구려."
+    },
+    {
+     "dir": "Exeunt. Horns sound within. Enter Theseus, Hippolyta, Egeus and Train.",
+     "ko": "모두 퇴장. 안쪽에서 사냥 뿔피리 소리. 테세우스, 히폴리타, 이지어스, 수행원들 등장."
+    },
+    {
+     "s": "THESEUS",
+     "en": "But, soft, what nymphs are these?",
+     "ko": "그런데 잠깐, 저 요정 같은 아가씨들은 누구요?"
+    },
+    {
+     "s": "EGEUS",
+     "en": "My lord, this is my daughter here asleep,\nI wonder of their being here together.",
+     "ko": "공작님, 여기 잠든 건 제 딸입니다.\n라이샌더와 드미트리어스, 헬레나까지, 어째서 이들이 여기 함께 있는지 모르겠군요."
+    },
+    {
+     "s": "THESEUS",
+     "en": "But speak, Egeus; is not this the day\nThat Hermia should give answer of her choice?",
+     "ko": "그런데 이지어스, 오늘이 바로\n허미아가 선택을 밝혀야 하는 날 아니오?"
+    },
+    {
+     "s": "EGEUS",
+     "en": "It is, my lord.",
+     "ko": "그렇습니다, 공작님."
+    },
+    {
+     "s": "THESEUS",
+     "en": "Go, bid the huntsmen wake them with their horns.",
+     "ko": "가서 사냥꾼들에게 뿔피리로 저들을 깨우라 일러라."
+    },
+    {
+     "dir": "Horns, and shout within. Demetrius, Lysander, Hermia and Helena wake and start up.",
+     "ko": "안쪽에서 뿔피리와 함성. 드미트리어스, 라이샌더, 허미아, 헬레나가 깨어 벌떡 일어난다."
+    },
+    {
+     "s": "THESEUS",
+     "en": "Good morrow, friends. Saint Valentine is past.\nBegin these wood-birds but to couple now?",
+     "ko": "좋은 아침이오, 젊은이들. 밸런타인 축일은 벌써 지났는데\n이 숲새들은 이제야 짝짓기를 시작하는가?"
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Pardon, my lord.",
+     "ko": "용서하십시오, 공작님."
+    },
+    {
+     "s": "THESEUS",
+     "en": "I pray you all, stand up.\nI know you two are rival enemies.\nHow comes this gentle concord in the world,\nThat hatred is so far from jealousy\nTo sleep by hate, and fear no enmity?",
+     "ko": "모두 일어나시오.\n너희 둘은 원수 같은 연적인 줄 아는데,\n세상에 이 무슨 다정한 화합인가?\n미움이 질투를 잊고\n미운 상대 곁에서 적의도 두려워하지 않고 잠들다니."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "My lord, I shall reply amazedly,\nHalf sleep, half waking; but as yet, I swear,\nI cannot truly say how I came here.\nI came with Hermia hither. Our intent\nWas to be gone from Athens, where we might be\nWithout the peril of the Athenian law.",
+     "ko": "공작님, 반은 잠들고 반은 깨어\n얼떨떨한 채로 대답드리겠습니다만, 맹세코\n제가 어떻게 여기 왔는지 정말 모르겠습니다.\n저는 허미아와 함께 이리 왔습니다. 아테네를 떠나\n아테네 법의 위험이 미치지 않는 곳으로\n가려는 것이 저희 뜻이었습니다."
+    },
+    {
+     "s": "EGEUS",
+     "en": "Enough, enough, my lord; you have enough.\nI beg the law, the law upon his head.",
+     "ko": "됐습니다, 됐습니다, 공작님. 들으실 만큼 들으셨습니다.\n법대로, 저자에게 법대로 처벌해 주십시오."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "My lord, fair Helen told me of their stealth,\nBut, my good lord, I wot not by what power,\n(But by some power it is) my love to Hermia,\nMelted as the snow, seems to me now\nAs the remembrance of an idle gaud\nWhich in my childhood I did dote upon;\nAnd all the faith, the virtue of my heart,\nThe object and the pleasure of mine eye,\nIs only Helena.",
+     "ko": "공작님, 아름다운 헬레나가 저들이 몰래 달아난다고 알려 주었습니다.\n그런데 공작님, 무슨 힘인지는 모르겠으나\n(무언가 힘이 있는 것은 분명합니다) 허미아를 향한 제 사랑은\n눈처럼 녹아 버려서, 이제는\n어릴 적 좋아하던 하찮은 장난감을\n떠올리는 것처럼 느껴집니다.\n이제 제 마음의 믿음과 정성,\n제 눈이 바라보고 기뻐하는 것은\n오직 헬레나뿐입니다."
+    },
+    {
+     "s": "THESEUS",
+     "en": "Fair lovers, you are fortunately met.\nEgeus, I will overbear your will;\nFor in the temple, by and by with us,\nThese couples shall eternally be knit.\nAway with us to Athens. Three and three,\nWe'll hold a feast in great solemnity.\nCome, Hippolyta.",
+     "ko": "아름다운 연인들이여, 참으로 잘 만났구나.\n이지어스, 그대의 뜻은 내가 꺾겠소.\n곧 신전에서 우리와 함께\n이 두 쌍도 영원히 맺어지게 하리라.\n자, 아테네로 돌아가자. 세 쌍이 함께\n성대한 잔치를 열 것이다.\n갑시다, 히폴리타."
+    },
+    {
+     "dir": "Exeunt Theseus, Hippolyta, Egeus and Train.",
+     "ko": "테세우스, 히폴리타, 이지어스, 수행원들 퇴장."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "These things seem small and undistinguishable,\nLike far-off mountains turnèd into clouds.",
+     "ko": "이 일들이 작고 흐릿하게만 느껴지는군.\n구름으로 변해 버린 먼 산처럼."
+    },
+    {
+     "s": "HERMIA",
+     "en": "Methinks I see these things with parted eye,\nWhen everything seems double.",
+     "ko": "나는 눈의 초점이 갈라져 보는 것 같아.\n모든 게 둘로 보여."
+    },
+    {
+     "s": "HELENA",
+     "en": "So methinks.\nAnd I have found Demetrius like a jewel,\nMine own, and not mine own.",
+     "ko": "나도 그래.\n나는 드미트리어스를 보석처럼 주웠어.\n내 것인 듯, 내 것이 아닌 듯."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "Are you sure\nThat we are awake? It seems to me\nThat yet we sleep, we dream. Do not you think\nThe Duke was here, and bid us follow him?",
+     "ko": "확실해?\n우리가 깨어 있는 게? 내 생각엔\n우린 아직 자면서 꿈꾸는 것 같아. 공작님이\n여기 오셔서 따라오라고 하신 것 같지 않아?"
+    },
+    {
+     "s": "HERMIA",
+     "en": "Yea, and my father.",
+     "ko": "그래, 우리 아버지도."
+    },
+    {
+     "s": "HELENA",
+     "en": "And Hippolyta.",
+     "ko": "히폴리타 님도."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "And he did bid us follow to the temple.",
+     "ko": "신전으로 따라오라고 하셨어."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "Why, then, we are awake: let's follow him,\nAnd by the way let us recount our dreams.",
+     "ko": "그렇다면 우린 깨어 있는 거야. 따라가자.\n가면서 우리가 꾼 꿈 이야기를 하자고."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "When my cue comes, call me, and I will answer. My next is 'Most fair Pyramus.' Heigh-ho! Peter Quince!\nI have had a most rare vision. I have had a dream, past the wit of man to say what dream it was. Man is but an ass if he go about to expound this dream. Methought I was—there is no man can tell what. Methought I was, and methought I had—but man is but a patched fool if he will offer to say what methought I had. The eye of man hath not heard, the ear of man hath not seen, man's hand is not able to taste, his tongue to conceive, nor his heart to report, what my dream was. I will get Peter Quince to write a ballad of this dream: it shall be called 'Bottom's Dream', because it hath no bottom; and I will sing it in the latter end of a play, before the Duke.",
+     "ko": "내 신호가 오면 불러 줘, 대답할 테니. 다음 내 대사는 '더없이 아름다운 피라머스'야. 어이! 피터 퀸스!\n나 정말 희한한 환영을 봤어. 꿈을 꿨는데, 그게 무슨 꿈이었는지는 사람 머리로는 도저히 말할 수가 없어. 이 꿈을 풀이하겠다고 나서는 놈은 당나귀일 뿐이지. 내 생각엔 내가— 무엇이었는지 아무도 말 못 해. 내 생각엔 내가 무엇이었고, 내 생각엔 내게 무엇이 있었는데— 그게 뭔지 말하겠다고 나서는 놈은 누더기 입은 광대일 뿐이야. 사람의 눈은 들어 본 적 없고, 사람의 귀는 본 적 없고, 사람의 손은 맛보지 못하고, 혀는 생각하지 못하고, 마음은 말하지 못할 거야, 내 꿈이 뭐였는지. 피터 퀸스한테 이 꿈으로 노래를 하나 지어 달라고 해야지. 제목은 '보텀의 꿈'이야. 밑바닥(보텀)이 없는 꿈이니까. 그 노래를 공작님 앞에서 연극 끝 무렵에 불러야지."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Bottom's Dream, because it hath no bottom",
+     "ko": "밑바닥이 없으니 '보텀의 꿈'",
+     "note": "보텀(Bottom)이라는 이름과 '밑바닥(bottom)'을 엮은 말장난이다. hath no bottom은 '헤아릴 수 없이 깊다'는 뜻도 된다."
+    },
+    {
+     "en": "The eye of man hath not heard, the ear of man hath not seen",
+     "ko": "사람의 눈은 듣지 못했고, 귀는 보지 못했다",
+     "note": "성경 고린도전서 2장 9절('눈으로 보지 못하고 귀로 듣지 못한')을 보텀이 뒤죽박죽 섞어 말한 것이다. 감각을 엉뚱하게 바꿔 놓아서 우습다."
+    },
+    {
+     "en": "an exposition of sleep",
+     "ko": "잠의 '해설'",
+     "note": "보텀은 disposition(기분, 성향)을 exposition(해설)으로 잘못 말한다. 'I feel sleepy'를 거창하게 말하려다 틀린 것이다."
+    },
+    {
+     "en": "Good morrow",
+     "ko": "좋은 아침",
+     "note": "morrow는 morning의 옛말. 'Good morning'에 해당하는 인사다. tomorrow도 같은 뿌리에서 왔다."
+    },
+    {
+     "en": "Saint Valentine is past",
+     "ko": "밸런타인 축일은 지났다",
+     "note": "당시에는 성 밸런타인 날(2월 14일)에 새들이 짝을 짓는다고 믿었다. 테세우스는 함께 잠든 두 쌍을 숲새에 빗대어 농담한다."
+    },
+    {
+     "en": "Be as thou wast wont to be",
+     "ko": "예전의 너로 돌아가라",
+     "note": "be wont to는 '~하는 버릇이 있다, 늘 ~하다'라는 옛 표현. wast는 thou와 함께 쓰는 was의 형태다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 2,
+   "place": "Athens. A room in Quince's house.",
+   "place_ko": "아테네, 퀸스의 집",
+   "summary": "보텀이 없어 연극을 못 하게 되었다고 낙담하던 장인들 앞에 보텀이 나타나고, 그들의 연극이 공작의 잔치에 뽑혔다는 소식을 알린다.",
+   "lines": [
+    {
+     "dir": "Enter Quince, Flute and Snout.",
+     "ko": "퀸스, 플루트, 스나우트 등장."
+    },
+    {
+     "s": "QUINCE",
+     "en": "Have you sent to Bottom's house? Is he come home yet?",
+     "ko": "보텀네 집에 사람 보내 봤나? 아직 안 돌아왔대?"
+    },
+    {
+     "s": "FLUTE",
+     "en": "If he come not, then the play is marred. It goes not forward, doth it?",
+     "ko": "그 친구가 안 오면 연극은 망한 거야. 진행이 안 되잖아, 안 그래?"
+    },
+    {
+     "dir": "Enter Snug.",
+     "ko": "스너그 등장."
+    },
+    {
+     "s": "SNUG",
+     "en": "Masters, the Duke is coming from the temple, and there is two or three lords and ladies more married. If our sport had gone forward, we had all been made men.",
+     "ko": "여러분, 공작님이 신전에서 오시는데, 귀족 나리와 아가씨 두세 쌍도 함께 혼인했대. 우리 연극만 올렸으면 다들 팔자를 고쳤을 텐데."
+    },
+    {
+     "dir": "Enter Bottom.",
+     "ko": "보텀 등장."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "Where are these lads? Where are these hearts?",
+     "ko": "다들 어디 있나? 내 친구들 어디 있어?"
+    },
+    {
+     "s": "QUINCE",
+     "en": "Bottom! O most courageous day! O most happy hour!",
+     "ko": "보텀! 아, 이렇게 '용감한' 날이! 아, 이렇게 기쁜 시간이!"
+    },
+    {
+     "s": "BOTTOM",
+     "en": "All that I will tell you is, that the Duke hath dined. Get your apparel together, good strings to your beards, new ribbons to your pumps; meet presently at the palace; every man look o'er his part. For the short and the long is, our play is preferred.\nAnd most dear actors, eat no onions nor garlick, for we are to utter sweet breath; and I do not doubt but to hear them say it is a sweet comedy. No more words. Away! Go, away!",
+     "ko": "내가 말해 줄 수 있는 건 공작님이 식사를 마치셨다는 것뿐이야. 의상을 챙기고, 수염에 끈을 단단히 매고, 신발에 새 리본을 달고, 당장 궁전에서 만나세. 다들 자기 대사 한 번씩 훑어보고. 길게 말할 것 없이, 우리 연극이 뽑혔다고! 그리고 친애하는 배우 여러분, 양파도 마늘도 먹지 마시오. 우린 향긋한 숨결을 내뿜어야 하니까. 틀림없이 다들 '달콤한 희극이로다' 할 거야. 더 말할 것 없어. 가자! 어서, 가자고!"
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "O most courageous day!",
+     "ko": "아, 이렇게 '용감한' 날이!",
+     "note": "퀸스도 말을 잘못 쓴다. courageous(용감한)를 '멋진, 경사스러운'의 뜻으로 엉뚱하게 썼다."
+    },
+    {
+     "en": "made men",
+     "ko": "팔자를 고친 사람",
+     "note": "'성공한 사람, 평생 먹고살 걱정 없는 사람'이라는 관용구. 지금도 a made man이라고 한다."
+    },
+    {
+     "en": "the short and the long is",
+     "ko": "길게 말할 것 없이, 요컨대",
+     "note": "오늘날의 the long and the short of it(요점은)과 같은 표현이다."
+    },
+    {
+     "en": "our play is preferred",
+     "ko": "우리 연극이 뽑혔다",
+     "note": "prefer는 여기서 '좋아하다'가 아니라 '추천되다, 선택되다'라는 옛 뜻이다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 1,
+   "place": "Athens. The Palace of Theseus.",
+   "place_ko": "아테네, 테세우스의 궁전",
+   "summary": "세 쌍의 혼례를 마친 밤, 테세우스는 장인들의 연극 「피라머스와 티스비」를 고른다. 엉터리 연극에 귀족들이 농담을 던지며 웃고, 모두 잠자리에 든 뒤 요정들이 궁전을 축복한다. 퍽이 관객에게 이 모든 것이 한낱 꿈이었다고 인사하며 막이 내린다.",
+   "lines": [
+    {
+     "dir": "Enter Theseus, Hippolyta, Lords and Attendants.",
+     "ko": "테세우스, 히폴리타, 귀족들과 시종들 등장."
+    },
+    {
+     "s": "HIPPOLYTA",
+     "en": "'Tis strange, my Theseus, that these lovers speak of.",
+     "ko": "테세우스, 저 연인들이 하는 이야기가 참 이상해요."
+    },
+    {
+     "s": "THESEUS",
+     "en": "More strange than true. I never may believe\nThese antique fables, nor these fairy toys.\nLovers and madmen have such seething brains,\nSuch shaping fantasies, that apprehend\nMore than cool reason ever comprehends.\nThe lunatic, the lover, and the poet\nAre of imagination all compact:\nOne sees more devils than vast hell can hold;\nThat is the madman: the lover, all as frantic,\nSees Helen's beauty in a brow of Egypt:\nThe poet's eye, in a fine frenzy rolling,\nDoth glance from heaven to earth, from earth to heaven;\nAnd as imagination bodies forth\nThe forms of things unknown, the poet's pen\nTurns them to shapes, and gives to airy nothing\nA local habitation and a name.",
+     "ko": "이상하기는 해도 사실은 아니오. 나는 그런\n옛날이야기나 요정 놀음 따위는 믿을 수가 없소.\n연인과 미치광이는 머릿속이 부글부글 끓어서\n온갖 환상을 지어내니, 차가운 이성이\n이해하는 것보다 더 많은 것을 붙잡지.\n미치광이, 연인, 그리고 시인은\n모두 상상력으로만 빚어진 사람들이오.\n넓은 지옥에도 다 못 담을 만큼 많은 악마를 보는 자,\n그게 미치광이요. 그만큼 열에 들뜬 연인은\n까무잡잡한 이마에서도 절세미인 헬레네의 아름다움을 보지.\n시인의 눈은 멋진 광기에 휩싸여 굴러가며\n하늘에서 땅을, 땅에서 하늘을 훑어보오.\n상상력이 알지 못하는 것들의\n모양을 빚어내면, 시인의 펜은\n그것에 형체를 주고, 허공 같은 무(無)에게\n머물 곳과 이름을 붙여 주지."
+    },
+    {
+     "dir": "Enter the lovers: Lysander, Demetrius, Hermia and Helena.",
+     "ko": "연인들 등장: 라이샌더, 드미트리어스, 허미아, 헬레나."
+    },
+    {
+     "dir": "An Attendant gives Theseus a paper.",
+     "ko": "시종이 테세우스에게 종이 한 장을 건넨다."
+    },
+    {
+     "s": "THESEUS",
+     "en": "'A tedious brief scene of young Pyramus\nAnd his love Thisbe; very tragical mirth.'\nMerry and tragical? Tedious and brief?\nThat is hot ice and wondrous strange snow.\nHow shall we find the concord of this discord?\nI will hear that play;\nGo, bring them in: and take your places, ladies.",
+     "ko": "'젊은 피라머스와 그의 연인 티스비의\n지루하고도 짧은 한 장면, 몹시 비극적인 즐거움.'\n즐겁고도 비극적이라? 지루하고도 짧다고?\n그건 뜨거운 얼음이요 기막히게 이상한 눈이로군.\n이 불협화음에서 어떻게 화음을 찾을꼬?\n그 연극을 보겠다.\n가서 그들을 데려오너라. 숙녀분들은 자리에 앉으시오."
+    },
+    {
+     "dir": "Flourish of trumpets. Enter Quince as the Prologue.",
+     "ko": "나팔 소리. 퀸스가 서막 해설자로 등장."
+    },
+    {
+     "s": "QUINCE",
+     "en": "If we offend, it is with our good will.\nThat you should think, we come not to offend,\nBut with good will. To show our simple skill,\nThat is the true beginning of our end.\nConsider then, we come but in despite.\nWe do not come, as minding to content you,\nOur true intent is. All for your delight\nWe are not here. That you should here repent you,\nThe actors are at hand, and, by their show,\nYou shall know all that you are like to know.",
+     "ko": "저희가 기분을 상하게 해 드린다면, 그건 저희가 바라는 바입니다.\n여러분이 생각하시기를, 저희는 기분을 상하게 하러 온 게 아니라고\n하지만 선의로. 저희의 서툰 솜씨를 보여 드리는 것,\n그것이 저희 끝의 참된 시작입니다.\n그러니 생각해 주십시오, 저희는 오직 악의로 왔습니다.\n저희는 여러분을 만족시킬 생각으로 오지 않았습니다,\n그것이 저희 참뜻입니다. 오로지 여러분의 기쁨을 위해\n저희는 여기 있지 않습니다. 여러분이 후회하시도록\n배우들이 곁에 대기하고 있으니, 그들의 연기로\n여러분은 아실 만한 것을 모두 아시게 될 것입니다."
+    },
+    {
+     "s": "THESEUS",
+     "en": "This fellow doth not stand upon points.",
+     "ko": "저 친구는 구두점 따위는 신경 쓰지 않는군."
+    },
+    {
+     "dir": "Enter Bottom as Pyramus, Flute as Thisbe, Snout as Wall, and Snug as Lion, in dumb show.",
+     "ko": "피라머스 역의 보텀, 티스비 역의 플루트, 벽 역의 스나우트, 사자 역의 스너그가 무언극으로 등장."
+    },
+    {
+     "s": "QUINCE",
+     "en": "This man is Pyramus, if you would know;\nThis beauteous lady Thisbe is certain.\nThis man, with lime and rough-cast, doth present\nWall, that vile wall which did these lovers sunder;\nAnon comes Pyramus, sweet youth, and tall,\nAnd finds his trusty Thisbe's mantle slain;\nWhereat with blade, with bloody blameful blade,\nHe bravely broach'd his boiling bloody breast.",
+     "ko": "궁금하시다면, 이 사람은 피라머스이고\n이 아름다운 아가씨는 분명 티스비입니다.\n회반죽과 거친 흙을 바른 이 사람은\n벽, 이 연인들을 갈라놓은 몹쓸 벽을 맡았습니다.\n곧이어 늠름하고 키 큰 젊은이 피라머스가 와서\n미더운 티스비의 망토가 죽어 있는 것을 보고\n칼로, 피투성이 몹쓸 칼로\n끓어오르는 피투성이 가슴을 용감하게 찔렀습니다."
+    },
+    {
+     "dir": "Exeunt Quince, Bottom, Flute and Snug.",
+     "ko": "퀸스, 보텀, 플루트, 스너그 퇴장."
+    },
+    {
+     "s": "THESEUS",
+     "en": "I wonder if the lion be to speak.",
+     "ko": "사자도 말을 하려나."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "No wonder, my lord. One lion may, when many asses do.",
+     "ko": "놀랄 것도 없지요, 공작님. 당나귀들이 잔뜩 떠드는데 사자 한 마리쯤이야."
+    },
+    {
+     "s": "SNOUT",
+     "en": "In this same interlude it doth befall\nThat I, one Snout by name, present a wall:\nAnd this the cranny is, right and sinister,\nThrough which the fearful lovers are to whisper.",
+     "ko": "바로 이 막간극에서\n저, 스나우트라는 사람이 벽을 맡게 되었습니다.\n그리고 이것이 그 틈입니다, 오른쪽과 왼쪽으로 난.\n겁 많은 연인들이 이 틈으로 속삭일 것입니다."
+    },
+    {
+     "dir": "Enter Bottom as Pyramus.",
+     "ko": "피라머스 역의 보텀 등장."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "O grim-look'd night! O night with hue so black!\nO night, which ever art when day is not!\nO night, O night, alack, alack, alack,\nI fear my Thisbe's promise is forgot!\nAnd thou, O wall, O sweet, O lovely wall,\nThat stand'st between her father's ground and mine;\nShow me thy chink, to blink through with mine eyne.",
+     "ko": "오, 험상궂은 밤이여! 오, 그토록 검은 빛의 밤이여!\n오, 낮이 아닐 때면 언제나 있는 밤이여!\n오, 밤이여, 오, 밤이여, 아아, 아아, 아아,\n내 티스비가 약속을 잊었나 보오!\n그리고 그대, 오 벽이여, 오 다정한, 오 사랑스러운 벽이여,\n그녀 아버지의 땅과 내 아버지의 땅 사이에 선 벽이여,\n그대의 틈을 보여 다오, 내 두 눈으로 엿보게."
+    },
+    {
+     "dir": "Wall holds up his fingers.",
+     "ko": "벽이 손가락을 벌려 든다."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "Thanks, courteous wall: Jove shield thee well for this!\nBut what see I? No Thisbe do I see.\nO wicked wall, through whom I see no bliss,\nCurs'd be thy stones for thus deceiving me!",
+     "ko": "고맙다, 친절한 벽아. 제우스께서 너를 잘 지켜 주시길!\n그런데 무엇이 보이느냐? 티스비는 보이지 않는구나.\n오, 사악한 벽아, 너를 통해서는 아무 기쁨도 보이지 않으니,\n이렇게 나를 속이다니 네 돌들에 저주가 있으라!"
+    },
+    {
+     "dir": "Enter Flute as Thisbe.",
+     "ko": "티스비 역의 플루트 등장."
+    },
+    {
+     "s": "FLUTE",
+     "en": "O wall, full often hast thou heard my moans,\nFor parting my fair Pyramus and me.\nMy cherry lips have often kiss'd thy stones,\nThy stones with lime and hair knit up in thee.",
+     "ko": "오, 벽이여, 너는 내 신음을 수없이 들었지,\n나의 고운 피라머스와 나를 갈라놓은 탓에.\n내 앵두 같은 입술은 수없이 네 돌에 입 맞추었어,\n회반죽과 털로 엮인 네 돌들에."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "I see a voice; now will I to the chink,\nTo spy an I can hear my Thisbe's face.\nThisbe?",
+     "ko": "목소리가 보이는구나. 이제 틈으로 가서\n내 티스비의 얼굴을 들을 수 있는지 엿보아야지.\n티스비?"
+    },
+    {
+     "s": "FLUTE",
+     "en": "My love thou art, my love I think.",
+     "ko": "당신은 내 사랑, 내 사랑인 것 같아요."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "O kiss me through the hole of this vile wall.",
+     "ko": "오, 이 몹쓸 벽의 구멍으로 내게 입 맞춰 주오."
+    },
+    {
+     "s": "FLUTE",
+     "en": "I kiss the wall's hole, not your lips at all.",
+     "ko": "벽 구멍에 입 맞추네요, 당신 입술이 아니라."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "Wilt thou at Ninny's tomb meet me straightway?",
+     "ko": "니니의 무덤에서 당장 만나 주겠소?"
+    },
+    {
+     "s": "FLUTE",
+     "en": "'Tide life, 'tide death, I come without delay.",
+     "ko": "살든 죽든, 지체 없이 가겠어요."
+    },
+    {
+     "s": "SNOUT",
+     "en": "Thus have I, Wall, my part discharged so;\nAnd, being done, thus Wall away doth go.",
+     "ko": "이렇게 나, 벽은 제 역할을 다 했습니다.\n다 끝났으니 이렇게 벽은 물러갑니다."
+    },
+    {
+     "dir": "Exeunt Snout, Bottom and Flute.",
+     "ko": "스나우트, 보텀, 플루트 퇴장."
+    },
+    {
+     "s": "HIPPOLYTA",
+     "en": "This is the silliest stuff that ever I heard.",
+     "ko": "이렇게 바보 같은 건 처음 들어 봐요."
+    },
+    {
+     "s": "THESEUS",
+     "en": "The best in this kind are but shadows; and the worst are no worse, if imagination amend them.",
+     "ko": "이런 연극은 가장 잘한 것도 그림자에 지나지 않소. 상상력으로 고쳐 본다면 가장 못한 것도 그리 못하지 않지."
+    },
+    {
+     "dir": "Enter Snug as Lion.",
+     "ko": "사자 역의 스너그 등장."
+    },
+    {
+     "s": "SNUG",
+     "en": "You, ladies, you, whose gentle hearts do fear\nThe smallest monstrous mouse that creeps on floor,\nThen know that I, one Snug the joiner, am\nA lion fell, nor else no lion's dam;\nFor if I should as lion come in strife\nInto this place, 'twere pity on my life.",
+     "ko": "숙녀 여러분, 바닥을 기어가는\n아주 작은 괴물 같은 생쥐도 무서워하는 고운 마음의 여러분,\n그러니 알아 두십시오. 저는 소목장 스너그로서\n사나운 사자도 아니고 사자의 어미도 아닙니다.\n제가 정말 사자로서 싸우러\n이곳에 들어온다면, 제 목숨이 가엾을 노릇이지요."
+    },
+    {
+     "dir": "Enter Flute as Thisbe.",
+     "ko": "티스비 역의 플루트 등장."
+    },
+    {
+     "s": "FLUTE",
+     "en": "This is old Ninny's tomb. Where is my love?",
+     "ko": "여기가 니니 영감의 무덤이네. 내 사랑은 어디 있지?"
+    },
+    {
+     "s": "SNUG",
+     "en": "Oh!",
+     "ko": "어흥!"
+    },
+    {
+     "dir": "The Lion roars, Thisbe runs off, dropping her mantle.",
+     "ko": "사자가 으르렁대자 티스비가 망토를 떨어뜨리고 달아난다."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "Well roared, Lion.",
+     "ko": "잘 으르렁댔다, 사자!"
+    },
+    {
+     "s": "THESEUS",
+     "en": "Well run, Thisbe.",
+     "ko": "잘 달아났다, 티스비!"
+    },
+    {
+     "dir": "The Lion tears Thisbe's mantle, and exit.",
+     "ko": "사자가 티스비의 망토를 물어뜯고 퇴장."
+    },
+    {
+     "s": "THESEUS",
+     "en": "Well moused, Lion.",
+     "ko": "생쥐 잡듯 잘 물어뜯었다, 사자!"
+    },
+    {
+     "dir": "Enter Bottom as Pyramus.",
+     "ko": "피라머스 역의 보텀 등장."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "But stay! O spite!\nBut mark, poor knight,\nWhat dreadful dole is here!\nEyes, do you see?\nHow can it be?\nO dainty duck! O dear!\nThy mantle good,\nWhat, stained with blood?\nApproach, ye Furies fell!\nO Fates, come, come;\nCut thread and thrum;\nQuail, rush, conclude, and quell!\nO wherefore, Nature, didst thou lions frame,\nSince lion vile hath here deflower'd my dear?\nWhich is—no, no—which was the fairest dame\nThat liv'd, that lov'd, that lik'd, that look'd with cheer.\nCome, tears, confound!\nOut, sword, and wound\nThe pap of Pyramus;\nAy, that left pap,\nWhere heart doth hop:\nThus die I, thus, thus, thus.\nNow am I dead,\nNow am I fled;\nMy soul is in the sky.\nTongue, lose thy light!\nMoon, take thy flight!\nNow die, die, die, die, die.",
+     "ko": "그런데 잠깐! 아, 원통해!\n보라, 가엾은 기사여,\n이 무슨 끔찍한 슬픔인가!\n눈아, 보이느냐?\n어찌 이럴 수가?\n오, 귀여운 오리여! 오, 내 사랑!\n그대의 고운 망토가\n어찌 피로 물들었는가?\n오너라, 사나운 복수의 여신들아!\n오, 운명의 여신들아, 오너라, 오너라,\n실이고 실밥이고 다 끊어 버려라.\n꺾고, 부수고, 끝내고, 죽여 버려라!\n오, 자연이여, 어찌하여 사자를 만들었는가?\n몹쓸 사자가 여기서 내 사랑을 짓밟았구나.\n그녀는— 아니, 아니— 그녀는 살아 있던,\n사랑하던, 좋아하던, 웃음 띤 얼굴의 가장 고운 여인이었다.\n오너라, 눈물아, 나를 무너뜨려라!\n나와라, 칼아, 찔러라,\n피라머스의 가슴을.\n그래, 그 왼쪽 가슴,\n심장이 콩닥대는 곳을.\n이렇게 나는 죽노라, 이렇게, 이렇게, 이렇게.\n이제 나는 죽었다,\n이제 나는 떠났다.\n내 영혼은 하늘에 있다.\n혀야, 빛을 잃어라!\n달아, 날아가 버려라!\n이제 죽는다, 죽는다, 죽는다, 죽는다, 죽는다."
+    },
+    {
+     "dir": "He dies.",
+     "ko": "피라머스, 죽는다."
+    },
+    {
+     "s": "DEMETRIUS",
+     "en": "No die, but an ace, for him; for he is but one.",
+     "ko": "주사위(다이)라면 저 사람은 기껏 '1'이지요. 혼자 하나뿐이니까."
+    },
+    {
+     "s": "LYSANDER",
+     "en": "Less than an ace, man; for he is dead, he is nothing.",
+     "ko": "1보다도 못하지. 죽었으니 아무것도 아니잖아."
+    },
+    {
+     "s": "THESEUS",
+     "en": "With the help of a surgeon he might yet recover and prove an ass.",
+     "ko": "의사의 도움을 받으면 아직 살아나서 당나귀임을 보여 줄지도 모르지."
+    },
+    {
+     "dir": "Enter Flute as Thisbe.",
+     "ko": "티스비 역의 플루트 등장."
+    },
+    {
+     "s": "THESEUS",
+     "en": "Here she comes, and her passion ends the play.",
+     "ko": "티스비가 오는군. 저 여인의 비탄으로 연극이 끝나겠지."
+    },
+    {
+     "s": "FLUTE",
+     "en": "Asleep, my love?\nWhat, dead, my dove?\nO Pyramus, arise,\nSpeak, speak. Quite dumb?\nDead, dead? A tomb\nMust cover thy sweet eyes.\nThese lily lips,\nThis cherry nose,\nThese yellow cowslip cheeks,\nAre gone, are gone!\nLovers, make moan;\nHis eyes were green as leeks.\nTongue, not a word:\nCome, trusty sword,\nCome, blade, my breast imbrue;\nAnd farewell, friends.\nThus Thisbe ends.\nAdieu, adieu, adieu.",
+     "ko": "잠들었나요, 내 사랑?\n뭐, 죽었나요, 내 비둘기?\n오 피라머스, 일어나요.\n말해요, 말해요. 아무 말도 없나요?\n죽었어요, 죽었어요? 무덤이\n그대의 고운 눈을 덮어야 하나요.\n이 백합 같은 입술,\n이 앵두 같은 코,\n이 노란 앵초꽃 같은 뺨이\n가 버렸어요, 가 버렸어요!\n연인들이여, 슬피 울어 주오.\n그이 눈은 대파처럼 푸르렀지요.\n혀야, 더는 말하지 마라.\n오너라, 미더운 칼아,\n오너라, 칼날아, 내 가슴을 적셔라.\n안녕히, 여러분.\n이렇게 티스비는 끝납니다.\n안녕, 안녕, 안녕."
+    },
+    {
+     "dir": "She dies.",
+     "ko": "티스비, 죽는다."
+    },
+    {
+     "s": "BOTTOM",
+     "en": "No, I assure you; the wall is down that parted their fathers. Will it please you to see the epilogue, or to hear a Bergomask dance between two of our company?",
+     "ko": "(벌떡 일어나며) 아닙니다, 정말이에요. 두 집안 아버지들을 갈라놓던 벽은 무너졌습니다. 맺음말을 보시겠습니까, 아니면 저희 단원 둘이 추는 베르가모 춤을 보시겠습니까?"
+    },
+    {
+     "s": "THESEUS",
+     "en": "No epilogue, I pray you; for your play needs no excuse. Never excuse; for when the players are all dead there need none to be blamed.\nBut come, your Bergomask; let your epilogue alone.",
+     "ko": "맺음말은 됐네. 자네들 연극은 변명할 필요가 없으니까. 변명은 하지 말게. 배우들이 다 죽었으니 탓할 사람도 없지 않나. 자, 그 베르가모 춤이나 보여 주게. 맺음말은 그만두고."
+    },
+    {
+     "dir": "Here a dance of Clowns.",
+     "ko": "장인들의 춤."
+    },
+    {
+     "s": "THESEUS",
+     "en": "The iron tongue of midnight hath told twelve.\nLovers, to bed; 'tis almost fairy time.",
+     "ko": "자정의 쇠 혀가 열두 번을 쳤구나.\n연인들이여, 잠자리에 들라. 이제 곧 요정의 시간이니."
+    },
+    {
+     "dir": "Exeunt. Enter Puck, with a broom.",
+     "ko": "모두 퇴장. 퍽이 빗자루를 들고 등장."
+    },
+    {
+     "s": "PUCK",
+     "en": "Now the hungry lion roars,\nAnd the wolf behowls the moon;\nAnd we fairies, that do run\nBy the triple Hecate's team\nFrom the presence of the sun,\nFollowing darkness like a dream,\nNow are frolic; not a mouse\nShall disturb this hallow'd house.\nI am sent with broom before,\nTo sweep the dust behind the door.",
+     "ko": "이제 굶주린 사자가 으르렁대고\n늑대는 달을 보고 울부짖는다.\n그리고 우리 요정들은\n세 얼굴의 밤의 여신 헤카테의 수레를 따라\n해를 피해 달리며\n꿈처럼 어둠을 좇는다.\n이제 신나게 놀 시간, 생쥐 한 마리도\n이 거룩한 집을 어지럽히지 못하리.\n나는 빗자루를 들고 먼저 와서\n문 뒤의 먼지를 쓸어 낸다."
+    },
+    {
+     "dir": "Enter Oberon and Titania with their Train.",
+     "ko": "오베론과 티타니아, 수행 요정들과 함께 등장."
+    },
+    {
+     "dir": "Song and Dance.",
+     "ko": "노래와 춤."
+    },
+    {
+     "s": "OBERON",
+     "en": "Now, until the break of day,\nThrough this house each fairy stray.\nSo shall all the couples three\nEver true in loving be.\nTrip away. Make no stay;\nMeet me all by break of day.",
+     "ko": "자, 날이 밝을 때까지\n요정들은 이 집을 두루 다녀라.\n그리하여 세 쌍의 부부가\n언제까지나 참되게 사랑하도록.\n사뿐히 가거라. 머뭇대지 말고.\n날이 밝을 무렵 모두 나를 만나자."
+    },
+    {
+     "dir": "Exeunt Oberon, Titania and Train.",
+     "ko": "오베론, 티타니아, 수행 요정들 퇴장."
+    },
+    {
+     "s": "PUCK",
+     "en": "If we shadows have offended,\nThink but this, and all is mended,\nThat you have but slumber'd here\nWhile these visions did appear.\nAnd this weak and idle theme,\nNo more yielding but a dream,\nGentles, do not reprehend.\nIf you pardon, we will mend.\nAnd, as I am an honest Puck,\nIf we have unearnèd luck\nNow to 'scape the serpent's tongue,\nWe will make amends ere long;\nElse the Puck a liar call.\nSo, good night unto you all.\nGive me your hands, if we be friends,\nAnd Robin shall restore amends.",
+     "ko": "우리 그림자들이 언짢게 해 드렸다면\n이렇게만 생각해 주세요, 그러면 다 괜찮아질 거예요.\n이 환영들이 나타나는 동안\n여러분은 그저 여기서 잠깐 졸았을 뿐이라고.\n그리고 이 시시하고 하찮은 이야기는\n한낱 꿈일 뿐이니\n신사 숙녀 여러분, 나무라지 마세요.\n용서해 주시면 더 잘하겠습니다.\n정직한 퍽으로서 약속하건대,\n과분한 행운으로\n뱀처럼 쉿쉿대는 야유를 피할 수 있다면\n머지않아 꼭 보답하겠습니다.\n그러지 못하면 퍽을 거짓말쟁이라 부르세요.\n자, 모두들 안녕히 주무세요.\n우리가 친구라면 손뼉을 쳐 주세요.\n그러면 로빈이 꼭 갚아 드릴게요."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "The lunatic, the lover, and the poet / Are of imagination all compact",
+     "ko": "미치광이, 연인, 시인은 모두 상상력으로 빚어져 있다",
+     "note": "테세우스의 유명한 상상력 연설. compact는 '꽉 짜인, 이루어진'이라는 뜻이다. 'gives to airy nothing / A local habitation and a name(허공 같은 무에 머물 곳과 이름을 준다)'도 시와 창작을 말할 때 자주 인용된다."
+    },
+    {
+     "en": "If we offend, it is with our good will.",
+     "ko": "기분을 상하게 해 드린다면, 그건 저희 바람입니다.",
+     "note": "퀸스의 서막은 구두점을 잘못 찍어 정반대의 뜻이 되었다. 본래는 'If we offend, it is with our good will that you should think we come not to offend'처럼 이어 읽어야 한다. 테세우스의 'doth not stand upon points'는 '구두점(points)을 지키지 않는다'와 '격식을 따지지 않는다'를 함께 뜻하는 말장난이다."
+    },
+    {
+     "en": "I see a voice ... I can hear my Thisbe's face",
+     "ko": "목소리가 보이고, 얼굴이 들린다",
+     "note": "보텀이 감각을 거꾸로 말하는 실수 개그다. 4막의 '보텀의 꿈' 대사와도 짝을 이룬다."
+    },
+    {
+     "en": "No die, but an ace",
+     "ko": "주사위 '다이'가 아니라 '1'일 뿐",
+     "note": "die(죽다)와 die(주사위 한 알)를 엮은 말장난이다. ace는 주사위의 1이라서 '혼자, 하찮은 것'을 뜻하고, 라이샌더는 '1보다 못한 무(nothing)'라고 받아친다."
+    },
+    {
+     "en": "If we shadows have offended",
+     "ko": "우리 그림자들이 언짢게 해 드렸다면",
+     "note": "퍽의 맺음말. shadows는 요정이자 배우를 가리킨다. 마지막 'Give me your hands'는 '박수를 쳐 주세요'라는 뜻이다."
+    },
+    {
+     "en": "'Tide life, 'tide death",
+     "ko": "살든 죽든",
+     "note": "'tide는 betide(일어나다)의 줄임말이다. 'Whatever happens, life or death'라는 뜻의 옛 표현이다."
+    }
+   ]
+  }
+ ]
+}

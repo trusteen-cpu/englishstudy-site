@@ -1,0 +1,2439 @@
+{
+ "id": "muchado",
+ "title": "Much Ado About Nothing",
+ "ko": "헛소동",
+ "genre": "희극",
+ "year": "1598년 무렵",
+ "source": "pg1519",
+ "about": "전쟁에서 돌아온 군인들이 이탈리아 메시나의 총독 레오나토 집에 머무는 동안 벌어지는 두 쌍의 사랑 이야기입니다. 만나기만 하면 말싸움을 벌이는 베아트리스와 베네딕은 친구들이 꾸민 '엿듣기 장난'에 넘어가 서로 사랑하게 되고, 첫눈에 반한 클로디오와 히어로는 악당 돈 존의 속임수 때문에 결혼식장에서 파국을 맞습니다. 엉뚱한 말실수를 늘어놓는 순경 도그베리가 뜻밖에 진실을 밝혀내는 대목은 셰익스피어 희극의 재치가 가장 잘 드러나는 장면입니다. 이 각색본은 원작 대사를 그대로 살리면서 마거릿·발타자르 장면과 3막 4장 등 곁가지를 덜어 내고, 두 쌍의 사랑과 결혼식 사건, 도그베리의 활약이라는 세 줄기를 약 60분 안에 이어지도록 줄였습니다. '즐거운 전쟁', '클로디오를 죽여요', '나를 당나귀라고 적어 두게' 같은 유명한 대목은 모두 남겨 두었습니다.",
+ "staging": "말하는 배역은 18명이지만 무대에 함께 서지 않는 배역끼리 겹쳐 맡으면 15명 안팎으로 공연할 수 있습니다(예: 전령·교회지기, 돈 존·둘째 야경꾼, 어슐러·첫째 야경꾼). 무대는 레오나토 집 정원 하나로 두고 덩굴 시렁(두 번의 엿듣기 장면)과 긴 의자 정도만 있으면 충분하며, 교회 장면은 촛대 두 개로 표시해도 됩니다. 시간은 1막 11분, 2막 17분, 3막 9분, 4막 13분, 5막 14분 안팎이고, 가면무도회와 마지막 춤에는 짧은 음악을 넣으면 좋습니다.",
+ "cast": [
+  {
+   "name": "LEONATO",
+   "ko": "레오나토",
+   "desc": "메시나의 총독, 히어로의 아버지"
+  },
+  {
+   "name": "ANTONIO",
+   "ko": "안토니오",
+   "desc": "레오나토의 동생"
+  },
+  {
+   "name": "HERO",
+   "ko": "히어로",
+   "desc": "레오나토의 딸, 클로디오와 약혼"
+  },
+  {
+   "name": "BEATRICE",
+   "ko": "베아트리스",
+   "desc": "레오나토의 조카딸, 말솜씨가 날카로운 아가씨"
+  },
+  {
+   "name": "DON PEDRO",
+   "ko": "돈 페드로",
+   "desc": "아라곤의 영주(왕자)"
+  },
+  {
+   "name": "DON JOHN",
+   "ko": "돈 존",
+   "desc": "돈 페드로의 서자 동생, 음모를 꾸미는 악당"
+  },
+  {
+   "name": "CLAUDIO",
+   "ko": "클로디오",
+   "desc": "피렌체의 젊은 백작, 히어로를 사랑함"
+  },
+  {
+   "name": "BENEDICK",
+   "ko": "베네딕",
+   "desc": "파도바의 젊은 귀족, 독신을 맹세한 재담꾼"
+  },
+  {
+   "name": "BORACHIO",
+   "ko": "보라키오",
+   "desc": "돈 존의 부하"
+  },
+  {
+   "name": "CONRADE",
+   "ko": "콘라드",
+   "desc": "돈 존의 부하"
+  },
+  {
+   "name": "URSULA",
+   "ko": "어슐러",
+   "desc": "히어로의 시녀"
+  },
+  {
+   "name": "FRIAR",
+   "ko": "프랜시스 신부",
+   "desc": "결혼식을 맡은 수도사"
+  },
+  {
+   "name": "DOGBERRY",
+   "ko": "도그베리",
+   "desc": "말을 엉뚱하게 바꿔 쓰는 순경"
+  },
+  {
+   "name": "VERGES",
+   "ko": "버지스",
+   "desc": "도그베리의 늙은 짝 순경"
+  },
+  {
+   "name": "SEXTON",
+   "ko": "교회지기",
+   "desc": "심문 내용을 적는 서기"
+  },
+  {
+   "name": "FIRST WATCH",
+   "ko": "첫째 야경꾼",
+   "desc": "밤 순찰대원"
+  },
+  {
+   "name": "SECOND WATCH",
+   "ko": "둘째 야경꾼",
+   "desc": "밤 순찰대원"
+  },
+  {
+   "name": "MESSENGER",
+   "ko": "전령",
+   "desc": "소식을 전하는 사람"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "Messina. Before Leonato's house.",
+   "place_ko": "메시나, 레오나토의 집 앞",
+   "summary": "전쟁에서 이긴 돈 페드로 일행이 레오나토의 집에 도착한다. 베아트리스와 베네딕은 만나자마자 말싸움을 벌이고, 히어로에게 반한 클로디오를 위해 돈 페드로는 가면무도회에서 대신 구혼해 주기로 한다.",
+   "lines": [
+    {
+     "dir": "Enter Leonato, Hero, Beatrice and others, with a Messenger.",
+     "ko": "레오나토, 히어로, 베아트리스 등이 전령과 함께 등장."
+    },
+    {
+     "s": "LEONATO",
+     "en": "I learn in this letter that Don Pedro of Arragon comes this night to Messina.",
+     "ko": "이 편지를 보니 아라곤의 돈 페드로 공께서 오늘 밤 메시나에 오신다는군."
+    },
+    {
+     "s": "MESSENGER",
+     "en": "He is very near by this: he was not three leagues off when I left him.",
+     "ko": "지금쯤은 아주 가까이 오셨을 겁니다. 제가 떠나올 때 겨우 삼 리그 밖에 계셨으니까요."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "I pray you, is Signior Mountanto returned from the wars or no?",
+     "ko": "저기요, 찌르기 선생께서는 전쟁에서 돌아오셨나요, 안 오셨나요?"
+    },
+    {
+     "s": "MESSENGER",
+     "en": "I know none of that name, lady: there was none such in the army of any sort.",
+     "ko": "그런 이름은 모르겠습니다, 아가씨. 군대 어디에도 그런 사람은 없었습니다."
+    },
+    {
+     "s": "HERO",
+     "en": "My cousin means Signior Benedick of Padua.",
+     "ko": "언니는 파도바의 베네딕 님을 말하는 거예요."
+    },
+    {
+     "s": "MESSENGER",
+     "en": "O! he is returned, and as pleasant as ever he was.",
+     "ko": "아! 그분은 돌아오셨지요. 여전히 유쾌하시고요."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "I pray you, how many hath he killed and eaten in these wars? But how many hath he killed? for, indeed, I promised to eat all of his killing.",
+     "ko": "그래, 이번 전쟁에서 몇 명이나 죽여서 먹어 치웠대요? 아니, 몇 명이나 죽였대요? 그 사람이 죽인 건 내가 다 먹어 주겠다고 약속했거든요."
+    },
+    {
+     "s": "LEONATO",
+     "en": "You must not, sir, mistake my niece. There is a kind of merry war betwixt Signior Benedick and her; they never meet but there's a skirmish of wit between them.",
+     "ko": "여보게, 내 조카를 오해하지 말게. 베네딕 공과 이 아이 사이에는 일종의 즐거운 전쟁이 있다네. 만났다 하면 재치 싸움이 벌어지지."
+    },
+    {
+     "s": "MESSENGER",
+     "en": "Don Pedro is approached.",
+     "ko": "돈 페드로 공께서 오셨습니다."
+    },
+    {
+     "dir": "Enter Don Pedro, Don John, Claudio, Benedick and Others.",
+     "ko": "돈 페드로, 돈 존, 클로디오, 베네딕 등 등장."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "I wonder that you will still be talking, Signior Benedick: nobody marks you.",
+     "ko": "아직도 떠들고 계시다니 놀랍네요, 베네딕 님. 아무도 안 듣는데."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "What! my dear Lady Disdain, are you yet living?",
+     "ko": "아니! 나의 사랑하는 경멸 아가씨, 아직 살아 계셨소?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Is it possible Disdain should die while she hath such meet food to feed it as Signior Benedick? Courtesy itself must convert to disdain if you come in her presence.",
+     "ko": "베네딕 님처럼 경멸하기 딱 좋은 먹잇감이 있는데 경멸이 죽을 리가 있나요? 당신이 나타나면 예의조차 경멸로 바뀔 수밖에 없어요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Then is courtesy a turncoat. But it is certain I am loved of all ladies, only you excepted; and I would I could find in my heart that I had not a hard heart; for, truly, I love none.",
+     "ko": "그렇다면 예의란 배신자로군. 하지만 분명히 말하는데 나는 당신만 빼고 모든 숙녀에게 사랑받고 있소. 내 마음이 이렇게 모질지 않았으면 좋겠지만, 정말이지 나는 아무도 사랑하지 않소."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "A dear happiness to women: they would else have been troubled with a pernicious suitor. I thank God and my cold blood, I am of your humour for that. I had rather hear my dog bark at a crow than a man swear he loves me.",
+     "ko": "여자들에겐 참 다행이네요. 아니었으면 지긋지긋한 구혼자 때문에 골치를 앓았을 테니까요. 하느님과 제 차가운 피에 감사하게도, 그 점에서는 저도 당신과 같은 생각이에요. 남자가 날 사랑한다고 맹세하는 소리보다는 우리 개가 까마귀 보고 짖는 소리를 듣겠어요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "I would my horse had the speed of your tongue, and so good a continuer. But keep your way, i' God's name; I have done.",
+     "ko": "내 말이 당신 혀만큼 빠르고 지칠 줄 모르면 좋겠소. 자, 제발 갈 길 가시오. 난 그만두겠소."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "You always end with a jade's trick: I know you of old.",
+     "ko": "당신은 늘 늙은 말처럼 중간에 슬쩍 빠지더라. 예전부터 잘 알아요."
+    },
+    {
+     "s": "LEONATO",
+     "en": "Let me bid you welcome, my lord: being reconciled to the Prince your brother, I owe you all duty.",
+     "ko": "(돈 존에게) 공께도 환영 인사를 드립니다. 형님이신 전하와 화해하셨으니 저도 공을 정성껏 모시겠습니다."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "I thank you: I am not of many words, but I thank you.",
+     "ko": "고맙소. 나는 말이 많지 않은 사람이오만, 고맙소."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Your hand, Leonato; we will go together.",
+     "ko": "손을 주시오, 레오나토 공. 함께 들어갑시다."
+    },
+    {
+     "dir": "Exeunt all but Benedick and Claudio.",
+     "ko": "베네딕과 클로디오만 남고 모두 퇴장."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Benedick, didst thou note the daughter of Signior Leonato?",
+     "ko": "베네딕, 레오나토 공의 따님을 눈여겨봤나?"
+    },
+    {
+     "s": "BENEDICK",
+     "en": "I noted her not; but I looked on her.",
+     "ko": "눈여겨보진 않았지. 그냥 쳐다보긴 했고."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "In mine eye she is the sweetest lady that ever I looked on.",
+     "ko": "내 눈에는 내가 본 중에 가장 사랑스러운 아가씨야."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "But I hope you have no intent to turn husband, have you?",
+     "ko": "그런데 설마 남편이 될 생각은 아니겠지?"
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "I would scarce trust myself, though I had sworn to the contrary, if Hero would be my wife.",
+     "ko": "히어로가 내 아내가 되어 준다면, 결혼 안 하겠다고 맹세했더라도 나 자신을 믿지 못할 거야."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Is't come to this, in faith? Hath not the world one man but he will wear his cap with suspicion? Shall I never see a bachelor of threescore again? Go to, i' faith; and thou wilt needs thrust thy neck into a yoke, wear the print of it and sigh away Sundays.",
+     "ko": "결국 이렇게 됐군! 세상엔 아내 의심하며 모자 쓰고 다니지 않을 사내가 하나도 없단 말인가? 예순 살 먹은 총각은 다시는 못 보는 건가? 에라 모르겠다. 굳이 멍에에 목을 들이밀겠다면, 그 자국이나 달고 일요일마다 한숨이나 쉬게."
+    },
+    {
+     "dir": "Re-enter Don Pedro.",
+     "ko": "돈 페드로 다시 등장."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "What secret hath held you here, that you followed not to Leonato's?",
+     "ko": "무슨 비밀이 있길래 레오나토 공 댁으로 따라오지 않고 여기 남아 있었나?"
+    },
+    {
+     "s": "BENEDICK",
+     "en": "I would your Grace would constrain me to tell.",
+     "ko": "전하께서 억지로라도 말하라고 명령해 주시면 좋겠습니다."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "I charge thee on thy allegiance.",
+     "ko": "충성을 걸고 명하노니, 말하라."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "he is in love. With who? now that is your Grace's part. Mark how short his answer is: with Hero, Leonato's short daughter.",
+     "ko": "이 친구는 사랑에 빠졌습니다. 누구와? 이제 그건 전하께서 물으실 차례지요. 대답이 얼마나 짧은지 보십시오. 레오나토의 짧은 딸, 히어로랍니다."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Amen, if you love her; for the lady is very well worthy.",
+     "ko": "사랑한다면 아멘이지. 그 아가씨는 충분히 그럴 만하니까."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "That a woman conceived me, I thank her; that she brought me up, I likewise give her most humble thanks; but that I will have a recheat winded in my forehead, or hang my bugle in an invisible baldrick, all women shall pardon me. Because I will not do them the wrong to mistrust any, I will do myself the right to trust none; and the fine is,—for the which I may go the finer,—I will live a bachelor.",
+     "ko": "한 여자가 저를 배었으니 그분께 감사하고, 그분이 저를 길러 주셨으니 그것도 깊이 감사합니다. 하지만 제 이마에 뿔피리를 불게 하거나 보이지 않는 띠에 뿔나팔을 매달고 다닐 생각은 없으니, 모든 여자분들께서 용서해 주셔야겠습니다. 어느 여자든 의심하는 실례를 범하지 않으려면, 아예 아무도 믿지 않는 게 저 자신에게 옳은 일이지요. 결론은, 그래서 옷도 더 멋지게 입고 다닐 수 있겠지만, 저는 총각으로 살겠습니다."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "I shall see thee, ere I die, look pale with love.",
+     "ko": "내가 죽기 전에 자네가 사랑으로 얼굴이 창백해지는 걸 꼭 보고야 말겠네."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "With anger, with sickness, or with hunger, my lord; not with love",
+     "ko": "화가 나서, 아파서, 아니면 배가 고파서라면 몰라도, 사랑 때문은 아닐 겁니다, 전하."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Well, as time shall try: 'In time the savage bull doth bear the yoke.'",
+     "ko": "글쎄, 두고 보면 알겠지. '사나운 황소도 때가 되면 멍에를 메는 법'이라 하지 않나."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "The savage bull may; but if ever the sensible Benedick bear it, pluck off the bull's horns and set them in my forehead; and let me be vilely painted, and in such great letters as they write, 'Here is good horse to hire,' let them signify under my sign 'Here you may see Benedick the married man.'",
+     "ko": "사나운 황소야 그러겠지요. 하지만 이 분별 있는 베네딕이 멍에를 멘다면, 황소 뿔을 뽑아다 제 이마에 박으십시오. 그리고 제 얼굴을 흉하게 그려 놓고, '좋은 말 빌려 드립니다' 하고 쓰는 그런 큰 글씨로 제 간판 밑에 이렇게 써 붙이십시오. '유부남 베네딕을 여기서 구경하시오.'"
+    },
+    {
+     "dir": "Exit Benedick.",
+     "ko": "베네딕 퇴장."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Hath Leonato any son, my lord?",
+     "ko": "레오나토 공에게 아들이 있습니까, 전하?"
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "No child but Hero; she's his only heir.\nDost thou affect her, Claudio?",
+     "ko": "자식은 히어로뿐일세. 그녀가 유일한 상속자지.\n그녀를 마음에 두고 있나, 클로디오?"
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "O! my lord,\nBut now I am return'd, and that war-thoughts\nHave left their places vacant, in their rooms\nCome thronging soft and delicate desires,\nAll prompting me how fair young Hero is,\nSaying, I lik'd her ere I went to wars.",
+     "ko": "아, 전하,\n전쟁에서 돌아와 보니, 전쟁 생각이\n떠나 비어 버린 그 자리에\n부드럽고 섬세한 그리움이 몰려와\n젊은 히어로가 얼마나 아름다운지 자꾸 일깨우며\n전쟁에 나가기 전부터 내가 그녀를 좋아했노라 속삭입니다."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "If thou dost love fair Hero, cherish it,\nAnd I will break with her, and with her father,\nAnd thou shalt have her.\nI know we shall have revelling tonight:\nI will assume thy part in some disguise,\nAnd tell fair Hero I am Claudio;\nThen after to her father will I break;\nAnd the conclusion is, she shall be thine.\nIn practice let us put it presently.",
+     "ko": "아름다운 히어로를 사랑한다면 그 마음을 소중히 키우게.\n내가 그녀에게, 그리고 그 아버지에게 말을 꺼내\n자네가 그녀를 얻게 해 주지.\n오늘 밤 잔치가 열린다지.\n내가 가면을 쓰고 자네 역할을 맡아\n아름다운 히어로에게 내가 클로디오라고 말하겠네.\n그다음엔 그 아버지에게 말씀드리지.\n결론은, 그녀가 자네 것이 된다는 거야.\n당장 실행에 옮기세."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "a kind of merry war",
+     "ko": "일종의 즐거운 전쟁",
+     "note": "베아트리스와 베네딕의 관계를 한마디로 보여 주는 유명한 표현. 서로 공격하지만 실은 즐기고 있다는 뜻이 담겼다."
+    },
+    {
+     "en": "Signior Mountanto",
+     "ko": "찌르기 선생",
+     "note": "montanto는 펜싱에서 위로 찌르는 동작. 베네딕을 허세 부리는 칼잡이로 놀리는 별명이다."
+    },
+    {
+     "en": "Lady Disdain",
+     "ko": "경멸 아가씨",
+     "note": "베네딕이 베아트리스를 부르는 별명. 사람에게 '경멸'이라는 성질을 이름처럼 붙인 의인화 말장난이다."
+    },
+    {
+     "en": "you always end with a jade's trick",
+     "ko": "늘 늙은 말 같은 꼼수로 끝낸다",
+     "note": "jade는 말을 잘 안 듣는 늙은 말. 달리다 갑자기 멈춰 버리듯, 말싸움 도중 '난 그만두겠소' 하고 빠지는 베네딕을 비꼰다."
+    },
+    {
+     "en": "Benedick the married man",
+     "ko": "유부남 베네딕",
+     "note": "황소 뿔은 당시 '아내에게 배신당한 남편(오쟁이 진 남편)'의 상징이었다. 이 구절은 5막에서 친구들이 그대로 되돌려 놀리는 데 다시 쓰인다."
+    },
+    {
+     "en": "thou / thee / thy, hath, doth",
+     "ko": "너 / 너를 / 너의, has, does",
+     "note": "thou는 친한 사이나 아랫사람에게 쓰는 2인칭이고 you는 정중한 말. 클로디오와 베네딕은 서로 thou를 쓰며 친밀함을 드러낸다. -th 어미는 오늘날의 -s다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 3,
+   "place": "Another room in Leonato's house.",
+   "place_ko": "레오나토의 집, 다른 방",
+   "summary": "돈 페드로의 서자 동생 돈 존은 스스로를 '솔직한 악당'이라 부르며 불만을 키운다. 부하 보라키오가 클로디오의 결혼 계획을 엿들어 오자, 돈 존은 이를 망칠 기회로 삼으려 한다.",
+   "lines": [
+    {
+     "dir": "Enter Don John and Conrade.",
+     "ko": "돈 존과 콘라드 등장."
+    },
+    {
+     "s": "CONRADE",
+     "en": "What the good-year, my lord! why are you thus out of measure sad?",
+     "ko": "이런 제기랄, 나리! 어째서 그렇게 한없이 우울해하십니까?"
+    },
+    {
+     "s": "DON JOHN",
+     "en": "There is no measure in the occasion that breeds; therefore the sadness is without limit.",
+     "ko": "이 우울을 낳는 까닭에 끝이 없으니, 우울에도 한이 없는 거지."
+    },
+    {
+     "s": "CONRADE",
+     "en": "You should hear reason.",
+     "ko": "이치를 좀 들으셔야지요."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "I had rather be a canker in a hedge than a rose in his grace; and it better fits my blood to be disdained of all than to fashion a carriage to rob love from any: in this, though I cannot be said to be a flattering honest man, it must not be denied but I am a plain-dealing villain.\nIf I had my mouth, I would bite; if I had my liberty, I would do my liking: in the meantime, let me be that I am, and seek not to alter me.",
+     "ko": "형님의 은총 속에 핀 장미가 되느니 차라리 울타리에 핀 들장미가 되겠다. 누구에게서 사랑을 얻으려고 태도를 꾸미느니 모두에게 멸시받는 편이 내 피에 더 맞아. 그러니 아첨하는 정직한 사람이라고는 못 해도, 솔직한 악당이라는 건 부정할 수 없지.\n입이 자유롭다면 물어뜯을 것이고, 몸이 자유롭다면 내 멋대로 할 거야. 그때까지는 그냥 나대로 내버려 두고 바꾸려 들지 마라."
+    },
+    {
+     "dir": "Enter Borachio.",
+     "ko": "보라키오 등장."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "What news, Borachio?",
+     "ko": "무슨 소식이냐, 보라키오?"
+    },
+    {
+     "s": "BORACHIO",
+     "en": "I came yonder from a great supper: the Prince your brother is royally entertained by Leonato; and I can give you intelligence of an intended marriage.",
+     "ko": "저쪽 큰 잔치에서 오는 길입니다. 형님이신 전하께서 레오나토에게 성대한 대접을 받고 계십니다. 그리고 계획 중인 결혼 소식을 알려 드릴 수 있습니다."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "Will it serve for any model to build mischief on?",
+     "ko": "그걸 바탕 삼아 무슨 못된 짓을 꾸밀 수 있겠느냐?"
+    },
+    {
+     "s": "BORACHIO",
+     "en": "Marry, it is your brother's right hand.",
+     "ko": "글쎄요, 형님의 오른팔 되는 분입니다."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "Who? the most exquisite Claudio?",
+     "ko": "누구? 그 잘나신 클로디오?"
+    },
+    {
+     "s": "BORACHIO",
+     "en": "Even he.",
+     "ko": "바로 그분입니다."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "A proper squire! And who, and who? which way looks he?",
+     "ko": "멋진 기사 나셨군! 그래 상대는 누구냐? 어느 쪽을 바라본다더냐?"
+    },
+    {
+     "s": "BORACHIO",
+     "en": "Marry, on Hero, the daughter and heir of Leonato.",
+     "ko": "레오나토의 딸이자 상속자인 히어로입니다."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "A very forward March-chick! How came you to this?",
+     "ko": "아주 일찍 깬 삼월 병아리로군! 어떻게 알아냈느냐?"
+    },
+    {
+     "s": "BORACHIO",
+     "en": "comes me the Prince and Claudio, hand in hand, in sad conference: I whipt me behind the arras, and there heard it agreed upon that the Prince should woo Hero for himself, and having obtained her, give her to Count Claudio.",
+     "ko": "방에서 향을 피우고 있는데 전하와 클로디오가 손을 잡고 진지하게 의논하며 들어오지 뭡니까. 얼른 휘장 뒤에 숨었지요. 거기서 들으니, 전하께서 직접 히어로에게 구혼해 승낙을 얻은 다음 그녀를 클로디오 백작에게 넘겨주기로 했답니다."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "Come, come; let us thither: this may prove food to my displeasure. That young start-up hath all the glory of my overthrow: if I can cross him any way, I bless myself every way. You are both sure, and will assist me?",
+     "ko": "자, 가자. 이건 내 울분을 달랠 먹잇감이 될지도 모르겠다. 그 애송이 벼락출세꾼이 내가 무너진 덕에 온갖 영광을 다 차지했지. 어떻게든 그놈 앞길을 막을 수만 있다면 그보다 큰 복이 없다. 너희 둘 다 믿을 만하지? 나를 도울 테냐?"
+    },
+    {
+     "s": "CONRADE",
+     "en": "To the death, my lord.",
+     "ko": "죽을 때까지 돕겠습니다, 나리."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "a plain-dealing villain",
+     "ko": "솔직한 악당",
+     "note": "돈 존이 스스로를 소개하는 말. 아첨하는 '정직한 사람'인 척하지 않고 대놓고 악당이 되겠다는 비뚤어진 자부심이 드러난다."
+    },
+    {
+     "en": "a canker in a hedge",
+     "ko": "울타리의 들장미",
+     "note": "canker는 향기 없는 들장미(개장미). 정원에서 사랑받는 장미(rose in his grace)와 대비해 '홀로 미움받는 편이 낫다'는 뜻이다."
+    },
+    {
+     "en": "Marry",
+     "ko": "글쎄요, 참말로",
+     "note": "원래 성모 마리아(Mary)를 두고 하는 맹세였는데, 셰익스피어 시대에는 '그야, 저런' 같은 가벼운 감탄사로 쓰였다. '결혼하다'의 marry와 다르다."
+    },
+    {
+     "en": "March-chick",
+     "ko": "삼월 병아리",
+     "note": "제철보다 일찍 깬 병아리, 곧 '건방지게 이른 애송이'. 히어로가 너무 어린 나이에 결혼한다고 비웃는 말이다."
+    },
+    {
+     "en": "behind the arras",
+     "ko": "휘장 뒤에",
+     "note": "arras는 벽에 거는 두꺼운 천. 셰익스피어 극에서는 엿듣는 사람이 숨는 단골 장소로, 이 극 전체가 '엿듣기'와 '오해'로 굴러간다는 점을 예고한다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 1,
+   "place": "A hall in Leonato's house.",
+   "place_ko": "레오나토의 집, 큰 방",
+   "summary": "가면무도회에서 베아트리스는 가면 쓴 베네딕에게 '왕자의 광대'라고 독설을 퍼붓고, 베네딕은 분통을 터뜨린다. 돈 페드로의 대리 구혼으로 클로디오와 히어로의 약혼이 성사되고, 돈 페드로는 베아트리스와 베네딕을 맺어 주는 '헤라클레스의 과업'을 계획한다.",
+   "lines": [
+    {
+     "dir": "Enter Leonato, Antonio, Hero, Beatrice and others.",
+     "ko": "레오나토, 안토니오, 히어로, 베아트리스 등 등장."
+    },
+    {
+     "s": "LEONATO",
+     "en": "Was not Count John here at supper?",
+     "ko": "존 백작은 저녁 자리에 안 계셨나?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "I saw him not.",
+     "ko": "못 봤습니다."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "How tartly that gentleman looks! I never can see him but I am heart-burned an hour after.",
+     "ko": "그 양반 얼굴은 어쩜 그렇게 시큼한지! 그분만 보면 한 시간은 속이 쓰려요."
+    },
+    {
+     "s": "HERO",
+     "en": "He is of a very melancholy disposition.",
+     "ko": "성품이 무척 우울한 분이야."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "He were an excellent man that were made just in the mid-way between him and Benedick: the one is too like an image, and says nothing; and the other too like my lady's eldest son, evermore tattling.",
+     "ko": "그분과 베네딕을 딱 반씩 섞어 만든 남자라면 훌륭하겠네. 한 사람은 조각상 같아서 말이 없고, 다른 한 사람은 응석받이 큰도련님 같아서 쉴 새 없이 재잘대니까."
+    },
+    {
+     "s": "LEONATO",
+     "en": "By my troth, niece, thou wilt never get thee a husband, if thou be so shrewd of thy tongue.\nWell, niece, I hope to see you one day fitted with a husband.",
+     "ko": "얘야, 그렇게 말이 매서워서는 평생 남편을 못 얻겠다.\n얘야, 언젠가는 너도 짝을 찾는 걸 보고 싶구나."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Not till God make men of some other metal than earth. Would it not grieve a woman to be over-mastered with a piece of valiant dust? to make an account of her life to a clod of wayward marl? No, uncle, I'll none: Adam's sons are my brethren; and truly, I hold it a sin to match in my kindred.",
+     "ko": "하느님이 흙 말고 다른 재료로 남자를 만드시기 전에는 안 돼요. 여자가 용맹한 흙먼지 한 줌에게 휘둘리고, 제멋대로인 진흙 덩어리에게 제 인생을 보고해야 한다면 서럽지 않겠어요? 아뇨, 삼촌, 난 싫어요. 아담의 아들들은 다 내 형제인걸요. 친척끼리 결혼하는 건 죄라고 생각해요."
+    },
+    {
+     "s": "LEONATO",
+     "en": "Daughter, remember what I told you: if the Prince do solicit you in that kind, you know your answer.\nThe revellers are entering, brother: make good room.",
+     "ko": "얘야, 내가 한 말 잊지 마라. 전하께서 그런 뜻으로 청하시거든 어떻게 대답할지 알겠지.\n아우, 손님들이 들어오시네. 자리를 넉넉히 비워 드리게."
+    },
+    {
+     "dir": "Enter Don Pedro, Claudio, Benedick, Don John, Borachio and Others, masked. Music; they dance. Beatrice and Benedick, he masked, come forward.",
+     "ko": "돈 페드로, 클로디오, 베네딕, 돈 존, 보라키오 등 가면을 쓰고 등장. 음악, 춤. 가면 쓴 베네딕과 베아트리스가 앞으로 나온다."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "That I was disdainful, and that I had my good wit out of the 'Hundred Merry Tales.' Well, this was Signior Benedick that said so.",
+     "ko": "내가 거만하고, 내 재치는 '우스운 이야기 백 편'에서 베껴 온 거라고요. 흥, 그런 말 한 건 베네딕 님이 분명해요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "What's he?",
+     "ko": "그게 누구요?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "I am sure you know him well enough.",
+     "ko": "당신도 그 사람 잘 알 텐데요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Not I, believe me.",
+     "ko": "정말 모르오."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Why, he is the Prince's jester: a very dull fool; only his gift is in devising impossible slanders: none but libertines delight in him; and the commendation is not in his wit, but in his villainy; for he both pleases men and angers them, and then they laugh at him and beat him. I am sure he is in the fleet: I would he had boarded me!",
+     "ko": "그 사람은 왕자님의 어릿광대예요. 아주 둔한 바보죠. 재주라곤 말도 안 되는 험담을 지어내는 것뿐이고, 방탕한 사람들이나 그를 좋아해요. 그 사람이 칭찬받는 건 재치 때문이 아니라 못된 짓 때문이지요. 사람들을 즐겁게 했다가 화나게 했다가 하니, 다들 웃다가 두들겨 패요. 분명 이 무리 속에 있을 텐데, 내게 덤벼들었으면 좋겠네!"
+    },
+    {
+     "s": "BENEDICK",
+     "en": "When I know the gentleman, I'll tell him what you say.",
+     "ko": "그 신사를 알게 되면 당신 말을 전해 주겠소."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Do, do: he'll but break a comparison or two on me; which, peradventure not marked or not laughed at, strikes him into melancholy; and then there's a partridge wing saved, for the fool will eat no supper that night.",
+     "ko": "그러세요, 그러세요. 그래 봤자 날 두고 비유 한두 마디 던지겠죠. 그게 혹시 아무도 못 알아듣거나 아무도 안 웃으면 그 사람은 우울해질 거고, 그럼 메추라기 날개 하나는 아끼게 될 거예요. 그 바보는 그날 밤 저녁을 굶을 테니까."
+    },
+    {
+     "dir": "Dance. Then exeunt all but Benedick and Don Pedro.",
+     "ko": "춤. 베네딕과 돈 페드로만 남고 모두 퇴장."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "The Lady Beatrice hath a quarrel to you: the gentleman that danced with her told her she is much wronged by you.",
+     "ko": "베아트리스 아가씨가 자네에게 단단히 화가 났더군. 함께 춤춘 신사가, 자네가 그녀를 몹시 헐뜯었다고 했다나."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "O! she misused me past the endurance of a block: an oak but with one green leaf on it would have answered her\nShe speaks poniards, and every word stabs: if her breath were as terrible as her terminations, there were no living near her; she would infect to the north star.",
+     "ko": "아! 그 여자는 나무토막도 못 참을 만큼 날 모욕했습니다. 푸른 잎 하나만 달린 참나무라도 대꾸했을 겁니다.\n그 여자는 말이 단검이라, 말마다 찌릅니다. 숨결이 말끝만큼 지독하다면 그 근처에서는 아무도 못 살 겁니다. 북극성까지 병이 옮을 테니까요."
+    },
+    {
+     "dir": "Enter Claudio, Beatrice, Hero and Leonato.",
+     "ko": "클로디오, 베아트리스, 히어로, 레오나토 등장."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Look! here she comes.",
+     "ko": "보게! 저기 그녀가 오는군."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "O God, sir, here's a dish I love not: I cannot endure my Lady Tongue.",
+     "ko": "맙소사, 전하, 여기 제가 싫어하는 요리가 나왔군요. 혓바닥 아가씨는 도저히 못 참겠습니다."
+    },
+    {
+     "dir": "Exit Benedick.",
+     "ko": "베네딕 퇴장."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Here, Claudio, I have wooed in thy name, and fair Hero is won; I have broke with her father, and, his good will obtained; name the day of marriage, and God give thee joy!",
+     "ko": "클로디오, 내가 자네 이름으로 구혼해서 아름다운 히어로의 마음을 얻었네. 아버님께도 말씀드려 허락을 받았지. 혼인 날짜를 정하게. 하느님의 축복이 있기를!"
+    },
+    {
+     "s": "LEONATO",
+     "en": "Count, take of me my daughter, and with her my fortunes: his Grace hath made the match, and all grace say Amen to it!",
+     "ko": "백작, 내 딸을 받게. 내 재산도 함께 주겠네. 전하께서 맺어 주신 혼인이니, 모든 은총이 아멘으로 화답하기를!"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Speak, Count, 'tis your cue.",
+     "ko": "말해요, 백작님. 당신 차례예요."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Silence is the perfectest herald of joy: I were but little happy, if I could say how much. Lady, as you are mine, I am yours: I give away myself for you and dote upon the exchange.",
+     "ko": "침묵이야말로 기쁨을 가장 완벽하게 알리는 사자입니다. 얼마나 기쁜지 말로 할 수 있다면 그건 작은 기쁨이겠지요. 아가씨, 당신이 내 사람이 되었듯 나도 당신 사람입니다. 나 자신을 내주고 당신을 얻었으니 이 거래가 너무나 좋습니다."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Speak, cousin; or, if you cannot, stop his mouth with a kiss, and let not him speak neither.\nThus goes everyone to the world but I, and I am sunburnt. I may sit in a corner and cry heigh-ho for a husband!",
+     "ko": "너도 말해, 얘. 말 못 하겠거든 입맞춤으로 저분 입을 막아서 저분도 말 못 하게 하렴.\n이렇게 다들 시집 장가 가는데 나만 혼자네. 볕에 그을린 못난이니까. 구석에 앉아서 '아이고, 남편 하나만!' 하고 한숨이나 쉬어야겠다."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Lady Beatrice, I will get you one.",
+     "ko": "베아트리스 아가씨, 내가 하나 구해 드리지요."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "I would rather have one of your father's getting. Hath your Grace ne'er a brother like you? Your father got excellent husbands, if a maid could come by them.",
+     "ko": "차라리 전하 아버님께서 만드신 남편이면 좋겠네요. 전하 같은 형제분은 안 계세요? 아버님께선 훌륭한 남편감을 잘 만드셨던데, 처녀가 얻을 수만 있다면요."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Will you have me, lady?",
+     "ko": "나를 남편으로 삼겠소, 아가씨?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "No, my lord, unless I might have another for working days: your Grace is too costly to wear every day. But, I beseech your Grace, pardon me; I was born to speak all mirth and no matter.",
+     "ko": "아뇨, 전하. 평일에 입을 남편이 따로 있다면 모를까요. 전하는 너무 값비싸서 날마다 입을 수가 없어요. 하지만 전하, 용서해 주세요. 저는 실속 없이 농담만 하도록 태어났나 봐요."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Your silence most offends me, and to be merry best becomes you; for out of question, you were born in a merry hour.",
+     "ko": "아가씨가 입을 다무는 게 오히려 섭섭하오. 즐거운 모습이 가장 잘 어울리니까. 틀림없이 즐거운 시간에 태어났을 거요."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "No, sure, my lord, my mother cried; but then there was a star danced, and under that was I born. Cousins, God give you joy!",
+     "ko": "아니에요, 전하. 어머니는 우셨대요. 하지만 그때 별 하나가 춤을 추었고, 저는 그 별 아래서 태어났지요. 두 사람, 행복하길 빌어요!"
+    },
+    {
+     "dir": "Exit Beatrice.",
+     "ko": "베아트리스 퇴장."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "By my troth, a pleasant spirited lady.\nShe were an excellent wife for Benedick.",
+     "ko": "참으로 쾌활한 아가씨로군.\n베네딕에게 딱 맞는 아내감이겠군."
+    },
+    {
+     "s": "LEONATO",
+     "en": "O Lord! my lord, if they were but a week married, they would talk themselves mad.",
+     "ko": "맙소사, 전하! 그 둘이 결혼하면 일주일도 안 돼서 서로 떠들다 미쳐 버릴 겁니다."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Count Claudio, when mean you to go to church?",
+     "ko": "클로디오 백작, 교회에는 언제 갈 생각인가?"
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Tomorrow, my lord. Time goes on crutches till love have all his rites.",
+     "ko": "내일입니다, 전하. 사랑이 예식을 다 치르기 전까지는 시간이 목발을 짚고 걷는 것 같습니다."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "I will in the interim undertake one of Hercules' labours, which is, to bring Signior Benedick and the Lady Beatrice into a mountain of affection the one with the other.\nAnd you too, gentle Hero?",
+     "ko": "그동안 나는 헤라클레스의 과업 하나를 맡아 보겠네. 베네딕 공과 베아트리스 아가씨가 서로 산더미 같은 사랑에 빠지게 하는 일이지.\n상냥한 히어로, 그대도?"
+    },
+    {
+     "s": "HERO",
+     "en": "I will do any modest office, my lord, to help my cousin to a good husband.",
+     "ko": "언니에게 좋은 남편을 찾아 주는 일이라면 무엇이든 얌전히 돕겠어요, 전하."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "If we can do this, Cupid is no longer an archer: his glory shall be ours, for we are the only love-gods. Go in with me, and I will tell you my drift.",
+     "ko": "이 일만 해낸다면 큐피드는 더는 활 쏘는 신이 아니야. 그 영광은 우리 것이 되지. 우리가 바로 사랑의 신들이니까. 같이 들어가세. 계획을 말해 주겠네."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "a piece of valiant dust",
+     "ko": "용맹한 흙먼지 한 줌",
+     "note": "성경에서 사람(아담)이 흙으로 지어졌다는 데서 온 말. 남자를 '흙덩이'로 깎아내리는 재치 있는 표현이다."
+    },
+    {
+     "en": "She speaks poniards, and every word stabs",
+     "ko": "그 여자는 말이 단검이라, 말마다 찌른다",
+     "note": "poniard는 작은 단검. 베아트리스의 독설을 표현하는 유명한 구절로, '말로 찌른다'는 비유는 오늘날 영어에도 그대로 쓰인다."
+    },
+    {
+     "en": "there was a star danced, and under that was I born",
+     "ko": "별 하나가 춤추었고 나는 그 아래서 태어났다",
+     "note": "베아트리스의 밝은 성격을 보여 주는 가장 아름다운 대사로 꼽힌다. 별이 사람의 기질을 정한다는 당시 점성술 믿음을 바탕으로 한다."
+    },
+    {
+     "en": "Time goes on crutches",
+     "ko": "시간이 목발을 짚고 간다",
+     "note": "기다리는 사람에게 시간이 몹시 더디게 흐른다는 뜻. 혼인을 서두르는 클로디오의 조급함이 드러난다."
+    },
+    {
+     "en": "Speak, Count, 'tis your cue",
+     "ko": "말해요, 백작님, 당신 차례예요",
+     "note": "cue는 연극에서 배우가 대사를 시작하라는 신호. 베아트리스는 연극 용어를 빌려 말문이 막힌 클로디오를 재촉한다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 2,
+   "place": "Another room in Leonato's house.",
+   "place_ko": "레오나토의 집, 다른 방",
+   "summary": "보라키오는 히어로의 시녀 마거릿을 이용한 계략을 돈 존에게 내놓는다. 결혼 전날 밤 창가에서 마거릿을 히어로인 척 부르는 모습을 왕자와 클로디오에게 보여 주자는 것이다.",
+   "lines": [
+    {
+     "dir": "Enter Don John and Borachio.",
+     "ko": "돈 존과 보라키오 등장."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "It is so; the Count Claudio shall marry the daughter of Leonato.",
+     "ko": "결국 그렇게 됐군. 클로디오 백작이 레오나토의 딸과 결혼한다니."
+    },
+    {
+     "s": "BORACHIO",
+     "en": "Yea, my lord; but I can cross it.",
+     "ko": "그렇습니다, 나리. 하지만 제가 막을 수 있습니다."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "How canst thou cross this marriage?",
+     "ko": "어떻게 이 결혼을 막겠다는 거냐?"
+    },
+    {
+     "s": "BORACHIO",
+     "en": "I think I told your lordship, a year since, how much I am in the favour of Margaret, the waiting gentlewoman to Hero.",
+     "ko": "일 년 전쯤 나리께 말씀드렸지요. 제가 히어로의 시녀 마거릿에게 얼마나 사랑받고 있는지."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "I remember.",
+     "ko": "기억한다."
+    },
+    {
+     "s": "BORACHIO",
+     "en": "I can, at any unseasonable instant of the night, appoint her to look out at her lady's chamber window.\nGo then; find me a meet hour to draw Don Pedro and the Count Claudio alone: tell them that you know that Hero loves me\nThey will scarcely believe this without trial: offer them instances, which shall bear no less likelihood than to see me at her chamber window, hear me call Margaret Hero, hear Margaret term me Claudio; and bring them to see this the very night before the intended wedding: for in the meantime I will so fashion the matter that Hero shall be absent; and there shall appear such seeming truth of Hero's disloyalty, that jealousy shall be called assurance, and all the preparation overthrown.",
+     "ko": "저는 한밤중 아무리 엉뚱한 시각에라도 그 여자를 아씨 방 창가에 나와 내다보게 할 수 있습니다.\n가셔서 돈 페드로 공과 클로디오 백작을 따로 만날 적당한 때를 잡으십시오. 그리고 히어로가 저를 사랑한다는 걸 안다고 말씀하십시오.\n증거 없이는 믿지 않을 겁니다. 그러니 증거를 보여 주십시오. 제가 그 방 창가에 있고, 제가 마거릿을 히어로라 부르고, 마거릿이 저를 클로디오라 부르는 걸 보고 듣게 하는 겁니다. 그것도 결혼식 바로 전날 밤에 데려오십시오. 그사이 저는 히어로가 그 자리에 없도록 꾸며 놓겠습니다. 그러면 히어로의 부정이 진짜처럼 보여서 의심이 확신이 되고, 혼례 준비는 모조리 뒤집힐 겁니다."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "Grow this to what adverse issue it can, I will put it in practice. Be cunning in the working this, and thy fee is a thousand ducats.",
+     "ko": "결과가 아무리 나쁘게 되더라도 실행하겠다. 솜씨 좋게 해내라. 그러면 네 몫은 천 두카트다."
+    },
+    {
+     "s": "BORACHIO",
+     "en": "Be you constant in the accusation, and my cunning shall not shame me.",
+     "ko": "나리께서 끝까지 고발만 밀고 나가십시오. 제 솜씨가 부끄럽지 않게 해 드리겠습니다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "medicinable",
+     "ko": "약이 되는",
+     "note": "오늘날의 medicinal. 남의 불행이 자기에겐 약이 된다는 돈 존의 뒤틀린 마음을 보여 준다."
+    },
+    {
+     "en": "a thousand ducats",
+     "ko": "천 두카트",
+     "note": "두카트는 베네치아 등에서 쓰던 금화. 천 두카트는 하인에게는 엄청난 돈으로, 3막에서 보라키오가 이 돈 이야기를 떠벌리다 붙잡힌다."
+    },
+    {
+     "en": "jealousy shall be called assurance",
+     "ko": "의심이 확신이라 불리게 된다",
+     "note": "보는 것만 믿게 만들어 의심을 사실로 둔갑시키는 계략의 핵심을 한 줄로 요약한 말이다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 3,
+   "place": "Leonato's garden.",
+   "place_ko": "레오나토의 정원",
+   "summary": "사랑에 빠진 클로디오를 비웃던 베네딕은 정원에 숨어 있다가, 일부러 들으라고 나누는 돈 페드로 일행의 대화를 엿듣는다. 베아트리스가 자신을 몰래 사랑해 괴로워한다는 말에 베네딕은 그 사랑에 보답하기로 결심한다.",
+   "lines": [
+    {
+     "dir": "Enter Benedick.",
+     "ko": "베네딕 등장."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "One woman is fair, yet I am well; another is wise, yet I am well; another virtuous, yet I am well; but till all graces be in one woman, one woman shall not come in my grace. Rich she shall be, that's certain; wise, or I'll none; virtuous, or I'll never cheapen her; fair, or I'll never look on her; mild, or come not near me; noble, or not I for an angel; of good discourse, an excellent musician, and her hair shall be of what colour it please God. Ha! the Prince and Monsieur Love! I will hide me in the arbour.",
+     "ko": "어떤 여자는 예쁘지만 난 멀쩡해. 어떤 여자는 지혜롭지만 난 멀쩡해. 어떤 여자는 정숙하지만 난 멀쩡해. 모든 미덕이 한 여자에게 다 모이기 전까지는 어떤 여자도 내 마음에 들 수 없어. 부자여야 하는 건 당연하고, 지혜롭지 않으면 싫고, 정숙하지 않으면 값도 안 물어볼 거고, 예쁘지 않으면 쳐다보지도 않을 거고, 온순하지 않으면 가까이 오지도 마. 귀족 집안이 아니면 천사라도 사양이고. 말솜씨 좋고, 음악에 뛰어나고, 머리 색깔은 하느님 마음대로. 앗! 왕자님과 사랑 도령이 오는군! 정자 속에 숨어야지."
+    },
+    {
+     "dir": "He hides. Enter Don Pedro, Leonato and Claudio.",
+     "ko": "베네딕이 숨는다. 돈 페드로, 레오나토, 클로디오 등장."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "See you where Benedick hath hid himself?",
+     "ko": "베네딕이 어디 숨었는지 보았나?"
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "O! very well, my lord",
+     "ko": "그럼요, 잘 보았습니다, 전하."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Come hither, Leonato: what was it you told me of today, that your niece Beatrice was in love with Signior Benedick?",
+     "ko": "이리 오시오, 레오나토 공. 오늘 나한테 뭐라고 하셨더라? 조카딸 베아트리스가 베네딕 공을 사랑한다고 하셨던가?"
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Stalk on, stalk on; the fowl sits. I did never think that lady would have loved any man.",
+     "ko": "(돈 페드로에게 방백) 살금살금 다가가세요, 새가 앉았습니다. (크게) 그 아가씨가 어떤 남자를 사랑하리라곤 꿈에도 생각 못 했습니다."
+    },
+    {
+     "s": "LEONATO",
+     "en": "No, nor I neither; but most wonderful that she should so dote on Signior Benedick, whom she hath in all outward behaviours seemed ever to abhor.",
+     "ko": "나도 그랬네. 그런데 더 놀라운 건, 겉으로는 늘 그렇게 싫어하는 것처럼 보이던 베네딕 공에게 그 아이가 푹 빠졌다는 거야."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Is't possible? Sits the wind in that corner?",
+     "ko": "(방백) 그럴 수가? 바람이 그쪽으로 분단 말이야?"
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Bait the hook well: this fish will bite.",
+     "ko": "(방백) 미끼를 잘 끼우세요. 이 물고기가 물 겁니다."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "I should think this a gull, but that the white-bearded fellow speaks it: knavery cannot, sure, hide itself in such reverence.",
+     "ko": "(방백) 속임수라고 생각하겠지만, 저 흰 수염 난 노인이 하는 말이니. 저렇게 점잖은 분 속에 설마 장난이 숨어 있을 리가."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "He hath ta'en the infection: hold it up.",
+     "ko": "(방백) 병이 옮았습니다. 계속 밀어붙이세요."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Hath she made her affection known to Benedick?",
+     "ko": "그녀가 베네딕에게 마음을 털어놓았소?"
+    },
+    {
+     "s": "LEONATO",
+     "en": "No; and swears she never will: that's her torment.",
+     "ko": "아니요, 절대 말하지 않겠다고 맹세했답니다. 그게 그 아이를 괴롭히는 거지요."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "'Tis true, indeed; so your daughter says: 'Shall I,' says she, 'that have so oft encountered him with scorn, write to him that I love him?'\nThen down upon her knees she falls, weeps, sobs, beats her heart, tears her hair, prays, curses; 'O sweet Benedick! God give me patience!'",
+     "ko": "정말 그렇습니다. 따님 말로는 베아트리스가 이렇게 말한대요. '그토록 자주 그를 비웃어 온 내가 사랑한다고 편지를 쓰란 말이야?'\n그러고는 무릎을 꿇고 울고, 흐느끼고, 가슴을 치고, 머리를 쥐어뜯고, 기도했다가 저주했다가 한답니다. '아, 사랑스러운 베네딕! 하느님, 제게 인내심을 주소서!'"
+    },
+    {
+     "s": "LEONATO",
+     "en": "My lord, will you walk? dinner is ready.",
+     "ko": "전하, 가실까요? 식사가 준비되었습니다."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Let there be the same net spread for her; and that must your daughter and her gentlewoman carry. The sport will be, when they hold one an opinion of another's dotage, and no such matter",
+     "ko": "(방백) 그녀에게도 똑같은 그물을 쳐야지. 그건 공의 따님과 시녀가 맡을 일이오. 정말 재미있는 건, 둘 다 상대가 자기에게 푹 빠졌다고 믿는데 실은 아무 일도 없다는 거지."
+    },
+    {
+     "dir": "Exeunt Don Pedro, Claudio and Leonato.",
+     "ko": "돈 페드로, 클로디오, 레오나토 퇴장."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "This can be no trick: the conference was sadly borne. They have the truth of this from Hero. They seem to pity the lady: it seems her affections have their full bent. Love me? why, it must be requited.\nI did never think to marry: I must not seem proud: happy are they that hear their detractions, and can put them to mending. They say the lady is fair: 'tis a truth, I can bear them witness; and virtuous: 'tis so, I cannot reprove it; and wise, but for loving me: by my troth, it is no addition to her wit, nor no great argument of her folly, for I will be horribly in love with her.\nShall quips and sentences and these paper bullets of the brain awe a man from the career of his humour? No; the world must be peopled. When I said I would die a bachelor, I did not think I should live till I were married. Here comes Beatrice. By this day! she's a fair lady: I do spy some marks of love in her.",
+     "ko": "(숨은 곳에서 나오며) 이건 장난일 리가 없어. 다들 진지하게 이야기했지. 히어로에게서 들은 사실이고. 다들 그 아가씨를 딱하게 여기는 것 같아. 그녀의 사랑이 활시위처럼 팽팽하게 당겨진 모양이야. 나를 사랑한다고? 그렇다면 보답해야지.\n결혼할 생각은 한 번도 없었지만, 거만하게 보여선 안 돼. 남의 험담을 듣고 고칠 줄 아는 사람은 행복한 법이지. 그녀가 아름답다고들 하는데, 맞는 말이야, 내가 증인이지. 정숙하다는데, 그렇지, 반박할 수 없어. 지혜롭다는데, 나를 사랑한다는 것만 빼면. 맹세코 그게 그녀의 지혜를 더해 주지는 않겠지만 어리석다는 큰 증거도 아니야. 내가 끔찍이도 그녀를 사랑할 테니까.\n말장난이니 격언이니 하는 머리에서 나온 종이 총알 때문에 사내가 제 마음 가는 길을 포기해야 하나? 아니지. 세상엔 자손이 번성해야 해. 총각으로 죽겠다고 했을 때는, 내가 결혼할 때까지 살 줄 몰랐던 거야. 베아트리스가 오는군. 맹세코! 아름다운 아가씨야. 사랑의 흔적이 몇 군데 보이는걸."
+    },
+    {
+     "dir": "Enter Beatrice.",
+     "ko": "베아트리스 등장."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Against my will I am sent to bid you come in to dinner.",
+     "ko": "내 뜻과는 상관없이, 식사하러 들어오시라는 심부름을 왔어요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Fair Beatrice, I thank you for your pains.",
+     "ko": "아름다운 베아트리스, 수고해 줘서 고맙소."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "I took no more pains for those thanks than you take pains to thank me: if it had been painful, I would not have come.",
+     "ko": "당신이 고맙다고 말하는 데 든 수고만큼도 이 일엔 수고가 안 들었어요. 수고스러운 일이었다면 오지도 않았을 거예요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "You take pleasure then in the message?",
+     "ko": "그럼 이 심부름이 즐거웠다는 거요?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Yea, just so much as you may take upon a knife's point, and choke a daw withal. You have no stomach, signior: fare you well.",
+     "ko": "네, 칼끝에 올려서 갈까마귀 한 마리 목 막히게 할 만큼요. 입맛이 없으신가 보네요. 그럼 안녕히."
+    },
+    {
+     "dir": "Exit Beatrice.",
+     "ko": "베아트리스 퇴장."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Ha! 'Against my will I am sent to bid you come in to dinner,' there's a double meaning in that. 'I took no more pains for those thanks than you took pains to thank me,' that's as much as to say, Any pains that I take for you is as easy as thanks. If I do not take pity of her, I am a villain; if I do not love her, I am a Jew. I will go get her picture.",
+     "ko": "하! '내 뜻과는 상관없이 식사하러 들어오시라는 심부름을 왔어요.' 저 말에는 두 가지 뜻이 있어. '당신이 고맙다고 말하는 데 든 수고만큼도 수고가 안 들었어요.' 그건 곧 '당신을 위한 수고는 고맙다는 말 한마디만큼 쉬워요'라는 뜻이지. 그녀를 불쌍히 여기지 않는다면 난 악당이고, 그녀를 사랑하지 않는다면 난 몹쓸 놈이야. 가서 그녀 초상화를 구해 와야지."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Monsieur Love",
+     "ko": "사랑 도령",
+     "note": "사랑에 빠진 클로디오를 놀리는 별명. Monsieur(무슈)라는 프랑스어 존칭을 붙여 멋 부리는 연인을 비꼰다."
+    },
+    {
+     "en": "Stalk on, stalk on; the fowl sits",
+     "ko": "살금살금, 새가 앉았다",
+     "note": "사냥 용어로, 사냥감(베네딕)이 덫 근처에 자리 잡았으니 조심히 다가가라는 뜻. 이어서 낚시(Bait the hook), 병(infection) 비유가 꼬리를 문다."
+    },
+    {
+     "en": "the world must be peopled",
+     "ko": "세상엔 자손이 번성해야 한다",
+     "note": "결혼을 그렇게 비웃던 베네딕이 하루아침에 결혼을 정당화하며 내세우는 거창한 핑계. 관객의 웃음을 부르는 유명한 대사다."
+    },
+    {
+     "en": "paper bullets of the brain",
+     "ko": "머리에서 나온 종이 총알",
+     "note": "말장난과 비꼬는 농담을 가리킨다. 아프지 않은 종이 총알 때문에 사랑을 포기할 수 없다는 베네딕의 자기 합리화다."
+    },
+    {
+     "en": "there's a double meaning in that",
+     "ko": "저 말에는 두 가지 뜻이 있다",
+     "note": "베아트리스의 퉁명스러운 말에서 억지로 사랑의 신호를 찾아내는 장면. 이미 '믿고 싶은 대로 듣는' 베네딕을 보여 준다."
+    },
+    {
+     "en": "I am a Jew",
+     "ko": "나는 몹쓸 놈이다",
+     "note": "당시 유대인에 대한 편견이 담긴 표현으로 '인정머리 없는 사람'이라는 뜻으로 쓰였다. 오늘날에는 쓰지 않는 차별적 표현임을 알아 두자."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 1,
+   "place": "Leonato's garden.",
+   "place_ko": "레오나토의 정원",
+   "summary": "이번에는 히어로와 어슐러가 덩굴 그늘에 숨은 베아트리스에게 들으라는 듯, 베네딕이 그녀를 사랑해 애태운다는 이야기를 나눈다. 자신의 오만함을 깨달은 베아트리스는 베네딕의 사랑에 보답하기로 마음먹는다.",
+   "lines": [
+    {
+     "dir": "Enter Hero and Ursula.",
+     "ko": "히어로와 어슐러 등장."
+    },
+    {
+     "s": "HERO",
+     "en": "Now, Ursula, when Beatrice doth come,\nAs we do trace this alley up and down,\nOur talk must only be of Benedick:\nWhen I do name him, let it be thy part\nTo praise him more than ever man did merit.\nMy talk to thee must be how Benedick\nIs sick in love with Beatrice: of this matter\nIs little Cupid's crafty arrow made,\nThat only wounds by hearsay.",
+     "ko": "자, 어슐러, 베아트리스 언니가 오면\n우리는 이 오솔길을 오가며\n베네딕 님 이야기만 하는 거야.\n내가 그분 이름을 꺼내면 너는\n세상 누구도 받아 보지 못한 칭찬을 늘어놓아.\n나는 베네딕 님이 베아트리스 언니를 사랑해서\n병이 났다고 말할게. 이런 이야기로\n어린 큐피드의 교활한 화살이 만들어지지.\n소문만으로도 상처를 내는 화살 말이야."
+    },
+    {
+     "dir": "Enter Beatrice behind, and hides in the bower.",
+     "ko": "베아트리스가 뒤쪽으로 들어와 덩굴 그늘에 숨는다."
+    },
+    {
+     "s": "HERO",
+     "en": "Now begin;\nFor look where Beatrice, like a lapwing, runs\nClose by the ground, to hear our conference.\nNo, truly, Ursula, she is too disdainful;\nI know her spirits are as coy and wild\nAs haggards of the rock.",
+     "ko": "자, 시작하자.\n저기 봐, 베아트리스 언니가 댕기물떼새처럼\n땅에 바짝 붙어 달려와 우리 이야기를 엿들으려 해.\n(크게) 아니야, 정말이지, 어슐러, 언니는 너무 콧대가 높아.\n언니 성미는 바위산의 야생 매처럼\n새침하고 사나운걸."
+    },
+    {
+     "s": "URSULA",
+     "en": "But are you sure\nThat Benedick loves Beatrice so entirely?",
+     "ko": "그런데 정말 확실해요?\n베네딕 님이 베아트리스 아가씨를 그렇게 온 마음으로 사랑하신다는 게?"
+    },
+    {
+     "s": "HERO",
+     "en": "So says the Prince, and my new-trothed lord.",
+     "ko": "전하께서도, 나와 막 약혼한 그분도 그렇게 말씀하셨어."
+    },
+    {
+     "s": "URSULA",
+     "en": "And did they bid you tell her of it, madam?",
+     "ko": "그래서 그분들이 아가씨더러 그 얘기를 전하라고 하셨어요?"
+    },
+    {
+     "s": "HERO",
+     "en": "They did entreat me to acquaint her of it;\nBut I persuaded them, if they lov'd Benedick,\nTo wish him wrestle with affection,\nAnd never to let Beatrice know of it.\nBut Nature never fram'd a woman's heart\nOf prouder stuff than that of Beatrice;\nDisdain and scorn ride sparkling in her eyes,\nMisprising what they look on, and her wit\nValues itself so highly, that to her\nAll matter else seems weak. She cannot love,\nNor take no shape nor project of affection,\nShe is so self-endear'd.",
+     "ko": "알려 주라고 부탁하셨지.\n하지만 내가 설득했어. 베네딕 님을 아끼신다면\n그분이 스스로 사랑과 싸워 이기도록 하시고\n베아트리스 언니는 절대 모르게 하시라고.\n하지만 자연은 베아트리스 언니의 마음보다\n더 오만한 재료로 여자 마음을 빚은 적이 없어.\n경멸과 비웃음이 언니 눈에 번득이며 올라타\n보는 것마다 깎아내리고, 언니의 재치는\n스스로를 너무 높이 쳐서\n다른 건 다 시시해 보이지. 언니는 사랑할 줄 몰라.\n사랑의 모양도 계획도 품을 수 없어.\n자기 자신만 너무 아끼니까."
+    },
+    {
+     "s": "URSULA",
+     "en": "Sure I think so;\nAnd therefore certainly it were not good\nShe knew his love, lest she make sport at it.",
+     "ko": "정말 그런 것 같아요.\n그러니 그분 사랑을 아가씨가 알게 하면 안 되겠네요.\n웃음거리로 삼으실 테니까요."
+    },
+    {
+     "s": "HERO",
+     "en": "Come, go in:\nI'll show thee some attires, and have thy counsel\nWhich is the best to furnish me tomorrow.",
+     "ko": "자, 들어가자.\n옷을 몇 벌 보여 줄 테니\n내일 어떤 걸 입는 게 제일 좋을지 골라 줘."
+    },
+    {
+     "s": "URSULA",
+     "en": "She's lim'd, I warrant you,\nWe have caught her, madam.",
+     "ko": "(히어로에게 작게) 끈끈이에 걸렸어요, 틀림없어요.\n우리가 잡았어요, 아가씨."
+    },
+    {
+     "s": "HERO",
+     "en": "If it prove so, then loving goes by haps:\nSome Cupid kills with arrows, some with traps.",
+     "ko": "그렇다면 사랑은 우연에 달린 거네.\n큐피드는 화살로도 잡고, 덫으로도 잡는구나."
+    },
+    {
+     "dir": "Exeunt Hero and Ursula. Beatrice comes forward.",
+     "ko": "히어로와 어슐러 퇴장. 베아트리스가 앞으로 나온다."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "What fire is in mine ears? Can this be true?\nStand I condemn'd for pride and scorn so much?\nContempt, farewell! and maiden pride, adieu!\nNo glory lives behind the back of such.\nAnd, Benedick, love on; I will requite thee,\nTaming my wild heart to thy loving hand:\nIf thou dost love, my kindness shall incite thee\nTo bind our loves up in a holy band;\nFor others say thou dost deserve, and I\nBelieve it better than reportingly.",
+     "ko": "내 귀가 왜 이렇게 화끈거리지? 이게 정말일까?\n내가 오만하고 남을 깔본다고 그렇게까지 비난받고 있었다니?\n경멸이여, 잘 가라! 처녀의 자존심이여, 안녕!\n그런 것 뒤에는 아무 영광도 남지 않아.\n그리고 베네딕, 계속 사랑해 줘요. 나도 보답할게요.\n내 사나운 마음을 당신의 다정한 손에 길들이면서.\n당신이 사랑한다면, 내 다정함이 당신을 이끌어\n우리 사랑을 거룩한 끈으로 묶게 할 거예요.\n사람들이 당신은 그럴 자격이 있다고 하지만, 나는\n소문으로 듣는 것보다 더 깊이 그걸 믿어요."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "like a lapwing",
+     "ko": "댕기물떼새처럼",
+     "note": "댕기물떼새는 땅에 바짝 붙어 재빨리 달리는 새. 몸을 숙이고 몰래 다가오는 베아트리스의 모습을 그렸다."
+    },
+    {
+     "en": "haggards of the rock",
+     "ko": "바위산의 야생 매",
+     "note": "haggard는 다 자란 뒤 붙잡혀 길들이기 어려운 야생 매. 오늘날 '초췌한'이라는 뜻과 다르니 주의하자."
+    },
+    {
+     "en": "She's lim'd",
+     "ko": "끈끈이에 걸렸다",
+     "note": "lime(새 잡는 끈끈이)에 걸렸다는 사냥 비유. 2막 3장의 남자들처럼 여자들도 사냥·낚시 비유를 쓴다."
+    },
+    {
+     "en": "What fire is in mine ears?",
+     "ko": "내 귀가 왜 이리 화끈거리지?",
+     "note": "남이 내 이야기를 하면 귀가 달아오른다는 속설에서 온 말. 베아트리스의 독백은 산문이 아닌 운을 맞춘 시(소네트 형식의 일부)로 되어 있어 마음의 변화를 강조한다."
+    },
+    {
+     "en": "requite",
+     "ko": "보답하다",
+     "note": "사랑에 사랑으로 갚는다는 뜻. 2막 3장의 베네딕도 똑같이 'it must be requited'라고 말해, 두 사람이 똑같은 함정에 똑같이 빠졌음을 보여 준다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 2,
+   "place": "A room in Leonato's house.",
+   "place_ko": "레오나토의 집, 방",
+   "summary": "돈 존이 돈 페드로와 클로디오에게 히어로가 부정한 여자라고 고발하고, 그날 밤 그녀의 방 창가에서 증거를 보여 주겠다고 한다. 클로디오는 사실이라면 결혼식장에서 그녀를 망신 주겠다고 맹세한다.",
+   "lines": [
+    {
+     "dir": "Enter Don Pedro and Claudio. Enter Don John.",
+     "ko": "돈 페드로와 클로디오 등장. 이어서 돈 존 등장."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "My lord and brother, God save you!",
+     "ko": "형님, 안녕하십니까!"
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Good den, brother.",
+     "ko": "잘 있었나, 아우."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "Means your lordship to be married tomorrow?",
+     "ko": "(클로디오에게) 백작께서는 내일 결혼하실 생각이오?"
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "You know he does.",
+     "ko": "그렇다는 걸 자네도 알잖나."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "I know not that, when he knows what I know.",
+     "ko": "내가 아는 걸 백작께서도 아시게 되면 어떨지 모르지요."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "If there be any impediment, I pray you discover it.",
+     "ko": "무슨 장애가 있다면 제발 밝혀 주십시오."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "I came hither to tell you; and circumstances shortened,—for she has been too long a talking of,—the lady is disloyal.",
+     "ko": "그걸 말하러 왔소. 자세한 건 줄이겠소. 그 여자 얘기는 이미 너무 오래 했으니까. 그 아가씨는 부정한 여자요."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Who, Hero?",
+     "ko": "누구요, 히어로가?"
+    },
+    {
+     "s": "DON JOHN",
+     "en": "Even she: Leonato's Hero, your Hero, every man's Hero.",
+     "ko": "바로 그 여자요. 레오나토의 히어로, 당신의 히어로, 모든 남자의 히어로."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Disloyal?",
+     "ko": "부정하다고요?"
+    },
+    {
+     "s": "DON JOHN",
+     "en": "Wonder not till further warrant: go but with me tonight, you shall see her chamber window entered, even the night before her wedding-day: if you love her then, tomorrow wed her; but it would better fit your honour to change your mind.",
+     "ko": "확실한 증거를 보기 전엔 놀라지 마시오. 오늘 밤 나와 함께 가기만 하면, 결혼식 바로 전날 밤에 그 여자 방 창문으로 사내가 드나드는 걸 보게 될 거요. 그러고도 사랑한다면 내일 결혼하시오. 하지만 마음을 바꾸는 편이 백작의 명예에 더 어울릴 거요."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "May this be so?",
+     "ko": "이럴 수가 있단 말입니까?"
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "I will not think it.",
+     "ko": "나는 그렇게 생각하지 않겠네."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "If you dare not trust that you see, confess not that you know. If you will follow me, I will show you enough; and when you have seen more and heard more, proceed accordingly.",
+     "ko": "눈으로 본 것도 못 믿겠다면 안다고 하지도 마시오. 따라오기만 하면 충분히 보여 드리겠소. 더 보고 더 들은 뒤에 그에 맞게 행동하시오."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "If I see anything tonight why I should not marry her tomorrow, in the congregation, where I should wed, there will I shame her.",
+     "ko": "오늘 밤 내일 그녀와 결혼하지 말아야 할 무언가를 보게 된다면, 결혼하기로 한 바로 그 회중 앞에서 그녀를 망신 주겠습니다."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "And, as I wooed for thee to obtain her, I will join with thee to disgrace her.",
+     "ko": "자네를 위해 그녀에게 구혼했던 것처럼, 그녀를 욕보이는 일에도 자네와 함께하겠네."
+    },
+    {
+     "s": "DON JOHN",
+     "en": "I will disparage her no farther till you are my witnesses: bear it coldly but till midnight, and let the issue show itself.",
+     "ko": "두 분이 증인이 되기 전까지는 더는 그 여자를 헐뜯지 않겠소. 자정까지만 침착하게 참으시오. 결과가 스스로 드러날 테니."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Good den",
+     "ko": "안녕하신가",
+     "note": "God give you good even(좋은 저녁 되시길)을 줄인 인사. 정오가 지나면 쓰는 인사였다."
+    },
+    {
+     "en": "every man's Hero",
+     "ko": "모든 남자의 히어로",
+     "note": "'레오나토의 → 당신의 → 모든 남자의'로 소유자를 넓혀 가며, 히어로가 아무 남자에게나 몸을 허락한다는 뜻을 담은 잔인한 말장난이다."
+    },
+    {
+     "en": "impediment",
+     "ko": "장애, 결혼을 막는 사유",
+     "note": "교회 혼례식에서 '결혼을 막을 사유가 있으면 말하라'고 묻는 문구에 쓰이는 단어. 4막 1장 결혼식에서 사제가 실제로 이 말을 한다."
+    },
+    {
+     "en": "bear it coldly",
+     "ko": "침착하게 참다",
+     "note": "coldly는 '차갑게'가 아니라 '냉정하게, 티 내지 않고'라는 뜻이다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 3,
+   "place": "A street.",
+   "place_ko": "거리",
+   "summary": "순경 도그베리가 엉뚱한 단어를 섞어 가며 야경꾼들에게 순찰 수칙을 일러 준다. 그날 밤 보라키오가 콘라드에게 마거릿을 히어로로 꾸며 왕자와 클로디오를 속였다고 떠벌리다가, 엿듣던 야경꾼들에게 붙잡힌다.",
+   "lines": [
+    {
+     "dir": "Enter Dogberry and Verges, with the Watch.",
+     "ko": "도그베리와 버지스, 야경꾼들과 함께 등장."
+    },
+    {
+     "s": "DOGBERRY",
+     "en": "Are you good men and true?",
+     "ko": "자네들은 착하고 충직한 사람들인가?"
+    },
+    {
+     "s": "VERGES",
+     "en": "Yea, or else it were pity but they should suffer salvation, body and soul.",
+     "ko": "그렇고말고. 아니라면 몸과 영혼이 구원을 받는 벌을 받아도 싸지."
+    },
+    {
+     "s": "DOGBERRY",
+     "en": "This is your charge: you shall comprehend all vagrom men; you are to bid any man stand, in the Prince's name.",
+     "ko": "자네들 임무는 이렇다. 떠돌이들은 모조리 이해해야 한다. 그리고 누구든 왕자님 이름으로 '거기 서라' 하고 명해야 해."
+    },
+    {
+     "s": "SECOND WATCH",
+     "en": "How, if a' will not stand?",
+     "ko": "안 서면 어떡합니까?"
+    },
+    {
+     "s": "DOGBERRY",
+     "en": "Why, then, take no note of him, but let him go; and presently call the rest of the watch together, and thank God you are rid of a knave.\nOne word more, honest neighbours. I pray you, watch about Signior Leonato's door; for the wedding being there tomorrow, there is a great coil tonight. Adieu; be vigitant, I beseech you.",
+     "ko": "그럼 신경 쓰지 말고 보내 줘. 그리고 즉시 나머지 야경꾼들을 불러 모아서 악당 하나 떼어 버렸다고 하느님께 감사드려.\n한마디만 더 하겠네, 정직한 이웃들. 레오나토 나리 댁 문 앞을 잘 지켜 주게. 내일 그 댁에서 결혼식이 있어서 오늘 밤 아주 북적거리거든. 그럼 잘들 있게. 부디 경계를 늦추지 말게나."
+    },
+    {
+     "dir": "Exeunt Dogberry and Verges. The Watch stand aside. Enter Borachio and Conrade.",
+     "ko": "도그베리와 버지스 퇴장. 야경꾼들은 한쪽에 숨는다. 보라키오와 콘라드 등장."
+    },
+    {
+     "s": "BORACHIO",
+     "en": "Therefore know, I have earned of Don John a thousand ducats.",
+     "ko": "그러니까 들어 봐. 내가 돈 존 나리한테서 천 두카트를 벌었어."
+    },
+    {
+     "s": "CONRADE",
+     "en": "Is it possible that any villainy should be so dear?",
+     "ko": "못된 짓 하나가 그렇게 비쌀 수가 있나?"
+    },
+    {
+     "s": "BORACHIO",
+     "en": "know, that I have tonight wooed Margaret, the Lady Hero's gentlewoman, by the name of Hero: she leans me out at her mistress' chamber window, bids me a thousand times good night\nI should first tell thee how the Prince, Claudio, and my master, planted and placed and possessed by my master Don John, saw afar off in the orchard this amiable encounter.",
+     "ko": "들어 봐. 오늘 밤 내가 히어로 아가씨의 시녀 마거릿한테 히어로라고 부르면서 구애를 했어. 그 여자는 아씨 방 창문에서 몸을 내밀고 나한테 천 번이나 잘 자라고 인사했지.\n아니, 먼저 이 얘기부터 해야겠다. 왕자님과 클로디오가, 우리 나리 돈 존이 미리 자리를 잡아 주고 단단히 믿게 만든 덕에, 과수원 저만치서 이 다정한 밀회를 지켜봤다는 거야."
+    },
+    {
+     "s": "CONRADE",
+     "en": "And thought they Margaret was Hero?",
+     "ko": "그래서 그분들이 마거릿을 히어로로 알았단 말이야?"
+    },
+    {
+     "s": "BORACHIO",
+     "en": "Two of them did, the Prince and Claudio; but the devil my master, knew she was Margaret; and partly by his oaths, which first possessed them, partly by the dark night, which did deceive them, but chiefly by my villainy, which did confirm any slander that Don John had made, away went Claudio enraged; swore he would meet her, as he was appointed, next morning at the temple, and there, before the whole congregation, shame her with what he saw o'er night, and send her home again without a husband.",
+     "ko": "두 사람은 그랬지, 왕자님과 클로디오 말이야. 하지만 악마 같은 우리 나리는 그게 마거릿인 줄 알았어. 처음엔 나리의 맹세 때문에, 다음엔 어두운 밤 때문에, 그리고 무엇보다 돈 존 나리가 지어낸 모함을 확인시켜 준 내 솜씨 때문에 클로디오는 길길이 뛰며 가 버렸어. 내일 아침 약속대로 교회에서 그 여자를 만나, 온 회중 앞에서 간밤에 본 걸 폭로해 망신 주고 남편 없이 집으로 돌려보내겠다고 맹세하면서 말이야."
+    },
+    {
+     "s": "FIRST WATCH",
+     "en": "We charge you in the Prince's name, stand!",
+     "ko": "(뛰어나오며) 왕자님의 이름으로 명한다, 거기 서라!"
+    },
+    {
+     "s": "SECOND WATCH",
+     "en": "Call up the right Master Constable. We have here recovered the most dangerous piece of lechery that ever was known in the commonwealth.",
+     "ko": "진짜 순경 나리를 불러와. 이 나라에서 지금까지 알려진 것 중에 가장 위험한 음탕을 되찾았다고."
+    },
+    {
+     "s": "CONRADE",
+     "en": "Masters, masters!",
+     "ko": "여보시오, 여보시오!"
+    },
+    {
+     "s": "FIRST WATCH",
+     "en": "Never speak: we charge you let us obey you to go with us.",
+     "ko": "말하지 마라. 명하노니 우리가 너희에게 복종하도록, 우리랑 같이 가자."
+    },
+    {
+     "s": "BORACHIO",
+     "en": "We are like to prove a goodly commodity, being taken up of these men's bills.",
+     "ko": "이 사람들 창끝에 걸려 끌려가니, 우린 꽤 값나가는 물건이 되겠군."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "suffer salvation",
+     "ko": "구원을 받는 벌을 받다",
+     "note": "버지스가 damnation(지옥 벌)을 salvation(구원)으로 잘못 말한 것. 이렇게 비슷한 소리의 엉뚱한 단어를 쓰는 말실수를 도그베리의 이름을 따 dogberryism이라고도 한다."
+    },
+    {
+     "en": "comprehend all vagrom men",
+     "ko": "떠돌이들을 모조리 이해하라",
+     "note": "apprehend(체포하다)를 comprehend(이해하다)로, vagrant(떠돌이)를 vagrom으로 잘못 말했다. vigitant도 vigilant(경계하는)의 실수다."
+    },
+    {
+     "en": "take no note of him, but let him go",
+     "ko": "신경 쓰지 말고 보내 줘라",
+     "note": "서지 않는 자는 그냥 보내고 '악당을 떼어 버렸다'고 감사하라는 엉터리 지시. 일은 피하면서 말만 그럴듯한 도그베리식 논리가 웃음을 준다."
+    },
+    {
+     "en": "most dangerous piece of lechery",
+     "ko": "가장 위험한 음탕",
+     "note": "야경꾼은 treachery(반역)를 lechery(음탕)로, discovered(발견했다)를 recovered(되찾았다)로 잘못 말한다. 우스운 실수 속에서도 진실은 정확히 붙잡혔다."
+    },
+    {
+     "en": "a goodly commodity, being taken up of these men's bills",
+     "ko": "창끝에 걸린 값진 물건",
+     "note": "bill은 야경꾼의 미늘창이자 '어음'이라는 뜻. take up은 '체포하다'와 '외상으로 물건을 사다'를 함께 뜻해 상거래 말장난이 된다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 1,
+   "place": "The inside of a church.",
+   "place_ko": "교회 안",
+   "summary": "결혼식에서 클로디오는 히어로를 '썩은 오렌지'라 부르며 공개적으로 고발하고, 히어로는 기절한다. 신부는 히어로가 죽은 것으로 꾸미자고 제안하고, 단둘이 남은 베네딕과 베아트리스는 마침내 사랑을 고백한다. 베아트리스는 사랑의 증거로 '클로디오를 죽여요'라고 요구한다.",
+   "lines": [
+    {
+     "nar": "That morning Dogberry tried to tell Leonato about the two men he had arrested, but Leonato, hurrying to the wedding, had no time to listen.",
+     "ko": "그날 아침 도그베리는 붙잡은 두 사람 이야기를 레오나토에게 전하려 했지만, 결혼식에 가느라 바쁜 레오나토는 들을 틈이 없었다."
+    },
+    {
+     "dir": "Enter Don Pedro, Don John, Leonato, Friar Francis, Claudio, Benedick, Hero, Beatrice and others.",
+     "ko": "돈 페드로, 돈 존, 레오나토, 프랜시스 신부, 클로디오, 베네딕, 히어로, 베아트리스 등 등장."
+    },
+    {
+     "s": "FRIAR",
+     "en": "You come hither, my lord, to marry this lady?",
+     "ko": "백작님, 이 아가씨와 결혼하려고 이 자리에 오셨습니까?"
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "No.",
+     "ko": "아니오."
+    },
+    {
+     "s": "LEONATO",
+     "en": "To be married to her, friar; you come to marry her.",
+     "ko": "신부님, '결혼하러' 왔지요. 결혼식을 올려 주시는 건 신부님이시니까."
+    },
+    {
+     "s": "FRIAR",
+     "en": "Lady, you come hither to be married to this Count?",
+     "ko": "아가씨, 이 백작님과 결혼하려고 오셨습니까?"
+    },
+    {
+     "s": "HERO",
+     "en": "I do.",
+     "ko": "네."
+    },
+    {
+     "s": "FRIAR",
+     "en": "If either of you know any inward impediment, why you should not be conjoined, I charge you, on your souls, to utter it.",
+     "ko": "두 분 가운데 누구라도 이 결합을 막을 숨은 사유를 알고 있다면, 영혼을 걸고 지금 말하십시오."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Know you any, Hero?",
+     "ko": "알고 있는 게 있소, 히어로?"
+    },
+    {
+     "s": "HERO",
+     "en": "None, my lord.",
+     "ko": "없어요, 백작님."
+    },
+    {
+     "s": "FRIAR",
+     "en": "Know you any, Count?",
+     "ko": "백작님은 아십니까?"
+    },
+    {
+     "s": "LEONATO",
+     "en": "I dare make his answer; none.",
+     "ko": "제가 대신 대답하지요. 없습니다."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "There, Leonato, take her back again:\nGive not this rotten orange to your friend;\nShe's but the sign and semblance of her honour.\nBehold! how like a maid she blushes here.\nO! what authority and show of truth\nCan cunning sin cover itself withal.\nWould you not swear,\nAll you that see her, that she were a maid,\nBy these exterior shows? But she is none:\nShe knows the heat of a luxurious bed;\nHer blush is guiltiness, not modesty.",
+     "ko": "자, 레오나토, 따님을 도로 가져가십시오.\n이 썩은 오렌지를 친구에게 주지 마십시오.\n이 여자는 정절의 간판이요 겉모습일 뿐입니다.\n보십시오! 처녀처럼 얼굴을 붉히는 저 모습을.\n아! 교활한 죄는 얼마나 그럴듯한 권위와\n진실의 겉옷으로 제 몸을 가리는지.\n그녀를 보는 여러분 모두,\n이런 겉모습만 보고는 그녀가 처녀라고\n맹세하지 않겠습니까? 하지만 그녀는 처녀가 아닙니다.\n음탕한 잠자리의 뜨거움을 아는 여자입니다.\n저 붉은 얼굴은 수줍음이 아니라 죄책감입니다."
+    },
+    {
+     "s": "LEONATO",
+     "en": "What do you mean, my lord?",
+     "ko": "무슨 말씀이오, 백작?"
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Not to be married,\nNot to knit my soul to an approved wanton.",
+     "ko": "결혼하지 않겠다는 겁니다.\n음란함이 드러난 여자에게 내 영혼을 묶지 않겠다는 겁니다."
+    },
+    {
+     "s": "HERO",
+     "en": "Is my lord well, that he doth speak so wide?",
+     "ko": "저분이 어디 편찮으신가요? 어쩌면 저렇게 엉뚱한 말씀을…"
+    },
+    {
+     "s": "LEONATO",
+     "en": "Sweet Prince, why speak not you?",
+     "ko": "전하, 왜 아무 말씀도 안 하십니까?"
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "What should I speak?\nI stand dishonour'd, that have gone about\nTo link my dear friend to a common stale.",
+     "ko": "무슨 말을 하겠소?\n소중한 친구를 아무 남자나 상대하는 여자와\n맺어 주려 애쓴 나야말로 망신을 당했소."
+    },
+    {
+     "s": "LEONATO",
+     "en": "Are these things spoken, or do I but dream?",
+     "ko": "이게 정말 들은 말인가, 아니면 내가 꿈을 꾸는 건가?"
+    },
+    {
+     "s": "DON JOHN",
+     "en": "Sir, they are spoken, and these things are true.",
+     "ko": "꿈이 아니오. 모두 한 말이고, 모두 사실이오."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "This looks not like a nuptial.",
+     "ko": "이건 결혼식 같지가 않군."
+    },
+    {
+     "s": "HERO",
+     "en": "True! O God!",
+     "ko": "사실이라니! 오, 하느님!"
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "What man was he talk'd with you yesternight\nOut at your window, betwixt twelve and one?\nNow, if you are a maid, answer to this.",
+     "ko": "어젯밤 열두 시에서 한 시 사이에\n당신 방 창문에서 당신과 이야기를 나눈 남자는 누구요?\n처녀라면 대답해 보시오."
+    },
+    {
+     "s": "HERO",
+     "en": "I talk'd with no man at that hour, my lord.",
+     "ko": "그 시간에 저는 어떤 남자와도 이야기하지 않았어요, 백작님."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Why, then are you no maiden.\nLeonato, I am sorry you must hear: upon my honour,\nMyself, my brother, and this grieved Count,\nDid see her, hear her, at that hour last night,\nTalk with a ruffian at her chamber window",
+     "ko": "그렇다면 당신은 처녀가 아니오.\n레오나토 공, 이런 말을 들려드려 유감이오만, 내 명예를 걸고 말하오.\n나와 내 아우, 그리고 이 상심한 백작이\n어젯밤 그 시각에 그녀가 방 창가에서\n어떤 불한당과 이야기하는 걸 보고 들었소."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "O Hero! what a Hero hadst thou been,\nIf half thy outward graces had been plac'd\nAbout thy thoughts and counsels of thy heart!\nBut fare thee well, most foul, most fair! farewell,\nThou pure impiety, and impious purity!\nFor thee I'll lock up all the gates of love,\nAnd on my eyelids shall conjecture hang,\nTo turn all beauty into thoughts of harm,\nAnd never shall it more be gracious.",
+     "ko": "아, 히어로! 당신의 겉모습에 깃든 아름다움의 절반만이라도\n당신의 생각과 마음속에 있었다면\n당신은 얼마나 훌륭한 히어로였겠소!\n하지만 잘 있으시오, 가장 추하고 가장 아름다운 이여! 잘 가시오,\n순결한 불경이여, 불경한 순결이여!\n당신 때문에 나는 사랑의 문을 모두 걸어 잠그겠소.\n이제 내 눈꺼풀에는 의심이 매달려\n모든 아름다움을 해로운 생각으로 바꿔 놓을 것이고,\n아름다움은 다시는 내게 고와 보이지 않을 것이오."
+    },
+    {
+     "s": "LEONATO",
+     "en": "Hath no man's dagger here a point for me?",
+     "ko": "여기 누구 단검이라도 날 찔러 줄 사람 없소?"
+    },
+    {
+     "dir": "Hero swoons.",
+     "ko": "히어로가 기절한다."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Why, how now, cousin! wherefore sink you down?",
+     "ko": "아니, 얘! 왜 쓰러지니?"
+    },
+    {
+     "dir": "Exeunt Don Pedro, Don John and Claudio.",
+     "ko": "돈 페드로, 돈 존, 클로디오 퇴장."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "How doth the lady?",
+     "ko": "아가씨는 어떻소?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Dead, I think! Help, uncle! Hero! why, Hero! Uncle! Signior Benedick! Friar!",
+     "ko": "죽은 것 같아요! 도와주세요, 삼촌! 히어로! 히어로! 삼촌! 베네딕 님! 신부님!"
+    },
+    {
+     "s": "LEONATO",
+     "en": "O Fate! take not away thy heavy hand:\nDeath is the fairest cover for her shame\nThat may be wish'd for.",
+     "ko": "오, 운명이여! 그 무거운 손을 거두지 마라.\n죽음이야말로 이 아이의 수치를 덮어 줄\n가장 고운 덮개다."
+    },
+    {
+     "dir": "Hero stirs.",
+     "ko": "히어로가 정신을 차린다."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "O! on my soul, my cousin is belied!",
+     "ko": "아! 내 영혼을 걸고 말하지만, 내 동생은 모함을 당한 거예요!"
+    },
+    {
+     "s": "FRIAR",
+     "en": "Lady, what man is he you are accus'd of?",
+     "ko": "아가씨, 당신이 함께 있었다고 고발당한 남자는 누구입니까?"
+    },
+    {
+     "s": "HERO",
+     "en": "They know that do accuse me, I know none;\nO, my father!\nProve you that any man with me convers'd\nAt hours unmeet, or that I yesternight\nMaintain'd the change of words with any creature,\nRefuse me, hate me, torture me to death.",
+     "ko": "저를 고발한 분들이나 알겠지요. 저는 아무도 몰라요.\n아, 아버지!\n어떤 남자든 부적절한 시각에 저와 이야기를 나눴다거나\n제가 어젯밤 누구와 말을 주고받았다는 걸\n증명하신다면, 저를 내치시고 미워하시고 고문해서 죽이세요."
+    },
+    {
+     "s": "FRIAR",
+     "en": "There is some strange misprision in the princes.",
+     "ko": "두 왕자께서 뭔가 이상한 오해를 하신 겁니다."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Two of them have the very bent of honour;\nAnd if their wisdoms be misled in this,\nThe practice of it lives in John the bastard,\nWhose spirits toil in frame of villainies.",
+     "ko": "그 가운데 두 분은 명예를 아는 분들입니다.\n그분들의 판단이 이 일에서 잘못 이끌렸다면\n그 음모는 서자 존에게서 나왔을 겁니다.\n그자의 머리는 악행을 꾸미느라 쉴 틈이 없으니까요."
+    },
+    {
+     "s": "FRIAR",
+     "en": "Pause awhile,\nAnd let my counsel sway you in this case.\nYour daughter here the princes left for dead;\nLet her awhile be secretly kept in,\nAnd publish it that she is dead indeed\nMarry, this well carried shall on her behalf\nChange slander to remorse; that is some good.\nfor it so falls out\nThat what we have we prize not to the worth\nWhiles we enjoy it, but being lack'd and lost,\nWhy, then we rack the value",
+     "ko": "잠깐 기다리십시오.\n이 일은 제 조언을 따라 주십시오.\n두 왕자는 따님이 죽은 줄 알고 떠났습니다.\n따님을 한동안 몰래 숨겨 두시고\n정말로 죽었다고 널리 알리십시오.\n이 일을 잘만 해내면 따님을 향한\n비방이 뉘우침으로 바뀔 겁니다. 그것만 해도 좋은 일이지요.\n세상일이란 원래\n가진 것을 누리는 동안에는\n그 값어치를 모르다가, 없어지고 잃고 나서야\n그 값을 한껏 매기는 법이니까요."
+    },
+    {
+     "s": "LEONATO",
+     "en": "Being that I flow in grief,\nThe smallest twine may lead me.",
+     "ko": "슬픔에 떠밀려 가는 처지이니\n가느다란 실 한 가닥에라도 이끌리겠소."
+    },
+    {
+     "s": "FRIAR",
+     "en": "Come, lady, die to live: this wedding day\nPerhaps is but prolong'd: have patience and endure.",
+     "ko": "자, 아가씨, 살기 위해 죽으십시오. 오늘의 혼례는\n어쩌면 미뤄졌을 뿐인지도 모릅니다. 참고 견디십시오."
+    },
+    {
+     "dir": "Exeunt Friar, Hero and Leonato.",
+     "ko": "신부, 히어로, 레오나토 퇴장."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Lady Beatrice, have you wept all this while?",
+     "ko": "베아트리스 아가씨, 지금껏 울고 있었소?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Yea, and I will weep a while longer.",
+     "ko": "네, 그리고 한참 더 울 거예요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Surely I do believe your fair cousin is wronged.",
+     "ko": "아가씨의 고운 사촌은 분명 억울한 일을 당한 거라고 나는 믿소."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Ah! how much might the man deserve of me that would right her.",
+     "ko": "아! 그 애의 억울함을 풀어 주는 남자라면 내게서 무엇이든 받을 자격이 있을 텐데."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "I do love nothing in the world so well as you: is not that strange?",
+     "ko": "나는 세상 무엇보다 당신을 사랑하오. 이상하지 않소?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "As strange as the thing I know not. It were as possible for me to say I loved nothing so well as you; but believe me not, and yet I lie not; I confess nothing, nor I deny nothing. I am sorry for my cousin.",
+     "ko": "내가 모르는 무언가만큼이나 이상하네요. 나도 세상 무엇보다 당신을 사랑한다고 말할 수 있을 것 같아요. 하지만 믿지 마세요. 그렇다고 거짓말은 아니에요. 나는 아무것도 고백하지 않고, 아무것도 부정하지 않아요. 내 동생이 너무 가여워요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "I protest I love thee.",
+     "ko": "맹세코 당신을 사랑하오."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Why then, God forgive me!",
+     "ko": "그렇다면, 하느님 용서하소서!"
+    },
+    {
+     "s": "BENEDICK",
+     "en": "What offence, sweet Beatrice?",
+     "ko": "무슨 죄를 지었소, 사랑스러운 베아트리스?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "You have stayed me in a happy hour: I was about to protest I loved you.",
+     "ko": "마침 좋은 때 날 막아 주셨어요. 막 당신을 사랑한다고 맹세하려던 참이었거든요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "And do it with all thy heart.",
+     "ko": "그럼 온 마음으로 맹세해 주오."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "I love you with so much of my heart that none is left to protest.",
+     "ko": "당신을 너무 온 마음으로 사랑해서 맹세할 마음이 하나도 남지 않았어요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Come, bid me do anything for thee.",
+     "ko": "자, 당신을 위해 무엇이든 하라고 명령해 주오."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Kill Claudio.",
+     "ko": "클로디오를 죽여요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Ha! not for the wide world.",
+     "ko": "하! 온 세상을 준대도 그건 안 되오."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "You kill me to deny it. Farewell.",
+     "ko": "거절하시니 날 죽이시는군요. 안녕히."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Tarry, sweet Beatrice.",
+     "ko": "기다려요, 베아트리스."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "I am gone, though I am here: there is no love in you: nay, I pray you, let me go.",
+     "ko": "몸은 여기 있어도 마음은 이미 떠났어요. 당신에겐 사랑이 없어요. 아뇨, 제발 놔주세요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Is Claudio thine enemy?",
+     "ko": "클로디오가 당신의 원수요?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Is he not approved in the height a villain, that hath slandered, scorned, dishonoured my kinswoman? O! that I were a man. What! bear her in hand until they come to take hands, and then, with public accusation, uncovered slander, unmitigated rancour,—O God, that I were a man! I would eat his heart in the market-place.\nSweet Hero! she is wronged, she is slandered, she is undone.\nBut manhood is melted into curtsies, valour into compliment, and men are only turned into tongue, and trim ones too\nI cannot be a man with wishing, therefore I will die a woman with grieving.",
+     "ko": "내 동생을 모함하고 경멸하고 욕보인 그자가 극악한 악당이라는 게 드러나지 않았나요? 아! 내가 남자라면. 뭐라고요! 손을 맞잡는 순간까지 그 애를 희망에 부풀게 해 놓고서, 사람들 앞에서 대놓고 고발하고, 드러내 놓고 모함하고, 사정없이 증오를 퍼붓다니. 오, 하느님, 내가 남자라면! 시장 한복판에서 그자의 심장을 뜯어 먹을 텐데.\n가엾은 히어로! 억울하게 당하고, 모함받고, 이제 끝장났어.\n사내다움은 녹아서 굽실거리는 절이 되었고, 용기는 겉치레 인사가 되었고, 남자들은 혀만 남았어요. 그것도 말만 번드르르한 혀요.\n바란다고 내가 남자가 될 수는 없으니, 여자로서 슬퍼하다 죽을 수밖에요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Tarry, good Beatrice. By this hand, I love thee.",
+     "ko": "기다려요, 베아트리스. 이 손을 걸고 당신을 사랑하오."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Use it for my love some other way than swearing by it.",
+     "ko": "날 사랑한다면 그 손을 맹세하는 데 말고 다른 데 쓰세요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Think you in your soul the Count Claudio hath wronged Hero?",
+     "ko": "클로디오 백작이 히어로에게 몹쓸 짓을 했다고 영혼 깊이 믿소?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Yea, as sure is I have a thought or a soul.",
+     "ko": "네, 내게 생각이 있고 영혼이 있는 것만큼 확실히요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Enough! I am engaged, I will challenge him. I will kiss your hand, and so leave you. By this hand, Claudio shall render me a dear account. As you hear of me, so think of me. Go, comfort your cousin: I must say she is dead; and so, farewell.",
+     "ko": "됐소! 약속하오. 그에게 결투를 신청하겠소. 당신 손에 입 맞추고 가겠소. 이 손을 걸고, 클로디오에게 톡톡히 대가를 치르게 하겠소. 내 소식을 듣거든 그대로 나를 평가해 주오. 가서 사촌을 위로해 주오. 나는 그녀가 죽었다고 말하고 다녀야겠소. 그럼, 안녕."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "this rotten orange",
+     "ko": "이 썩은 오렌지",
+     "note": "겉은 멀쩡하지만 속은 썩었다는 뜻. 클로디오의 잔인함이 가장 극적으로 드러나는 대사로, 신부 아버지에게 '상한 물건'을 반품하듯 딸을 돌려준다."
+    },
+    {
+     "en": "what we have we prize not to the worth",
+     "ko": "가진 것은 그 값을 모른다",
+     "note": "'잃고 나서야 소중함을 안다'는 뜻으로 지금도 자주 인용되는 구절. rack the value는 값을 '최대한 끌어올리다'라는 뜻이다."
+    },
+    {
+     "en": "die to live",
+     "ko": "살기 위해 죽다",
+     "note": "거짓 죽음을 통해 명예를 되찾는다는 신부 계획의 핵심. 역설적인 표현으로 장면 분위기를 희극 쪽으로 다시 돌린다."
+    },
+    {
+     "en": "Kill Claudio.",
+     "ko": "클로디오를 죽여요.",
+     "note": "단 두 단어로 희극을 순식간에 비극 직전까지 끌고 가는 셰익스피어 희극의 가장 유명한 대사 가운데 하나. 사랑 고백 바로 뒤에 나와 충격이 더 크다."
+    },
+    {
+     "en": "O! that I were a man",
+     "ko": "아! 내가 남자라면",
+     "note": "여자는 결투로 명예를 지킬 수 없었던 시대에 대한 베아트리스의 분노. 말뿐인 남자들(men are only turned into tongue)을 꼬집는다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 2,
+   "place": "A prison.",
+   "place_ko": "감옥",
+   "summary": "도그베리와 교회지기가 보라키오와 콘라드를 심문한다. 엉터리 심문이지만 야경꾼들의 증언으로 돈 존의 음모가 드러나고, 콘라드에게 '당나귀'라는 욕을 들은 도그베리는 분통을 터뜨린다.",
+   "lines": [
+    {
+     "dir": "Enter Dogberry, Verges, and Sexton, in gowns; and the Watch, with Conrade and Borachio.",
+     "ko": "도그베리, 버지스, 교회지기가 관복을 입고 등장. 야경꾼들이 콘라드와 보라키오를 데리고 들어온다."
+    },
+    {
+     "s": "DOGBERRY",
+     "en": "Is our whole dissembly appeared?",
+     "ko": "우리 위선회 전원 출석했나?"
+    },
+    {
+     "s": "SEXTON",
+     "en": "Which be the malefactors?",
+     "ko": "범죄자는 누구요?"
+    },
+    {
+     "s": "DOGBERRY",
+     "en": "Marry, that am I and my partner.",
+     "ko": "그야 나와 내 짝이지."
+    },
+    {
+     "s": "SEXTON",
+     "en": "Master Constable, you go not the way to examine: you must call forth the watch that are their accusers.",
+     "ko": "순경 나리, 그렇게 심문하는 게 아닙니다. 이자들을 고발한 야경꾼들을 불러내야지요."
+    },
+    {
+     "s": "DOGBERRY",
+     "en": "Yea, marry, that's the eftest way. Let the watch come forth. Masters, I charge you, in the Prince's name, accuse these men.",
+     "ko": "그래, 그게 가장 빠른 길이지. 야경꾼들 나와. 왕자님의 이름으로 명하노니, 이자들을 고발하라."
+    },
+    {
+     "s": "FIRST WATCH",
+     "en": "This man said, sir, that Don John, the Prince's brother, was a villain.",
+     "ko": "이 사람이 왕자님 동생이신 돈 존 나리가 악당이라고 했습니다."
+    },
+    {
+     "s": "DOGBERRY",
+     "en": "Write down Prince John a villain. Why, this is flat perjury, to call a Prince's brother villain.",
+     "ko": "존 왕자 악당이라고 적게. 아니, 왕자님 동생을 악당이라 부르다니, 이건 명백한 위증이야."
+    },
+    {
+     "s": "SEXTON",
+     "en": "What heard you him say else?",
+     "ko": "그 밖에 무슨 말을 들었소?"
+    },
+    {
+     "s": "SECOND WATCH",
+     "en": "Marry, that he had received a thousand ducats of Don John for accusing the Lady Hero wrongfully.",
+     "ko": "히어로 아가씨를 억울하게 고발하는 대가로 돈 존 나리한테서 천 두카트를 받았다고 했습니다."
+    },
+    {
+     "s": "DOGBERRY",
+     "en": "Flat burglary as ever was committed.",
+     "ko": "세상에 둘도 없는 명백한 강도질이로군."
+    },
+    {
+     "s": "FIRST WATCH",
+     "en": "And that Count Claudio did mean, upon his words, to disgrace Hero before the whole assembly, and not marry her.",
+     "ko": "그리고 클로디오 백작이 그 말을 믿고 모든 사람 앞에서 히어로 아가씨를 망신 주고 결혼하지 않을 작정이라고 했습니다."
+    },
+    {
+     "s": "DOGBERRY",
+     "en": "O villain! thou wilt be condemned into everlasting redemption for this.",
+     "ko": "이 악당 놈! 이 죄로 너는 영원한 구원의 형벌을 받을 거다."
+    },
+    {
+     "s": "SEXTON",
+     "en": "And this is more, masters, than you can deny. Prince John is this morning secretly stolen away: Hero was in this manner accused, in this manner refused, and, upon the grief of this, suddenly died. Master Constable, let these men be bound, and brought to Leonato's: I will go before and show him their examination.",
+     "ko": "이건 너희가 부정할 수 없는 일이다. 존 왕자는 오늘 아침 몰래 달아났고, 히어로 아가씨는 바로 이런 식으로 고발당하고 이런 식으로 버림받았으며, 그 슬픔 때문에 갑자기 숨을 거두셨다. 순경 나리, 이자들을 묶어서 레오나토 나리 댁으로 데려오시오. 나는 먼저 가서 심문 기록을 보여 드리겠소."
+    },
+    {
+     "dir": "Exit Sexton.",
+     "ko": "교회지기 퇴장."
+    },
+    {
+     "s": "DOGBERRY",
+     "en": "Come, let them be opinioned.",
+     "ko": "자, 이놈들을 의견하라."
+    },
+    {
+     "s": "CONRADE",
+     "en": "Away! you are an ass; you are an ass.",
+     "ko": "꺼져! 너는 당나귀야. 당나귀라고."
+    },
+    {
+     "s": "DOGBERRY",
+     "en": "Dost thou not suspect my place? Dost thou not suspect my years? O that he were here to write me down an ass! but, masters, remember that I am an ass; though it be not written down, yet forget not that I am an ass.\nI am a wise fellow; and, which is more, an officer; and, which is more, a householder; and, which is more, as pretty a piece of flesh as any in Messina; and one that knows the law, go to; and a rich fellow enough, go to; and a fellow that hath had losses; and one that hath two gowns, and everything handsome about him. Bring him away. O that I had been writ down an ass!",
+     "ko": "네놈은 내 지위를 의심하지도 않느냐? 내 나이를 의심하지도 않느냐? 아, 교회지기가 여기 있어서 나를 당나귀라고 적어 둬야 하는데! 여보게들, 내가 당나귀라는 걸 기억해 두게. 적어 두진 않았어도 내가 당나귀라는 걸 잊지 말라고.\n나로 말하자면 현명한 사람이고, 게다가 관리이고, 게다가 한 집안의 가장이고, 게다가 메시나에서 누구 못지않게 잘생긴 사내야. 법도 알지, 암. 꽤 부자이기도 하지, 암. 손해도 좀 봐 본 사람이고, 관복이 두 벌이나 있고, 몸에 걸친 건 다 번듯한 사람이야. 끌고 가라. 아, 누가 나를 당나귀라고 적어 뒀어야 하는데!"
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "dissembly",
+     "ko": "위선회",
+     "note": "assembly(모임)를 dissembly(dissemble, 위장하다에서 나온 듯한 말)로 잘못 말했다. 우리말로는 '위원회'를 '위선회'라 한 셈이다."
+    },
+    {
+     "en": "malefactors",
+     "ko": "범죄자",
+     "note": "교회지기가 범죄자가 누구냐고 묻자 도그베리는 자기와 짝이라고 대답한다. 아마 '나쁜 일을 처리하는 사람(factor)'쯤으로 오해한 듯하다."
+    },
+    {
+     "en": "flat burglary / everlasting redemption",
+     "ko": "명백한 강도질 / 영원한 구원",
+     "note": "도그베리는 perjury(위증), burglary(강도), redemption(구원)을 아무렇게나 섞어 쓴다. redemption은 damnation(영원한 저주)의 실수다."
+    },
+    {
+     "en": "let them be opinioned",
+     "ko": "의견하라",
+     "note": "pinioned(팔을 묶다)를 opinioned로 잘못 말했다."
+    },
+    {
+     "en": "write me down an ass",
+     "ko": "나를 당나귀라고 적어 두게",
+     "note": "ass는 '당나귀'이자 '멍청이'. 모욕을 기록으로 남기려다 오히려 자신을 멍청이라고 거듭 외치는 셈이 되어, 이 극에서 가장 유명한 웃음 대사가 되었다. suspect는 respect(존경하다)의 실수다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 1,
+   "place": "Before Leonato's house.",
+   "place_ko": "레오나토의 집 앞",
+   "summary": "레오나토는 클로디오에게 결투를 청하고, 베네딕도 클로디오에게 결투를 신청하며 왕자와 결별한다. 도그베리가 끌고 온 보라키오가 모든 음모를 자백하자 클로디오는 깊이 뉘우치고, 레오나토는 그에게 히어로의 무덤에 조사를 바치고 자기 '조카딸'과 결혼하라는 벌을 내린다.",
+   "lines": [
+    {
+     "dir": "Enter Leonato and Antonio. Enter Don Pedro and Claudio.",
+     "ko": "레오나토와 안토니오 등장. 이어서 돈 페드로와 클로디오 등장."
+    },
+    {
+     "s": "LEONATO",
+     "en": "Know, Claudio, to thy head,\nThou hast so wrong'd mine innocent child and me\nThat I am forc'd to lay my reverence by,\nAnd, with grey hairs and bruise of many days,\nDo challenge thee to trial of a man.",
+     "ko": "클로디오, 똑똑히 들어라.\n네가 죄 없는 내 딸과 나를 너무나 욕되게 했으니\n나는 이제 노인의 체면 따위는 내려놓고\n이 흰머리와 세월에 멍든 몸으로\n사내 대 사내로 너에게 결투를 청한다."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "My heart is sorry for your daughter's death;\nBut, on my honour, she was charg'd with nothing\nBut what was true and very full of proof.",
+     "ko": "따님의 죽음은 진심으로 애석하오.\n하지만 내 명예를 걸고 말하건대, 따님은\n증거가 충분한 사실로만 고발당했소."
+    },
+    {
+     "dir": "Exeunt Leonato and Antonio. Enter Benedick.",
+     "ko": "레오나토와 안토니오 퇴장. 베네딕 등장."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "See, see; here comes the man we went to seek.",
+     "ko": "보게, 우리가 찾던 사람이 오는군."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Now, signior, what news?",
+     "ko": "그래, 베네딕, 무슨 소식인가?"
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Shall I speak a word in your ear?",
+     "ko": "(클로디오에게) 귓속말 한마디 해도 되겠나?"
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "God bless me from a challenge!",
+     "ko": "결투 신청만 아니면 좋겠군!"
+    },
+    {
+     "s": "BENEDICK",
+     "en": "You are a villain, I jest not: I will make it good how you dare, with what you dare, and when you dare. Do me right, or I will protest your cowardice. You have killed a sweet lady, and her death shall fall heavy on you. Let me hear from you.",
+     "ko": "(클로디오에게 작게) 너는 악당이다. 농담이 아니야. 네가 원하는 방식으로, 원하는 무기로, 원하는 때에 증명해 보이겠다. 결투에 응하지 않으면 겁쟁이라고 떠벌리겠다. 너는 사랑스러운 아가씨를 죽였고, 그 죽음은 네게 무겁게 떨어질 것이다. 답을 기다리겠다."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Well I will meet you, so I may have good cheer.",
+     "ko": "좋아, 만나 주지. 맛있는 거나 대접해 준다면."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "My lord, for your many courtesies I thank you: I must discontinue your company. Your brother the bastard is fled from Messina: you have, among you, killed a sweet and innocent lady. For my Lord Lack-beard there, he and I shall meet; and till then, peace be with him.",
+     "ko": "전하, 그동안 베풀어 주신 호의에 감사드립니다. 하지만 이제 전하 곁을 떠나야겠습니다. 전하의 서자 동생은 메시나에서 달아났습니다. 여러분이 다 함께 사랑스럽고 죄 없는 아가씨를 죽인 겁니다. 저기 수염도 안 난 도련님과는 곧 만나게 될 겁니다. 그때까지 평안하시길."
+    },
+    {
+     "dir": "Exit Benedick.",
+     "ko": "베네딕 퇴장."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Did he not say my brother was fled?",
+     "ko": "그런데 내 아우가 달아났다고 하지 않았나?"
+    },
+    {
+     "dir": "Enter Dogberry, Verges, and the Watch, with Conrade and Borachio.",
+     "ko": "도그베리, 버지스, 야경꾼들이 콘라드와 보라키오를 끌고 등장."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "How now! two of my brother's men bound! Borachio, one!\nOfficers, what offence have these men done?",
+     "ko": "아니! 내 아우의 부하 둘이 묶여 있다니! 하나는 보라키오 아닌가!\n관리들, 이자들이 무슨 죄를 지었나?"
+    },
+    {
+     "s": "DOGBERRY",
+     "en": "Marry, sir, they have committed false report; moreover, they have spoken untruths; secondarily, they are slanders; sixth and lastly, they have belied a lady; thirdly, they have verified unjust things; and to conclude, they are lying knaves.",
+     "ko": "그야 나리, 이자들은 허위 보고를 저질렀습니다. 게다가 거짓을 말했습니다. 둘째로, 이자들은 모함입니다. 여섯째이자 마지막으로, 한 아가씨를 헐뜯었습니다. 셋째로, 부당한 일을 사실로 확인했습니다. 결론적으로, 거짓말쟁이 악당들입니다."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "This learned constable is too cunning to be understood. What's your offence?",
+     "ko": "이 박식한 순경은 너무 영리해서 알아들을 수가 없군. 네 죄가 무엇이냐?"
+    },
+    {
+     "s": "BORACHIO",
+     "en": "I have deceived even your very eyes: what your wisdoms could not discover, these shallow fools have brought to light; who, in the night overheard me confessing to this man how Don John your brother incensed me to slander the Lady Hero; how you were brought into the orchard and saw me court Margaret in Hero's garments; how you disgraced her, when you should marry her.",
+     "ko": "저는 전하의 두 눈까지 속였습니다. 전하의 지혜로도 밝혀내지 못한 것을 이 얼뜨기들이 밝혀냈지요. 이 사람들이 밤중에 엿들었습니다. 전하의 동생 돈 존께서 저를 부추겨 히어로 아가씨를 모함하게 하신 일, 전하를 과수원으로 데려가 제가 히어로 아가씨 옷을 입은 마거릿에게 구애하는 모습을 보게 한 일, 그리고 결혼해야 할 자리에서 전하께서 그분을 욕보이신 일을 제가 이 친구에게 털어놓는 것을요."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Runs not this speech like iron through your blood?",
+     "ko": "이 말이 자네 핏속으로 쇠붙이처럼 파고들지 않나?"
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "I have drunk poison whiles he utter'd it.",
+     "ko": "저자가 말하는 동안 저는 독을 마신 것 같았습니다."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "He is compos'd and fram'd of treachery:\nAnd fled he is upon this villainy.",
+     "ko": "그놈은 온통 배신으로 빚어진 놈이야.\n이 악행을 저지르고 달아난 게로군."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Sweet Hero! now thy image doth appear\nIn the rare semblance that I lov'd it first.",
+     "ko": "사랑스러운 히어로! 이제야 당신 모습이\n내가 처음 사랑했던 그 귀한 모습으로 떠오르는구나."
+    },
+    {
+     "s": "DOGBERRY",
+     "en": "And masters, do not forget to specify, when time and place shall serve, that I am an ass.",
+     "ko": "그리고 여러분, 때와 장소가 맞으면 제가 당나귀라는 것도 꼭 명시해 주십시오."
+    },
+    {
+     "dir": "Re-enter Leonato and Antonio, with the Sexton.",
+     "ko": "레오나토와 안토니오, 교회지기와 함께 다시 등장."
+    },
+    {
+     "s": "LEONATO",
+     "en": "Which is the villain? Let me see his eyes,\nThat, when I note another man like him,\nI may avoid him. Which of these is he?",
+     "ko": "악당이 어느 놈이냐? 그놈 눈을 좀 보자.\n앞으로 그런 놈을 보면\n피해 갈 수 있게. 어느 놈이냐?"
+    },
+    {
+     "s": "BORACHIO",
+     "en": "If you would know your wronger, look on me.",
+     "ko": "나리께 몹쓸 짓을 한 자를 알고 싶으시면 저를 보십시오."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "I know not how to pray your patience;\nYet I must speak. Choose your revenge yourself;\nImpose me to what penance your invention\nCan lay upon my sin: yet sinn'd I not\nBut in mistaking.",
+     "ko": "어떻게 용서를 빌어야 할지 모르겠습니다.\n그래도 말씀드려야겠습니다. 복수는 직접 정하십시오.\n제 죄에 어떤 속죄든 생각나시는 대로\n내려 주십시오. 하지만 저는\n오해한 것 말고는 죄를 짓지 않았습니다."
+    },
+    {
+     "s": "LEONATO",
+     "en": "I cannot bid you bid my daughter live;\nThat were impossible; but, I pray you both,\nPossess the people in Messina here\nHow innocent she died; and if your love\nCan labour aught in sad invention,\nHang her an epitaph upon her tomb,\nAnd sing it to her bones: sing it tonight.\nTomorrow morning come you to my house,\nAnd since you could not be my son-in-law,\nBe yet my nephew. My brother hath a daughter,\nAlmost the copy of my child that's dead,\nGive her the right you should have given her cousin,\nAnd so dies my revenge.",
+     "ko": "내 딸을 살려 내라고 할 수는 없겠지.\n그건 불가능하니까. 하지만 두 분께 부탁하오.\n내 딸이 얼마나 죄 없이 죽었는지\n메시나 사람들에게 알려 주시오. 그리고 그대의 사랑이\n슬픈 글이라도 지어낼 수 있다면\n그 아이 무덤에 조사를 걸고\n그 아이 뼈 앞에서 노래해 주시오. 오늘 밤에.\n내일 아침에는 내 집으로 오게.\n내 사위가 될 수 없었으니\n내 조카사위라도 되어 주게. 내 아우에게 딸이 있는데\n죽은 내 딸을 거의 빼닮았고\n그 사촌에게 주려던 권리를 그 아이에게 주게.\n그러면 내 복수는 끝나네."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "O noble sir,\nYour over-kindness doth wring tears from me!\nI do embrace your offer; and dispose\nFor henceforth of poor Claudio.",
+     "ko": "오, 고결하신 어른,\n넘치는 너그러움에 눈물이 납니다!\n그 제안을 받아들이겠습니다. 앞으로 이 가련한 클로디오를\n마음대로 하십시오."
+    },
+    {
+     "s": "LEONATO",
+     "en": "Tomorrow then I will expect your coming;\nTonight I take my leave.",
+     "ko": "그럼 내일 오기를 기다리겠네.\n오늘 밤은 이만 가 보겠네."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Tonight I'll mourn with Hero.",
+     "ko": "오늘 밤 저는 히어로와 함께 애도하겠습니다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Lord Lack-beard",
+     "ko": "수염도 안 난 도련님",
+     "note": "아직 수염도 나지 않은 애송이라는 뜻으로 클로디오를 깔보는 말. 늘 농담만 하던 베네딕이 처음으로 친구에게 진지하게 등을 돌리는 순간이다."
+    },
+    {
+     "en": "sixth and lastly ... thirdly",
+     "ko": "여섯째이자 마지막으로… 셋째로",
+     "note": "도그베리는 순서를 엉망으로 세고, slanderers(모함꾼)를 slanders(모함)라고 말한다. 그래도 내용은 모두 맞아, 엉터리 말 속에 진실이 담긴 셈이다."
+    },
+    {
+     "en": "these shallow fools have brought to light",
+     "ko": "이 얼뜨기들이 밝혀냈다",
+     "note": "왕자와 백작의 '지혜'는 속았고 어수룩한 야경꾼들이 진실을 찾아냈다는 아이러니. 이 극의 주제인 '보이는 것과 진실'이 여기서 정리된다."
+    },
+    {
+     "en": "I have drunk poison whiles he utter'd it",
+     "ko": "저자가 말하는 동안 독을 마신 것 같았다",
+     "note": "whiles는 while의 옛 형태. 진실을 알게 된 클로디오의 충격을 독약 비유로 표현했다."
+    },
+    {
+     "en": "epitaph",
+     "ko": "묘비명, 조사",
+     "note": "죽은 사람을 기리는 짧은 글. 레오나토는 공개 사과와 애도를 '벌'로 내려 히어로의 명예를 되찾으려 한다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 2,
+   "place": "Leonato's garden.",
+   "place_ko": "레오나토의 정원",
+   "summary": "베네딕과 베아트리스는 여전히 티격태격하면서도 서로의 사랑을 확인하고, 히어로의 누명이 벗겨졌다는 소식에 함께 레오나토에게 간다.",
+   "lines": [
+    {
+     "dir": "Enter Benedick; then Beatrice.",
+     "ko": "베네딕 등장. 이어서 베아트리스 등장."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Sweet Beatrice, wouldst thou come when I called thee?",
+     "ko": "사랑스러운 베아트리스, 내가 부르니 와 주었구려."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Yea, signior; and depart when you bid me.",
+     "ko": "네, 그리고 가라고 하시면 갈 거예요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "And, I pray thee now, tell me, for which of my bad parts didst thou first fall in love with me?",
+     "ko": "그럼 말해 주오. 내 나쁜 점 가운데 어느 것 때문에 처음 나를 사랑하게 되었소?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "For them all together; which maintained so politic a state of evil that they will not admit any good part to intermingle with them. But for which of my good parts did you first suffer love for me?",
+     "ko": "그 전부 때문이죠. 나쁜 점들끼리 얼마나 빈틈없이 똘똘 뭉쳐 다스리는지 좋은 점은 하나도 끼어들 틈이 없거든요. 그럼 당신은 내 좋은 점 가운데 어느 것 때문에 처음 나를 사랑하는 고통을 겪게 되었나요?"
+    },
+    {
+     "s": "BENEDICK",
+     "en": "'Suffer love,' a good epithet! I do suffer love indeed, for I love thee against my will.",
+     "ko": "'사랑의 고통을 겪다'라, 좋은 표현이오! 정말 고통스럽게 사랑하고 있소. 내 뜻을 거슬러 당신을 사랑하니까."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "In spite of your heart, I think. Alas, poor heart! If you spite it for my sake, I will spite it for yours; for I will never love that which my friend hates.",
+     "ko": "당신 마음을 거슬러서겠죠. 아, 가엾은 마음! 당신이 나 때문에 그 마음을 괴롭힌다면 나도 당신 때문에 괴롭힐래요. 내 친구가 싫어하는 건 나도 절대 사랑하지 않을 테니까요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Thou and I are too wise to woo peaceably.\nAnd now tell me, how doth your cousin?",
+     "ko": "당신과 나는 너무 똑똑해서 얌전하게 사랑할 수가 없소.\n그건 그렇고, 사촌은 좀 어떻소?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Very ill.",
+     "ko": "아주 안 좋아요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "And how do you?",
+     "ko": "당신은 어떻소?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Very ill too.",
+     "ko": "나도 아주 안 좋아요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Serve God, love me, and mend.",
+     "ko": "하느님을 섬기고, 나를 사랑하고, 기운을 차리시오."
+    },
+    {
+     "dir": "Enter Ursula.",
+     "ko": "어슐러 등장."
+    },
+    {
+     "s": "URSULA",
+     "en": "Madam, you must come to your uncle. Yonder's old coil at home: it is proved, my Lady Hero hath been falsely accused, the Prince and Claudio mightily abused; and Don John is the author of all, who is fled and gone. Will you come presently?",
+     "ko": "아가씨, 삼촌께 가 보셔야겠어요. 집에 큰 소동이 났어요. 히어로 아가씨는 누명을 쓰신 거고, 전하와 클로디오 백작님은 감쪽같이 속으신 거래요. 이 모든 일을 꾸민 건 돈 존인데 벌써 달아났대요. 지금 바로 오시겠어요?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Will you go hear this news, signior?",
+     "ko": "이 소식 들으러 같이 가실래요?"
+    },
+    {
+     "s": "BENEDICK",
+     "en": "I will live in thy heart, die in thy lap, and be buried in thy eyes; and moreover I will go with thee to thy uncle's.",
+     "ko": "나는 당신 마음속에서 살고, 당신 무릎에서 죽고, 당신 눈 속에 묻히겠소. 그리고 무엇보다 당신과 함께 삼촌 댁에 가겠소."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "wouldst thou come when I called thee?",
+     "ko": "내가 부르니 와 주었구려",
+     "note": "wouldst는 would의 2인칭(thou) 형태. 여기서는 '기꺼이 ~해 주다'라는 뜻이고, 다정한 thou를 쓰는 데서 달라진 관계가 드러난다."
+    },
+    {
+     "en": "suffer love",
+     "ko": "사랑의 고통을 겪다",
+     "note": "suffer는 '겪다'와 '괴로워하다'를 함께 뜻한다. 베네딕은 이 말을 붙잡아 '정말 괴롭게 사랑한다'고 맞받아친다."
+    },
+    {
+     "en": "Thou and I are too wise to woo peaceably",
+     "ko": "우리는 너무 똑똑해서 얌전히 사랑할 수 없다",
+     "note": "두 사람의 관계를 스스로 요약한 대사. 사랑을 고백한 뒤에도 '즐거운 전쟁'은 계속된다."
+    },
+    {
+     "en": "Serve God, love me, and mend",
+     "ko": "하느님을 섬기고, 나를 사랑하고, 기운을 차리오",
+     "note": "mend는 '병이 낫다, 회복하다'. 짧은 세 마디로 진심 어린 위로를 전하는 베네딕의 변화가 보인다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 3,
+   "place": "The inside of a church.",
+   "place_ko": "교회 안",
+   "summary": "클로디오와 돈 페드로가 밤에 히어로의 무덤을 찾아 조사를 읽고 애도한다.",
+   "lines": [
+    {
+     "dir": "Enter Don Pedro, Claudio and Attendants, with music and tapers.",
+     "ko": "돈 페드로, 클로디오, 시종들이 음악과 촛불을 들고 등장."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Done to death by slanderous tongues\nWas the Hero that here lies:\nDeath, in guerdon of her wrongs,\nGives her fame which never dies.\nSo the life that died with shame\nLives in death with glorious fame.\nNow, unto thy bones good night!\nYearly will I do this rite.",
+     "ko": "(두루마리를 읽는다)\n모함하는 혀들에 목숨을 잃은 이,\n여기 잠든 히어로라네.\n죽음은 그녀가 받은 억울함의 보상으로\n결코 죽지 않는 명예를 주었네.\n수치 속에 죽은 그 생명은\n죽음 속에서 영광스러운 이름으로 살아가리.\n이제 그대의 뼈에 잘 자라는 인사를!\n해마다 이 의식을 올리리라."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Good morrow, masters: put your torches out.\nThe wolves have prey'd; and look, the gentle day,\nBefore the wheels of Phoebus, round about\nDapples the drowsy East with spots of grey.\nCome, let us hence, and put on other weeds;\nAnd then to Leonato's we will go.",
+     "ko": "여러분, 아침이 밝았소. 횃불을 끄시오.\n늑대들은 사냥을 마쳤고, 보시오, 부드러운 새벽이\n태양신 포이보스의 수레바퀴보다 앞서\n졸린 동쪽 하늘을 잿빛 얼룩으로 물들이고 있소.\n자, 가서 옷을 갈아입읍시다.\n그리고 레오나토 공 댁으로 갑시다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "in guerdon of",
+     "ko": "~의 보상으로",
+     "note": "guerdon은 '보상, 상'을 뜻하는 옛말이다."
+    },
+    {
+     "en": "Phoebus",
+     "ko": "포이보스",
+     "note": "그리스 신화의 태양신 아폴론의 별칭. 해가 수레를 타고 하늘을 달린다고 여겼다. 어두운 애도의 밤이 지나고 새 아침이 온다는 장면 전환이다."
+    },
+    {
+     "en": "put on other weeds",
+     "ko": "다른 옷으로 갈아입다",
+     "note": "weeds는 '잡초'가 아니라 옛말로 '옷'. 상복을 벗고 혼례복으로 갈아입자는 뜻이다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 4,
+   "place": "A room in Leonato's house.",
+   "place_ko": "레오나토의 집, 방",
+   "summary": "가면을 쓴 '조카딸'과 결혼하기로 한 클로디오 앞에 살아 있는 히어로가 얼굴을 드러낸다. 베네딕과 베아트리스는 끝까지 사랑을 부인하지만 서로에게 쓴 연애시가 드러나고, 모두 춤추며 막을 내린다.",
+   "lines": [
+    {
+     "dir": "Enter Leonato, Antonio, Benedick, Beatrice, Ursula, Friar Francis and Hero. Hero is safe and well.",
+     "ko": "레오나토, 안토니오, 베네딕, 베아트리스, 어슐러, 프랜시스 신부, 히어로 등장. 히어로는 무사하다."
+    },
+    {
+     "s": "LEONATO",
+     "en": "Well, daughter, and you gentlewomen all,\nWithdraw into a chamber by yourselves,\nAnd when I send for you, come hither mask'd",
+     "ko": "자, 얘야, 그리고 아가씨들 모두\n방에 들어가 있다가\n내가 부르거든 가면을 쓰고 나오너라."
+    },
+    {
+     "dir": "Exeunt Ladies. Enter Don Pedro and Claudio.",
+     "ko": "여자들 퇴장. 돈 페드로와 클로디오 등장."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "Good morrow to this fair assembly.",
+     "ko": "모두들 좋은 아침이오."
+    },
+    {
+     "s": "LEONATO",
+     "en": "Good morrow, Prince; good morrow, Claudio:\nWe here attend you. Are you yet determin'd\nToday to marry with my brother's daughter?",
+     "ko": "안녕하십니까, 전하. 잘 왔네, 클로디오.\n기다리고 있었네. 여전히 마음이 변하지 않았나?\n오늘 내 아우의 딸과 결혼하겠나?"
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "I'll hold my mind, were she an Ethiope.",
+     "ko": "그분이 어떤 분이든 제 마음은 변함없습니다."
+    },
+    {
+     "dir": "Re-enter Antonio, with the ladies masked.",
+     "ko": "안토니오, 가면 쓴 여자들을 데리고 다시 등장."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Which is the lady I must seize upon?",
+     "ko": "제가 맞이할 분은 어느 분입니까?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "This same is she, and I do give you her.",
+     "ko": "바로 이 아이일세. 자네에게 주겠네."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Why then, she's mine. Sweet, let me see your face.",
+     "ko": "그럼 이제 제 사람이군요. 그대, 얼굴을 보여 주오."
+    },
+    {
+     "s": "LEONATO",
+     "en": "No, that you shall not, till you take her hand\nBefore this friar, and swear to marry her.",
+     "ko": "아니, 그건 안 되네. 이 신부님 앞에서\n그 아이 손을 잡고 결혼을 맹세하기 전까지는."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Give me your hand: before this holy friar,\nI am your husband, if you like of me.",
+     "ko": "손을 주시오. 이 거룩한 신부님 앞에서 맹세하오.\n그대가 나를 받아 준다면 나는 그대의 남편이오."
+    },
+    {
+     "s": "HERO",
+     "en": "And when I liv'd, I was your other wife:\nAnd when you lov'd, you were my other husband.",
+     "ko": "제가 살아 있을 때 저는 당신의 또 다른 아내였지요.\n(가면을 벗으며) 당신이 사랑하실 때 당신은 저의 또 다른 남편이었고요."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "Another Hero!",
+     "ko": "또 한 사람의 히어로!"
+    },
+    {
+     "s": "HERO",
+     "en": "Nothing certainer:\nOne Hero died defil'd, but I do live,\nAnd surely as I live, I am a maid.",
+     "ko": "그보다 확실한 건 없어요.\n더럽혀진 히어로는 죽었지만 저는 살아 있어요.\n그리고 제가 살아 있는 것만큼 확실히, 저는 순결해요."
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "The former Hero! Hero that is dead!",
+     "ko": "예전의 히어로다! 죽었던 히어로야!"
+    },
+    {
+     "s": "LEONATO",
+     "en": "She died, my lord, but whiles her slander liv'd.",
+     "ko": "전하, 그 아이는 누명이 살아 있는 동안만 죽어 있었습니다."
+    },
+    {
+     "s": "FRIAR",
+     "en": "Meantime, let wonder seem familiar,\nAnd to the chapel let us presently.",
+     "ko": "그동안은 이 놀라운 일을 당연한 일로 여기시고\n어서 예배당으로 갑시다."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Soft and fair, friar. Which is Beatrice?",
+     "ko": "잠깐만요, 신부님. 누가 베아트리스요?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "I answer to that name. What is your will?",
+     "ko": "(가면을 벗으며) 그 이름은 저예요. 무슨 일이죠?"
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Do not you love me?",
+     "ko": "나를 사랑하지 않소?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Why, no; no more than reason.",
+     "ko": "어머, 아뇨. 적당한 정도 이상은 아니에요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Why, then, your uncle and the Prince and Claudio\nHave been deceived; for they swore you did.",
+     "ko": "그렇다면 당신 삼촌과 전하와 클로디오가\n속은 거군. 당신이 날 사랑한다고 맹세했는데."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Do not you love me?",
+     "ko": "당신은 나를 사랑하지 않나요?"
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Troth, no; no more than reason.",
+     "ko": "정말이지, 아니오. 적당한 정도 이상은 아니오."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "Why, then my cousin, Margaret, and Ursula,\nAre much deceiv'd; for they did swear you did.",
+     "ko": "그렇다면 내 동생과 마거릿과 어슐러가\n단단히 속았네요. 당신이 날 사랑한다고 맹세했거든요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "They swore that you were almost sick for me.",
+     "ko": "다들 당신이 나 때문에 거의 병이 났다고 맹세했소."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "They swore that you were well-nigh dead for me.",
+     "ko": "다들 당신이 나 때문에 거의 죽을 지경이라고 맹세했어요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "'Tis no such matter. Then you do not love me?",
+     "ko": "그런 일은 없소. 그럼 날 사랑하지 않는다는 거요?"
+    },
+    {
+     "s": "BEATRICE",
+     "en": "No, truly, but in friendly recompense.",
+     "ko": "네, 정말로요. 친구로서 보답하는 정도라면 몰라도."
+    },
+    {
+     "s": "LEONATO",
+     "en": "Come, cousin, I am sure you love the gentleman.",
+     "ko": "얘야, 네가 이 신사를 사랑한다는 건 내가 잘 안다."
+    },
+    {
+     "s": "CLAUDIO",
+     "en": "And I'll be sworn upon 't that he loves her;\nFor here's a paper written in his hand,\nA halting sonnet of his own pure brain,\nFashion'd to Beatrice.",
+     "ko": "저도 이 친구가 그녀를 사랑한다고 맹세할 수 있습니다.\n여기 이 친구가 손수 쓴 종이가 있거든요.\n제 머리로 짜낸 절룩거리는 소네트인데\n베아트리스에게 바친 거랍니다."
+    },
+    {
+     "s": "HERO",
+     "en": "And here's another,\nWrit in my cousin's hand, stolen from her pocket,\nContaining her affection unto Benedick.",
+     "ko": "여기 또 하나 있어요.\n언니가 직접 써서 주머니에 넣어 둔 걸 몰래 꺼내 왔지요.\n베네딕 님을 향한 마음이 담겨 있어요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "A miracle! here's our own hands against our hearts. Come, I will have thee; but, by this light, I take thee for pity.",
+     "ko": "기적이로군! 우리 손이 우리 마음을 고발하다니. 자, 당신을 아내로 맞겠소. 하지만 맹세코 불쌍해서 맞아 주는 거요."
+    },
+    {
+     "s": "BEATRICE",
+     "en": "I would not deny you; but, by this good day, I yield upon great persuasion, and partly to save your life, for I was told you were in a consumption.",
+     "ko": "거절하진 않겠어요. 하지만 이 좋은 날에 맹세코, 하도 설득을 해서 넘어가 주는 거예요. 반쯤은 당신 목숨을 살리려고요. 당신이 상사병으로 말라 가고 있다고 들었거든요."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Peace! I will stop your mouth.",
+     "ko": "조용! 그 입을 막아 주겠소. (입을 맞춘다)"
+    },
+    {
+     "s": "DON PEDRO",
+     "en": "How dost thou, Benedick, the married man?",
+     "ko": "그래, 기분이 어떤가, 유부남 베네딕?"
+    },
+    {
+     "s": "BENEDICK",
+     "en": "In brief, since I do purpose to marry, I will think nothing to any purpose that the world can say against it; and therefore never flout at me for what I have said against it, for man is a giddy thing, and this is my conclusion. For thy part, Claudio, I did think to have beaten thee; but, in that thou art like to be my kinsman, live unbruised, and love my cousin.\nPrince, thou art sad; get thee a wife, get thee a wife: there is no staff more reverent than one tipped with horn.",
+     "ko": "요컨대 저는 결혼하기로 했으니, 세상이 반대하는 말은 무엇이든 귀담아듣지 않겠습니다. 그러니 제가 예전에 결혼을 반대하며 한 말로 저를 놀리지 마십시오. 사람이란 변덕스러운 존재이고, 이게 제 결론입니다. 클로디오, 자네는 한 대 패 줄 생각이었는데, 이제 친척이 될 테니 멍들지 말고 살면서 내 사촌을 사랑하게.\n전하, 쓸쓸해 보이십니다. 아내를 얻으십시오, 아내를요. 끝에 뿔을 단 지팡이만큼 존귀한 지팡이는 없답니다."
+    },
+    {
+     "dir": "Enter Messenger.",
+     "ko": "전령 등장."
+    },
+    {
+     "s": "MESSENGER",
+     "en": "My lord, your brother John is ta'en in flight,\nAnd brought with armed men back to Messina.",
+     "ko": "전하, 동생 존 공께서 달아나다 붙잡혀\n무장한 병사들에게 이끌려 메시나로 돌아오고 계십니다."
+    },
+    {
+     "s": "BENEDICK",
+     "en": "Think not on him till tomorrow: I'll devise thee brave punishments for him. Strike up, pipers!",
+     "ko": "내일까지는 그자 생각은 마십시오. 제가 멋진 벌을 궁리해 드리겠습니다. 피리 부는 이들아, 연주를 시작하라!"
+    },
+    {
+     "dir": "Dance. Exeunt.",
+     "ko": "모두 춤춘다. 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "were she an Ethiope",
+     "ko": "그녀가 에티오피아 사람이라 해도",
+     "note": "당시 흰 피부를 미의 기준으로 삼던 편견이 담긴 표현으로 '어떤 외모라도'라는 뜻이다. 번역에서는 편견을 덜어 옮겼다."
+    },
+    {
+     "en": "Soft and fair",
+     "ko": "잠깐, 천천히",
+     "note": "'서두르지 마시오'라는 뜻의 옛 관용 표현. soft는 이처럼 '잠깐, 가만'이라는 감탄사로 자주 쓰였다."
+    },
+    {
+     "en": "no more than reason",
+     "ko": "적당한 정도 이상은 아니다",
+     "note": "이성이 허락하는 만큼만, 곧 '그렇게 많이는 아니다'라는 뜻. 두 사람이 같은 말을 주고받으며 끝까지 자존심 싸움을 벌이는 것이 웃음 포인트다."
+    },
+    {
+     "en": "Peace! I will stop your mouth",
+     "ko": "조용! 그 입을 막아 주겠소",
+     "note": "2막 1장에서 베아트리스가 히어로에게 '입맞춤으로 입을 막으라'고 한 말이 그대로 베아트리스 자신에게 돌아온다."
+    },
+    {
+     "en": "man is a giddy thing",
+     "ko": "사람이란 변덕스러운 존재다",
+     "note": "giddy는 '어지러운, 경박한'. 총각으로 살겠다던 1막의 맹세를 스스로 뒤집으며 웃어넘기는 베네딕의 결론이다."
+    },
+    {
+     "en": "a staff tipped with horn",
+     "ko": "끝에 뿔을 단 지팡이",
+     "note": "뿔 장식 지팡이이자 '아내 있는 남자(오쟁이 질 수도 있는 남자)'를 뜻하는 마지막 뿔 농담. 극 내내 이어진 뿔 농담이 결혼 축하로 마무리된다."
+    }
+   ]
+  }
+ ]
+}

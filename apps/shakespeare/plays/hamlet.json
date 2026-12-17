@@ -1,0 +1,2660 @@
+{
+ "id": "hamlet",
+ "title": "Hamlet",
+ "ko": "햄릿",
+ "genre": "비극",
+ "year": "1600년 무렵",
+ "source": "pg1524",
+ "about": "덴마크의 왕자 햄릿은 아버지가 갑자기 세상을 떠난 지 두 달도 안 되어 숙부 클로디어스가 왕위에 오르고 어머니와 결혼하는 것을 지켜본다. 어느 밤 아버지의 유령이 나타나 자신은 동생에게 독살당했다며 복수를 명하고, 햄릿은 미친 척하며 진실을 캐려 하지만 망설임과 의심 속에서 사랑하는 오필리어와 그 가족까지 비극으로 끌려 들어간다. 「사느냐 죽느냐」를 비롯해 영어에서 가장 많이 인용되는 대사가 쏟아지는 셰익스피어 최대의 비극이다. 이 각색본은 네 시간이 넘는 원작을 약 1시간으로 줄이면서 유령의 등장, 햄릿의 주요 독백들, 수녀원 장면, 극중극, 기도 장면, 왕비의 방, 오필리어의 광기, 무덤 파는 사람과 요릭의 해골, 마지막 결투까지 이야기의 큰 줄기와 유명한 대사를 모두 살렸다. 레이날도, 노르웨이 사절, 해적과 영국 사신 이야기 같은 곁가지는 덜어 내고, 줄거리가 건너뛰는 몇 곳에만 짧은 해설을 넣었다.",
+ "staging": "대사가 있는 배역은 16명이며, 등장 시기가 겹치지 않는 역을 한 사람이 맡으면(유령·무덤 파는 사람, 마셀러스·배우, 폴로니어스·오즈릭, 극중 왕비·포틴브라스) 12명으로도 공연할 수 있다. 무대는 빈 공간에 휘장 하나와 의자 몇 개면 충분하고, 휘장은 폴로니어스가 숨는 곳과 극중극 무대로 함께 쓴다. 시간은 1막 약 19분, 2막 10분, 3막 17분, 4막 7분, 5막 11분 정도이며, 막 사이 쉬는 시간 없이 이어 가는 것이 좋다. 유령의 '맹세하라'는 무대 뒤나 아래에서 울리게 하면 효과가 크다.",
+ "cast": [
+  {
+   "name": "HAMLET",
+   "ko": "햄릿",
+   "desc": "덴마크의 왕자, 죽은 선왕의 아들"
+  },
+  {
+   "name": "CLAUDIUS",
+   "ko": "클로디어스",
+   "desc": "덴마크의 왕, 햄릿의 숙부"
+  },
+  {
+   "name": "GERTRUDE",
+   "ko": "거트루드",
+   "desc": "덴마크의 왕비, 햄릿의 어머니"
+  },
+  {
+   "name": "GHOST",
+   "ko": "유령",
+   "desc": "햄릿의 아버지, 선왕의 혼령"
+  },
+  {
+   "name": "POLONIUS",
+   "ko": "폴로니어스",
+   "desc": "왕의 고문관, 레어티즈와 오필리어의 아버지"
+  },
+  {
+   "name": "LAERTES",
+   "ko": "레어티즈",
+   "desc": "폴로니어스의 아들"
+  },
+  {
+   "name": "OPHELIA",
+   "ko": "오필리어",
+   "desc": "폴로니어스의 딸, 햄릿이 사랑하는 처녀"
+  },
+  {
+   "name": "HORATIO",
+   "ko": "호레이쇼",
+   "desc": "햄릿의 믿음직한 벗"
+  },
+  {
+   "name": "MARCELLUS",
+   "ko": "마셀러스",
+   "desc": "성을 지키는 장교"
+  },
+  {
+   "name": "ROSENCRANTZ",
+   "ko": "로젠크란츠",
+   "desc": "햄릿의 옛 학우, 왕의 부름을 받은 신하"
+  },
+  {
+   "name": "GUILDENSTERN",
+   "ko": "길든스턴",
+   "desc": "햄릿의 옛 학우, 왕의 부름을 받은 신하"
+  },
+  {
+   "name": "PLAYER",
+   "ko": "배우",
+   "desc": "유랑 극단의 우두머리, 극중극에서 왕 역"
+  },
+  {
+   "name": "PLAYER QUEEN",
+   "ko": "극중 왕비",
+   "desc": "극중극에서 왕비를 맡은 배우"
+  },
+  {
+   "name": "GRAVEDIGGER",
+   "ko": "무덤 파는 사람",
+   "desc": "교회 묘지의 일꾼, 익살꾼"
+  },
+  {
+   "name": "OSRIC",
+   "ko": "오즈릭",
+   "desc": "멋 부리기 좋아하는 젊은 궁정 신하"
+  },
+  {
+   "name": "FORTINBRAS",
+   "ko": "포틴브라스",
+   "desc": "노르웨이의 왕자"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "Elsinore. A platform before the Castle.",
+   "place_ko": "엘시노어, 성 앞 망대",
+   "summary": "한밤중 성벽 위에서 보초 마셀러스와 햄릿의 벗 호레이쇼가 죽은 선왕을 꼭 닮은 유령을 본다. 유령이 아무 말도 하지 않자 두 사람은 이 일을 햄릿 왕자에게 알리기로 한다.",
+   "lines": [
+    {
+     "dir": "Midnight. Enter Horatio and Marcellus, on watch.",
+     "ko": "한밤중. 호레이쇼와 마셀러스, 보초를 서며 등장."
+    },
+    {
+     "s": "MARCELLUS",
+     "en": "Horatio says ’tis but our fantasy,\nAnd will not let belief take hold of him\nTouching this dreaded sight, twice seen of us.\nTherefore I have entreated him along\nWith us to watch the minutes of this night,\nThat if again this apparition come\nHe may approve our eyes and speak to it.",
+     "ko": "호레이쇼는 그게 우리 헛것일 뿐이라며\n우리가 두 번이나 본 그 무서운 모습을\n도무지 믿으려 들지 않아.\n그래서 오늘 밤 함께 지키며\n시간을 세어 보자고 청해 데려왔지.\n그 허깨비가 또 나타나면\n우리 눈이 옳았음을 알고 말도 걸어 보라고."
+    },
+    {
+     "s": "HORATIO",
+     "en": "Tush, tush, ’twill not appear.",
+     "ko": "쳇, 쳇, 나타나긴 뭐가 나타나."
+    },
+    {
+     "dir": "Enter Ghost.",
+     "ko": "유령 등장."
+    },
+    {
+     "s": "MARCELLUS",
+     "en": "Peace, break thee off. Look where it comes again.\nThou art a scholar; speak to it, Horatio.",
+     "ko": "쉿, 그만. 저기 봐, 또 왔어.\n자넨 학자잖나. 말을 걸어 봐, 호레이쇼."
+    },
+    {
+     "s": "HORATIO",
+     "en": "It harrows me with fear and wonder.\nWhat art thou that usurp’st this time of night,\nTogether with that fair and warlike form\nIn which the majesty of buried Denmark\nDid sometimes march? By heaven I charge thee speak.",
+     "ko": "두려움과 놀라움에 가슴이 찢기는 것 같군.\n이 깊은 밤을 제멋대로 차지하고,\n땅에 묻힌 덴마크의 선왕께서\n생전에 걸으시던 그 늠름한 무사의 모습까지\n빌려 입은 너는 누구냐? 하늘의 이름으로 명하니, 말하라."
+    },
+    {
+     "s": "MARCELLUS",
+     "en": "It is offended.",
+     "ko": "노여워하는군."
+    },
+    {
+     "s": "HORATIO",
+     "en": "Stay! speak, speak! I charge thee speak!",
+     "ko": "멈춰라! 말하라, 말하라! 명하노니 말하라!"
+    },
+    {
+     "dir": "Exit Ghost.",
+     "ko": "유령 퇴장."
+    },
+    {
+     "s": "MARCELLUS",
+     "en": "’Tis gone, and will not answer.",
+     "ko": "가 버렸어. 대답도 없이."
+    },
+    {
+     "s": "HORATIO",
+     "en": "Before my God, I might not this believe\nWithout the sensible and true avouch\nOf mine own eyes.",
+     "ko": "하느님께 맹세코, 내 두 눈으로\n똑똑히 보지 않았다면\n결코 믿지 못했을 거야."
+    },
+    {
+     "s": "MARCELLUS",
+     "en": "Is it not like the King?",
+     "ko": "선왕을 닮지 않았나?"
+    },
+    {
+     "s": "HORATIO",
+     "en": "As thou art to thyself:\n’Tis strange.\nBut in the gross and scope of my opinion,\nThis bodes some strange eruption to our state.",
+     "ko": "자네가 자네를 닮은 만큼이나.\n이상한 일이야.\n대강 짐작건대,\n이건 이 나라에 무슨 변고가 터질 징조야."
+    },
+    {
+     "dir": "The cock crows.",
+     "ko": "닭이 운다."
+    },
+    {
+     "s": "HORATIO",
+     "en": "But look, the morn in russet mantle clad,\nWalks o’er the dew of yon high eastward hill.\nLet us impart what we have seen tonight\nUnto young Hamlet; for upon my life,\nThis spirit, dumb to us, will speak to him.",
+     "ko": "그런데 보게, 붉은 망토를 걸친 새벽이\n저 동쪽 높은 언덕의 이슬을 밟고 오네.\n오늘 밤 본 것을 햄릿 왕자님께\n알려 드리세. 내 목숨을 걸고 말하지만,\n우리에겐 입을 닫은 저 혼령도 그분께는 말을 할 거야."
+    },
+    {
+     "s": "MARCELLUS",
+     "en": "Let’s do’t, I pray, and I this morning know\nWhere we shall find him most conveniently.",
+     "ko": "그렇게 하세. 오늘 아침 어디 가면\n그분을 뵐 수 있는지 내가 알고 있네."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "’tis / ’twill",
+     "ko": "it is / it will",
+     "note": "it 의 i 를 빼고 줄여 쓴 옛 축약형이다. ’twas(=it was)도 자주 나온다."
+    },
+    {
+     "en": "Thou art a scholar",
+     "ko": "자넨 학자잖나",
+     "note": "thou art 는 you are 의 옛 형태. 당시에는 귀신에게 라틴어를 아는 학자가 말을 걸어야 한다고 믿었다."
+    },
+    {
+     "en": "I charge thee speak",
+     "ko": "명하노니 말하라",
+     "note": "charge 는 '엄하게 명령하다'. thee 는 thou 의 목적격(=you)이다."
+    },
+    {
+     "en": "What art thou that usurp’st this time of night",
+     "ko": "이 깊은 밤을 차지한 너는 누구냐",
+     "note": "usurp’st 는 usurp(빼앗다)에 thou 와 함께 쓰는 어미 -est 가 붙은 꼴. 왕위를 빼앗은 클로디어스를 미리 떠올리게 하는 낱말이다."
+    },
+    {
+     "en": "the morn in russet mantle clad",
+     "ko": "붉은 망토를 걸친 새벽",
+     "note": "새벽을 사람처럼 그린 의인법. russet 은 붉은 갈색, clad 는 clothed(입은)의 옛 형태."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "Elsinore. A room of state in the Castle.",
+   "place_ko": "엘시노어, 성 안의 접견실",
+   "summary": "형의 왕관과 왕비를 차지한 클로디어스 왕이 신하들 앞에서 즉위와 결혼을 알리고, 상복을 벗지 않는 햄릿을 달랜다. 홀로 남은 햄릿은 어머니의 재혼을 탄식하고, 호레이쇼에게서 아버지의 유령 이야기를 듣는다.",
+   "lines": [
+    {
+     "dir": "Flourish. Enter the King, the Queen, Hamlet, Polonius, Laertes, Lords and Attendants.",
+     "ko": "나팔 소리. 왕, 왕비, 햄릿, 폴로니어스, 레어티즈, 신하들과 시종들 등장."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Though yet of Hamlet our dear brother’s death\nThe memory be green,\nTherefore our sometime sister, now our queen,\nHave we, as ’twere with a defeated joy,\nWith one auspicious and one dropping eye,\nWith mirth in funeral, and with dirge in marriage,\nTaken to wife.\nBut now, my cousin Hamlet, and my son—",
+     "ko": "사랑하는 형님 햄릿 왕의 죽음이\n아직 생생하오만,\n한때 형수였고 이제는 왕비가 된 이분을\n말하자면 꺾인 기쁨으로,\n한 눈은 웃고 한 눈은 울며,\n장례에 즐거움을, 혼례에 조가를 섞어\n아내로 맞았소.\n그런데, 내 조카 햄릿, 이제는 내 아들—"
+    },
+    {
+     "s": "HAMLET",
+     "en": "A little more than kin, and less than kind.",
+     "ko": "(방백) 친척보다는 조금 가깝고, 정은 그보다 덜하지."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "How is it that the clouds still hang on you?",
+     "ko": "어찌하여 아직도 네게 먹구름이 끼어 있느냐?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "Not so, my lord, I am too much i’ the sun.",
+     "ko": "그렇지 않습니다, 전하. 햇볕을 너무 많이 쬐고 있지요."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "Good Hamlet, cast thy nighted colour off,\nAnd let thine eye look like a friend on Denmark.\nDo not for ever with thy vailed lids\nSeek for thy noble father in the dust.\nThou know’st ’tis common, all that lives must die,\nPassing through nature to eternity.",
+     "ko": "햄릿, 그 밤빛 상복을 벗고\n덴마크 왕을 다정한 눈으로 바라보렴.\n언제까지나 눈을 내리깔고\n흙 속에서 훌륭한 아버지를 찾지는 마라.\n너도 알지 않느냐, 살아 있는 것은 모두 죽는 법,\n자연을 지나 영원으로 가는 것이야."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Ay, madam, it is common.",
+     "ko": "예, 어머니. 흔한 일이지요."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "If it be,\nWhy seems it so particular with thee?",
+     "ko": "그렇다면\n어째서 너에게만 유별나 보이느냐?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "Seems, madam! Nay, it is; I know not seems.\n’Tis not alone my inky cloak, good mother,\nNor customary suits of solemn black,\nTogether with all forms, moods, shows of grief,\nThat can denote me truly. These indeed seem,\nFor they are actions that a man might play;\nBut I have that within which passeth show;\nThese but the trappings and the suits of woe.",
+     "ko": "보인다고요, 어머니! 아니, 그렇습니다. 저는 '보인다'는 걸 모릅니다.\n어머니, 이 먹빛 외투도,\n관례대로 입는 엄숙한 검은 옷도,\n그 밖의 온갖 슬픔의 겉모습도\n제 참마음을 다 드러내지는 못합니다. 그런 건 '보이는' 것이지요.\n사람이 연기로 꾸밀 수 있는 짓이니까요.\n하지만 제 안에는 겉으로 보일 수 없는 것이 있습니다.\n이런 것들은 슬픔의 장식이요 옷일 뿐이에요."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "But you must know, your father lost a father,\nThat father lost, lost his.\nWe pray you throw to earth\nThis unprevailing woe, and think of us\nAs of a father.\nAnd we beseech you bend you to remain\nHere in the cheer and comfort of our eye,\nOur chiefest courtier, cousin, and our son.",
+     "ko": "하지만 알아야 한다. 네 아버지도 아버지를 잃었고,\n그 아버지도 자기 아버지를 잃었다.\n부탁하니 이 쓸데없는 슬픔은\n땅에 던져 버리고, 나를\n아버지로 여겨 다오.\n부디 비텐베르크로 돌아가지 말고 여기 남아\n내 곁에서 기쁨과 위안이 되어 다오.\n으뜸가는 신하요, 조카요, 내 아들로서."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "Let not thy mother lose her prayers, Hamlet.\nI pray thee stay with us; go not to Wittenberg.",
+     "ko": "햄릿, 어미의 간청을 헛되게 하지 마라.\n제발 우리와 함께 있어 다오. 비텐베르크로 가지 마라."
+    },
+    {
+     "s": "HAMLET",
+     "en": "I shall in all my best obey you, madam.",
+     "ko": "힘닿는 데까지 어머니 말씀을 따르겠습니다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Why, ’tis a loving and a fair reply.\nBe as ourself in Denmark. Madam, come.",
+     "ko": "오, 다정하고 훌륭한 대답이로다.\n덴마크에서 나와 다름없이 지내거라. 왕비, 갑시다."
+    },
+    {
+     "dir": "Flourish. Exeunt all but Hamlet.",
+     "ko": "나팔 소리. 햄릿만 남고 모두 퇴장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "O that this too too solid flesh would melt,\nThaw, and resolve itself into a dew!\nOr that the Everlasting had not fix’d\nHis canon ’gainst self-slaughter. O God! O God!\nHow weary, stale, flat, and unprofitable\nSeem to me all the uses of this world!\nFie on’t! Oh fie! ’tis an unweeded garden\nThat grows to seed; things rank and gross in nature\nPossess it merely. That it should come to this!\nBut two months dead—nay, not so much, not two:\nLet me not think on’t—Frailty, thy name is woman!\nO God! A beast that wants discourse of reason\nWould have mourn’d longer,—married with mine uncle,\nMy father’s brother; but no more like my father\nThan I to Hercules. Within a month,\nShe married. O most wicked speed, to post\nWith such dexterity to incestuous sheets!\nIt is not, nor it cannot come to good.\nBut break, my heart, for I must hold my tongue.",
+     "ko": "아, 이 너무나도 단단한 육신이 녹고\n풀어져 이슬이 되어 버린다면!\n아니면 영원하신 분께서 스스로 목숨을 끊지 말라는\n계율을 정해 두지 않으셨더라면. 오 하느님! 오 하느님!\n이 세상 모든 일이 내게는 얼마나\n지겹고, 김빠지고, 밋밋하고, 쓸모없어 보이는가!\n에잇, 지긋지긋하다! 이 세상은 잡초를 뽑지 않은 정원,\n씨만 맺으며 자라고, 거칠고 역겨운 것들이\n온통 차지했구나. 일이 이렇게 되다니!\n돌아가신 지 겨우 두 달 — 아니, 두 달도 안 됐다.\n생각하지 말자 — 약한 자여, 네 이름은 여자로구나!\n오 하느님! 이성이 없는 짐승이라도\n그보다는 오래 슬퍼했을 것을 — 숙부와 결혼하다니,\n아버지의 동생과. 하지만 저자가 아버지를 닮은 건\n내가 헤라클레스를 닮은 정도밖에 안 된다. 한 달 만에\n결혼하다니. 아, 지독히도 사악한 서두름이여,\n그토록 재빨리 근친의 잠자리로 달려가다니!\n이건 좋지 않다. 좋게 끝날 수가 없다.\n하지만 터져라, 내 가슴아. 나는 입을 다물어야 하니."
+    },
+    {
+     "dir": "Enter Horatio and Marcellus.",
+     "ko": "호레이쇼와 마셀러스 등장."
+    },
+    {
+     "s": "HORATIO",
+     "en": "Hail to your lordship!",
+     "ko": "왕자님, 안녕하십니까!"
+    },
+    {
+     "s": "HAMLET",
+     "en": "I am glad to see you well:\nHoratio, or I do forget myself.\nBut what is your affair in Elsinore?",
+     "ko": "잘 지냈다니 반갑네.\n호레이쇼 아닌가? 내가 나를 잊은 게 아니라면.\n그런데 엘시노어엔 무슨 일인가?"
+    },
+    {
+     "s": "HORATIO",
+     "en": "My lord, I came to see your father’s funeral.",
+     "ko": "왕자님, 부왕의 장례를 보러 왔습니다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "I think it was to see my mother’s wedding.\nThrift, thrift, Horatio! The funeral bak’d meats\nDid coldly furnish forth the marriage tables.\nMy father,—methinks I see my father.",
+     "ko": "어머니 혼례를 보러 온 거겠지.\n절약, 절약이지, 호레이쇼! 장례 때 구운 고기가\n식은 채로 혼례 잔칫상에 올랐다네.\n아버지 — 아버지가 보이는 것 같아."
+    },
+    {
+     "s": "HORATIO",
+     "en": "Where, my lord?",
+     "ko": "어디에요, 왕자님?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "In my mind’s eye, Horatio.",
+     "ko": "내 마음의 눈에, 호레이쇼."
+    },
+    {
+     "s": "HORATIO",
+     "en": "My lord, I think I saw him yesternight.",
+     "ko": "왕자님, 어젯밤 제가 그분을 뵌 것 같습니다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Saw? Who?",
+     "ko": "봤다고? 누구를?"
+    },
+    {
+     "s": "HORATIO",
+     "en": "My lord, the King your father.",
+     "ko": "왕자님의 부왕이십니다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "The King my father!\nFor God’s love let me hear.",
+     "ko": "내 아버지 왕을!\n제발 들려주게."
+    },
+    {
+     "s": "HORATIO",
+     "en": "A figure like your father,\nArmed at point exactly, cap-à-pie,\nAppears before them, and with solemn march\nGoes slow and stately by them.\nI knew your father;\nThese hands are not more like.",
+     "ko": "부왕을 닮은 형체가\n머리부터 발끝까지 빈틈없이 무장하고\n보초들 앞에 나타나, 엄숙한 걸음으로\n천천히 위엄 있게 지나갔습니다.\n저는 부왕을 압니다.\n제 두 손도 그보다 더 닮지는 않았을 겁니다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "What, look’d he frowningly?",
+     "ko": "그래, 찌푸린 얼굴이던가?"
+    },
+    {
+     "s": "HORATIO",
+     "en": "A countenance more in sorrow than in anger.",
+     "ko": "노여움보다는 슬픔이 어린 얼굴이었습니다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "I will watch tonight;\nPerchance ’twill walk again.",
+     "ko": "오늘 밤 내가 지키겠네.\n어쩌면 또 나올지도 몰라."
+    },
+    {
+     "s": "HORATIO",
+     "en": "I warrant you it will.",
+     "ko": "틀림없이 나올 겁니다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "If it assume my noble father’s person,\nI’ll speak to it, though hell itself should gape\nAnd bid me hold my peace.\nUpon the platform ’twixt eleven and twelve,\nI’ll visit you.",
+     "ko": "그것이 내 고귀한 아버지의 모습을 하고 있다면\n지옥이 입을 벌리고 입 다물라 해도\n나는 말을 걸겠네.\n열한 시에서 열두 시 사이에\n망대로 찾아가겠네."
+    },
+    {
+     "dir": "Exeunt Horatio and Marcellus.",
+     "ko": "호레이쇼와 마셀러스 퇴장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "My father’s spirit in arms! All is not well;\nI doubt some foul play: would the night were come!\nTill then sit still, my soul: foul deeds will rise,\nThough all the earth o’erwhelm them, to men’s eyes.",
+     "ko": "무장한 아버지의 혼령이라! 무언가 잘못됐다.\n흉계가 있었던 것 같아. 어서 밤이 왔으면!\n그때까지 잠자코 있거라, 내 영혼아. 더러운 짓은\n온 땅이 덮어 누른다 해도 결국 사람들 눈앞에 드러나는 법."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "A little more than kin, and less than kind",
+     "ko": "친척보다는 가깝고, 정은 덜하다",
+     "note": "kin(친척)과 kind(같은 종류, 다정한)를 엮은 말장난. 숙부가 '아들'이라 부르자 핏줄은 더 얽혔지만 마음은 멀다고 비꼰다."
+    },
+    {
+     "en": "I am too much i’ the sun",
+     "ko": "햇볕을 너무 쬐고 있다",
+     "note": "sun 과 son 의 소리가 같은 것을 이용한 말장난. '아들(son) 소리를 너무 듣는다'는 비꼼이 숨어 있다. i’ the 는 in the 의 줄임."
+    },
+    {
+     "en": "Frailty, thy name is woman!",
+     "ko": "약한 자여, 네 이름은 여자로구나!",
+     "note": "어머니의 서두른 재혼에 대한 햄릿의 분노가 담긴 유명한 구절. thy 는 your 의 옛 형태."
+    },
+    {
+     "en": "too too solid flesh",
+     "ko": "너무나도 단단한 육신",
+     "note": "판본에 따라 solid 대신 sullied(더럽혀진)로 읽기도 한다. 죽고 싶을 만큼 괴로운 마음을 드러낸 첫 독백."
+    },
+    {
+     "en": "In my mind’s eye",
+     "ko": "마음의 눈에",
+     "note": "'상상 속에서'라는 뜻으로 오늘날까지 쓰이는 관용 표현이 이 대사에서 퍼졌다."
+    },
+    {
+     "en": "foul play",
+     "ko": "흉계, 부정행위",
+     "note": "지금도 '범죄 행위, 반칙'이라는 뜻으로 쓰는 표현. I doubt 는 여기서 '의심한다'가 아니라 '~이 아닐까 걱정한다'는 뜻."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 3,
+   "place": "A room in Polonius’s house.",
+   "place_ko": "폴로니어스의 집",
+   "summary": "프랑스로 떠나는 레어티즈가 누이 오필리어에게 햄릿의 사랑을 믿지 말라고 이르고, 아버지 폴로니어스는 아들에게 처세훈을 남긴다. 폴로니어스는 오필리어에게 햄릿을 만나지 말라고 명한다.",
+   "lines": [
+    {
+     "dir": "Enter Laertes and Ophelia.",
+     "ko": "레어티즈와 오필리어 등장."
+    },
+    {
+     "s": "LAERTES",
+     "en": "My necessaries are embark’d. Farewell.\nFor Hamlet, and the trifling of his favour,\nHold it a fashion and a toy in blood;\nA violet in the youth of primy nature,\nForward, not permanent, sweet, not lasting;\nThe perfume and suppliance of a minute;\nNo more.",
+     "ko": "짐은 배에 다 실었다. 잘 있어라.\n햄릿 왕자와, 그분이 보이는 가벼운 호의는\n한때의 유행이요 젊은 피의 장난으로 여겨라.\n봄철 갓 피어난 제비꽃처럼\n일찍 피지만 오래가지 않고, 향기롭지만 금세 지고 마는,\n잠깐의 향기요 잠깐의 위안일 뿐.\n그 이상은 아니야."
+    },
+    {
+     "s": "OPHELIA",
+     "en": "No more but so?",
+     "ko": "겨우 그뿐일까요?"
+    },
+    {
+     "s": "LAERTES",
+     "en": "Think it no more.\nHis greatness weigh’d, his will is not his own;\nFor he himself is subject to his birth.\nFear it, Ophelia, fear it, my dear sister;\nAnd keep you in the rear of your affection,\nOut of the shot and danger of desire.",
+     "ko": "그 이상으로 생각하지 마라.\n그분의 높은 신분을 생각하면, 그분 뜻은 그분 것이 아니야.\n그분 자신도 태생에 매인 몸이니까.\n조심해라, 오필리어, 조심해, 사랑하는 누이야.\n네 마음을 뒤로 물려\n욕망의 화살이 닿지 않는 곳에 두어라."
+    },
+    {
+     "s": "OPHELIA",
+     "en": "I shall th’effect of this good lesson keep\nAs watchman to my heart. But good my brother,\nDo not as some ungracious pastors do,\nShow me the steep and thorny way to heaven;\nWhilst like a puff’d and reckless libertine\nHimself the primrose path of dalliance treads,\nAnd recks not his own rede.",
+     "ko": "이 좋은 가르침을 제 마음의\n파수꾼으로 삼을게요. 하지만 오라버니,\n못된 목사들처럼 굴지는 마세요.\n남에게는 가파르고 가시 돋친 천국 길을 가리키면서\n자기는 우쭐대는 방탕아처럼\n앵초 꽃길을 걸으며 놀아나고\n제 설교는 돌아보지도 않는 그런 목사요."
+    },
+    {
+     "s": "LAERTES",
+     "en": "O, fear me not.\nI stay too long. But here my father comes.",
+     "ko": "아, 내 걱정은 마라.\n너무 오래 있었구나. 마침 아버지가 오시네."
+    },
+    {
+     "dir": "Enter Polonius.",
+     "ko": "폴로니어스 등장."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "Yet here, Laertes? Aboard, aboard, for shame.\nThere, my blessing with you.\nAnd these few precepts in thy memory\nLook thou character. Give thy thoughts no tongue.\nThose friends thou hast, and their adoption tried,\nGrapple them unto thy soul with hoops of steel.\nGive every man thine ear, but few thy voice:\nTake each man’s censure, but reserve thy judgement.\nNeither a borrower nor a lender be:\nFor loan oft loses both itself and friend;\nAnd borrowing dulls the edge of husbandry.\nThis above all: to thine own self be true;\nAnd it must follow, as the night the day,\nThou canst not then be false to any man.\nFarewell: my blessing season this in thee.",
+     "ko": "아직도 여기 있느냐, 레어티즈? 어서 배에 타라, 이게 무슨 꼴이냐.\n자, 내 축복을 받아라.\n그리고 이 몇 가지 가르침을\n기억에 새겨 두어라. 생각을 함부로 입 밖에 내지 마라.\n사귄 벗이 시험을 거쳐 믿을 만하거든\n쇠테를 둘러 네 영혼에 꽉 붙들어 매어라.\n누구의 말이든 귀담아듣되 네 말은 아껴라.\n남의 의견은 다 받아 두되 판단은 보류하라.\n돈은 빌리지도 빌려주지도 마라.\n빌려주면 돈도 잃고 친구도 잃기 쉽고,\n빌리면 살림하는 솜씨가 무뎌진다.\n무엇보다 이것을 지켜라. 네 자신에게 진실하라.\n그러면 밤이 낮을 따르듯 반드시,\n남에게도 거짓될 수 없게 되리라.\n잘 가거라. 내 축복이 이 가르침을 네 안에 무르익게 하기를."
+    },
+    {
+     "dir": "Exit Laertes.",
+     "ko": "레어티즈 퇴장."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "What is between you? Give me up the truth.",
+     "ko": "너희 둘 사이가 어떠냐? 사실대로 말해라."
+    },
+    {
+     "s": "OPHELIA",
+     "en": "He hath, my lord, of late made many tenders\nOf his affection to me.",
+     "ko": "아버지, 그분이 요즘 제게\n여러 번 사랑을 고백하셨어요."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "Affection! Pooh! You speak like a green girl,\nUnsifted in such perilous circumstance.\nDo you believe his tenders, as you call them?",
+     "ko": "사랑이라! 흥! 철없는 계집애처럼 말하는구나.\n이런 위험한 일을 겪어 보지 못했으니.\n너는 그 고백이라는 걸 믿느냐?"
+    },
+    {
+     "s": "OPHELIA",
+     "en": "And hath given countenance to his speech, my lord,\nWith almost all the holy vows of heaven.",
+     "ko": "그리고 하늘에 걸고 거의 온갖 거룩한 맹세를 하며\n그 말이 진심임을 보여 주셨어요."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "Ay, springes to catch woodcocks.\nI would not, in plain terms, from this time forth\nHave you so slander any moment leisure\nAs to give words or talk with the Lord Hamlet.\nLook to’t, I charge you; come your ways.",
+     "ko": "흥, 멧도요 잡는 올가미지.\n분명히 말해 두마. 이제부터는\n잠깐 틈이 나더라도\n햄릿 왕자와 말을 주고받지 마라.\n명심해라, 명령이다. 이리 오너라."
+    },
+    {
+     "s": "OPHELIA",
+     "en": "I shall obey, my lord.",
+     "ko": "따르겠어요, 아버지."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "the primrose path of dalliance",
+     "ko": "향락의 꽃길",
+     "note": "primrose path 는 '쾌락만 좇는 편한 길'이라는 뜻의 관용구가 되었다. recks not his own rede 는 '자기 충고를 따르지 않는다'."
+    },
+    {
+     "en": "Neither a borrower nor a lender be",
+     "ko": "빌리지도 빌려주지도 마라",
+     "note": "be 가 문장 끝에 온 옛 어순. 폴로니어스의 처세훈 가운데 가장 유명한 말."
+    },
+    {
+     "en": "This above all: to thine own self be true",
+     "ko": "무엇보다 네 자신에게 진실하라",
+     "note": "thine 은 모음 앞에서 쓰는 thy(your). 오늘날에도 자주 인용되는 명구다."
+    },
+    {
+     "en": "Give every man thine ear, but few thy voice",
+     "ko": "남의 말은 듣되 네 말은 아껴라",
+     "note": "ear 와 voice 를 짝지은 대구. censure 는 여기서 '비난'이 아니라 '의견, 판단'이라는 뜻."
+    },
+    {
+     "en": "springes to catch woodcocks",
+     "ko": "멧도요 잡는 올가미",
+     "note": "멧도요는 어리석은 새로 여겨졌다. 햄릿의 맹세는 순진한 처녀를 잡는 덫일 뿐이라는 뜻."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 4,
+   "place": "The platform.",
+   "place_ko": "성의 망대",
+   "summary": "한밤중, 햄릿이 호레이쇼, 마셀러스와 함께 망대에서 기다리자 유령이 나타나 손짓한다. 두 사람이 말리지만 햄릿은 유령을 따라간다.",
+   "lines": [
+    {
+     "dir": "Enter Hamlet, Horatio and Marcellus.",
+     "ko": "햄릿, 호레이쇼, 마셀러스 등장."
+    },
+    {
+     "s": "HORATIO",
+     "en": "Look, my lord, it comes!",
+     "ko": "보십시오, 왕자님, 저기 옵니다!"
+    },
+    {
+     "dir": "Enter Ghost.",
+     "ko": "유령 등장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Angels and ministers of grace defend us!\nBe thou a spirit of health or goblin damn’d,\nBring with thee airs from heaven or blasts from hell,\nBe thy intents wicked or charitable,\nThou com’st in such a questionable shape\nThat I will speak to thee. I’ll call thee Hamlet,\nKing, father, royal Dane. O, answer me!\nSay, why is this? Wherefore? What should we do?",
+     "ko": "천사들이여, 은총의 사자들이여, 우리를 지켜 주소서!\n네가 복된 영이든 저주받은 마귀든,\n하늘의 기운을 가져왔든 지옥의 열풍을 몰고 왔든,\n품은 뜻이 악하든 자비롭든,\n그토록 물어보고 싶은 모습으로 왔으니\n말을 걸겠다. 너를 햄릿이라 부르마.\n왕이여, 아버지여, 덴마크의 국왕이여! 오, 대답해 주십시오!\n말해 주십시오, 어찌 된 일입니까? 무엇 때문입니까? 저희더러 어찌하라는 겁니까?"
+    },
+    {
+     "dir": "Ghost beckons Hamlet.",
+     "ko": "유령이 햄릿에게 손짓한다."
+    },
+    {
+     "s": "HORATIO",
+     "en": "It beckons you to go away with it,\nAs if it some impartment did desire\nTo you alone.",
+     "ko": "함께 가자고 손짓합니다.\n왕자님께만 따로\n전할 말이 있다는 듯이."
+    },
+    {
+     "s": "MARCELLUS",
+     "en": "But do not go with it.",
+     "ko": "하지만 따라가지 마십시오."
+    },
+    {
+     "s": "HAMLET",
+     "en": "It will not speak; then will I follow it.",
+     "ko": "여기선 말을 하지 않으니 따라가야겠다."
+    },
+    {
+     "s": "HORATIO",
+     "en": "Do not, my lord.",
+     "ko": "안 됩니다, 왕자님."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Why, what should be the fear?\nI do not set my life at a pin’s fee;\nAnd for my soul, what can it do to that,\nBeing a thing immortal as itself?\nIt waves me forth again. I’ll follow it.",
+     "ko": "아니, 무엇이 두렵단 말인가?\n내 목숨은 바늘 한 개 값어치로도 치지 않네.\n내 영혼이야 저것이 어쩌겠나?\n저것처럼 죽지 않는 것인데.\n또 손짓하는구나. 따라가겠다."
+    },
+    {
+     "dir": "Horatio and Marcellus hold him back.",
+     "ko": "호레이쇼와 마셀러스가 햄릿을 붙잡는다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Hold off your hands.\nMy fate cries out,\nAnd makes each petty artery in this body\nAs hardy as the Nemean lion’s nerve.\nStill am I call’d. Unhand me, gentlemen.\nBy heaven, I’ll make a ghost of him that lets me.\nI say, away!—Go on, I’ll follow thee.",
+     "ko": "손을 놓아라.\n내 운명이 부르짖어\n이 몸의 가느다란 핏줄 하나하나를\n네메아 사자의 힘줄처럼 굳세게 만드는구나.\n아직도 나를 부른다. 놓아라, 여보게들.\n맹세코, 나를 막는 자는 유령으로 만들어 주겠다.\n비켜라! — 앞서 가라, 따르겠다."
+    },
+    {
+     "dir": "Exeunt Ghost and Hamlet.",
+     "ko": "유령과 햄릿 퇴장."
+    },
+    {
+     "s": "HORATIO",
+     "en": "He waxes desperate with imagination.",
+     "ko": "환상에 사로잡혀 앞뒤를 가리지 않으시는군."
+    },
+    {
+     "s": "MARCELLUS",
+     "en": "Something is rotten in the state of Denmark.",
+     "ko": "덴마크 나라 안에 뭔가 썩은 게 있어."
+    },
+    {
+     "s": "HORATIO",
+     "en": "Heaven will direct it.",
+     "ko": "하늘이 바로잡아 주시겠지."
+    },
+    {
+     "s": "MARCELLUS",
+     "en": "Nay, let’s follow him.",
+     "ko": "아니, 우리도 따라가세."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Be thou a spirit of health or goblin damn’d",
+     "ko": "복된 영이든 저주받은 마귀든",
+     "note": "Be thou ... or ... 는 '네가 ~이든 ~이든'이라는 양보의 가정법. 유령이 진짜 아버지인지 악마인지 햄릿은 끝까지 의심한다."
+    },
+    {
+     "en": "Something is rotten in the state of Denmark",
+     "ko": "덴마크에 뭔가 썩은 게 있다",
+     "note": "조직이나 나라 안에 숨은 부패를 가리키는 말로 널리 인용되는 구절이다."
+    },
+    {
+     "en": "Unhand me",
+     "ko": "손을 놓아라",
+     "note": "unhand 는 '손을 떼다'. 옛 연극 말투의 대표적인 표현이다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 5,
+   "place": "A more remote part of the Castle.",
+   "place_ko": "성의 한적한 곳",
+   "summary": "유령은 자신이 동생 클로디어스에게 독살당했다고 밝히고 복수를 명한다. 햄릿은 친구들에게 비밀을 지키겠다는 맹세를 받고, 앞으로 미친 척할지도 모른다고 일러 둔다.",
+   "lines": [
+    {
+     "dir": "Enter Ghost and Hamlet.",
+     "ko": "유령과 햄릿 등장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Whither wilt thou lead me? Speak, I’ll go no further.",
+     "ko": "어디로 데려가려는 겁니까? 말씀하십시오, 더는 가지 않겠습니다."
+    },
+    {
+     "s": "GHOST",
+     "en": "Mark me.",
+     "ko": "잘 들어라."
+    },
+    {
+     "s": "HAMLET",
+     "en": "I will.",
+     "ko": "듣겠습니다."
+    },
+    {
+     "s": "GHOST",
+     "en": "I am thy father’s spirit,\nDoom’d for a certain term to walk the night,\nAnd for the day confin’d to fast in fires,\nTill the foul crimes done in my days of nature\nAre burnt and purg’d away.\nList, list, O, list!\nIf thou didst ever thy dear father love—",
+     "ko": "나는 네 아비의 혼령이다.\n정해진 동안 밤에는 떠돌고\n낮에는 불 속에 갇혀 굶어야 하는 몸,\n살아생전 지은 죄가\n다 타서 씻길 때까지.\n들어라, 들어라, 오, 들어라!\n네가 한 번이라도 이 아비를 사랑했다면—"
+    },
+    {
+     "s": "HAMLET",
+     "en": "O God!",
+     "ko": "오 하느님!"
+    },
+    {
+     "s": "GHOST",
+     "en": "Revenge his foul and most unnatural murder.",
+     "ko": "그 더럽고 천륜을 어긴 살인에 복수하라."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Murder!",
+     "ko": "살인이라니!"
+    },
+    {
+     "s": "GHOST",
+     "en": "Murder most foul, as in the best it is;\nBut this most foul, strange, and unnatural.\n’Tis given out that, sleeping in my orchard,\nA serpent stung me; so the whole ear of Denmark\nIs by a forged process of my death\nRankly abus’d; but know, thou noble youth,\nThe serpent that did sting thy father’s life\nNow wears his crown.",
+     "ko": "살인은 아무리 좋게 보아도 더러운 짓이지만\n이번 것은 가장 더럽고, 해괴하고, 천륜을 어긴 짓이다.\n내가 정원에서 잠자다가\n뱀에 물렸다고들 한다. 그렇게 꾸며 낸 사인으로\n덴마크의 모든 귀가\n지독히 속고 있다. 하지만 알아 두어라, 고귀한 젊은이여.\n네 아비의 목숨을 문 그 뱀이\n지금 아비의 왕관을 쓰고 있다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "O my prophetic soul!\nMine uncle!",
+     "ko": "오, 내 예감이 맞았구나!\n숙부가!"
+    },
+    {
+     "s": "GHOST",
+     "en": "Ay, that incestuous, that adulterate beast,\nWon to his shameful lust\nThe will of my most seeming-virtuous queen.\nBut soft! methinks I scent the morning air;\nBrief let me be. Sleeping within my orchard,\nUpon my secure hour thy uncle stole\nWith juice of cursed hebenon in a vial,\nAnd in the porches of my ears did pour\nThe leperous distilment.\nThus was I, sleeping, by a brother’s hand,\nOf life, of crown, of queen at once dispatch’d.\nO horrible! O horrible! most horrible!\nIf thou hast nature in thee, bear it not.\nBut howsoever thou pursu’st this act,\nTaint not thy mind, nor let thy soul contrive\nAgainst thy mother aught; leave her to heaven.\nAdieu, adieu, adieu. Remember me.",
+     "ko": "그렇다, 그 근친상간의 간음한 짐승이\n제 부끄러운 정욕으로\n정숙해 보이던 내 왕비의 마음을 빼앗았다.\n가만! 새벽 공기 냄새가 나는구나.\n짧게 말하마. 내가 정원에서 잠들어\n마음 놓고 있던 그 틈에 네 숙부가 몰래 다가와\n저주받은 독초 즙을 병에 담아\n내 귓구멍에 부었다.\n살을 썩게 하는 그 독약을.\n이렇게 나는 잠든 채 아우의 손에\n목숨도, 왕관도, 왕비도 한꺼번에 빼앗겼다.\n오, 끔찍하다! 끔찍하다! 너무나 끔찍하다!\n네게 자식의 도리가 있다면 이것을 참지 마라.\n그러나 어떻게 이 일을 해 나가든\n네 마음을 더럽히지 말고, 네 어미를 해칠\n꾀는 품지 마라. 그녀는 하늘에 맡겨라.\n잘 있거라, 잘 있거라, 잘 있거라. 나를 기억하라."
+    },
+    {
+     "dir": "Exit Ghost.",
+     "ko": "유령 퇴장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "O all you host of heaven! O earth! What else?\nRemember thee?\nAy, thou poor ghost, while memory holds a seat\nIn this distracted globe.\nO most pernicious woman!\nO villain, villain, smiling damned villain!\nMy tables. Meet it is I set it down,\nThat one may smile, and smile, and be a villain!",
+     "ko": "오, 하늘의 모든 군대여! 오, 땅이여! 또 무엇이 있나?\n당신을 기억하라고요?\n그렇습니다, 가엾은 혼령이여. 이 어지러운 머릿속에\n기억이 자리를 지키는 한.\n오, 사악하기 그지없는 여자여!\n오, 악당, 악당, 웃는 얼굴의 저주받을 악당!\n수첩을 꺼내자. 적어 두어야 해.\n사람은 웃고 또 웃으면서도 악당일 수 있다는 것을!"
+    },
+    {
+     "dir": "Enter Horatio and Marcellus.",
+     "ko": "호레이쇼와 마셀러스 등장."
+    },
+    {
+     "s": "HORATIO",
+     "en": "What news, my lord?",
+     "ko": "무슨 일입니까, 왕자님?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "And now, good friends,\nAs you are friends, scholars, and soldiers,\nGive me one poor request.",
+     "ko": "그리고 이보게들,\n자네들이 친구요, 학자요, 군인이라면\n내 하찮은 부탁 하나만 들어주게."
+    },
+    {
+     "s": "HORATIO",
+     "en": "What is’t, my lord? We will.",
+     "ko": "무엇입니까, 왕자님? 들어드리겠습니다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Never make known what you have seen tonight.\nNay, but swear’t.\nUpon my sword.",
+     "ko": "오늘 밤 본 것을 절대 알리지 말게.\n아니, 맹세하게.\n내 칼에 걸고."
+    },
+    {
+     "s": "GHOST",
+     "en": "Swear.",
+     "ko": "(무대 아래에서) 맹세하라."
+    },
+    {
+     "s": "HORATIO",
+     "en": "O day and night, but this is wondrous strange.",
+     "ko": "세상에, 이건 정말 기이하군요."
+    },
+    {
+     "s": "HAMLET",
+     "en": "And therefore as a stranger give it welcome.\nThere are more things in heaven and earth, Horatio,\nThan are dreamt of in your philosophy. But come,\nHow strange or odd soe’er I bear myself,—\nAs I perchance hereafter shall think meet\nTo put an antic disposition on—\nSwear.",
+     "ko": "그러니 낯선 손님처럼 맞아 주게.\n하늘과 땅 사이에는, 호레이쇼,\n자네 철학으로는 꿈도 못 꿀 일들이 많다네. 자,\n내가 앞으로 아무리 이상하고 괴상하게 굴더라도 —\n어쩌면 나중에 짐짓\n미친 시늉을 하는 게 좋겠다 싶을지도 모르니 —\n모른 척하겠다고 맹세하게."
+    },
+    {
+     "s": "GHOST",
+     "en": "Swear.",
+     "ko": "(무대 아래에서) 맹세하라."
+    },
+    {
+     "dir": "They swear on his sword.",
+     "ko": "두 사람이 칼에 손을 얹고 맹세한다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Rest, rest, perturbed spirit.\nAnd still your fingers on your lips, I pray.\nThe time is out of joint. O cursed spite,\nThat ever I was born to set it right.\nNay, come, let’s go together.",
+     "ko": "쉬소서, 쉬소서, 괴로운 혼령이여.\n부디 언제나 입술에 손가락을 대고 있게.\n세상이 어긋나 버렸다. 오, 저주받은 운명이여,\n그걸 바로잡으라고 내가 태어났다니.\n자, 함께 가세."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Whither wilt thou lead me?",
+     "ko": "어디로 데려가려는가?",
+     "note": "whither 는 where to(어디로), wilt 는 will 의 2인칭 단수형이다."
+    },
+    {
+     "en": "Murder most foul",
+     "ko": "가장 더러운 살인",
+     "note": "형용사를 명사 뒤에 둔 시적 어순. 추리 소설과 영화 제목에 자주 빌려 쓰인다."
+    },
+    {
+     "en": "Remember me",
+     "ko": "나를 기억하라",
+     "note": "유령의 마지막 말이자 햄릿 이야기 전체를 움직이는 명령이다. Adieu 는 프랑스어 작별 인사."
+    },
+    {
+     "en": "There are more things in heaven and earth, Horatio, / Than are dreamt of in your philosophy",
+     "ko": "하늘과 땅 사이엔 자네 철학으로 꿈도 못 꿀 일이 많다",
+     "note": "인간의 지식으로 다 설명할 수 없는 일이 있다는 뜻으로 지금도 자주 인용된다. philosophy 는 당시 '학문 전반'을 뜻했다."
+    },
+    {
+     "en": "put an antic disposition on",
+     "ko": "미친 척하다",
+     "note": "antic 은 '괴상한, 익살스러운'. 햄릿이 일부러 광인 행세를 하겠다고 미리 알리는 중요한 대목이다."
+    },
+    {
+     "en": "The time is out of joint",
+     "ko": "세상이 어긋났다",
+     "note": "뼈가 빠지듯 세상의 질서가 틀어졌다는 비유. set it right 는 '바로잡다'."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 1,
+   "place": "A room in Polonius’s house.",
+   "place_ko": "폴로니어스의 집",
+   "summary": "겁에 질린 오필리어가 아버지에게, 햄릿이 흐트러진 옷차림으로 찾아와 말없이 자기 얼굴만 들여다보다 떠났다고 알린다. 폴로니어스는 햄릿이 사랑 때문에 미쳤다고 믿고 왕에게 알리러 간다.",
+   "lines": [
+    {
+     "dir": "Enter Polonius. Enter Ophelia, in haste.",
+     "ko": "폴로니어스 등장. 오필리어가 급히 들어온다."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "How now, Ophelia, what’s the matter?",
+     "ko": "웬일이냐, 오필리어, 무슨 일이야?"
+    },
+    {
+     "s": "OPHELIA",
+     "en": "Alas, my lord, I have been so affrighted.",
+     "ko": "아, 아버지, 얼마나 놀랐는지 몰라요."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "With what, in the name of God?",
+     "ko": "도대체 무엇에 말이냐?"
+    },
+    {
+     "s": "OPHELIA",
+     "en": "My lord, as I was sewing in my chamber,\nLord Hamlet, with his doublet all unbrac’d,\nNo hat upon his head, his stockings foul’d,\nUngart’red, and down-gyved to his ankle,\nPale as his shirt, his knees knocking each other,\nAnd with a look so piteous in purport\nAs if he had been loosed out of hell\nTo speak of horrors, he comes before me.",
+     "ko": "아버지, 제가 방에서 바느질을 하고 있는데\n햄릿 왕자님이 윗옷 단추를 다 풀어 헤치고,\n모자도 안 쓰고, 더러워진 양말은\n대님도 없이 발목까지 흘러내리고,\n셔츠처럼 창백한 얼굴로 무릎을 덜덜 떨며,\n마치 지옥에서 풀려나와\n그곳의 끔찍한 일을 전하려는 사람처럼\n애처로운 눈빛으로 제 앞에 나타나셨어요."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "Mad for thy love?",
+     "ko": "너를 사랑하다 미친 게로구나?"
+    },
+    {
+     "s": "OPHELIA",
+     "en": "My lord, I do not know, but truly I do fear it.",
+     "ko": "아버지, 모르겠어요. 하지만 정말 그럴까 봐 무서워요."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "What said he?",
+     "ko": "뭐라고 하시더냐?"
+    },
+    {
+     "s": "OPHELIA",
+     "en": "He took me by the wrist and held me hard;\nHe rais’d a sigh so piteous and profound\nAs it did seem to shatter all his bulk\nAnd end his being. That done, he lets me go.",
+     "ko": "제 손목을 붙잡고 꽉 쥐시더니\n온몸이 부서지고\n숨이 끊어질 것처럼\n애처롭고 깊은 한숨을 쉬시고는 저를 놓아주셨어요."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "This is the very ecstasy of love.\nWhat, have you given him any hard words of late?",
+     "ko": "이건 바로 사랑에 미친 거다.\n그래, 요즘 그분께 모진 말이라도 했느냐?"
+    },
+    {
+     "s": "OPHELIA",
+     "en": "No, my good lord; but as you did command,\nI did repel his letters and denied\nHis access to me.",
+     "ko": "아니에요, 아버지. 하지만 시키신 대로\n편지를 돌려보내고\n찾아오셔도 만나 드리지 않았어요."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "That hath made him mad.\nCome, go we to the King.",
+     "ko": "그래서 미치신 거다.\n자, 전하께 가자."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "How now",
+     "ko": "웬일이냐, 어찌 된 거냐",
+     "note": "놀라거나 사정을 물을 때 쓰는 옛 인사말이자 감탄사."
+    },
+    {
+     "en": "his doublet all unbrac’d",
+     "ko": "윗옷을 풀어 헤친",
+     "note": "doublet 은 당시 남자들이 입던 몸에 꼭 맞는 윗옷. 흐트러진 옷차림은 사랑에 빠져 넋이 나간 사람의 전형적인 모습이었다."
+    },
+    {
+     "en": "Pale as his shirt",
+     "ko": "셔츠처럼 창백한",
+     "note": "as ~ as 비유로 흰 셔츠처럼 핏기 없는 얼굴을 그렸다."
+    },
+    {
+     "en": "the very ecstasy of love",
+     "ko": "바로 사랑의 광기",
+     "note": "ecstasy 는 여기서 '황홀'이 아니라 '정신이 나간 상태, 광기'라는 옛 뜻이다. very 는 '바로 그'."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 2,
+   "place": "A room in the Castle.",
+   "place_ko": "성 안의 방",
+   "summary": "왕은 햄릿의 옛 친구 로젠크란츠와 길든스턴을 불러 햄릿을 엿보게 하고, 폴로니어스는 햄릿이 딸을 사랑해 미쳤다며 두 사람을 몰래 만나게 해 엿보자고 제안한다. 햄릿은 광인 행세로 폴로니어스를 놀리고 친구들의 속셈을 알아챈다. 유랑 극단이 도착하자 햄릿은 아버지의 죽음과 닮은 연극으로 왕의 양심을 떠보기로 한다.",
+   "lines": [
+    {
+     "dir": "Enter King, Queen, Rosencrantz, Guildenstern and Attendants.",
+     "ko": "왕, 왕비, 로젠크란츠, 길든스턴, 시종들 등장."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Welcome, dear Rosencrantz and Guildenstern.\nSomething have you heard\nOf Hamlet’s transformation.\nI entreat you both\nThat you vouchsafe your rest here in our court\nSome little time, so by your companies\nTo draw him on to pleasures and to gather,\nSo much as from occasion you may glean,\nWhether aught to us unknown afflicts him thus.",
+     "ko": "어서 오게, 로젠크란츠, 길든스턴.\n햄릿이 변했다는 이야기는\n들었을 걸세.\n두 사람에게 부탁하네.\n얼마 동안 이 궁정에 머물면서\n함께 어울려 그 애를 즐거운 일로 이끌고,\n기회 닿는 대로 알아봐 주게.\n우리가 모르는 무슨 일이 그 애를 이토록 괴롭히는지."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "And I beseech you instantly to visit\nMy too much changed son.",
+     "ko": "부디 지금 바로\n너무도 변해 버린 내 아들을 찾아가 주세요."
+    },
+    {
+     "dir": "Exeunt Rosencrantz and Guildenstern. Enter Polonius.",
+     "ko": "로젠크란츠와 길든스턴 퇴장. 폴로니어스 등장."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "I have found\nThe very cause of Hamlet’s lunacy.",
+     "ko": "전하, 햄릿 왕자님이 실성하신\n진짜 까닭을 찾아낸 것 같습니다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "O speak of that, that do I long to hear.",
+     "ko": "오, 어서 말하오. 그걸 몹시 듣고 싶었소."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "Therefore, since brevity is the soul of wit,\nAnd tediousness the limbs and outward flourishes,\nI will be brief. Your noble son is mad.\nMad call I it; for to define true madness,\nWhat is’t but to be nothing else but mad?\nBut let that go.",
+     "ko": "간결함이 지혜의 영혼이요,\n장황함은 팔다리와 겉치레에 불과하므로\n간단히 말씀드리겠습니다. 왕자님은 미치셨습니다.\n미쳤다고 하는 까닭은, 참된 광기를 정의하자면\n그저 미친 것 말고 달리 무엇이겠습니까?\n하지만 그건 그렇다 치고."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "More matter, with less art.",
+     "ko": "말재주는 줄이고 알맹이를 말하세요."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "I have a daughter—have whilst she is mine—\nWho in her duty and obedience, mark,\nHath given me this. Now gather, and surmise.",
+     "ko": "제게 딸이 하나 있는데 — 시집가기 전까지는 제 딸이지요 —\n그 애가 효성과 순종으로, 들어 보십시오,\n이것을 제게 주었습니다. 자, 듣고 짐작해 보십시오."
+    },
+    {
+     "dir": "He reads Hamlet’s letter.",
+     "ko": "햄릿의 편지를 읽는다."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "Doubt thou the stars are fire,\nDoubt that the sun doth move,\nDoubt truth to be a liar,\nBut never doubt I love.\nYou know sometimes he walks four hours together\nHere in the lobby.\nAt such a time I’ll loose my daughter to him.\nBe you and I behind an arras then,\nMark the encounter.",
+     "ko": "별이 불이라는 걸 의심하고,\n해가 움직인다는 걸 의심하고,\n진리가 거짓말쟁이라고 의심해도 좋소.\n하지만 내 사랑만은 결코 의심하지 마오.\n아시다시피 왕자님은 가끔 이 복도를\n네 시간씩이나 거니십니다.\n그때 딸아이를 왕자님 앞에 풀어 놓겠습니다.\n전하와 저는 휘장 뒤에 숨어\n두 사람이 만나는 걸 지켜보시지요."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "We will try it.",
+     "ko": "그렇게 해 보세."
+    },
+    {
+     "dir": "Enter Hamlet, reading.",
+     "ko": "햄릿, 책을 읽으며 등장."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "But look where sadly the poor wretch comes reading.",
+     "ko": "저기 보세요, 가엾은 것이 시름에 잠겨 책을 읽으며 오네요."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "Away, I do beseech you, both away\nI’ll board him presently.",
+     "ko": "어서 가십시오, 두 분 다 비켜 주십시오.\n제가 당장 말을 걸어 보겠습니다."
+    },
+    {
+     "dir": "Exeunt King and Queen.",
+     "ko": "왕과 왕비 퇴장."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "Do you know me, my lord?",
+     "ko": "왕자님, 저를 아시겠습니까?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "Excellent well. You are a fishmonger.",
+     "ko": "잘 알다마다. 자넨 생선 장수지."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "What do you read, my lord?",
+     "ko": "무엇을 읽고 계십니까, 왕자님?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "Words, words, words.",
+     "ko": "말, 말, 말이지."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "Though this be madness, yet there is method in’t.",
+     "ko": "(방백) 미치긴 했어도 조리가 있군."
+    },
+    {
+     "dir": "Exit Polonius. Enter Rosencrantz and Guildenstern.",
+     "ko": "폴로니어스 퇴장. 로젠크란츠와 길든스턴 등장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "These tedious old fools.",
+     "ko": "지겨운 늙은 바보 같으니."
+    },
+    {
+     "s": "GUILDENSTERN",
+     "en": "My honoured lord!",
+     "ko": "존경하는 왕자님!"
+    },
+    {
+     "s": "ROSENCRANTZ",
+     "en": "My most dear lord!",
+     "ko": "그리운 왕자님!"
+    },
+    {
+     "s": "HAMLET",
+     "en": "My excellent good friends! How dost thou, Guildenstern? Ah, Rosencrantz. Good lads, how do ye both?\nWhat have you, my good friends, deserved at the hands of Fortune, that she sends you to prison hither?",
+     "ko": "내 좋은 친구들! 잘 지냈나, 길든스턴? 아, 로젠크란츠. 둘 다 어떻게들 지냈나?\n이보게들, 운명의 여신에게 무슨 죄를 지었기에 이 감옥에 보내졌나?"
+    },
+    {
+     "s": "GUILDENSTERN",
+     "en": "Prison, my lord?",
+     "ko": "감옥이라니요, 왕자님?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "Denmark’s a prison.",
+     "ko": "덴마크는 감옥이야."
+    },
+    {
+     "s": "ROSENCRANTZ",
+     "en": "We think not so, my lord.",
+     "ko": "저희는 그렇게 생각하지 않습니다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Why, then ’tis none to you; for there is nothing either good or bad but thinking makes it so. To me it is a prison.\nBut, in the beaten way of friendship, what make you at Elsinore?",
+     "ko": "그럼 자네들에겐 감옥이 아니겠지. 세상에 본디 좋은 것도 나쁜 것도 없어. 생각이 그렇게 만들 뿐이지. 내게는 감옥이야.\n그건 그렇고, 오랜 친구로서 묻는데, 엘시노어엔 무슨 일인가?"
+    },
+    {
+     "s": "ROSENCRANTZ",
+     "en": "To visit you, my lord, no other occasion.",
+     "ko": "왕자님을 뵈러 왔지요, 다른 일은 없습니다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Were you not sent for? Is it your own inclining? Is it a free visitation? Come, deal justly with me. Come, come; nay, speak.",
+     "ko": "누가 부른 것 아닌가? 자네들 마음이 내켜서 온 건가? 정말 스스로 찾아온 건가? 자, 솔직하게 말하게. 어서, 어서, 말해 보게."
+    },
+    {
+     "s": "GUILDENSTERN",
+     "en": "My lord, we were sent for.",
+     "ko": "왕자님, 부름을 받고 왔습니다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "I have of late, but wherefore I know not, lost all my mirth, forgone all custom of exercises;\nWhat a piece of work is man, how noble in reason, how infinite in faculties, in form and moving, how express and admirable; in action how like an angel, in apprehension, how like a god: the beauty of the world, the paragon of animals. And yet, to me, what is this quintessence of dust? Man delights not me; no, nor woman neither, though by your smiling you seem to say so.\nBut my uncle-father and aunt-mother are deceived.",
+     "ko": "요즘 나는 왠지 모르게 웃음을 모두 잃고, 늘 하던 운동도 다 그만두었네.\n인간이란 얼마나 놀라운 작품인가! 이성은 얼마나 고귀하고, 능력은 얼마나 무한한가! 생김새와 움직임은 얼마나 반듯하고 훌륭한가! 행동은 천사 같고, 깨닫는 힘은 신과 같지! 세상의 아름다움이요, 만물의 으뜸이지. 그런데 내게는 이 흙먼지의 정수가 다 무엇인가? 인간은 나를 즐겁게 하지 못해. 그래, 여자도 마찬가지야. 자네들은 웃는 걸 보니 아니라고 말하고 싶은 모양이지만.\n그런데 내 숙부 아버지와 숙모 어머니는 속고 계셔."
+    },
+    {
+     "s": "GUILDENSTERN",
+     "en": "In what, my dear lord?",
+     "ko": "무엇에 말입니까, 왕자님?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "I am but mad north-north-west. When the wind is southerly, I know a hawk from a handsaw.",
+     "ko": "나는 북북서풍이 불 때만 미친다네. 바람이 남쪽에서 불면 매와 톱쯤은 가려볼 줄 알지."
+    },
+    {
+     "dir": "Enter Polonius.",
+     "ko": "폴로니어스 등장."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "The actors are come hither, my lord.",
+     "ko": "왕자님, 배우들이 왔습니다."
+    },
+    {
+     "dir": "Enter the Players.",
+     "ko": "배우들 등장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "You are welcome, masters, welcome all.\nCome, a passionate speech.",
+     "ko": "어서 오게, 여러분, 모두 환영하네.\n자, 격정적인 대사 한 토막 들려주게."
+    },
+    {
+     "dir": "The Player recites the tale of Troy’s fall and Queen Hecuba’s grief, weeping as he speaks.",
+     "ko": "배우가 트로이가 무너지고 헤카베 왕비가 슬퍼하는 대목을 눈물을 흘리며 읊는다."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "Look, where he has not turn’d his colour, and has tears in’s eyes. Pray you, no more.",
+     "ko": "보십시오, 얼굴빛이 변하고 눈물까지 고였습니다. 이제 그만하게."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Follow him, friends. We’ll hear a play tomorrow.\nDost thou hear me, old friend? Can you play The Murder of Gonzago?",
+     "ko": "저분을 따라가게, 친구들. 내일 연극을 보세.\n(배우에게) 이보게, 내 말 좀 들어 보게. 「곤자고 살해」를 공연할 수 있나?"
+    },
+    {
+     "s": "PLAYER",
+     "en": "Ay, my lord.",
+     "ko": "예, 왕자님."
+    },
+    {
+     "s": "HAMLET",
+     "en": "We’ll ha’t tomorrow night. You could for a need study a speech of some dozen or sixteen lines, which I would set down and insert in’t, could you not?",
+     "ko": "내일 밤에 올리세. 필요하면 내가 열두어 줄이나 열여섯 줄쯤 써서 끼워 넣을 테니 외울 수 있겠지?"
+    },
+    {
+     "s": "PLAYER",
+     "en": "Ay, my lord.",
+     "ko": "예, 왕자님."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Very well. Follow that lord, and look you mock him not.",
+     "ko": "좋아. 저 어른을 따라가게. 놀리지는 말고."
+    },
+    {
+     "dir": "Exeunt all but Hamlet.",
+     "ko": "햄릿만 남고 모두 퇴장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Now I am alone.\nO what a rogue and peasant slave am I!\nIs it not monstrous that this player here,\nBut in a fiction, in a dream of passion,\nCould force his soul so to his own conceit\nThat from her working all his visage wan’d;\nTears in his eyes, distraction in’s aspect,\nA broken voice, and his whole function suiting\nWith forms to his conceit? And all for nothing!\nFor Hecuba?\nWhat’s Hecuba to him, or he to Hecuba,\nThat he should weep for her?\nYet I,\nA dull and muddy-mettled rascal, peak\nLike John-a-dreams, unpregnant of my cause,\nAnd can say nothing.\nBloody, bawdy villain!\nRemorseless, treacherous, lecherous, kindless villain!\nOh vengeance!\nAbout, my brain! I have heard\nThat guilty creatures sitting at a play,\nHave by the very cunning of the scene,\nBeen struck so to the soul that presently\nThey have proclaim’d their malefactions.\nI’ll have these players\nPlay something like the murder of my father\nBefore mine uncle. I’ll observe his looks;\nI’ll tent him to the quick. If he but blench,\nI know my course. The spirit that I have seen\nMay be the devil, and the devil hath power\nT’assume a pleasing shape.\nI’ll have grounds\nMore relative than this. The play’s the thing\nWherein I’ll catch the conscience of the King.",
+     "ko": "이제 나 혼자다.\n아, 나는 얼마나 비열하고 천한 종놈인가!\n끔찍하지 않은가, 저 배우는\n한낱 꾸며 낸 이야기 속에서, 꿈같은 격정 속에서\n제 상상에 영혼을 몰아넣어\n그 힘으로 얼굴이 창백해지고,\n눈에는 눈물, 얼굴에는 혼란,\n목소리는 갈라지고, 온몸이 다\n상상에 맞춰 움직이는데. 그런데 그게 다 아무것도 아닌 일 때문이라니!\n헤카베 때문에?\n헤카베가 그에게, 그가 헤카베에게 무엇이기에\n그녀를 위해 운단 말인가?\n그런데 나는,\n둔하고 흐리멍덩한 녀석처럼\n멍하니 꿈만 꾸며 내 할 일에 마음을 쏟지 못하고\n아무 말도 못 하는구나.\n피에 젖은 음탕한 악당 놈!\n뉘우칠 줄 모르는, 배신하는, 호색한, 피도 눈물도 없는 악당!\n오, 복수를!\n정신 차려라, 내 머리야! 들은 바로는\n죄지은 자가 연극을 보다가\n교묘한 장면에\n영혼까지 찔려 그 자리에서\n제 죄를 털어놓은 일이 있다지.\n배우들에게\n아버지의 살해와 비슷한 연극을\n숙부 앞에서 공연하게 하자. 그리고 그 낯빛을 살피자.\n상처 깊이까지 찔러 보자. 조금이라도 움찔하면\n내 갈 길은 정해진다. 내가 본 그 혼령은\n악마일지도 모른다. 악마는\n그럴듯한 모습으로 변할 힘이 있으니까.\n이보다 더 확실한\n증거를 잡아야 해. 연극이야말로\n왕의 양심을 붙잡을 덫이다."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "brevity is the soul of wit",
+     "ko": "간결함이 지혜의 영혼",
+     "note": "지금도 자주 쓰는 명언이지만, 정작 말하는 폴로니어스가 몹시 장황하다는 것이 웃음 포인트다. wit 은 '지혜, 재치'."
+    },
+    {
+     "en": "Though this be madness, yet there is method in’t",
+     "ko": "미쳤어도 조리가 있다",
+     "note": "'엉뚱해 보여도 다 계산이 있다'는 뜻의 관용구 there's method in (one's) madness 가 여기서 나왔다."
+    },
+    {
+     "en": "fishmonger",
+     "ko": "생선 장수",
+     "note": "햄릿이 폴로니어스를 '생선 장수'라 부르며 미친 척 놀린다. 딸을 미끼로 쓰는 장사꾼이라는 비꼼으로 읽기도 한다."
+    },
+    {
+     "en": "there is nothing either good or bad but thinking makes it so",
+     "ko": "본디 좋고 나쁜 것은 없고 생각이 그렇게 만든다",
+     "note": "but 은 여기서 '~을 빼고는'. 사물의 가치는 보는 마음에 달렸다는 유명한 구절이다."
+    },
+    {
+     "en": "What a piece of work is man",
+     "ko": "인간이란 얼마나 놀라운 작품인가",
+     "note": "르네상스 인간 찬가로 유명하지만 햄릿은 곧바로 '흙먼지의 정수'라며 허무를 드러낸다. quintessence 는 '정수, 본질'."
+    },
+    {
+     "en": "The play’s the thing / Wherein I’ll catch the conscience of the King",
+     "ko": "연극이야말로 왕의 양심을 붙잡을 덫이다",
+     "note": "thing 과 King 이 각운을 이루며 장면을 마무리한다. wherein 은 in which(그 안에서)."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 1,
+   "place": "A room in the Castle.",
+   "place_ko": "성 안의 방",
+   "summary": "왕과 폴로니어스는 오필리어를 미끼로 세워 두고 숨어서 엿본다. 햄릿은 삶과 죽음을 두고 고뇌하는 독백을 한 뒤, 오필리어에게 모진 말을 퍼붓고 수녀원으로 가라고 외친다. 왕은 햄릿의 광기가 사랑 때문이 아니라고 보고 그를 영국으로 보내기로 한다.",
+   "lines": [
+    {
+     "dir": "Enter King, Polonius and Ophelia.",
+     "ko": "왕, 폴로니어스, 오필리어 등장."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "Ophelia, walk you here.\nRead on this book.\nWe are oft to blame in this,\n’Tis too much prov’d, that with devotion’s visage\nAnd pious action we do sugar o’er\nThe devil himself.",
+     "ko": "오필리어, 여기서 거닐고 있어라.\n이 기도서를 읽고 있거라.\n흔히들 이런 잘못을 하지.\n뻔히 드러난 일이지만, 경건한 얼굴과\n신앙 깊은 몸짓으로\n악마조차 설탕을 발라 감추곤 하니까."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "O ’tis too true!\nHow smart a lash that speech doth give my conscience!\nO heavy burden!",
+     "ko": "(방백) 아, 너무나 옳은 말이다!\n저 말이 내 양심을 얼마나 아프게 후려치는가!\n오, 무거운 짐이여!"
+    },
+    {
+     "s": "POLONIUS",
+     "en": "I hear him coming. Let’s withdraw, my lord.",
+     "ko": "오시는 소리가 들립니다. 물러나 계시지요, 전하."
+    },
+    {
+     "dir": "King and Polonius hide behind the arras. Enter Hamlet.",
+     "ko": "왕과 폴로니어스, 휘장 뒤에 숨는다. 햄릿 등장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "To be, or not to be, that is the question:\nWhether ’tis nobler in the mind to suffer\nThe slings and arrows of outrageous fortune,\nOr to take arms against a sea of troubles,\nAnd by opposing end them? To die—to sleep,\nNo more; and by a sleep to say we end\nThe heart-ache, and the thousand natural shocks\nThat flesh is heir to: ’tis a consummation\nDevoutly to be wish’d. To die, to sleep.\nTo sleep, perchance to dream—ay, there’s the rub,\nFor in that sleep of death what dreams may come,\nWhen we have shuffled off this mortal coil,\nMust give us pause. There’s the respect\nThat makes calamity of so long life.\nFor who would bear the whips and scorns of time,\nThe oppressor’s wrong, the proud man’s contumely,\nThe pangs of dispriz’d love, the law’s delay,\nThe insolence of office, and the spurns\nThat patient merit of the unworthy takes,\nWhen he himself might his quietus make\nWith a bare bodkin? Who would these fardels bear,\nTo grunt and sweat under a weary life,\nBut that the dread of something after death,\nThe undiscover’d country, from whose bourn\nNo traveller returns, puzzles the will,\nAnd makes us rather bear those ills we have\nThan fly to others that we know not of?\nThus conscience does make cowards of us all,\nAnd thus the native hue of resolution\nIs sicklied o’er with the pale cast of thought,\nAnd enterprises of great pith and moment,\nWith this regard their currents turn awry\nAnd lose the name of action. Soft you now,\nThe fair Ophelia! Nymph, in thy orisons\nBe all my sins remember’d.",
+     "ko": "사느냐, 죽느냐, 그것이 문제로다.\n어느 쪽이 더 고귀한가. 난폭한 운명이 쏘아 대는\n돌팔매와 화살을 마음속으로 견디는 것인가,\n아니면 밀려드는 고난의 바다에 맞서 무기를 들고\n싸워서 끝장을 내는 것인가? 죽는 것은 — 잠드는 것,\n그뿐이다. 잠들어 끝낼 수 있다면,\n마음의 고통도, 육신이 물려받은\n수천 가지 괴로움도. 그야말로\n간절히 바랄 만한 결말이다. 죽는 것은, 잠드는 것.\n잠들면 꿈을 꾸겠지 — 아, 그게 걸림돌이다.\n이 덧없는 삶의 굴레를 벗어던지고\n죽음의 잠에 들었을 때 어떤 꿈이 찾아올지,\n그 생각이 우리를 멈칫하게 한다. 바로 그 때문에\n고통스러운 삶을 이토록 길게 끌고 가는 것이다.\n그렇지 않다면 누가 참겠는가, 세상의 채찍과 조롱을,\n억압하는 자의 횡포와 교만한 자의 멸시를,\n버림받은 사랑의 아픔과 더디기만 한 법을,\n관리들의 오만과, 참고 견디는 착한 이들이\n못난 자들에게 받는 발길질을.\n단검 한 자루면 스스로\n삶을 끝낼 수 있는데. 누가 이 무거운 짐을 지고\n지친 삶 아래서 신음하며 땀 흘리겠는가.\n다만 죽은 뒤에 올 무언가가 두려워서다.\n한번 그 경계를 넘으면 어떤 나그네도\n돌아오지 못한 미지의 나라. 그 두려움이 의지를 흐트러뜨려\n알지 못하는 다른 불행으로 날아가기보다\n지금 겪는 불행을 참게 만드는 것이다.\n이렇게 분별은 우리 모두를 겁쟁이로 만들고,\n결심의 타고난 혈색은\n생각의 창백한 빛에 병들어 버리며,\n크고 중대한 계획들도\n이 때문에 물길이 엇나가\n행동이라는 이름을 잃고 마는 것이다. 가만,\n아름다운 오필리어! 요정이여, 그대 기도 속에\n내 모든 죄도 기억해 주오."
+    },
+    {
+     "s": "OPHELIA",
+     "en": "Good my lord,\nHow does your honour for this many a day?",
+     "ko": "왕자님,\n그동안 어떻게 지내셨어요?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "I humbly thank you; well, well, well.",
+     "ko": "고맙소. 잘, 잘, 잘 지냈소."
+    },
+    {
+     "s": "OPHELIA",
+     "en": "My lord, I have remembrances of yours\nThat I have longed long to re-deliver.\nI pray you, now receive them.",
+     "ko": "왕자님, 주신 정표들을\n오래전부터 돌려드리고 싶었어요.\n부디 지금 받아 주세요."
+    },
+    {
+     "s": "HAMLET",
+     "en": "No, not I.\nI never gave you aught.",
+     "ko": "아니, 나는 아니오.\n나는 당신에게 아무것도 준 적이 없소."
+    },
+    {
+     "s": "OPHELIA",
+     "en": "My honour’d lord, you know right well you did.\nThere, my lord.",
+     "ko": "왕자님, 주신 걸 잘 아시잖아요.\n여기 있어요."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Ha, ha! Are you honest?",
+     "ko": "하, 하! 당신은 정숙하오?"
+    },
+    {
+     "s": "OPHELIA",
+     "en": "My lord?",
+     "ko": "네?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "Are you fair?",
+     "ko": "당신은 아름답소?"
+    },
+    {
+     "s": "OPHELIA",
+     "en": "What means your lordship?",
+     "ko": "무슨 말씀이세요?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "I did love you once.",
+     "ko": "한때는 당신을 사랑했소."
+    },
+    {
+     "s": "OPHELIA",
+     "en": "Indeed, my lord, you made me believe so.",
+     "ko": "정말 그렇게 믿게 하셨어요."
+    },
+    {
+     "s": "HAMLET",
+     "en": "You should not have believed me;\nI loved you not.",
+     "ko": "나를 믿지 말았어야 했소. 나는 당신을 사랑하지 않았소."
+    },
+    {
+     "s": "OPHELIA",
+     "en": "I was the more deceived.",
+     "ko": "그렇다면 저는 더 크게 속은 거군요."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Get thee to a nunnery. Why wouldst thou be a breeder of sinners? I am myself indifferent honest; but yet I could accuse me of such things that it were better my mother had not borne me.\nWhat should such fellows as I do crawling between earth and heaven? We are arrant knaves all, believe none of us. Go thy ways to a nunnery. Where’s your father?",
+     "ko": "수녀원으로 가시오. 왜 죄인들을 낳으려 하오? 나도 그럭저럭 정직한 편이지만, 차라리 어머니가 나를 낳지 않았더라면 좋았을 만큼 나 자신을 고발할 죄가 많소. 나 같은 놈들이 하늘과 땅 사이를 기어 다니며 무엇을 하겠소? 우리는 모두 지독한 악당이오. 아무도 믿지 마시오. 수녀원으로 가시오. 아버지는 어디 계시오?"
+    },
+    {
+     "s": "OPHELIA",
+     "en": "At home, my lord.",
+     "ko": "집에 계세요."
+    },
+    {
+     "s": "HAMLET",
+     "en": "If thou dost marry, I’ll give thee this plague for thy dowry. Be thou as chaste as ice, as pure as snow, thou shalt not escape calumny. Get thee to a nunnery, go: farewell.",
+     "ko": "결혼하거든 이 저주를 지참금으로 주겠소. 얼음처럼 정숙하고 눈처럼 깨끗해도 험담은 피하지 못할 것이오. 수녀원으로 가시오, 어서. 잘 있으시오."
+    },
+    {
+     "dir": "Exit Hamlet.",
+     "ko": "햄릿 퇴장."
+    },
+    {
+     "s": "OPHELIA",
+     "en": "O, what a noble mind is here o’erthrown!\nThe courtier’s, soldier’s, scholar’s, eye, tongue, sword,\nTh’expectancy and rose of the fair state,\nThe glass of fashion and the mould of form,\nTh’observ’d of all observers, quite, quite down!\nO woe is me,\nT’have seen what I have seen, see what I see.",
+     "ko": "오, 저토록 고귀한 정신이 무너지다니!\n궁정인의 눈, 학자의 말솜씨, 군인의 칼,\n이 아름다운 나라의 희망이요 꽃이며,\n멋의 거울이요 예법의 본보기,\n모든 이가 우러러보던 분이 완전히, 완전히 무너졌구나!\n아, 슬프다.\n지난날의 그분을 보았던 내가 지금 이런 모습을 보다니."
+    },
+    {
+     "dir": "Enter King and Polonius.",
+     "ko": "왕과 폴로니어스, 휘장 뒤에서 나온다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Love? His affections do not that way tend.\nHe shall with speed to England.\nMadness in great ones must not unwatch’d go.",
+     "ko": "사랑이라고? 그 애 마음은 그쪽으로 향하지 않았소.\n서둘러 그 애를 영국으로 보내야겠소.\n높은 이의 광기는 지켜보지 않고 내버려 둘 수 없는 법."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "To be, or not to be, that is the question",
+     "ko": "사느냐 죽느냐, 그것이 문제로다",
+     "note": "영어에서 가장 유명한 대사. 고난을 참고 살 것인가, 맞서 싸우다 죽을 것인가를 묻는다."
+    },
+    {
+     "en": "ay, there’s the rub",
+     "ko": "아, 그게 걸림돌이다",
+     "note": "rub 은 볼링과 비슷한 놀이에서 공의 길을 막는 울퉁불퉁한 곳. '바로 그게 문제야'라는 뜻으로 지금도 쓴다."
+    },
+    {
+     "en": "this mortal coil",
+     "ko": "덧없는 삶의 굴레",
+     "note": "coil 은 여기서 '소란, 번거로움'. shuffle off this mortal coil 은 '죽다'를 돌려 말하는 표현이 되었다."
+    },
+    {
+     "en": "The undiscover’d country, from whose bourn / No traveller returns",
+     "ko": "어떤 나그네도 돌아오지 못한 미지의 나라",
+     "note": "죽음을 가리키는 은유. bourn 은 '경계, 국경'."
+    },
+    {
+     "en": "Get thee to a nunnery",
+     "ko": "수녀원으로 가라",
+     "note": "결혼하지 말고 세상을 등지라는 뜻. get thee to 는 '~로 가라'는 옛 명령형이다."
+    },
+    {
+     "en": "Are you honest?",
+     "ko": "당신은 정숙하오?",
+     "note": "honest 는 당시 여성에게 쓰면 '정직한'보다 '정숙한, 순결한'이라는 뜻이었다. fair 는 '아름다운'."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 2,
+   "place": "A hall in the Castle.",
+   "place_ko": "성 안의 큰 방",
+   "summary": "햄릿은 배우들에게 연기의 요령을 일러 주고, 호레이쇼에게 연극을 보는 왕의 낯빛을 살펴 달라고 부탁한다. 극중극 「쥐덫」에서 조카가 잠든 왕의 귀에 독을 붓는 장면이 나오자 왕은 벌떡 일어나 자리를 뜨고, 햄릿은 유령의 말이 사실임을 확신한다.",
+   "lines": [
+    {
+     "dir": "Enter Hamlet and the Player.",
+     "ko": "햄릿과 배우 등장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Suit the action to the word, the word to the action, with this special observance, that you o’erstep not the modesty of nature; for anything so overdone is from the purpose of playing, whose end, both at the first and now, was and is, to hold as ’twere the mirror up to nature.\nGo make you ready.",
+     "ko": "동작은 말에 맞추고 말은 동작에 맞추게. 특히 자연스러움의 절도를 넘지 않도록 조심하게. 무엇이든 지나치면 연극의 목적에서 벗어나니까. 연극의 목적은 예나 지금이나, 말하자면 자연을 비추는 거울을 드는 것이네.\n가서 준비하게."
+    },
+    {
+     "dir": "Exit Player. Enter Horatio.",
+     "ko": "배우 퇴장. 호레이쇼 등장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Horatio, thou art e’en as just a man\nAs e’er my conversation cop’d withal.\nThere is a play tonight before the King.\nOne scene of it comes near the circumstance\nWhich I have told thee, of my father’s death.\nI prithee, when thou see’st that act a-foot,\nEven with the very comment of thy soul\nObserve mine uncle.\nThey are coming to the play. I must be idle.\nGet you a place.",
+     "ko": "호레이쇼, 자네는 내가 사귄 사람 가운데\n가장 올곧은 사람이야.\n오늘 밤 왕 앞에서 연극이 있네.\n그중 한 장면이 내가 자네에게 말한\n아버지의 죽음과 아주 비슷하지.\n부탁이네, 그 장면이 시작되면\n온 정신을 기울여\n숙부를 지켜봐 주게.\n다들 연극을 보러 오는군. 나는 실없는 척해야겠어.\n자리를 잡게."
+    },
+    {
+     "dir": "Danish march. Enter King, Queen, Polonius, Ophelia, Rosencrantz, Guildenstern and others.",
+     "ko": "덴마크 행진곡. 왕, 왕비, 폴로니어스, 오필리어, 로젠크란츠, 길든스턴과 신하들 등장."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "Come hither, my dear Hamlet, sit by me.",
+     "ko": "햄릿, 이리 와서 내 곁에 앉으렴."
+    },
+    {
+     "s": "HAMLET",
+     "en": "No, good mother, here’s metal more attractive.",
+     "ko": "아니요, 어머니. 여기 더 끌리는 쇠붙이가 있네요."
+    },
+    {
+     "dir": "He sits at Ophelia’s feet. Trumpets. The dumb show: a King and Queen embrace; he sleeps on a bank of flowers; a fellow pours poison in his ears; the Queen finds him dead, then accepts the poisoner’s love.",
+     "ko": "햄릿이 오필리어 발치에 앉는다. 나팔 소리. 무언극: 왕과 왕비가 끌어안고, 왕이 꽃 언덕에서 잠든다. 한 사내가 들어와 왕의 귀에 독을 붓는다. 왕비는 죽은 왕을 보고 슬퍼하다가 끝내 독살자의 사랑을 받아들인다."
+    },
+    {
+     "s": "OPHELIA",
+     "en": "What means this, my lord?",
+     "ko": "이게 무슨 뜻이에요, 왕자님?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "Marry, this is miching mallecho; it means mischief.",
+     "ko": "흠, 이건 몰래 꾸민 못된 짓이오. 나쁜 일이 벌어진다는 뜻이지."
+    },
+    {
+     "s": "PLAYER",
+     "en": "Faith, I must leave thee, love, and shortly too:\nMy operant powers their functions leave to do:\nAnd thou shalt live in this fair world behind,\nHonour’d, belov’d, and haply one as kind\nFor husband shalt thou—",
+     "ko": "(극중 왕) 여보, 나는 곧 그대를 떠나야 하오.\n내 몸의 힘이 제 일을 그만두려 하니.\n그대는 이 아름다운 세상에 남아\n존경받고 사랑받으며, 어쩌면 나처럼 다정한\n새 남편을 맞아—"
+    },
+    {
+     "s": "PLAYER QUEEN",
+     "en": "O confound the rest.\nSuch love must needs be treason in my breast.\nIn second husband let me be accurst!\nNone wed the second but who kill’d the first.",
+     "ko": "오, 그다음은 말하지 마세요.\n그런 사랑은 제 가슴속의 배신일 뿐이에요.\n두 번째 남편을 맞는다면 저주를 받겠어요!\n첫 남편을 죽인 여자만이 두 번째 남편을 맞는 거예요."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Wormwood, wormwood.",
+     "ko": "(방백) 쓰다, 쓰다."
+    },
+    {
+     "dir": "The Player King lies down to sleep. Exit Player Queen.",
+     "ko": "극중 왕이 누워 잠든다. 극중 왕비 퇴장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Madam, how like you this play?",
+     "ko": "어머니, 연극이 마음에 드십니까?"
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "The lady protests too much, methinks.",
+     "ko": "저 여자는 맹세가 너무 지나친 것 같구나."
+    },
+    {
+     "s": "HAMLET",
+     "en": "O, but she’ll keep her word.",
+     "ko": "오, 하지만 약속은 지킬 겁니다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "What do you call the play?",
+     "ko": "연극 제목이 무엇이냐?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "The Mousetrap.\nThis play is the image of a murder done in Vienna. Gonzago is the Duke’s name, his wife Baptista: you shall see anon; ’tis a knavish piece of work: but what o’ that? Your majesty, and we that have free souls, it touches us not.",
+     "ko": "「쥐덫」입니다. 빈에서 일어난 살인 사건을 그린 연극이지요. 공작의 이름은 곤자고, 그 부인은 밥티스타. 곧 보시게 될 겁니다. 고약한 이야기지만 그게 무슨 상관입니까? 전하나 우리처럼 양심에 거리낄 게 없는 사람과는 아무 상관이 없지요."
+    },
+    {
+     "dir": "Enter Lucianus, a player, who pours poison into the sleeping King’s ears.",
+     "ko": "배우가 맡은 루시아누스가 들어와 잠든 왕의 귀에 독을 붓는다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "This is one Lucianus, nephew to the King.\nHe poisons him i’ th’garden for’s estate.",
+     "ko": "저자는 루시아누스, 왕의 조카입니다.\n왕의 자리를 빼앗으려고 정원에서 독살하지요."
+    },
+    {
+     "s": "OPHELIA",
+     "en": "The King rises.",
+     "ko": "왕께서 일어나세요."
+    },
+    {
+     "s": "HAMLET",
+     "en": "What, frighted with false fire?",
+     "ko": "뭐야, 공포탄에 놀라셨나?"
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "How fares my lord?",
+     "ko": "전하, 괜찮으세요?"
+    },
+    {
+     "s": "POLONIUS",
+     "en": "Give o’er the play.",
+     "ko": "연극을 멈춰라."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Give me some light. Away.",
+     "ko": "불을 밝혀라. 가자."
+    },
+    {
+     "s": "ALL",
+     "en": "Lights, lights, lights.",
+     "ko": "불을, 불을, 불을 밝혀라."
+    },
+    {
+     "dir": "Exeunt all but Hamlet and Horatio.",
+     "ko": "햄릿과 호레이쇼만 남고 모두 퇴장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "O good Horatio, I’ll take the ghost’s word for a thousand pound. Didst perceive?",
+     "ko": "오, 호레이쇼, 이제 유령의 말이라면 천 파운드라도 걸겠네. 자네도 봤나?"
+    },
+    {
+     "s": "HORATIO",
+     "en": "Very well, my lord.",
+     "ko": "똑똑히 보았습니다, 왕자님."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Upon the talk of the poisoning?",
+     "ko": "독살 대목에서 말이지?"
+    },
+    {
+     "s": "HORATIO",
+     "en": "I did very well note him.",
+     "ko": "그분을 똑똑히 지켜보았습니다."
+    },
+    {
+     "dir": "Exit Horatio.",
+     "ko": "호레이쇼 퇴장."
+    },
+    {
+     "nar": "Word comes that the Queen wishes to speak with Hamlet in her room at once.",
+     "ko": "왕비가 지금 당장 자기 방에서 햄릿과 이야기하고 싶어 한다는 전갈이 온다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "’Tis now the very witching time of night,\nWhen churchyards yawn, and hell itself breathes out\nContagion to this world. Now could I drink hot blood,\nAnd do such bitter business as the day\nWould quake to look on. Soft now, to my mother.\nI will speak daggers to her, but use none.",
+     "ko": "지금은 마녀들이 날뛰는 한밤중,\n무덤이 입을 벌리고 지옥이 이 세상에\n독기를 내뿜는 시간이다. 지금이라면 뜨거운 피라도 마시고,\n낮이 보면 몸서리칠\n끔찍한 짓도 할 수 있겠다. 가만, 어머니께 가자.\n단검 같은 말은 하되, 단검은 쓰지 않으리라."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "hold as ’twere the mirror up to nature",
+     "ko": "자연을 비추는 거울을 들다",
+     "note": "연극은 세상과 인간의 참모습을 비추는 거울이라는 햄릿의 연극론. hold a mirror up to ~ 는 '~을 있는 그대로 보여 주다'라는 관용 표현이 되었다."
+    },
+    {
+     "en": "The lady protests too much, methinks",
+     "ko": "저 여자는 맹세가 너무 지나친 것 같구나",
+     "note": "protest 는 여기서 '항의하다'가 아니라 '굳게 맹세하다'. 오늘날에는 '너무 강하게 부인하니 오히려 수상하다'는 뜻으로 쓴다. methinks 는 '내 생각엔'."
+    },
+    {
+     "en": "The Mousetrap",
+     "ko": "「쥐덫」",
+     "note": "햄릿이 붙인 극중극의 제목. 왕(쥐)의 양심을 잡는 덫이라는 뜻이다."
+    },
+    {
+     "en": "Wormwood",
+     "ko": "쓰다, 쓴 쑥",
+     "note": "wormwood 는 맛이 아주 쓴 풀. 어머니에게 '쓴 약' 같은 대사라는 햄릿의 혼잣말이다."
+    },
+    {
+     "en": "the very witching time of night",
+     "ko": "마녀들이 날뛰는 한밤중",
+     "note": "witching hour 는 지금도 '한밤중, 귀신 나올 시각'을 뜻한다."
+    },
+    {
+     "en": "I will speak daggers to her, but use none",
+     "ko": "단검 같은 말은 하되 단검은 쓰지 않으리라",
+     "note": "speak daggers 는 '날카롭게 찌르는 말을 하다'라는 은유. 어머니를 해치지 말라는 유령의 명령을 지키겠다는 다짐이다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 3,
+   "place": "A room in the Castle.",
+   "place_ko": "성 안의 방",
+   "summary": "홀로 남은 왕은 형을 죽인 죄를 털어놓으며 기도하려 하지만 참회하지 못한다. 그 뒤로 지나가던 햄릿은 기도하는 왕을 죽이면 그의 영혼이 천국으로 갈까 봐 칼을 거둔다.",
+   "lines": [
+    {
+     "dir": "Enter the King, alone.",
+     "ko": "왕, 혼자 등장."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "O, my offence is rank, it smells to heaven;\nIt hath the primal eldest curse upon’t,—\nA brother’s murder! Pray can I not.\nWhat if this cursed hand\nWere thicker than itself with brother’s blood,\nIs there not rain enough in the sweet heavens\nTo wash it white as snow?\nBut O, what form of prayer\nCan serve my turn? Forgive me my foul murder!\nThat cannot be; since I am still possess’d\nOf those effects for which I did the murder,—\nMy crown, mine own ambition, and my queen.\nMay one be pardon’d and retain th’offence?\nO wretched state! O bosom black as death!\nHelp, angels! Make assay:\nBow, stubborn knees.\nAll may be well.",
+     "ko": "오, 내 죄는 썩어 악취가 하늘까지 닿는구나.\n인류 최초의 저주가 붙은 죄,\n형제를 죽인 죄! 기도할 수가 없구나.\n이 저주받은 손이\n형의 피로 두 배나 두꺼워졌다 한들,\n자비로운 하늘에는 이 손을 눈처럼 희게 씻어 줄\n비가 넉넉하지 않단 말인가?\n하지만 아, 어떤 기도가\n내게 소용이 있으랴? '이 더러운 살인을 용서하소서'?\n그럴 수는 없다. 나는 아직도 살인으로 얻은 것을\n모두 움켜쥐고 있으니.\n왕관과, 나의 야망과, 나의 왕비를.\n죄의 열매를 쥔 채 용서받을 수 있겠는가?\n오, 비참한 처지여! 오, 죽음처럼 검은 가슴이여!\n천사들이여, 도와주소서! 해 보자.\n굽혀라, 고집 센 무릎아.\n모든 게 잘될지도 모른다."
+    },
+    {
+     "dir": "He kneels. Enter Hamlet.",
+     "ko": "왕이 무릎을 꿇는다. 햄릿 등장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Now might I do it pat, now he is praying.\nAnd now I’ll do’t. And so he goes to heaven;\nAnd so am I reveng’d. That would be scann’d:\nA villain kills my father, and for that\nI, his sole son, do this same villain send\nTo heaven.\nNo.\nUp, sword, and know thou a more horrid hent:\nWhen he is drunk asleep; or in his rage,\nOr in th’incestuous pleasure of his bed,\nThen trip him, that his heels may kick at heaven,\nAnd that his soul may be as damn’d and black\nAs hell, whereto it goes. My mother stays.\nThis physic but prolongs thy sickly days.",
+     "ko": "지금이라면 해치울 수 있다. 기도하는 지금.\n지금 하자. 그러면 저자는 천국으로 가겠지.\n그렇게 나는 복수를 하는 건가. 따져 봐야 한다.\n악당이 내 아버지를 죽였는데, 그 대가로\n외아들인 내가 바로 그 악당을\n천국으로 보낸다.\n안 돼.\n칼아, 칼집에 들어가 더 끔찍한 때를 기다려라.\n저자가 술에 취해 잠들었을 때나, 화를 낼 때나,\n근친의 잠자리에서 쾌락을 즐길 때,\n그때 걸어 넘어뜨려 그 발뒤꿈치가 하늘을 걷어차고\n그 영혼이 떨어질 지옥처럼\n저주받고 시커멓게 되도록. 어머니가 기다리신다.\n이 기도라는 약은 네 병든 목숨을 잠시 늘려 줄 뿐이다."
+    },
+    {
+     "dir": "Exit Hamlet. The King rises.",
+     "ko": "햄릿 퇴장. 왕이 일어선다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "My words fly up, my thoughts remain below.\nWords without thoughts never to heaven go.",
+     "ko": "말은 위로 날아가나 마음은 아래에 머무는구나.\n마음 없는 말은 결코 하늘에 닿지 못하는 법."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "it smells to heaven",
+     "ko": "악취가 하늘까지 닿는다",
+     "note": "rank 는 '악취가 나는, 지독한'. 지은 죄가 너무 커서 감출 수 없다는 뜻이다."
+    },
+    {
+     "en": "the primal eldest curse",
+     "ko": "인류 최초의 저주",
+     "note": "성경에서 카인이 동생 아벨을 죽이고 받은 저주를 가리킨다. 형을 죽인 클로디어스가 자신을 카인에 빗댄다."
+    },
+    {
+     "en": "Now might I do it pat",
+     "ko": "지금이라면 손쉽게 해치울 수 있다",
+     "note": "pat 은 '딱 알맞게, 손쉽게'. 햄릿의 망설임이 가장 극적으로 드러나는 장면이다."
+    },
+    {
+     "en": "My words fly up, my thoughts remain below",
+     "ko": "말은 위로 날아가나 마음은 아래에 머문다",
+     "note": "햄릿은 왕이 기도 중이라 살려 두었지만, 정작 왕은 참회하지 못했다는 아이러니가 드러나는 대구."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 4,
+   "place": "The Queen’s closet.",
+   "place_ko": "왕비의 방",
+   "summary": "왕비의 방에서 햄릿은 어머니를 거칠게 몰아세우다가 휘장 뒤에 숨어 엿듣던 폴로니어스를 왕으로 알고 찔러 죽인다. 햄릿이 두 형제의 초상을 들이대며 어머니를 꾸짖을 때 유령이 다시 나타나 복수를 잊지 말라고 이른다.",
+   "lines": [
+    {
+     "dir": "Enter Queen and Polonius.",
+     "ko": "왕비와 폴로니어스 등장."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "He will come straight. Look you lay home to him.\nI’ll silence me e’en here.\nPray you be round with him.",
+     "ko": "곧 오실 겁니다. 단단히 말씀하십시오.\n저는 여기 숨어 잠자코 있겠습니다.\n부디 엄하게 대하십시오."
+    },
+    {
+     "dir": "Polonius hides behind the arras. Enter Hamlet.",
+     "ko": "폴로니어스, 휘장 뒤에 숨는다. 햄릿 등장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Now, mother, what’s the matter?",
+     "ko": "자, 어머니, 무슨 일이십니까?"
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "Hamlet, thou hast thy father much offended.",
+     "ko": "햄릿, 네가 네 아버지를 몹시 노하게 했다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Mother, you have my father much offended.",
+     "ko": "어머니, 어머니가 제 아버지를 몹시 노하게 하셨지요."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "Come, come, you answer with an idle tongue.",
+     "ko": "이런, 이런, 실없는 말로 대꾸하는구나."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Go, go, you question with a wicked tongue.",
+     "ko": "글쎄요, 글쎄요, 어머니는 사악한 말로 물으시는군요."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "Have you forgot me?",
+     "ko": "내가 누군지 잊었느냐?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "No, by the rood, not so.\nYou are the Queen, your husband’s brother’s wife,\nAnd, would it were not so. You are my mother.\nCome, come, and sit you down, you shall not budge.\nYou go not till I set you up a glass\nWhere you may see the inmost part of you.",
+     "ko": "아니요, 십자가에 맹세코, 잊지 않았습니다.\n어머니는 왕비요, 남편 동생의 아내요,\n그리고 — 차라리 아니었으면 좋겠지만 — 제 어머니시지요.\n자, 앉으세요. 꼼짝 마십시오.\n어머니 마음 가장 깊은 곳까지 비춰 볼\n거울을 세워 드릴 때까지는 못 가십니다."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "What wilt thou do? Thou wilt not murder me?\nHelp, help, ho!",
+     "ko": "어쩌려는 거냐? 나를 죽이려는 건 아니겠지?\n사람 살려, 사람 살려!"
+    },
+    {
+     "s": "POLONIUS",
+     "en": "What, ho! help, help, help!",
+     "ko": "(휘장 뒤에서) 여봐라! 사람 살려, 살려!"
+    },
+    {
+     "s": "HAMLET",
+     "en": "How now? A rat?\nDead for a ducat, dead!",
+     "ko": "뭐냐? 쥐새끼냐?\n죽어라, 틀림없이 죽어라!"
+    },
+    {
+     "dir": "He stabs through the arras.",
+     "ko": "햄릿이 휘장 너머로 칼을 찌른다."
+    },
+    {
+     "s": "POLONIUS",
+     "en": "O, I am slain!",
+     "ko": "(휘장 뒤에서) 아, 나 죽는다!"
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "O me, what hast thou done?",
+     "ko": "아이고, 무슨 짓을 한 게냐?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "Nay, I know not. Is it the King?",
+     "ko": "글쎄요, 모르겠습니다. 왕입니까?"
+    },
+    {
+     "dir": "He draws back the arras and finds Polonius.",
+     "ko": "햄릿이 휘장을 걷자 폴로니어스가 쓰러져 있다."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "O what a rash and bloody deed is this!",
+     "ko": "오, 이 얼마나 무모하고 피비린내 나는 짓이냐!"
+    },
+    {
+     "s": "HAMLET",
+     "en": "A bloody deed. Almost as bad, good mother,\nAs kill a king and marry with his brother.",
+     "ko": "피비린내 나는 짓이지요. 하지만 어머니,\n왕을 죽이고 그 동생과 결혼하는 것만큼 나쁘진 않습니다."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "As kill a king?",
+     "ko": "왕을 죽이다니?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "Ay, lady, ’twas my word.—\nThou wretched, rash, intruding fool, farewell!\nI took thee for thy better.\nLeave wringing of your hands. Peace, sit you down,\nAnd let me wring your heart.\nLook here upon this picture, and on this,\nThe counterfeit presentment of two brothers.\nThis was your husband. Look you now what follows.\nHere is your husband, like a mildew’d ear\nBlasting his wholesome brother. Have you eyes?\nYou cannot call it love.",
+     "ko": "그렇습니다, 어머니. 제가 그렇게 말했지요. —\n(폴로니어스에게) 이 가엾고, 경솔하고, 끼어들기 좋아하는 바보야, 잘 가거라!\n너보다 높은 분인 줄 알았다.\n(왕비에게) 손을 비틀지 마십시오. 조용히 앉으세요.\n제가 어머니의 가슴을 비틀어 드릴 테니.\n여기 이 초상화를 보십시오, 그리고 이것도.\n두 형제의 모습을 그린 그림입니다.\n이분이 어머니의 남편이셨습니다. 이제 다음 것을 보십시오.\n이자가 어머니의 남편입니다. 병든 이삭처럼\n건강한 형을 말라 죽였지요. 눈이 있으십니까?\n그걸 사랑이라고는 못 하실 겁니다."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "O Hamlet, speak no more.\nThou turn’st mine eyes into my very soul,\nAnd there I see such black and grained spots\nAs will not leave their tinct.\nThese words like daggers enter in mine ears;\nNo more, sweet Hamlet.",
+     "ko": "오, 햄릿, 그만해라.\n네가 내 눈을 내 영혼 속으로 돌려놓는구나.\n거기 시커멓게 물든 얼룩이 보이는데\n도무지 빠지지 않을 것 같구나.\n네 말이 단검처럼 귀에 꽂히는구나.\n그만, 햄릿, 제발."
+    },
+    {
+     "s": "HAMLET",
+     "en": "A king of shreds and patches!—",
+     "ko": "누더기 조각을 기워 입은 왕!—"
+    },
+    {
+     "dir": "Enter Ghost.",
+     "ko": "유령 등장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Save me and hover o’er me with your wings,\nYou heavenly guards! What would your gracious figure?\nDo you not come your tardy son to chide?",
+     "ko": "하늘의 수호천사들이여, 날개를 펴\n저를 지켜 주소서! 무엇을 원하십니까, 아버지?\n굼뜬 아들을 꾸짖으러 오셨습니까?"
+    },
+    {
+     "s": "GHOST",
+     "en": "Do not forget. This visitation\nIs but to whet thy almost blunted purpose.\nBut look, amazement on thy mother sits.\nSpeak to her, Hamlet.",
+     "ko": "잊지 마라. 내가 온 것은\n거의 무뎌진 네 결심을 다시 벼리기 위해서다.\n하지만 보아라, 네 어미가 넋이 나갔구나.\n어미에게 말을 걸어라, 햄릿."
+    },
+    {
+     "s": "HAMLET",
+     "en": "How is it with you, lady?",
+     "ko": "어머니, 괜찮으십니까?"
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "Alas, how is’t with you,\nThat you do bend your eye on vacancy,\nAnd with the incorporal air do hold discourse?",
+     "ko": "아, 너야말로 어찌 된 거냐?\n허공을 쳐다보며\n형체 없는 공기와 이야기를 나누다니."
+    },
+    {
+     "s": "HAMLET",
+     "en": "On him, on him! Look you how pale he glares.\nDo you see nothing there?",
+     "ko": "저분을, 저분을요! 보세요, 저리 창백하게 노려보시잖아요.\n저기 아무것도 안 보이십니까?"
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "Nothing at all; yet all that is I see.",
+     "ko": "아무것도. 있는 것은 다 보인다만."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Why, look you there! look how it steals away!\nMy father, in his habit as he liv’d!",
+     "ko": "아니, 저기 보세요! 저기 살며시 사라지십니다!\n살아 계실 때 그 옷차림 그대로인 아버지가!"
+    },
+    {
+     "dir": "Exit Ghost.",
+     "ko": "유령 퇴장."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "This is the very coinage of your brain.",
+     "ko": "그건 네 머리가 지어낸 헛것이란다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "It is not madness\nThat I have utter’d.",
+     "ko": "제가 한 말은\n미친 소리가 아닙니다."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "O Hamlet, thou hast cleft my heart in twain.",
+     "ko": "오, 햄릿, 네가 내 가슴을 둘로 쪼개 놓았구나."
+    },
+    {
+     "s": "HAMLET",
+     "en": "O throw away the worser part of it,\nAnd live the purer with the other half.\nGood night. But go not to mine uncle’s bed.\nAssume a virtue, if you have it not.\nI must be cruel, only to be kind:\nThus bad begins, and worse remains behind.\nI’ll lug the guts into the neighbour room.\nMother, good night. Indeed, this counsellor\nIs now most still, most secret, and most grave,\nWho was in life a foolish prating knave.",
+     "ko": "오, 그 나쁜 쪽은 던져 버리시고\n남은 반쪽으로 더 깨끗하게 사십시오.\n편히 주무세요. 하지만 숙부의 침실에는 가지 마십시오.\n정절이 없으시다면 있는 척이라도 하십시오.\n친절하려면 잔인해야 하는군요.\n나쁜 일은 이제 시작이고, 더 나쁜 일이 뒤에 남았습니다.\n이 시체는 옆방으로 끌고 가겠습니다.\n어머니, 안녕히 주무십시오. 이 고문관께서는\n이제야 아주 조용하고, 아주 입이 무겁고, 아주 엄숙해지셨군요.\n살아서는 어리석게 수다만 떨던 녀석이었는데."
+    },
+    {
+     "dir": "Exit Hamlet, dragging out Polonius.",
+     "ko": "햄릿, 폴로니어스의 시체를 끌고 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Dead for a ducat, dead!",
+     "ko": "죽어라, 틀림없이 죽어라!",
+     "note": "ducat 은 금화. '금화 한 닢 걸고 장담하는데 넌 죽었다'는 뜻의 내기 말투다."
+    },
+    {
+     "en": "A king of shreds and patches",
+     "ko": "누더기를 기워 입은 왕",
+     "note": "옛 연극의 광대가 입던 조각 천 옷에 빗대 클로디어스를 가짜 왕, 어릿광대 왕이라 비웃는 말."
+    },
+    {
+     "en": "Assume a virtue, if you have it not",
+     "ko": "덕이 없다면 있는 척이라도 하라",
+     "note": "assume 은 '(겉모습을) 취하다, 꾸미다'. 습관이 본성을 바꿀 수 있다는 햄릿의 생각이 담겨 있다."
+    },
+    {
+     "en": "I must be cruel, only to be kind",
+     "ko": "친절하려면 잔인해야 한다",
+     "note": "오늘날 cruel to be kind 는 '상대를 위해 일부러 모질게 대하다'는 관용구가 되었다."
+    },
+    {
+     "en": "most still, most secret, and most grave",
+     "ko": "아주 조용하고, 입이 무겁고, 엄숙한",
+     "note": "grave 는 '엄숙한'과 '무덤'이라는 두 뜻을 지닌다. 수다쟁이 폴로니어스가 죽어서야 입을 다물었다는 섬뜩한 말장난이다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 3,
+   "place": "Another room in the Castle.",
+   "place_ko": "성 안의 다른 방",
+   "summary": "왕은 폴로니어스의 시체를 감춘 햄릿을 불러 추궁하고, 그를 곧바로 영국으로 떠나보낸다. 왕은 영국 왕에게 햄릿을 죽이라는 밀서를 보낸 터였다. 배에 오르러 가던 햄릿은 하찮은 땅을 두고 싸우러 가는 포틴브라스의 군대를 보고 자신의 망설임을 꾸짖는다.",
+   "lines": [
+    {
+     "dir": "Enter King. Hamlet is brought in, guarded.",
+     "ko": "왕 등장. 햄릿이 호위를 받으며 끌려 들어온다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Where is Polonius?",
+     "ko": "폴로니어스는 어디 있느냐?"
+    },
+    {
+     "s": "HAMLET",
+     "en": "In heaven. Send thither to see. If your messenger find him not there, seek him i’ th’other place yourself. But indeed, if you find him not within this month, you shall nose him as you go up the stairs into the lobby.",
+     "ko": "천국에 있지요. 사람을 보내 알아보십시오. 거기서 못 찾으면 다른 곳은 전하께서 직접 찾아보시고요. 하지만 이달 안에 못 찾으시면 복도 계단을 오르실 때 냄새로 맡으실 겁니다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Hamlet, this deed, for thine especial safety,\nMust send thee hence\nWith fiery quickness. Therefore prepare thyself;\nThe bark is ready, and the wind at help,\nTh’associates tend, and everything is bent\nFor England.",
+     "ko": "햄릿, 이 일 때문에, 무엇보다 네 안전을 위해\n너를 이곳에서\n불같이 서둘러 떠나보내야겠다. 그러니 채비를 하거라.\n배는 준비되었고 바람도 순하며\n동행들도 기다리고 있다. 모든 것이\n영국으로 떠날 차비를 마쳤다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "For England?",
+     "ko": "영국으로요?"
+    },
+    {
+     "dir": "Exit Hamlet, guarded.",
+     "ko": "햄릿, 호위를 받으며 퇴장."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Do it, England;\nFor like the hectic in my blood he rages,\nAnd thou must cure me.",
+     "ko": "해치워 다오, 영국 왕이여.\n저 녀석은 내 핏속의 열병처럼 날뛰니\n그대가 나를 낫게 해 주어야 하오."
+    },
+    {
+     "dir": "Exit King.",
+     "ko": "왕 퇴장."
+    },
+    {
+     "nar": "On the way to the ship, Hamlet sees the army of young Fortinbras of Norway marching to fight for a worthless patch of Poland.",
+     "ko": "배를 타러 가는 길에 햄릿은 쓸모없는 폴란드 땅 한 조각을 차지하려고 진군하는 노르웨이 왕자 포틴브라스의 군대를 본다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "How all occasions do inform against me,\nAnd spur my dull revenge. What is a man\nIf his chief good and market of his time\nBe but to sleep and feed? A beast, no more.\nO, from this time forth,\nMy thoughts be bloody or be nothing worth.",
+     "ko": "모든 일이 나를 고발하며\n무뎌진 내 복수에 박차를 가하는구나. 사람이란 무엇인가?\n일생의 가장 큰 보람과 쓰임새가\n그저 먹고 자는 것뿐이라면? 짐승일 뿐, 그 이상은 아니다.\n오, 이제부터\n내 생각은 피로 물들거나, 아니면 아무 값어치도 없으리라."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "you shall nose him",
+     "ko": "냄새로 맡게 될 것이다",
+     "note": "nose 를 동사로 써서 '냄새로 알아내다'. 시체가 썩으면 냄새로 찾게 될 거라는 섬뜩한 농담이다."
+    },
+    {
+     "en": "thither",
+     "ko": "그곳으로",
+     "note": "there 의 '그곳으로' 뜻을 가진 옛말. hither(이곳으로), whither(어디로)와 짝을 이룬다."
+    },
+    {
+     "en": "the hectic in my blood",
+     "ko": "핏속의 열병",
+     "note": "hectic 은 원래 '계속되는 열병'이라는 의학 용어. 오늘날의 '몹시 바쁜'이라는 뜻은 여기서 나중에 생겼다."
+    },
+    {
+     "en": "My thoughts be bloody or be nothing worth",
+     "ko": "내 생각은 피로 물들거나 아무 값어치도 없으리라",
+     "note": "be 는 '~이어라'라는 기원의 가정법. 행동하지 못하는 자신을 꾸짖는 넷째 독백의 결론이다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 5,
+   "place": "Elsinore. A room in the Castle.",
+   "place_ko": "엘시노어, 성 안의 방",
+   "summary": "아버지를 잃은 오필리어는 실성해 노래를 부르며 떠돈다. 아버지의 죽음을 듣고 프랑스에서 돌아온 레어티즈는 무리를 이끌고 궁에 들이닥쳐 복수를 외치다가, 미쳐 버린 누이를 보고 비통해한다.",
+   "lines": [
+    {
+     "dir": "Enter Queen and King. Enter Ophelia, distracted.",
+     "ko": "왕비와 왕 등장. 넋이 나간 오필리어 등장."
+    },
+    {
+     "s": "OPHELIA",
+     "en": "Where is the beauteous Majesty of Denmark?",
+     "ko": "아름다우신 덴마크 왕비님은 어디 계세요?"
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "How now, Ophelia?",
+     "ko": "어쩐 일이냐, 오필리어?"
+    },
+    {
+     "s": "OPHELIA",
+     "en": "He is dead and gone, lady,\nHe is dead and gone,\nAt his head a grass green turf,\nAt his heels a stone.",
+     "ko": "(노래한다) 그분은 죽어서 떠났어요, 마님,\n죽어서 떠났어요.\n머리맡에는 푸른 잔디,\n발치에는 돌 하나."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "How do you, pretty lady?",
+     "ko": "어떠냐, 예쁜 아가씨?"
+    },
+    {
+     "s": "OPHELIA",
+     "en": "Lord, we know what we are, but know not what we may be.",
+     "ko": "하느님, 우리는 지금 우리가 무엇인지는 알아도, 앞으로 무엇이 될지는 몰라요."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Conceit upon her father.",
+     "ko": "아버지 생각에 저리 된 게로구나."
+    },
+    {
+     "dir": "Exit Ophelia. A noise within. Enter Laertes, armed.",
+     "ko": "오필리어 퇴장. 안에서 소란. 레어티즈가 무장하고 들이닥친다."
+    },
+    {
+     "s": "LAERTES",
+     "en": "O thou vile king,\nGive me my father.",
+     "ko": "이 비열한 왕아,\n내 아버지를 내놓아라."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "Calmly, good Laertes.",
+     "ko": "진정해라, 레어티즈."
+    },
+    {
+     "s": "LAERTES",
+     "en": "Where is my father?",
+     "ko": "내 아버지는 어디 계시오?"
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Dead.",
+     "ko": "돌아가셨다."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "But not by him.",
+     "ko": "하지만 전하 손에 돌아가신 게 아니다."
+    },
+    {
+     "s": "LAERTES",
+     "en": "How came he dead? I’ll not be juggled with.\nTo hell, allegiance! Vows, to the blackest devil!\nConscience and grace, to the profoundest pit!\nLet come what comes; only I’ll be reveng’d\nMost throughly for my father.",
+     "ko": "어떻게 돌아가셨소? 속임수에는 넘어가지 않겠소.\n충성 따윈 지옥에나 가라! 맹세는 가장 검은 악마에게나 줘 버려라!\n양심도 은총도 가장 깊은 구렁텅이로!\n무슨 일이 닥치든 상관없다. 오직 아버지를 위해\n철저하게 복수하겠다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "That I am guiltless of your father’s death,\nAnd am most sensibly in grief for it,\nIt shall as level to your judgement ’pear\nAs day does to your eye.",
+     "ko": "내가 네 아버지의 죽음에 아무 죄가 없고\n누구보다 깊이 슬퍼하고 있다는 것을\n대낮이 네 눈에 환히 보이듯\n네 판단에도 분명히 드러내 보이겠다."
+    },
+    {
+     "dir": "Re-enter Ophelia, fantastically dressed with straws and flowers.",
+     "ko": "오필리어가 짚과 꽃으로 이상하게 몸을 꾸미고 다시 들어온다."
+    },
+    {
+     "s": "LAERTES",
+     "en": "O rose of May!\nDear maid, kind sister, sweet Ophelia!\nO heavens, is’t possible a young maid’s wits\nShould be as mortal as an old man’s life?",
+     "ko": "오, 오월의 장미여!\n사랑스러운 처녀, 다정한 누이, 착한 오필리어!\n오, 하늘이여, 젊은 처녀의 정신이\n늙은이의 목숨처럼 덧없이 죽을 수 있단 말인가?"
+    },
+    {
+     "s": "OPHELIA",
+     "en": "There’s rosemary, that’s for remembrance; pray love, remember. And there is pansies, that’s for thoughts.\nThere’s fennel for you, and columbines. There’s rue for you; and here’s some for me.\nI would give you some violets, but they wither’d all when my father died. They say he made a good end.",
+     "ko": "여기 로즈메리, 기억하라는 꽃이에요. 제발, 내 사랑, 기억해 줘요. 그리고 이건 팬지, 생각하라는 꽃이에요.\n당신께는 회향과 매발톱꽃을 드릴게요. 당신께는 운향을 드리고, 저도 조금 가질게요.\n제비꽃도 드리고 싶은데 아버지가 돌아가실 때 다 시들어 버렸어요. 편안히 가셨대요."
+    },
+    {
+     "dir": "She sings.",
+     "ko": "오필리어가 노래한다."
+    },
+    {
+     "s": "OPHELIA",
+     "en": "And will he not come again?\nAnd will he not come again?\nNo, no, he is dead,\nGo to thy death-bed,\nHe never will come again.",
+     "ko": "(노래한다) 그분은 다시 오지 않을까?\n그분은 다시 오지 않을까?\n아니, 아니, 그분은 죽었어.\n너도 죽음의 잠자리로 가렴.\n그분은 다시는 오지 않아."
+    },
+    {
+     "dir": "Exit Ophelia.",
+     "ko": "오필리어 퇴장."
+    },
+    {
+     "s": "LAERTES",
+     "en": "Do you see this, O God?",
+     "ko": "이걸 보고 계십니까, 오 하느님?"
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "we know what we are, but know not what we may be",
+     "ko": "지금의 우리는 알아도 앞으로 될 모습은 모른다",
+     "note": "미친 오필리어의 말 속에 인생의 진실이 담긴 구절로 자주 인용된다."
+    },
+    {
+     "en": "To hell, allegiance!",
+     "ko": "충성 따윈 지옥에나 가라!",
+     "note": "망설이는 햄릿과 달리 앞뒤 가리지 않고 복수에 나서는 레어티즈의 성격이 드러난다."
+    },
+    {
+     "en": "rosemary, that’s for remembrance",
+     "ko": "로즈메리는 기억의 꽃",
+     "note": "당시에는 꽃마다 뜻이 있었다. 팬지는 생각, 회향은 아첨, 매발톱꽃은 배신, 운향은 후회, 제비꽃은 신의를 뜻했다."
+    },
+    {
+     "en": "Conceit upon her father",
+     "ko": "아버지 생각에 저리 되었다",
+     "note": "conceit 는 오늘날 '자만'이지만 여기서는 '생각, 상념'이라는 옛 뜻이다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 7,
+   "place": "Another room in the Castle.",
+   "place_ko": "성 안의 다른 방",
+   "summary": "햄릿이 덴마크로 돌아온다는 소식에 왕은 레어티즈와 함께 계략을 꾸민다. 시합용 칼 대신 날 선 칼에 독을 바르고, 실패하면 독이 든 술잔까지 준비하기로 한다. 그때 왕비가 들어와 오필리어가 시냇물에 빠져 죽었다고 알린다.",
+   "lines": [
+    {
+     "dir": "Enter King and Laertes.",
+     "ko": "왕과 레어티즈 등장."
+    },
+    {
+     "nar": "Letters arrive: Hamlet’s ship was attacked by pirates, and he has come back alone to Denmark.",
+     "ko": "편지가 도착한다. 햄릿이 탄 배가 해적의 습격을 받아 햄릿 혼자 덴마크로 돌아왔다는 소식이다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Hamlet comes back: what would you undertake\nTo show yourself your father’s son in deed,\nMore than in words?",
+     "ko": "햄릿이 돌아온다. 말이 아니라 행동으로\n네가 네 아버지의 아들임을 보이려면\n무엇을 하겠느냐?"
+    },
+    {
+     "s": "LAERTES",
+     "en": "To cut his throat i’ th’ church.",
+     "ko": "교회 안에서라도 그놈의 목을 베겠습니다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "No place, indeed, should murder sanctuarize;\nRevenge should have no bounds.\nHe, being remiss,\nMost generous, and free from all contriving,\nWill not peruse the foils; so that with ease,\nOr with a little shuffling, you may choose\nA sword unbated, and in a pass of practice,\nRequite him for your father.",
+     "ko": "그렇지, 어떤 곳도 살인자를 감싸 주어서는 안 되고\n복수에는 한계가 없어야 한다.\n그 애는 덤벙대고\n너그러운 데다 남을 속일 줄 모르니\n시합 칼을 살펴보지도 않을 게다. 그러니 손쉽게,\n아니면 살짝 바꿔치기해서\n날을 죽이지 않은 칼을 골라 들고 연습 겨루기 도중에\n아버지의 원수를 갚아라."
+    },
+    {
+     "s": "LAERTES",
+     "en": "I will do’t.\nAnd for that purpose I’ll anoint my sword.\nI’ll touch my point\nWith this contagion, that if I gall him slightly,\nIt may be death.",
+     "ko": "그렇게 하겠습니다.\n그리고 그걸 위해 칼에 독을 바르겠습니다.\n칼끝에 이 독을 묻혀 두면\n살짝 긁기만 해도\n죽음에 이를 겁니다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "When in your motion you are hot and dry,\nAnd that he calls for drink, I’ll have prepar’d him\nA chalice for the nonce; whereon but sipping,\nIf he by chance escape your venom’d stuck,\nOur purpose may hold there.",
+     "ko": "겨루다가 몸이 달아오르고 목이 말라\n그 애가 마실 것을 찾으면, 내가 그때를 위해\n술잔을 하나 마련해 두겠다. 한 모금만 마셔도\n혹시 네 독 묻은 칼끝을 피하더라도\n우리 뜻은 이루어질 게다."
+    },
+    {
+     "dir": "Enter Queen.",
+     "ko": "왕비 등장."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "One woe doth tread upon another’s heel,\nSo fast they follow. Your sister’s drown’d, Laertes.",
+     "ko": "불행이 불행의 발뒤꿈치를 밟고\n잇달아 오는구나. 레어티즈, 네 누이가 물에 빠져 죽었다."
+    },
+    {
+     "s": "LAERTES",
+     "en": "Drown’d! O, where?",
+     "ko": "물에 빠져요! 오, 어디서요?"
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "There is a willow grows aslant a brook,\nThat shows his hoary leaves in the glassy stream.\nThere with fantastic garlands did she make.\nThere on the pendant boughs her coronet weeds\nClamb’ring to hang, an envious sliver broke,\nWhen down her weedy trophies and herself\nFell in the weeping brook. Her clothes spread wide,\nAnd mermaid-like, awhile they bore her up,\nWhich time she chaunted snatches of old tunes,\nAs one incapable of her own distress.\nBut long it could not be\nTill that her garments, heavy with their drink,\nPull’d the poor wretch from her melodious lay\nTo muddy death.",
+     "ko": "시냇가에 버드나무 한 그루가 비스듬히 자라\n거울 같은 물에 잿빛 잎을 비추고 있지.\n그 애는 거기서 들꽃으로 기묘한 화관을 엮었단다.\n늘어진 가지에 그 꽃관을 걸려고\n기어오르다가, 심술궂은 가지 하나가 부러져\n그 애는 꽃 장식과 함께\n흐느끼는 시냇물에 빠지고 말았다. 옷자락이 활짝 펴져\n잠시 인어처럼 그 애를 떠받쳤고,\n그동안 그 애는 옛 노래를 띄엄띄엄 불렀지.\n제 처지가 얼마나 위태로운지도 모르는 사람처럼.\n하지만 오래가지 못했다.\n물을 잔뜩 머금어 무거워진 옷이\n가엾은 그 애를 노랫소리에서 끌어내려\n진흙 속 죽음으로 데려가 버렸단다."
+    },
+    {
+     "s": "LAERTES",
+     "en": "Too much of water hast thou, poor Ophelia,\nAnd therefore I forbid my tears.\nAdieu, my lord,\nI have a speech of fire, that fain would blaze,\nBut that this folly douts it.",
+     "ko": "가엾은 오필리어, 너는 물을 너무 많이 가졌으니\n나는 눈물을 흘리지 않으련다.\n안녕히 계십시오, 전하.\n제겐 불꽃처럼 타오르고 싶은 말이 있지만\n이 어리석은 눈물이 그 불을 꺼 버리는군요."
+    },
+    {
+     "dir": "Exit Laertes. Exeunt King and Queen, following.",
+     "ko": "레어티즈 퇴장. 왕과 왕비, 뒤따라 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "A sword unbated",
+     "ko": "날을 죽이지 않은 칼",
+     "note": "시합용 칼(foil)은 끝을 뭉툭하게(bated) 만들었다. unbated 는 끝이 날카로운 진짜 칼이라는 뜻."
+    },
+    {
+     "en": "for the nonce",
+     "ko": "그때를 위해, 바로 그 목적으로",
+     "note": "nonce 는 '이번 한 번'. for the nonce 는 '당분간, 이번만'이라는 뜻의 옛 관용구로 남아 있다."
+    },
+    {
+     "en": "One woe doth tread upon another’s heel",
+     "ko": "불행이 불행의 발뒤꿈치를 밟고 온다",
+     "note": "doth 는 does 의 옛 형태. 불행은 겹쳐 온다는 뜻으로 '엎친 데 덮친 격'과 비슷하다."
+    },
+    {
+     "en": "There is a willow grows aslant a brook",
+     "ko": "시냇가에 버드나무가 비스듬히 자라",
+     "note": "관계대명사 that/which 가 빠진 옛 문장. 오필리어의 죽음을 그린 이 대목은 많은 그림의 소재가 되었다."
+    },
+    {
+     "en": "Too much of water hast thou",
+     "ko": "너는 물을 너무 많이 가졌다",
+     "note": "물에 빠져 죽은 누이에게 눈물(물)을 더하지 않겠다는 슬픈 말장난이다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 1,
+   "place": "A churchyard.",
+   "place_ko": "교회 묘지",
+   "summary": "돌아온 햄릿은 호레이쇼와 함께 묘지에서 노래하며 무덤을 파는 일꾼과 말을 나누고, 어릴 적 자신을 업어 주던 광대 요릭의 해골을 손에 든다. 그때 오필리어의 장례 행렬이 들어오고, 무덤에 뛰어든 레어티즈와 햄릿이 맞붙는다.",
+   "lines": [
+    {
+     "dir": "Enter the Gravedigger, digging and singing. Enter Hamlet and Horatio at a distance.",
+     "ko": "무덤 파는 사람이 노래하며 땅을 판다. 햄릿과 호레이쇼가 멀찍이 등장."
+    },
+    {
+     "s": "GRAVEDIGGER",
+     "en": "A pickaxe and a spade, a spade,\nFor and a shrouding-sheet;\nO, a pit of clay for to be made\nFor such a guest is meet.",
+     "ko": "(노래한다) 곡괭이 하나, 삽 하나, 삽 하나,\n그리고 수의 한 벌.\n아, 이런 손님에게는\n진흙 구덩이가 제격이지."
+    },
+    {
+     "dir": "He throws up a skull.",
+     "ko": "해골 하나를 파내어 던져 올린다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "That skull had a tongue in it, and could sing once.\nWhose grave’s this, sir?",
+     "ko": "저 해골에도 혀가 있어 한때는 노래를 불렀겠지.\n(일꾼에게) 이보게, 이건 누구 무덤인가?"
+    },
+    {
+     "s": "GRAVEDIGGER",
+     "en": "Mine, sir.",
+     "ko": "제 것입죠, 나리."
+    },
+    {
+     "s": "HAMLET",
+     "en": "I think it be thine indeed, for thou liest in’t.",
+     "ko": "정말 자네 것이겠군. 그 안에 들어가 거짓말을 하고 있으니."
+    },
+    {
+     "s": "GRAVEDIGGER",
+     "en": "You lie out on’t, sir, and therefore ’tis not yours.\nFor my part, I do not lie in’t, yet it is mine.",
+     "ko": "나리는 밖에 서서 거짓말을 하시니 나리 무덤은 아니고요.\n저는 그 안에 누워 있진 않지만 그래도 제 것입죠."
+    },
+    {
+     "s": "HAMLET",
+     "en": "How long hast thou been a grave-maker?",
+     "ko": "무덤 일은 얼마나 했나?"
+    },
+    {
+     "s": "GRAVEDIGGER",
+     "en": "Of all the days i’ th’ year, I came to’t that day that our last King Hamlet o’ercame Fortinbras.\nIt was the very day that young Hamlet was born,—he that is mad, and sent into England.",
+     "ko": "일 년 중 바로 그날, 돌아가신 햄릿 왕께서 포틴브라스를 무찌르신 날에 시작했습죠.\n젊은 햄릿 왕자님이 태어나신 바로 그날입죠. 미쳐서 영국으로 보내진 그분 말입니다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Ay, marry, why was he sent into England?",
+     "ko": "그래, 왜 영국으로 보내졌나?"
+    },
+    {
+     "s": "GRAVEDIGGER",
+     "en": "Why, because he was mad; he shall recover his wits there; or if he do not, it’s no great matter there.\nHere’s a skull now; this skull hath lain in the earth three-and-twenty years.\nThis same skull, sir, was Yorick’s skull, the King’s jester.",
+     "ko": "그야 미쳤으니까요. 거기 가면 정신이 돌아올 테고, 안 돌아와도 거기선 별문제가 안 됩죠.\n여기 해골이 하나 있는데, 이 해골은 땅속에 스물세 해나 묻혀 있었습죠.\n바로 이 해골이 요릭의 해골입니다요, 나리. 선왕의 광대였던."
+    },
+    {
+     "s": "HAMLET",
+     "en": "This?",
+     "ko": "이것이?"
+    },
+    {
+     "s": "GRAVEDIGGER",
+     "en": "E’en that.",
+     "ko": "바로 그겁죠."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Let me see.\nAlas, poor Yorick. I knew him, Horatio, a fellow of infinite jest, of most excellent fancy. He hath borne me on his back a thousand times; and now, how abhorred in my imagination it is!\nHere hung those lips that I have kiss’d I know not how oft. Where be your gibes now? your gambols? your songs? your flashes of merriment, that were wont to set the table on a roar? Not one now, to mock your own grinning? Quite chop-fallen?",
+     "ko": "어디 보자.\n아, 가엾은 요릭. 나는 이 사람을 알았네, 호레이쇼. 끝없는 농담과 기막힌 재치를 지닌 친구였지. 나를 수천 번이나 등에 업어 주었는데, 지금은 생각만 해도 끔찍하구나!\n여기 붙어 있던 입술에 내가 몇 번이나 입을 맞췄는지 모른다. 그 놀려 대던 말은 다 어디 갔나? 그 깡충거리던 춤은? 그 노래는? 온 식탁을 웃음바다로 만들던 번뜩이는 익살은? 이제는 이렇게 이를 드러내고 웃는 네 꼴을 비웃어 줄 말 한마디 없느냐? 턱이 다 빠져 버렸구나."
+    },
+    {
+     "dir": "He puts down the skull.",
+     "ko": "햄릿이 해골을 내려놓는다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Imperious Caesar, dead and turn’d to clay,\nMight stop a hole to keep the wind away.\nBut soft! but soft! aside! Here comes the King.",
+     "ko": "위엄 있던 카이사르도 죽어 흙이 되면\n바람 막는 구멍 마개가 될지 모르지.\n가만! 가만! 비켜서자! 왕이 오신다."
+    },
+    {
+     "dir": "Enter the funeral procession of Ophelia: priests, Laertes, King, Queen and mourners. Hamlet and Horatio stand aside.",
+     "ko": "오필리어의 장례 행렬 등장. 사제들, 레어티즈, 왕, 왕비, 조문객들. 햄릿과 호레이쇼는 물러나 숨는다."
+    },
+    {
+     "s": "LAERTES",
+     "en": "Lay her i’ th’earth,\nAnd from her fair and unpolluted flesh\nMay violets spring.",
+     "ko": "누이를 땅에 눕혀 주오.\n그 곱고 깨끗한 몸에서\n제비꽃이 피어나기를."
+    },
+    {
+     "s": "HAMLET",
+     "en": "What, the fair Ophelia?",
+     "ko": "뭐라고, 아름다운 오필리어가?"
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "Sweets to the sweet. Farewell.\nI hop’d thou shouldst have been my Hamlet’s wife;\nI thought thy bride-bed to have deck’d, sweet maid,\nAnd not have strew’d thy grave.",
+     "ko": "(꽃을 뿌리며) 향기로운 아이에게 향기로운 꽃을. 잘 가거라.\n네가 내 햄릿의 아내가 되기를 바랐는데.\n사랑스러운 아가씨, 네 신방을 꽃으로 꾸며 줄 줄 알았지,\n네 무덤에 꽃을 뿌릴 줄은 몰랐구나."
+    },
+    {
+     "s": "LAERTES",
+     "en": "Hold off the earth a while,\nTill I have caught her once more in mine arms.",
+     "ko": "흙을 잠시 멈추시오.\n누이를 한 번만 더 품에 안아 보겠소."
+    },
+    {
+     "dir": "Laertes leaps into the grave. Hamlet comes forward.",
+     "ko": "레어티즈가 무덤 속으로 뛰어든다. 햄릿이 앞으로 나선다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "What is he whose grief\nBears such an emphasis?\nThis is I,\nHamlet the Dane.",
+     "ko": "누구냐, 그 슬픔을\n그토록 요란하게 떠벌리는 자는?\n나다,\n덴마크의 햄릿이다."
+    },
+    {
+     "dir": "Hamlet leaps into the grave. They grapple.",
+     "ko": "햄릿도 무덤으로 뛰어든다. 두 사람이 맞붙는다."
+    },
+    {
+     "s": "LAERTES",
+     "en": "The devil take thy soul!",
+     "ko": "악마가 네 영혼을 잡아가기를!"
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Pluck them asunder.",
+     "ko": "둘을 떼어 놓아라."
+    },
+    {
+     "dir": "The attendants part them.",
+     "ko": "시종들이 두 사람을 떼어 놓는다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "I lov’d Ophelia; forty thousand brothers\nCould not, with all their quantity of love,\nMake up my sum. What wilt thou do for her?",
+     "ko": "나는 오필리어를 사랑했다. 오빠 사만 명이\n그 사랑을 모두 합쳐도\n내 사랑에 미치지 못한다. 너는 그녀를 위해 무엇을 하겠느냐?"
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "O, he is mad, Laertes.",
+     "ko": "오, 저 애는 미쳤다, 레어티즈."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Hear you, sir;\nWhat is the reason that you use me thus?\nI lov’d you ever. But it is no matter.\nLet Hercules himself do what he may,\nThe cat will mew, and dog will have his day.",
+     "ko": "이보시오,\n어째서 나를 이렇게 대하는 거요?\n나는 늘 당신을 아꼈는데. 하지만 상관없소.\n헤라클레스가 제아무리 날뛰어도\n고양이는 울고, 개에게도 제 날은 오는 법이니."
+    },
+    {
+     "dir": "Exit Hamlet, followed by Horatio.",
+     "ko": "햄릿 퇴장. 호레이쇼가 뒤따른다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Alas, poor Yorick. I knew him, Horatio",
+     "ko": "아, 가엾은 요릭. 나는 이 사람을 알았네, 호레이쇼",
+     "note": "해골을 든 햄릿은 이 작품의 상징 같은 장면이다. 흔히 'I knew him well'로 잘못 인용되기도 한다."
+    },
+    {
+     "en": "for thou liest in’t",
+     "ko": "그 안에 누워 있으니 / 거짓말을 하고 있으니",
+     "note": "lie 의 두 뜻 '눕다'와 '거짓말하다'를 엮은 말장난. 무덤 파는 사람도 같은 말장난으로 맞받아친다."
+    },
+    {
+     "en": "Sweets to the sweet",
+     "ko": "향기로운 이에게 향기로운 꽃을",
+     "note": "sweets 는 여기서 사탕이 아니라 '향기로운 꽃'. 장례식에서 왕비가 꽃을 뿌리며 하는 말이다."
+    },
+    {
+     "en": "dog will have his day",
+     "ko": "개에게도 제 날은 온다",
+     "note": "Every dog has its day(쥐구멍에도 볕 들 날 있다)라는 속담의 옛 형태다."
+    },
+    {
+     "en": "Imperious Caesar, dead and turn’d to clay",
+     "ko": "위엄 있던 카이사르도 죽어 흙이 되면",
+     "note": "아무리 위대한 사람도 죽으면 흙으로 돌아간다는 햄릿의 깨달음. imperious 는 '위풍당당한, 오만한'."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 2,
+   "place": "A hall in the Castle.",
+   "place_ko": "성 안의 큰 방",
+   "summary": "햄릿은 호레이쇼에게 영국으로 가는 배에서 자신을 죽이라는 왕의 밀서를 찾아냈다고 털어놓고, 레어티즈와의 검술 시합을 받아들인다. 시합 중 왕비는 독이 든 술을 마시고, 햄릿과 레어티즈는 독 묻은 칼에 찔린다. 진실을 안 햄릿은 마침내 왕을 죽이고, 호레이쇼에게 자신의 이야기를 전해 달라 부탁하며 숨을 거둔다.",
+   "lines": [
+    {
+     "dir": "Enter Hamlet and Horatio.",
+     "ko": "햄릿과 호레이쇼 등장."
+    },
+    {
+     "nar": "At sea, Hamlet found the King’s sealed letter ordering his death in England. He rewrote it, so that Rosencrantz and Guildenstern sailed on to their own deaths.",
+     "ko": "바다에서 햄릿은 영국에 닿는 대로 자신을 죽이라는 왕의 봉인된 밀서를 찾아냈다. 그는 편지를 고쳐 써서 로젠크란츠와 길든스턴이 도리어 죽음을 향해 항해하게 만들었다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "There’s a divinity that shapes our ends,\nRough-hew them how we will.",
+     "ko": "우리가 아무리 거칠게 다듬어도\n우리의 끝을 빚어내는 건 하늘이야."
+    },
+    {
+     "s": "HORATIO",
+     "en": "That is most certain.",
+     "ko": "참으로 그렇습니다."
+    },
+    {
+     "dir": "Enter Osric, bowing elaborately.",
+     "ko": "오즈릭이 요란하게 절하며 등장."
+    },
+    {
+     "s": "OSRIC",
+     "en": "Your lordship is right welcome back to Denmark.",
+     "ko": "왕자님, 덴마크로 돌아오신 것을 진심으로 환영합니다."
+    },
+    {
+     "nar": "Osric brings a challenge: the King has wagered that Hamlet can hold his own against Laertes in a fencing match.",
+     "ko": "오즈릭은 왕이 햄릿과 레어티즈의 검술 시합에 내기를 걸었다는 전갈을 가져온다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Let the foils be brought, the gentleman willing, and the King hold his purpose, I will win for him if I can.",
+     "ko": "상대가 좋다 하고 전하의 뜻이 변함없다면 시합 칼을 가져오라 하게. 이길 수 있다면 전하를 위해 이기겠네."
+    },
+    {
+     "dir": "Exit Osric.",
+     "ko": "오즈릭 퇴장."
+    },
+    {
+     "s": "HAMLET",
+     "en": "But thou wouldst not think how ill all’s here about my heart: but it is no matter.",
+     "ko": "하지만 자네는 모를 걸세. 여기 가슴께가 얼마나 불안한지. 하지만 상관없네."
+    },
+    {
+     "s": "HORATIO",
+     "en": "If your mind dislike anything, obey it. I will forestall their repair hither, and say you are not fit.",
+     "ko": "마음이 꺼림칙하시면 그 마음을 따르십시오. 제가 먼저 가서 왕자님이 몸이 좋지 않으시다고 말하겠습니다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Not a whit, we defy augury. There’s a special providence in the fall of a sparrow. If it be now, ’tis not to come; if it be not to come, it will be now; if it be not now, yet it will come. The readiness is all.",
+     "ko": "그럴 것 없네. 나는 징조 따윈 믿지 않아. 참새 한 마리 떨어지는 데도 하늘의 뜻이 있는 법. 지금 올 것이면 나중에 오지 않을 것이고, 나중에 오지 않을 것이면 지금 올 것이고, 지금 오지 않더라도 언젠가는 올 것이네. 마음의 준비가 전부야."
+    },
+    {
+     "dir": "Enter King, Queen, Laertes, Osric, Lords and Attendants with foils and wine.",
+     "ko": "왕, 왕비, 레어티즈, 오즈릭, 신하들, 시합 칼과 술을 든 시종들 등장."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Come, Hamlet, come, and take this hand from me.",
+     "ko": "자, 햄릿, 이리 와서 이 손을 잡아라."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Give me your pardon, sir. I have done you wrong;\nBut pardon’t as you are a gentleman.",
+     "ko": "용서해 주시오. 내가 당신에게 잘못을 했소.\n하지만 신사로서 용서해 주시오."
+    },
+    {
+     "s": "LAERTES",
+     "en": "I do receive your offer’d love like love,\nAnd will not wrong it.",
+     "ko": "건네주신 우정을 우정으로 받겠습니다.\n저버리지 않겠습니다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Give us the foils; come on.",
+     "ko": "칼을 주게. 자, 시작하세."
+    },
+    {
+     "dir": "Laertes chooses the unbated, poisoned sword.",
+     "ko": "레어티즈가 독을 바른 날 선 칼을 고른다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Set me the stoups of wine upon that table.\nThe King shall drink to Hamlet’s better breath,\nAnd in the cup an union shall he throw.\nCome, begin.",
+     "ko": "저 탁자 위에 술잔을 놓아라.\n왕은 햄릿의 건투를 빌며 축배를 들고\n잔에 진주 한 알을 넣으리라.\n자, 시작하라."
+    },
+    {
+     "dir": "They play.",
+     "ko": "두 사람이 겨룬다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "One.",
+     "ko": "한 대."
+    },
+    {
+     "s": "LAERTES",
+     "en": "No.",
+     "ko": "아니오."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Judgement.",
+     "ko": "판정을."
+    },
+    {
+     "s": "OSRIC",
+     "en": "A hit, a very palpable hit.",
+     "ko": "맞았습니다. 확실히 맞았습니다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Stay, give me drink. Hamlet, this pearl is thine;\nHere’s to thy health.\nGive him the cup.",
+     "ko": "잠깐, 술을 다오. 햄릿, 이 진주는 네 것이다.\n네 건강을 위하여.\n(왕이 진주를 잔에 넣는다) 이 잔을 저 애에게 주어라."
+    },
+    {
+     "s": "HAMLET",
+     "en": "I’ll play this bout first; set it by awhile.\nCome. Another hit; what say you?",
+     "ko": "이번 판을 먼저 하겠습니다. 잠시 놓아두십시오.\n(겨룬다) 자, 또 한 대. 어떻소?"
+    },
+    {
+     "s": "LAERTES",
+     "en": "A touch, a touch, I do confess.",
+     "ko": "닿았소, 닿았소. 인정하오."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "The Queen carouses to thy fortune, Hamlet.",
+     "ko": "햄릿, 네 행운을 빌며 왕비가 축배를 드마."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "Gertrude, do not drink.",
+     "ko": "거트루드, 마시지 마오."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "I will, my lord; I pray you pardon me.",
+     "ko": "마시겠어요, 전하. 용서하세요."
+    },
+    {
+     "dir": "She drinks.",
+     "ko": "왕비가 마신다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "It is the poison’d cup; it is too late.",
+     "ko": "(방백) 독이 든 잔인데. 너무 늦었구나."
+    },
+    {
+     "s": "LAERTES",
+     "en": "And yet ’tis almost ’gainst my conscience.",
+     "ko": "(방백) 하지만 양심에 거리끼는구나."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Come for the third, Laertes. You do but dally.",
+     "ko": "셋째 판이오, 레어티즈. 장난만 치는군."
+    },
+    {
+     "s": "LAERTES",
+     "en": "Have at you now.",
+     "ko": "자, 받아라."
+    },
+    {
+     "dir": "Laertes wounds Hamlet; then, in scuffling, they change rapiers, and Hamlet wounds Laertes. The Queen falls.",
+     "ko": "레어티즈가 햄릿을 찌른다. 엎치락뒤치락하다 칼이 바뀌고, 햄릿이 레어티즈를 찌른다. 왕비가 쓰러진다."
+    },
+    {
+     "s": "OSRIC",
+     "en": "Look to the Queen there, ho!",
+     "ko": "왕비 마마를 살펴라!"
+    },
+    {
+     "s": "HAMLET",
+     "en": "How does the Queen?",
+     "ko": "어머니는 어떠시냐?"
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "She swoons to see them bleed.",
+     "ko": "피를 보고 기절했을 뿐이다."
+    },
+    {
+     "s": "GERTRUDE",
+     "en": "No, no, the drink, the drink! O my dear Hamlet!\nThe drink, the drink! I am poison’d.",
+     "ko": "아니, 아니, 술이, 술이! 오, 내 사랑하는 햄릿!\n술이, 술이! 나는 독을 마셨다."
+    },
+    {
+     "dir": "She dies.",
+     "ko": "왕비가 숨을 거둔다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "O villany! Ho! Let the door be lock’d:\nTreachery! Seek it out.",
+     "ko": "오, 흉계다! 여봐라, 문을 잠가라!\n반역이다! 찾아내라!"
+    },
+    {
+     "s": "LAERTES",
+     "en": "It is here, Hamlet. Hamlet, thou art slain.\nNo medicine in the world can do thee good.\nThe treacherous instrument is in thy hand,\nUnbated and envenom’d. The foul practice\nHath turn’d itself on me. Lo, here I lie,\nNever to rise again. Thy mother’s poison’d.\nI can no more. The King, the King’s to blame.",
+     "ko": "여기 있소, 햄릿. 햄릿, 당신은 죽은 목숨이오.\n세상 어떤 약도 당신을 살리지 못하오.\n그 흉기가 당신 손에 있소.\n날이 살아 있고 독이 발린 칼이. 그 더러운 계략이\n내게 되돌아왔구려. 보시오, 나는 여기 쓰러져\n다시는 일어나지 못하오. 당신 어머니는 독살당했소.\n더는 말할 수 없소. 왕이, 왕이 원흉이오."
+    },
+    {
+     "s": "HAMLET",
+     "en": "The point envenom’d too!\nThen, venom, to thy work.",
+     "ko": "칼끝에도 독이!\n그렇다면 독아, 네 할 일을 해라."
+    },
+    {
+     "dir": "He stabs the King.",
+     "ko": "햄릿이 왕을 찌른다."
+    },
+    {
+     "s": "CLAUDIUS",
+     "en": "O yet defend me, friends. I am but hurt.",
+     "ko": "아직 살아 있다, 나를 지켜라, 여봐라. 조금 다쳤을 뿐이다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Here, thou incestuous, murderous, damned Dane,\nDrink off this potion. Is thy union here?\nFollow my mother.",
+     "ko": "자, 이 근친상간의 살인자, 저주받을 덴마크 왕아,\n이 독약을 다 마셔라. 네 진주가 여기 있느냐?\n어머니를 따라가라."
+    },
+    {
+     "dir": "The King dies.",
+     "ko": "왕이 숨을 거둔다."
+    },
+    {
+     "s": "LAERTES",
+     "en": "He is justly serv’d.\nExchange forgiveness with me, noble Hamlet.\nMine and my father’s death come not upon thee,\nNor thine on me.",
+     "ko": "벌을 받아 마땅하오.\n고귀한 햄릿, 서로 용서합시다.\n나와 내 아버지의 죽음이 당신 탓이 되지 않기를,\n당신의 죽음도 내 탓이 되지 않기를."
+    },
+    {
+     "dir": "Laertes dies.",
+     "ko": "레어티즈가 숨을 거둔다."
+    },
+    {
+     "s": "HAMLET",
+     "en": "Heaven make thee free of it! I follow thee.\nI am dead, Horatio. Wretched Queen, adieu.\nHoratio, I am dead,\nThou liv’st; report me and my cause aright\nTo the unsatisfied.",
+     "ko": "하늘이 그대를 죄에서 풀어 주기를! 나도 곧 뒤따르겠소.\n나는 죽네, 호레이쇼. 가엾은 어머니, 안녕히.\n호레이쇼, 나는 죽지만\n자네는 살아 있네. 나와 내 사연을\n영문 모르는 이들에게 바르게 전해 주게."
+    },
+    {
+     "s": "HORATIO",
+     "en": "Never believe it.\nI am more an antique Roman than a Dane.\nHere’s yet some liquor left.",
+     "ko": "그럴 수 없습니다.\n저는 덴마크 사람이라기보다 옛 로마인입니다.\n여기 아직 독주가 남아 있군요."
+    },
+    {
+     "s": "HAMLET",
+     "en": "If thou didst ever hold me in thy heart,\nAbsent thee from felicity awhile,\nAnd in this harsh world draw thy breath in pain,\nTo tell my story.\nO, I die, Horatio.\nBut I do prophesy th’election lights\nOn Fortinbras. He has my dying voice.\nThe rest is silence.",
+     "ko": "자네가 한 번이라도 나를 마음에 품었다면\n하늘의 복은 잠시 미뤄 두고\n이 험한 세상에서 고통스럽게 숨 쉬며\n내 이야기를 전해 주게.\n오, 나는 죽네, 호레이쇼.\n하지만 예언하건대, 다음 왕은\n포틴브라스가 될 걸세. 죽어 가는 내 한 표도 그에게 주네.\n나머지는 침묵이야."
+    },
+    {
+     "dir": "Hamlet dies.",
+     "ko": "햄릿이 숨을 거둔다."
+    },
+    {
+     "s": "HORATIO",
+     "en": "Now cracks a noble heart. Good night, sweet prince,\nAnd flights of angels sing thee to thy rest.",
+     "ko": "이제 고귀한 마음이 부서졌구나. 편히 주무소서, 다정한 왕자님.\n천사들이 무리 지어 노래하며 안식으로 모시기를."
+    },
+    {
+     "nar": "Drums sound. Young Fortinbras of Norway, returning from his war in Poland, enters the hall.",
+     "ko": "북소리가 울린다. 폴란드 원정에서 돌아오던 노르웨이의 젊은 왕자 포틴브라스가 들어선다."
+    },
+    {
+     "s": "FORTINBRAS",
+     "en": "Let four captains\nBear Hamlet like a soldier to the stage,\nFor he was likely, had he been put on,\nTo have prov’d most royally.\nTake up the bodies. Such a sight as this\nBecomes the field, but here shows much amiss.\nGo, bid the soldiers shoot.",
+     "ko": "장수 넷을 시켜\n햄릿 왕자를 군인답게 단 위로 모셔라.\n왕위에 오르셨다면 분명\n훌륭한 왕이 되셨을 분이다.\n시신들을 거두어라. 이런 광경은\n싸움터에나 어울리지, 여기서는 너무나 참혹하구나.\n가서 병사들에게 조포를 쏘게 하라."
+    },
+    {
+     "dir": "A dead march. Exeunt, bearing off the bodies. A peal of ordnance is shot off.",
+     "ko": "장송 행진곡. 시신들을 메고 모두 퇴장. 조포 소리가 울린다."
+    }
+   ],
+   "notes": [
+    {
+     "en": "There’s a divinity that shapes our ends, / Rough-hew them how we will",
+     "ko": "우리가 아무리 거칠게 다듬어도 끝을 빚는 건 하늘이다",
+     "note": "rough-hew 는 나무를 대충 깎는 것. 인간은 계획을 세울 뿐 마무리는 신의 섭리에 달렸다는 뜻이다."
+    },
+    {
+     "en": "The readiness is all",
+     "ko": "마음의 준비가 전부다",
+     "note": "죽음이 언제 오든 받아들일 준비가 되어 있으면 된다는 햄릿의 깨달음. 망설이던 햄릿이 달라졌음을 보여 준다."
+    },
+    {
+     "en": "A hit, a very palpable hit",
+     "ko": "맞았다, 확실히 맞았다",
+     "note": "palpable 은 '손으로 만져질 만큼 분명한'. 지금도 '정곡을 찔렀다'는 뜻으로 장난스럽게 인용된다."
+    },
+    {
+     "en": "union",
+     "ko": "진주",
+     "note": "union 은 당시 크고 귀한 진주를 가리켰다. 햄릿은 '진주(union)'와 어머니와의 '결합(union)'을 엮어 왕을 조롱한다."
+    },
+    {
+     "en": "The rest is silence",
+     "ko": "나머지는 침묵이다",
+     "note": "햄릿의 마지막 말. rest 에는 '나머지'와 '안식'이라는 두 뜻이 함께 울린다."
+    },
+    {
+     "en": "Good night, sweet prince",
+     "ko": "편히 주무소서, 다정한 왕자님",
+     "note": "호레이쇼의 작별 인사로 영어권에서 가장 유명한 애도의 말 가운데 하나다."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "romeo",
+  "title": "Romeo and Juliet",
+  "ko": "로미오와 줄리엣",
+  "genre": "비극",
+  "scenes": 19,
+  "cast": 17,
+  "mins": 64
+ },
+ {
+  "id": "hamlet",
+  "title": "Hamlet",
+  "ko": "햄릿",
+  "genre": "비극",
+  "scenes": 16,
+  "cast": 16,
+  "mins": 64
+ },
+ {
+  "id": "macbeth",
+  "title": "Macbeth",
+  "ko": "맥베스",
+  "genre": "비극",
+  "scenes": 22,
+  "cast": 25,
+  "mins": 64
+ },
+ {
+  "id": "dream",
+  "title": "A Midsummer Night's Dream",
+  "ko": "한여름 밤의 꿈",
+  "genre": "희극",
+  "scenes": 9,
+  "cast": 17,
+  "mins": 63
+ },
+ {
+  "id": "merchant",
+  "title": "The Merchant of Venice",
+  "ko": "베니스의 상인",
+  "genre": "희극",
+  "scenes": 14,
+  "cast": 13,
+  "mins": 64
+ },
+ {
+  "id": "tempest",
+  "title": "The Tempest",
+  "ko": "템페스트",
+  "genre": "로맨스",
+  "scenes": 9,
+  "cast": 14,
+  "mins": 64
+ },
+ {
+  "id": "twelfth",
+  "title": "Twelfth Night",
+  "ko": "십이야",
+  "genre": "희극",
+  "scenes": 17,
+  "cast": 15,
+  "mins": 63
+ },
+ {
+  "id": "lear",
+  "title": "King Lear",
+  "ko": "리어 왕",
+  "genre": "비극",
+  "scenes": 14,
+  "cast": 14,
+  "mins": 64
+ },
+ {
+  "id": "othello",
+  "title": "Othello",
+  "ko": "오셀로",
+  "genre": "비극",
+  "scenes": 12,
+  "cast": 11,
+  "mins": 64
+ },
+ {
+  "id": "muchado",
+  "title": "Much Ado About Nothing",
+  "ko": "헛소동",
+  "genre": "희극",
+  "scenes": 14,
+  "cast": 18,
+  "mins": 64
+ }
+]

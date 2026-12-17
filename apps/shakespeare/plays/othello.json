@@ -1,0 +1,2673 @@
+{
+ "id": "othello",
+ "title": "Othello",
+ "ko": "오셀로",
+ "genre": "비극",
+ "year": "1603년 무렵",
+ "source": "pg1531",
+ "about": "베네치아의 무어인 장군 오셀로는 원로의 딸 데스데모나와 몰래 결혼한다. 부관 자리를 빼앗겼다고 원한을 품은 기수 이아고는 '정직한 이아고'라는 평판을 무기 삼아, 손수건 한 장과 교묘한 암시만으로 오셀로를 질투의 지옥으로 몰아넣는다. 이 작품은 아프리카 출신 이방인 오셀로가 베네치아 사회에서 받는 피부색과 출신에 대한 편견을 그대로 보여 주며, 그 편견이 오셀로의 자기 의심과 비극에 어떻게 스며드는지도 함께 드러낸다. 이 각색본은 원작 대사를 그대로 쓰면서 장면과 인물을 줄여 약 한 시간으로 엮었고, 오셀로의 사랑 고백, '초록 눈의 괴물', '잘 있거라 평온한 마음이여', '불을 끄자', 마지막 유언 같은 유명한 대사는 모두 살렸다. 일반 학습자를 위해 이아고와 로데리고의 지나치게 노골적인 성적·인종적 욕설은 덜어 냈다.",
+ "staging": "11명(남 8, 여 3)으로 공연할 수 있으며, 공작은 로도비코와, 브라반쇼는 몬타노와 겹쳐 맡을 수 있어 9명까지 줄일 수 있다. 무대는 1막 베네치아(거리·회의실)와 2~5막 키프로스(항구·성·침실)로 나뉘므로 의자와 탁자, 침대 하나로 충분하며 손수건은 눈에 띄는 딸기 무늬로 준비한다. 시간은 1막 약 15분, 2막 12분, 3막 15분, 4막 10분, 5막 12분 정도로 잡으면 된다. 이아고의 방백과 독백은 관객을 똑바로 보며 말하면 극의 긴장이 살아난다.",
+ "cast": [
+  {
+   "name": "OTHELLO",
+   "ko": "오셀로",
+   "desc": "베네치아에 봉사하는 고귀한 무어인 장군"
+  },
+  {
+   "name": "DESDEMONA",
+   "ko": "데스데모나",
+   "desc": "브라반쇼의 딸, 오셀로의 아내"
+  },
+  {
+   "name": "IAGO",
+   "ko": "이아고",
+   "desc": "오셀로의 기수(하급 장교), 모든 음모를 꾸미는 자"
+  },
+  {
+   "name": "EMILIA",
+   "ko": "에밀리아",
+   "desc": "이아고의 아내, 데스데모나의 시녀"
+  },
+  {
+   "name": "CASSIO",
+   "ko": "캐시오",
+   "desc": "오셀로의 부관, 피렌체 출신 젊은 장교"
+  },
+  {
+   "name": "RODERIGO",
+   "ko": "로데리고",
+   "desc": "데스데모나를 짝사랑하는 베네치아 신사"
+  },
+  {
+   "name": "BRABANTIO",
+   "ko": "브라반쇼",
+   "desc": "베네치아 원로, 데스데모나의 아버지"
+  },
+  {
+   "name": "DUKE",
+   "ko": "공작",
+   "desc": "베네치아의 통치자"
+  },
+  {
+   "name": "LODOVICO",
+   "ko": "로도비코",
+   "desc": "브라반쇼의 친척, 베네치아에서 온 사절"
+  },
+  {
+   "name": "MONTANO",
+   "ko": "몬타노",
+   "desc": "오셀로에 앞서 키프로스를 다스리던 총독"
+  },
+  {
+   "name": "BIANCA",
+   "ko": "비앙카",
+   "desc": "캐시오를 사랑하는 키프로스 여인"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "Venice. A street.",
+   "place_ko": "베네치아, 거리",
+   "summary": "부관 자리를 캐시오에게 빼앗긴 이아고는 오셀로를 미워한다. 그는 데스데모나를 짝사랑하는 로데리고를 부추겨, 한밤중에 그녀의 아버지 브라반쇼를 깨워 딸이 오셀로와 몰래 달아났다고 알린다.",
+   "lines": [
+    {
+     "dir": "Enter Roderigo and Iago.",
+     "ko": "로데리고와 이아고 등장."
+    },
+    {
+     "s": "RODERIGO",
+     "en": "Tush, never tell me, I take it much unkindly\nThat thou, Iago, who hast had my purse,\nAs if the strings were thine, shouldst know of this.",
+     "ko": "쳇, 그런 말 마시오. 정말 섭섭하오.\n이아고, 내 돈주머니를 제 것처럼\n마음대로 풀어 쓰던 당신이 이 일을 알고 있었다니."
+    },
+    {
+     "s": "IAGO",
+     "en": "'Sblood, but you will not hear me.\nIf ever I did dream of such a matter,\nAbhor me.",
+     "ko": "제기랄, 내 말 좀 들어 보시오.\n내가 그런 일을 꿈에라도 알았다면\n나를 경멸하시오."
+    },
+    {
+     "s": "RODERIGO",
+     "en": "Thou told'st me, thou didst hold him in thy hate.",
+     "ko": "당신은 그자를 미워한다고 했잖소."
+    },
+    {
+     "s": "IAGO",
+     "en": "Despise me if I do not. Three great ones of the city,\nIn personal suit to make me his lieutenant,\nAnd what was he?\nForsooth, a great arithmetician,\nOne Michael Cassio, a Florentine,\nThat never set a squadron in the field,\nHe, in good time, must his lieutenant be,\nAnd I, God bless the mark, his Moorship's ancient.",
+     "ko": "안 미워하면 나를 업신여기시오. 이 도시의 거물 셋이\n나를 그의 부관으로 삼아 달라고\n몸소 찾아가 부탁했소.\n그런데 뽑힌 자가 누구냐?\n글쎄, 대단한 셈쟁이,\n마이클 캐시오라는 피렌체 사람이오.\n싸움터에서 부대 한번 이끌어 본 적 없는 자요.\n그자는 버젓이 부관이 되고,\n나는, 원 기가 막혀, 무어 나리의 기수라니."
+    },
+    {
+     "s": "RODERIGO",
+     "en": "I would not follow him, then.",
+     "ko": "그렇다면 나는 그자를 섬기지 않겠소."
+    },
+    {
+     "s": "IAGO",
+     "en": "O, sir, content you.\nI follow him to serve my turn upon him:\nIt is as sure as you are Roderigo,\nWere I the Moor, I would not be Iago:\nIn following him, I follow but myself.\nFor when my outward action doth demonstrate\nThe native act and figure of my heart\nIn complement extern, 'tis not long after\nBut I will wear my heart upon my sleeve\nFor daws to peck at: I am not what I am.",
+     "ko": "아, 진정하시오.\n내가 그를 섬기는 건 그를 이용해 내 일을 이루려는 거요.\n당신이 로데리고인 게 확실한 것처럼,\n내가 무어라면 이아고 따위는 되지 않을 거요.\n그를 따르는 척하지만 나는 나 자신을 따를 뿐이오.\n내 겉모습이 속마음의 참모습을\n그대로 드러내는 날이 온다면,\n그날로 나는 내 심장을 소매에 달고 다니며\n까마귀들이 쪼아 먹게 하겠소. 나는 보이는 그대로의 내가 아니오."
+    },
+    {
+     "s": "RODERIGO",
+     "en": "Here is her father's house, I'll call aloud.",
+     "ko": "여기가 그 여자 아버지 집이오. 크게 불러 보겠소."
+    },
+    {
+     "s": "IAGO",
+     "en": "Awake! what ho, Brabantio! Thieves, thieves!\nLook to your house, your daughter, and your bags!\nThieves, thieves!",
+     "ko": "일어나시오! 여보시오, 브라반쇼! 도둑이야, 도둑!\n집을 살피고, 따님과 돈자루를 살피시오!\n도둑이야, 도둑!"
+    },
+    {
+     "dir": "Brabantio appears above at a window.",
+     "ko": "브라반쇼, 위층 창가에 나타난다."
+    },
+    {
+     "s": "BRABANTIO",
+     "en": "What is the reason of this terrible summons?\nWhat is the matter there?",
+     "ko": "이 무시무시한 고함은 무슨 까닭이냐?\n거기 무슨 일이냐?"
+    },
+    {
+     "s": "RODERIGO",
+     "en": "Signior, is all your family within?",
+     "ko": "나리, 댁의 식구들이 다 안에 있습니까?"
+    },
+    {
+     "s": "IAGO",
+     "en": "Are your doors locked?",
+     "ko": "문은 잠그셨소?"
+    },
+    {
+     "s": "BRABANTIO",
+     "en": "Why, wherefore ask you this?",
+     "ko": "아니, 그건 왜 묻느냐?"
+    },
+    {
+     "s": "IAGO",
+     "en": "Zounds, sir, you're robb'd, for shame put on your gown,\nYour heart is burst, you have lost half your soul;\nArise, I say.",
+     "ko": "젠장, 나리, 도둑맞으셨소. 어서 겉옷이나 걸치시오.\n심장이 터졌소. 영혼의 반쪽을 잃으셨단 말이오.\n어서 일어나시오."
+    },
+    {
+     "s": "BRABANTIO",
+     "en": "Strike on the tinder, ho!\nGive me a taper! Call up all my people!\nThis accident is not unlike my dream,\nBelief of it oppresses me already.\nLight, I say, light!",
+     "ko": "불을 켜라, 어서!\n초를 가져와라! 집안사람들을 모두 깨워라!\n이 일은 내가 꾼 꿈과 다르지 않구나.\n믿어지기만 해도 벌써 가슴이 짓눌린다.\n불을 켜라, 불을!"
+    },
+    {
+     "dir": "Exit Brabantio from above.",
+     "ko": "브라반쇼, 창가에서 퇴장."
+    },
+    {
+     "s": "IAGO",
+     "en": "Farewell; for I must leave you:\nThough I do hate him as I do hell pains,\nI must show out a flag and sign of love,\nWhich is indeed but sign.",
+     "ko": "잘 있으시오. 나는 가 봐야겠소.\n나는 그놈을 지옥의 고통만큼 미워하지만,\n사랑의 깃발과 표시를 내걸어야 하오.\n그야 겉치레일 뿐이지만."
+    },
+    {
+     "dir": "Exit Iago. Enter Brabantio with Servants and torches.",
+     "ko": "이아고 퇴장. 브라반쇼, 횃불 든 하인들과 등장."
+    },
+    {
+     "s": "BRABANTIO",
+     "en": "It is too true an evil. Gone she is,\nWith the Moor, say'st thou? (Who would be a father!)\nFathers, from hence trust not your daughters' minds\nBy what you see them act.\nGet weapons, ho!",
+     "ko": "끔찍하게도 사실이구나. 딸이 사라졌다.\n무어와 함께라고? (누가 아비가 되고 싶겠느냐!)\n세상의 아비들이여, 이제부터는 딸들이 하는 짓만 보고\n그 마음을 믿지 마라.\n무기를 가져와라!"
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "I am not what I am.",
+     "ko": "나는 보이는 그대로의 내가 아니다.",
+     "note": "이아고의 본색을 한 줄로 드러내는 유명한 대사. 하느님이 모세에게 한 'I am that I am(나는 스스로 있는 자)'을 뒤집은 말로도 읽힌다."
+    },
+    {
+     "en": "wear my heart upon my sleeve",
+     "ko": "속마음을 숨김없이 드러내다",
+     "note": "오늘날에도 쓰는 관용어 'wear one's heart on one's sleeve'의 출처. 이아고는 그런 날은 결코 오지 않는다는 뜻으로 말한다."
+    },
+    {
+     "en": "his Moorship's ancient",
+     "ko": "무어 나리의 기수",
+     "note": "ancient는 '기수(ensign)', 깃발을 드는 하급 장교. Moorship은 'your worship(나리)'을 비튼 이아고의 비꼬는 말이다."
+    },
+    {
+     "en": "thou told'st / hast / shouldst",
+     "ko": "너는 말했다 / 가졌다 / ~해야 했다",
+     "note": "thou(너)에 맞춰 동사 끝에 -st, -est가 붙는다. told'st = you told, hast = have, shouldst = should."
+    },
+    {
+     "en": "'Sblood / Zounds",
+     "ko": "제기랄 / 젠장",
+     "note": "'God's blood', 'God's wounds'를 줄인 옛 욕설. 당시에도 거친 맹세로 여겨졌다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "Venice. Another street.",
+   "place_ko": "베네치아, 다른 거리",
+   "summary": "이아고는 오셀로 앞에서는 충성스러운 부하인 척한다. 공작의 부름을 전하러 캐시오가 오고, 이어 무장한 브라반쇼가 들이닥쳐 오셀로가 마법으로 딸을 홀렸다고 몰아세운다.",
+   "lines": [
+    {
+     "dir": "Enter Othello, Iago and Attendants with torches.",
+     "ko": "오셀로, 이아고, 횃불 든 시종들 등장."
+    },
+    {
+     "s": "IAGO",
+     "en": "Nay, but he prated,\nAnd spoke such scurvy and provoking terms\nAgainst your honour,\nThat with the little godliness I have,\nI did full hard forbear him. But I pray you, sir,\nAre you fast married?",
+     "ko": "아니, 그자가 떠들어 대며\n장군님의 명예를 깎는\n더럽고 약 오르는 말을 늘어놓는 통에\n얼마 안 되는 신앙심으로\n간신히 참았습니다. 그런데 장군님,\n혼례는 확실히 올리셨습니까?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Let him do his spite;\nMy services, which I have done the signiory,\nShall out-tongue his complaints.\nFor know, Iago,\nBut that I love the gentle Desdemona,\nI would not my unhoused free condition\nPut into circumscription and confine\nFor the sea's worth. But look, what lights come yond?",
+     "ko": "마음대로 앙심을 부리라지.\n내가 이 나라에 바친 공로가\n그의 불평보다 더 크게 말해 줄 걸세.\n알아 두게, 이아고.\n내가 어진 데스데모나를 사랑하지 않았다면\n집 없이 떠도는 이 자유로운 몸을\n울타리 안에 가두지 않았을 걸세,\n바다의 보물을 다 준다 해도. 그런데 저기 오는 불빛은 무엇인가?"
+    },
+    {
+     "s": "IAGO",
+     "en": "Those are the raised father and his friends:\nYou were best go in.",
+     "ko": "잠이 깬 장인과 그 패거리입니다.\n안으로 들어가시는 게 좋겠습니다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Not I; I must be found.\nMy parts, my title, and my perfect soul\nShall manifest me rightly.",
+     "ko": "아니, 나는 떳떳이 나서야 하네.\n내 자질과 지위와 깨끗한 양심이\n나를 바르게 드러내 줄 걸세."
+    },
+    {
+     "dir": "Enter Brabantio, Roderigo and Officers with torches and weapons.",
+     "ko": "브라반쇼, 로데리고, 관리들이 횃불과 무기를 들고 등장."
+    },
+    {
+     "s": "IAGO",
+     "en": "It is Brabantio. General, be advis'd,\nHe comes to bad intent.",
+     "ko": "브라반쇼입니다. 장군님, 조심하십시오.\n좋지 않은 뜻으로 왔습니다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Holla, stand there!",
+     "ko": "멈추시오, 거기 서시오!"
+    },
+    {
+     "s": "BRABANTIO",
+     "en": "Down with him, thief!",
+     "ko": "저 도둑놈을 쳐라!"
+    },
+    {
+     "dir": "They draw on both sides.",
+     "ko": "양쪽이 칼을 뽑는다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Keep up your bright swords, for the dew will rust them.\nGood signior, you shall more command with years\nThan with your weapons.",
+     "ko": "번쩍이는 칼을 거두시오. 밤이슬에 녹슬겠소.\n어르신, 어르신은 무기보다\n연세로 더 잘 명령하실 수 있소."
+    },
+    {
+     "s": "BRABANTIO",
+     "en": "O thou foul thief, where hast thou stow'd my daughter?\nDamn'd as thou art, thou hast enchanted her,\nLay hold upon him, if he do resist,\nSubdue him at his peril.",
+     "ko": "이 더러운 도둑아, 내 딸을 어디다 감추었느냐?\n저주받을 놈, 네가 내 딸에게 마법을 걸었구나.\n저자를 붙잡아라. 맞서거든\n다쳐도 상관 말고 굴복시켜라."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Hold your hands,\nBoth you of my inclining and the rest:\nWere it my cue to fight, I should have known it\nWithout a prompter.",
+     "ko": "손을 멈추시오,\n내 편이든 저편이든 모두.\n싸워야 할 때라면\n누가 일러 주지 않아도 알았을 거요."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Keep up your bright swords, for the dew will rust them.",
+     "ko": "번쩍이는 칼을 거두시오. 밤이슬에 녹슬겠소.",
+     "note": "칼부림 직전에 던지는 침착하고 위엄 있는 한마디. 오셀로가 처음에는 얼마나 자제력 있는 인물인지 보여 주는 유명한 대사다."
+    },
+    {
+     "en": "unhoused free condition",
+     "ko": "집 없이 떠도는 자유로운 몸",
+     "note": "unhoused는 '집이 없는', 곧 가정에 매이지 않은 군인의 삶을 가리킨다. 그만큼 데스데모나에 대한 사랑이 크다는 뜻이다."
+    },
+    {
+     "en": "Were it my cue to fight ... Without a prompter.",
+     "ko": "싸울 때라면 누가 일러 주지 않아도 알았을 거요.",
+     "note": "cue(신호 대사)와 prompter(대사를 일러 주는 사람)는 연극 용어다. 셰익스피어다운 무대 비유."
+    },
+    {
+     "en": "My parts, my title, and my perfect soul / Shall manifest me rightly.",
+     "ko": "내 자질과 지위와 깨끗한 양심이 나를 바르게 드러내 줄 것이다.",
+     "note": "숨으라는 이아고의 말을 물리치는 오셀로의 당당한 자신감. parts는 '재능, 자질', perfect는 '흠 없는'이라는 뜻이다."
+    },
+    {
+     "en": "Damn'd as thou art, thou hast enchanted her",
+     "ko": "저주받을 놈, 네가 내 딸에게 마법을 걸었구나",
+     "note": "브라반쇼는 딸이 이방인 장군을 스스로 사랑했다는 사실을 받아들이지 못하고 '마법' 탓으로 돌린다. 편견이 낳은 고발이다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 3,
+   "place": "Venice. A council chamber.",
+   "place_ko": "베네치아, 원로원 회의실",
+   "summary": "튀르크 함대가 키프로스로 향하자 공작은 오셀로를 사령관으로 보내려 한다. 브라반쇼의 고발에 오셀로는 사랑의 경위를 담담히 들려주고, 데스데모나도 남편을 선택했다고 당당히 밝힌다. 둘이 떠난 뒤 이아고는 로데리고를 꼬드기고 홀로 음모를 꾸민다.",
+   "lines": [
+    {
+     "nar": "That same night the Duke and senators meet in haste, for a Turkish fleet is sailing toward Cyprus. Brabantio brings Othello before them.",
+     "ko": "같은 날 밤, 튀르크 함대가 키프로스로 오고 있어 공작과 원로들이 급히 모였다. 브라반쇼는 오셀로를 그들 앞으로 끌고 간다."
+    },
+    {
+     "dir": "The Duke and Senators sitting at a table. Enter Brabantio, Othello, Iago, Roderigo and Officers.",
+     "ko": "공작과 원로들이 탁자에 앉아 있다. 브라반쇼, 오셀로, 이아고, 로데리고, 관리들 등장."
+    },
+    {
+     "s": "DUKE",
+     "en": "Valiant Othello, we must straight employ you\nAgainst the general enemy Ottoman.",
+     "ko": "용감한 오셀로, 그대를 당장 보내야겠소.\n모두의 적 오스만 튀르크에 맞서도록."
+    },
+    {
+     "s": "BRABANTIO",
+     "en": "My daughter! O, my daughter!",
+     "ko": "제 딸이! 아, 제 딸이!"
+    },
+    {
+     "s": "ALL",
+     "en": "Dead?",
+     "ko": "죽었소?"
+    },
+    {
+     "s": "BRABANTIO",
+     "en": "Ay, to me.\nShe is abused, stol'n from me, and corrupted\nBy spells and medicines bought of mountebanks;\nFor nature so preposterously to err,\nBeing not deficient, blind, or lame of sense,\nSans witchcraft could not.\nHere is the man, this Moor",
+     "ko": "예, 저에게는 죽었습니다.\n그 애는 속아서 저에게서 도둑맞고,\n돌팔이에게서 산 주문과 약에 홀려 버렸습니다.\n모자라지도, 눈멀지도, 정신이 흐리지도 않은 아이가\n그토록 터무니없이 그릇될 리가\n마법이 아니고서야 없습니다.\n바로 이자, 이 무어가 그랬습니다."
+    },
+    {
+     "s": "DUKE",
+     "en": "What, in your own part, can you say to this?",
+     "ko": "(오셀로에게) 그대는 이에 대해 할 말이 있소?"
+    },
+    {
+     "s": "BRABANTIO",
+     "en": "Nothing, but this is so.",
+     "ko": "할 말이 있겠습니까. 사실이 그러한데."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Most potent, grave, and reverend signiors,\nMy very noble and approv'd good masters:\nThat I have ta'en away this old man's daughter,\nIt is most true; true, I have married her.\nThe very head and front of my offending\nHath this extent, no more. Rude am I in my speech,\nAnd little bless'd with the soft phrase of peace;\nYet, by your gracious patience,\nI will a round unvarnish'd tale deliver\nOf my whole course of love: what drugs, what charms,\nWhat conjuration, and what mighty magic,\n(For such proceeding I am charged withal)\nI won his daughter.\nI do beseech you,\nSend for the lady to the Sagittary,\nAnd let her speak of me before her father.",
+     "ko": "권세 높고 근엄하며 존경하는 원로 여러분,\n고귀하고 훌륭하신 저의 주인 여러분.\n제가 이 노인의 따님을 데려간 것은\n틀림없는 사실입니다. 그렇습니다, 저는 그녀와 결혼했습니다.\n제 죄의 머리와 이마, 곧 전부가\n그것이며 그 이상은 없습니다. 저는 말이 서툴고\n평화로운 시절의 부드러운 말씨를 별로 타고나지 못했습니다.\n그래도 너그러이 참아 주신다면\n꾸밈없는 이야기를 처음부터 끝까지 들려드리겠습니다.\n제 사랑의 모든 과정을, 그리고 어떤 약과 주문과\n어떤 주술과 어떤 강한 마법으로\n(저는 그런 짓을 했다고 고발당했으니까요)\n제가 그분의 따님을 얻었는지를.\n부탁드립니다.\n사지타리 여관으로 사람을 보내 부인을 데려오시고\n그녀의 아버지 앞에서 저에 대해 말하게 하십시오."
+    },
+    {
+     "s": "DUKE",
+     "en": "Fetch Desdemona hither.",
+     "ko": "데스데모나를 이리 데려오너라."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Ancient, conduct them, you best know the place.",
+     "ko": "기수, 안내하게. 그곳은 자네가 제일 잘 알지."
+    },
+    {
+     "dir": "Exeunt Iago and Attendants.",
+     "ko": "이아고와 시종들 퇴장."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Her father lov'd me, oft invited me,\nStill question'd me the story of my life,\nFrom year to year—the battles, sieges, fortunes,\nThat I have pass'd.\nI ran it through, even from my boyish days\nTo the very moment that he bade me tell it,\nWherein I spake of most disastrous chances,\nOf moving accidents by flood and field;\nOf hair-breadth scapes i' th' imminent deadly breach;\nOf being taken by the insolent foe,\nAnd sold to slavery, of my redemption thence,\nAnd of the Cannibals that each other eat,\nThe Anthropophagi, and men whose heads\nDo grow beneath their shoulders. This to hear\nWould Desdemona seriously incline.\nMy story being done,\nShe gave me for my pains a world of sighs.\nShe swore, in faith, 'twas strange, 'twas passing strange;\n'Twas pitiful, 'twas wondrous pitiful.\nShe wish'd she had not heard it, yet she wish'd\nThat heaven had made her such a man: she thank'd me,\nAnd bade me, if I had a friend that lov'd her,\nI should but teach him how to tell my story,\nAnd that would woo her. Upon this hint I spake:\nShe lov'd me for the dangers I had pass'd,\nAnd I lov'd her that she did pity them.\nThis only is the witchcraft I have us'd.\nHere comes the lady. Let her witness it.",
+     "ko": "그녀의 아버지는 저를 아껴 자주 초대했고,\n해마다 제 살아온 이야기를 물으셨습니다.\n제가 겪은 전투와 포위전과\n갖가지 운명에 대해서요.\n저는 어린 시절부터\n이야기를 청하신 바로 그 순간까지 죄다 들려드렸습니다.\n더없이 참혹했던 불운과\n바다와 들에서 겪은 가슴 아픈 일들,\n죽음이 닥친 성벽 틈에서 머리카락 한 올 차이로 살아난 일,\n오만한 적에게 사로잡혀\n노예로 팔려 갔다가 풀려난 일,\n서로를 잡아먹는 식인종,\n안트로포파기, 그리고 머리가\n어깨 밑에 달린 사람들 이야기도요. 데스데모나는\n이런 이야기를 몹시 듣고 싶어 했습니다.\n이야기가 끝나자\n그녀는 제 수고의 대가로 한숨을 한가득 주었습니다.\n참으로 이상하다고, 너무나 이상하다고,\n가엾다고, 너무나 가엾다고 하더군요.\n듣지 말 걸 그랬다고 하면서도\n하늘이 자기를 그런 남자로 만들어 주었으면 좋겠다고 했습니다. 그녀는 제게 고마워하며\n만일 저에게 그녀를 사랑하는 친구가 있다면\n제 이야기를 하는 법만 가르쳐 주라고,\n그러면 그 사람이 자기 마음을 얻을 거라고 했습니다. 이 말을 실마리로 저는 고백했습니다.\n그녀는 제가 겪은 위험 때문에 저를 사랑했고,\n저는 그녀가 그것을 가엾게 여겨 주었기에 그녀를 사랑했습니다.\n제가 쓴 마법은 이것뿐입니다.\n부인이 오는군요. 직접 증언하게 하십시오."
+    },
+    {
+     "dir": "Enter Desdemona, Iago and Attendants.",
+     "ko": "데스데모나, 이아고, 시종들 등장."
+    },
+    {
+     "s": "DUKE",
+     "en": "I think this tale would win my daughter too.\nGood Brabantio,\nTake up this mangled matter at the best.",
+     "ko": "이런 이야기라면 내 딸이라도 넘어가겠소.\n브라반쇼 공,\n엉킨 일이지만 좋게 받아들이시오."
+    },
+    {
+     "s": "BRABANTIO",
+     "en": "I pray you hear her speak.\nIf she confess that she was half the wooer,\nDestruction on my head, if my bad blame\nLight on the man!—Come hither, gentle mistress:\nDo you perceive in all this noble company\nWhere most you owe obedience?",
+     "ko": "부디 그 애의 말을 들어 보십시오.\n그 애가 자기도 반쯤은 구애했다고 털어놓는다면,\n제가 저 사람을 탓한 벌이\n제 머리 위에 떨어져도 좋습니다! 이리 오너라, 얘야.\n이 고귀한 분들 가운데\n네가 누구에게 가장 순종해야 하는지 알겠느냐?"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "My noble father,\nI do perceive here a divided duty:\nTo you I am bound for life and education.\nMy life and education both do learn me\nHow to respect you. You are the lord of duty,\nI am hitherto your daughter: but here's my husband.\nAnd so much duty as my mother show'd\nTo you, preferring you before her father,\nSo much I challenge that I may profess\nDue to the Moor my lord.",
+     "ko": "존경하는 아버지,\n저는 여기서 의무가 둘로 나뉘는 것을 봅니다.\n저는 아버지께 생명과 가르침을 받은 몸이고,\n그 생명과 가르침이 저에게\n아버지를 공경하라고 가르칩니다. 아버지는 제가 섬길 분이시고\n저는 지금까지 아버지의 딸입니다. 그러나 여기 제 남편이 있습니다.\n어머니가 외할아버지보다 아버지를 앞세워\n아버지께 바친 그만큼의 도리를\n저도 제 남편인 무어께\n바쳐야 한다고 당당히 말씀드립니다."
+    },
+    {
+     "s": "BRABANTIO",
+     "en": "God be with you! I have done.\nPlease it your grace, on to the state affairs.",
+     "ko": "잘 가거라! 나는 할 말을 다 했다.\n전하, 나랏일로 넘어가시지요."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "That I did love the Moor to live with him,\nMy downright violence and storm of fortunes\nMay trumpet to the world: my heart's subdued\nEven to the very quality of my lord.\nI saw Othello's visage in his mind,\nAnd to his honours and his valiant parts\nDid I my soul and fortunes consecrate.\nLet me go with him.",
+     "ko": "제가 무어를 사랑해 그와 함께 살고자 한 것은\n제 거침없는 행동과 폭풍 같은 운명이\n온 세상에 나팔 불어 알릴 것입니다. 제 마음은\n제 남편의 됨됨이 그 자체에 사로잡혔습니다.\n저는 오셀로의 얼굴을 그의 마음속에서 보았고,\n그의 명예와 용맹한 자질에\n제 영혼과 운명을 바쳤습니다.\n저도 함께 가게 해 주십시오."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "So please your grace, my ancient,\nA man he is of honesty and trust,\nTo his conveyance I assign my wife,\nWith what else needful your good grace shall think\nTo be sent after me.",
+     "ko": "전하, 제 기수에게 맡기겠습니다.\n정직하고 믿을 만한 사람이니\n제 아내를 그에게 맡겨 데려오게 하고,\n그 밖에 전하께서 필요하다 여기시는 것도\n그 편에 보내 주십시오."
+    },
+    {
+     "s": "DUKE",
+     "en": "Let it be so.\nGood night to everyone.\nAnd, noble signior,\nIf virtue no delighted beauty lack,\nYour son-in-law is far more fair than black.",
+     "ko": "그렇게 하시오.\n모두 잘 자시오.\n(브라반쇼에게) 그리고 브라반쇼 공,\n덕이 곧 기쁨을 주는 아름다움이라면\n그대의 사위는 검기보다 훨씬 더 희고 아름답소."
+    },
+    {
+     "s": "BRABANTIO",
+     "en": "Look to her, Moor, if thou hast eyes to see:\nShe has deceiv'd her father, and may thee.",
+     "ko": "무어, 눈이 있거든 그 애를 잘 지켜보게.\n아비를 속였으니 자네도 속일지 모르네."
+    },
+    {
+     "dir": "Exeunt Duke, Brabantio, Senators and Officers.",
+     "ko": "공작, 브라반쇼, 원로들, 관리들 퇴장."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "My life upon her faith! Honest Iago,\nMy Desdemona must I leave to thee.\nI prithee, let thy wife attend on her,\nAnd bring them after in the best advantage.",
+     "ko": "그녀의 정절에 내 목숨을 걸겠소! 정직한 이아고,\n내 데스데모나를 자네에게 맡겨야겠네.\n부탁이니 자네 아내가 그녀를 시중들게 하고\n좋은 때를 보아 둘을 데려오게."
+    },
+    {
+     "dir": "Exeunt Othello and Desdemona.",
+     "ko": "오셀로와 데스데모나 퇴장."
+    },
+    {
+     "s": "RODERIGO",
+     "en": "I will incontinently drown myself.",
+     "ko": "당장 물에 빠져 죽어 버리겠소."
+    },
+    {
+     "s": "IAGO",
+     "en": "Come, be a man. Drown thyself? Drown cats and blind puppies.\nPut money in thy purse; follow thou the wars; defeat thy favour with an usurped beard; I say, put money in thy purse. It cannot be that Desdemona should long continue her love to the Moor,—put money in thy purse,—nor he his to her.\nThou art sure of me. Go, make money. I have told thee often, and I retell thee again and again, I hate the Moor.\nThere are many events in the womb of time which will be delivered. Traverse, go, provide thy money.",
+     "ko": "자, 사내답게 구시오. 물에 빠져 죽겠다고? 물에 빠뜨릴 건 고양이와 눈도 못 뜬 강아지요.\n지갑에 돈을 넣으시오. 싸움터로 따라가시오. 가짜 수염으로 얼굴을 가리시오. 다시 말하지만 지갑에 돈을 넣으시오. 데스데모나가 무어를 오래 사랑할 리 없소. 지갑에 돈을 넣으시오. 무어도 그녀를 오래 사랑하지 못할 거요.\n나는 확실히 당신 편이오. 가서 돈을 마련하시오. 몇 번이고 말했고 또 말하지만, 나는 무어가 밉소.\n시간의 뱃속에는 앞으로 태어날 일이 많이 들어 있소. 자, 앞으로 가시오. 돈을 마련하시오."
+    },
+    {
+     "s": "RODERIGO",
+     "en": "I am changed. I'll sell all my land.",
+     "ko": "마음을 바꿨소. 내 땅을 몽땅 팔겠소."
+    },
+    {
+     "dir": "Exit Roderigo.",
+     "ko": "로데리고 퇴장."
+    },
+    {
+     "s": "IAGO",
+     "en": "Thus do I ever make my fool my purse.\nI hate the Moor,\nCassio's a proper man. Let me see now,\nTo get his place, and to plume up my will\nIn double knavery. How, how? Let's see.\nAfter some time, to abuse Othello's ear\nThat he is too familiar with his wife.\nThe Moor is of a free and open nature\nThat thinks men honest that but seem to be so,\nAnd will as tenderly be led by the nose\nAs asses are.\nI have't. It is engender'd. Hell and night\nMust bring this monstrous birth to the world's light.",
+     "ko": "이렇게 나는 늘 바보를 내 지갑으로 삼지.\n나는 무어가 밉다.\n캐시오는 잘생긴 사내다. 어디 보자,\n그의 자리를 빼앗고 내 뜻을 이루는\n일석이조의 악행이라. 어떻게, 어떻게 할까? 그렇지.\n얼마쯤 지나서 오셀로의 귀에 속삭이는 거다.\n캐시오가 그의 아내와 너무 가깝다고.\n무어는 너그럽고 솔직한 성품이라\n정직해 보이기만 하면 정직한 줄 알고,\n당나귀처럼 고분고분\n코를 꿰어 끌려다닐 것이다.\n됐다. 잉태되었다. 지옥과 밤이\n이 괴물 같은 자식을 세상의 빛 속으로 낳아 주리라."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "a round unvarnish'd tale",
+     "ko": "꾸밈없는 이야기",
+     "note": "round는 '솔직한', unvarnished는 '광택제를 칠하지 않은'. 지금도 'the unvarnished truth(있는 그대로의 진실)'라는 말로 쓰인다."
+    },
+    {
+     "en": "She lov'd me for the dangers I had pass'd, / And I lov'd her that she did pity them.",
+     "ko": "그녀는 내가 겪은 위험 때문에 나를 사랑했고, 나는 그녀가 그것을 가엾게 여겼기에 그녀를 사랑했다.",
+     "note": "오셀로의 사랑 고백 가운데 가장 유명한 두 줄. '마법'의 정체가 결국 이야기와 공감이었음을 밝힌다."
+    },
+    {
+     "en": "a divided duty",
+     "ko": "둘로 나뉜 의무",
+     "note": "아버지와 남편 사이에 선 데스데모나의 처지. 순종적이면서도 자기 선택을 분명히 밝히는 그녀의 당당함이 드러난다."
+    },
+    {
+     "en": "I saw Othello's visage in his mind",
+     "ko": "나는 오셀로의 얼굴을 그의 마음속에서 보았다",
+     "note": "겉모습(피부색)이 아니라 마음과 됨됨이를 보고 사랑했다는 뜻. 이 극의 편견 문제를 정면으로 다루는 대사다."
+    },
+    {
+     "en": "Put money in thy purse",
+     "ko": "지갑에 돈을 넣어라",
+     "note": "이아고가 후렴처럼 되풀이하는 말. 로데리고의 돈을 뜯어내려는 속셈이 그대로 드러나는 반복 기법이다."
+    },
+    {
+     "en": "She has deceiv'd her father, and may thee.",
+     "ko": "아비를 속였으니 너도 속일지 모른다.",
+     "note": "브라반쇼의 이 저주 같은 말은 나중에 이아고가 그대로 써먹어 오셀로의 의심을 키우는 씨앗이 된다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 1,
+   "place": "A seaport in Cyprus.",
+   "place_ko": "키프로스의 항구",
+   "summary": "폭풍으로 튀르크 함대가 무너진다. 키프로스에 먼저 닿은 캐시오가 데스데모나를 맞고, 뒤이어 도착한 오셀로는 아내와 감격스럽게 재회한다. 이아고는 로데리고에게 데스데모나가 캐시오를 사랑한다고 속이고, 그날 밤 캐시오와 싸움을 붙이라고 시킨다.",
+   "lines": [
+    {
+     "nar": "A storm scatters the Turkish fleet. In Cyprus, Cassio has landed; Othello is still at sea. Now Desdemona's ship comes in.",
+     "ko": "폭풍이 튀르크 함대를 흩어 버렸다. 키프로스에는 캐시오가 먼저 닿았고 오셀로는 아직 바다에 있다. 이제 데스데모나가 탄 배가 들어온다."
+    },
+    {
+     "dir": "Enter Montano and Cassio; then Desdemona, Iago, Roderigo and Emilia.",
+     "ko": "몬타노와 캐시오 등장. 이어 데스데모나, 이아고, 로데리고, 에밀리아 등장."
+    },
+    {
+     "s": "CASSIO",
+     "en": "O, behold,\nThe riches of the ship is come on shore!\nYe men of Cyprus, let her have your knees.",
+     "ko": "오, 보시오,\n저 배의 보물이 뭍에 올랐소!\n키프로스 사람들이여, 무릎을 꿇어 맞으시오."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "I thank you, valiant Cassio.\nWhat tidings can you tell me of my lord?",
+     "ko": "고마워요, 용감한 캐시오.\n제 남편 소식은 없나요?"
+    },
+    {
+     "s": "CASSIO",
+     "en": "He is not yet arrived, nor know I aught\nBut that he's well, and will be shortly here.",
+     "ko": "아직 도착하지 않으셨습니다. 제가 아는 것은\n장군께서 무사하시고 곧 오신다는 것뿐입니다."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "I am not merry, but I do beguile\nThe thing I am, by seeming otherwise.",
+     "ko": "즐겁지 않지만, 즐거운 척하며\n제 마음을 달래고 있어요."
+    },
+    {
+     "dir": "Cassio talks with Desdemona and takes her hand.",
+     "ko": "캐시오가 데스데모나와 이야기하며 그녀의 손을 잡는다."
+    },
+    {
+     "s": "IAGO",
+     "en": "He takes her by the palm. Ay, well said, whisper. With as little a web as this will I ensnare as great a fly as Cassio.",
+     "ko": "(방백) 손바닥을 잡는군. 그래, 잘한다, 속삭여라. 이런 작은 거미줄로도 캐시오 같은 큰 파리를 잡을 수 있지."
+    },
+    {
+     "dir": "Trumpets within.",
+     "ko": "안에서 나팔 소리."
+    },
+    {
+     "s": "IAGO",
+     "en": "The Moor! I know his trumpet.",
+     "ko": "무어다! 저 나팔 소리는 내가 알지."
+    },
+    {
+     "dir": "Enter Othello and Attendants.",
+     "ko": "오셀로와 시종들 등장."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "O my fair warrior!",
+     "ko": "오, 나의 아름다운 전사여!"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "My dear Othello!",
+     "ko": "사랑하는 오셀로!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "It gives me wonder great as my content\nTo see you here before me. O my soul's joy!\nIf after every tempest come such calms,\nMay the winds blow till they have waken'd death!\nIf it were now to die,\n'Twere now to be most happy, for I fear\nMy soul hath her content so absolute\nThat not another comfort like to this\nSucceeds in unknown fate.",
+     "ko": "당신이 나보다 먼저 와 있다니\n기쁜 만큼 놀랍소. 오, 내 영혼의 기쁨이여!\n폭풍이 지날 때마다 이런 고요가 찾아온다면\n바람이여, 죽음을 깨울 만큼 불어라!\n지금 죽는다면\n지금이 가장 행복할 때일 것이오. 내 영혼이\n이토록 완전한 기쁨을 누리니\n알 수 없는 앞날에 이만한 위안이\n다시 오지 않을까 두렵소."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "The heavens forbid\nBut that our loves and comforts should increase\nEven as our days do grow!",
+     "ko": "하늘이 막아 주시길!\n우리의 사랑과 위안은\n우리가 함께하는 날만큼 자라날 거예요!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Amen to that, sweet powers!\nAnd this, and this, the greatest discords be\nThat e'er our hearts shall make!",
+     "ko": "자비로운 신들이여, 그리되게 하소서!\n(입 맞추며) 이것이, 그리고 이것이\n우리 두 마음이 내는 가장 큰 불협화음이기를!"
+    },
+    {
+     "s": "IAGO",
+     "en": "O, you are well tun'd now,\nBut I'll set down the pegs that make this music,\nAs honest as I am.",
+     "ko": "(방백) 오, 지금은 음이 잘 맞는군.\n하지만 이 음악을 내는 줄감개를 내가 풀어 주마.\n정직한 이 몸이."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Come, let us to the castle.—\nNews, friends, our wars are done, the Turks are drown'd.\nCome, Desdemona,\nOnce more well met at Cyprus.",
+     "ko": "자, 성으로 갑시다.\n여러분, 기쁜 소식이오. 전쟁은 끝났소. 튀르크군은 바다에 빠졌소.\n갑시다, 데스데모나.\n키프로스에서 이렇게 다시 만나다니 정말 반갑소."
+    },
+    {
+     "dir": "Exeunt all but Iago and Roderigo.",
+     "ko": "이아고와 로데리고만 남고 모두 퇴장."
+    },
+    {
+     "s": "IAGO",
+     "en": "The lieutenant tonight watches on the court of guard: first, I must tell thee this: Desdemona is directly in love with him.",
+     "ko": "부관이 오늘 밤 경비대를 지키오. 먼저 이것부터 알려 주지. 데스데모나는 그자에게 푹 빠져 있소."
+    },
+    {
+     "s": "RODERIGO",
+     "en": "With him? Why, 'tis not possible.",
+     "ko": "그자에게? 말도 안 되오."
+    },
+    {
+     "s": "IAGO",
+     "en": "Didst thou not see her paddle with the palm of his hand? Didst not mark that?",
+     "ko": "그 여자가 그자의 손바닥을 만지작거리는 걸 못 봤소? 눈치채지 못했소?"
+    },
+    {
+     "s": "RODERIGO",
+     "en": "Yes, that I did. But that was but courtesy.",
+     "ko": "보긴 했소. 하지만 그건 그냥 예의였소."
+    },
+    {
+     "s": "IAGO",
+     "en": "Do you find some occasion to anger Cassio, either by speaking too loud, or tainting his discipline\nSir, he is rash, and very sudden in choler, and haply with his truncheon may strike at you",
+     "ko": "무슨 핑계든 찾아 캐시오를 화나게 하시오. 큰 소리로 떠들든지, 그의 군기를 깔보든지.\n그자는 성미가 급하고 버럭 화를 잘 내니 지휘봉으로 당신을 칠지도 모르오."
+    },
+    {
+     "s": "RODERIGO",
+     "en": "I will do this, if I can bring it to any opportunity.",
+     "ko": "기회만 오면 그렇게 하겠소."
+    },
+    {
+     "dir": "Exit Roderigo.",
+     "ko": "로데리고 퇴장."
+    },
+    {
+     "s": "IAGO",
+     "en": "I do suspect the lusty Moor\nHath leap'd into my seat. The thought whereof\nDoth, like a poisonous mineral, gnaw my inwards,\nAnd nothing can or shall content my soul\nTill I am even'd with him, wife for wife,\nOr, failing so, yet that I put the Moor\nAt least into a jealousy so strong\nThat judgement cannot cure.\n'Tis here, but yet confus'd.\nKnavery's plain face is never seen till us'd.",
+     "ko": "나는 그 음탕한 무어가\n내 자리에 뛰어들었다고 의심한다. 그 생각이\n독약처럼 내 속을 갉아먹으니,\n그와 셈을 맞추기 전에는, 아내는 아내로 갚기 전에는\n무엇도 내 영혼을 달래지 못하리라.\n그게 안 된다면 적어도 무어를\n분별로도 고칠 수 없는\n지독한 질투에 빠뜨려 주마.\n계획은 여기 있다. 아직 엉클어져 있지만.\n악행의 맨얼굴은 써먹을 때까지 드러나지 않는 법."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "O my fair warrior!",
+     "ko": "오, 나의 아름다운 전사여!",
+     "note": "자신을 따라 싸움터까지 온 아내를 '전사'라 부르는 오셀로의 애정 어린 말. 두 사람이 가장 행복한 순간이다."
+    },
+    {
+     "en": "If it were now to die, / 'Twere now to be most happy",
+     "ko": "지금 죽는다면 지금이 가장 행복할 때일 것이다",
+     "note": "'Twere = It were(가정법). 지나친 행복이 오히려 불길한 예감처럼 들리는, 비극의 복선이 되는 대사다."
+    },
+    {
+     "en": "I'll set down the pegs that make this music",
+     "ko": "이 음악을 내는 줄감개를 풀어 주겠다",
+     "note": "pegs는 현악기의 줄을 조이는 줄감개. 줄을 풀어 화음을 망가뜨리겠다는, 곧 두 사람의 사이를 깨뜨리겠다는 비유다."
+    },
+    {
+     "en": "With as little a web as this will I ensnare as great a fly as Cassio.",
+     "ko": "이런 작은 거미줄로 캐시오 같은 큰 파리를 잡겠다.",
+     "note": "이아고는 자신을 거미에 견준다. 손을 잡는 사소한 예절조차 함정의 재료로 삼는 그의 방식이 드러난다."
+    },
+    {
+     "en": "wife for wife",
+     "ko": "아내는 아내로",
+     "note": "근거 없는 소문만으로 오셀로의 아내를 빼앗아 갚겠다는 이아고의 비틀린 복수심. 그의 동기는 극 내내 분명하지 않다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 3,
+   "place": "A hall in the castle.",
+   "place_ko": "성안의 큰 방",
+   "summary": "승전과 결혼을 축하하는 밤, 이아고는 술이 약한 캐시오에게 억지로 술을 먹인다. 로데리고의 도발로 캐시오가 칼을 휘두르다 몬타노를 다치게 하고, 오셀로는 캐시오를 부관 자리에서 내쫓는다. 이아고는 낙담한 캐시오에게 데스데모나에게 부탁해 보라고 권한다.",
+   "lines": [
+    {
+     "nar": "Othello proclaims a night of feasting, for the Turkish fleet is lost and his marriage is newly made.",
+     "ko": "튀르크 함대가 무너졌고 결혼도 막 올렸으니, 오셀로는 잔치의 밤을 선포한다."
+    },
+    {
+     "dir": "Enter Othello, Desdemona, Cassio and Attendants.",
+     "ko": "오셀로, 데스데모나, 캐시오, 시종들 등장."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Good Michael, look you to the guard tonight.\nLet's teach ourselves that honourable stop,\nNot to outsport discretion.",
+     "ko": "마이클, 오늘 밤 경비를 잘 살피게.\n도를 넘지 않는 명예로운 절제를\n우리 스스로 지키도록 하세."
+    },
+    {
+     "dir": "Exeunt Othello, Desdemona and Attendants. Enter Iago.",
+     "ko": "오셀로, 데스데모나, 시종들 퇴장. 이아고 등장."
+    },
+    {
+     "s": "CASSIO",
+     "en": "Welcome, Iago. We must to the watch.",
+     "ko": "어서 오게, 이아고. 경비를 서러 가세."
+    },
+    {
+     "s": "IAGO",
+     "en": "Come, lieutenant, I have a stoup of wine; and here without are a brace of Cyprus gallants that would fain have a measure to the health of black Othello.",
+     "ko": "자, 부관님, 술이 한 동이 있습니다. 밖에 키프로스 젊은이 둘이 와 있는데, 검은 오셀로 장군의 건강을 빌며 한 잔 하고 싶어 합니다."
+    },
+    {
+     "s": "CASSIO",
+     "en": "Not tonight, good Iago. I have very poor and unhappy brains for drinking.",
+     "ko": "오늘 밤은 안 되네, 이아고. 나는 술에는 머리가 아주 약하고 형편없다네."
+    },
+    {
+     "s": "IAGO",
+     "en": "O, they are our friends; but one cup: I'll drink for you.",
+     "ko": "아이고, 다 우리 친구들인데요. 딱 한 잔만요. 나머지는 제가 대신 마시겠습니다."
+    },
+    {
+     "s": "CASSIO",
+     "en": "I'll do't; but it dislikes me.",
+     "ko": "그러지. 내키지는 않지만."
+    },
+    {
+     "dir": "Exit Cassio.",
+     "ko": "캐시오 퇴장."
+    },
+    {
+     "s": "IAGO",
+     "en": "If I can fasten but one cup upon him,\nWith that which he hath drunk tonight already,\nHe'll be as full of quarrel and offence\nAs my young mistress' dog.",
+     "ko": "한 잔만 더 먹이면\n오늘 밤 이미 마신 것과 합쳐져\n아가씨네 강아지처럼\n싸움 걸고 성질부리게 될 거다."
+    },
+    {
+     "dir": "Enter Cassio, Montano and Gentlemen, with wine.",
+     "ko": "캐시오, 몬타노, 신사들이 술을 들고 등장."
+    },
+    {
+     "s": "CASSIO",
+     "en": "'Fore God, they have given me a rouse already.",
+     "ko": "맙소사, 벌써 한 잔 가득 먹였구먼."
+    },
+    {
+     "s": "IAGO",
+     "en": "Some wine, ho!\nAnd let me the cannikin clink, clink,\nAnd let me the cannikin clink, clink:\nA soldier's a man,\nO, man's life's but a span,\nWhy then let a soldier drink.\nSome wine, boys!",
+     "ko": "술 가져와라!\n(노래한다) 잔을 부딪쳐라, 쨍, 쨍,\n잔을 부딪쳐라, 쨍, 쨍.\n군인도 사람이라네,\n사람의 한평생은 한 뼘뿐,\n그러니 군인이여, 마셔라.\n술 가져와라, 얘들아!"
+    },
+    {
+     "s": "CASSIO",
+     "en": "'Fore God, an excellent song.\nDo not think, gentlemen, I am drunk. This is my ancient, this is my right hand, and this is my left. I am not drunk now.",
+     "ko": "이야, 노래 한번 좋구나.\n여러분, 내가 취했다고 생각하지 마시오. 이 사람은 내 기수고, 이건 내 오른손, 이건 왼손이오. 나 지금 안 취했소."
+    },
+    {
+     "dir": "Exit Cassio. Iago whispers to Roderigo, who follows him out.",
+     "ko": "캐시오 퇴장. 이아고가 로데리고에게 귓속말을 하자 로데리고가 캐시오를 따라 나간다."
+    },
+    {
+     "dir": "Cries within. Enter Cassio, driving in Roderigo.",
+     "ko": "안에서 고함 소리. 캐시오가 로데리고를 쫓으며 등장."
+    },
+    {
+     "s": "CASSIO",
+     "en": "Zounds, you rogue, you rascal!",
+     "ko": "이런 제길, 이 악당, 이 망나니 놈!"
+    },
+    {
+     "s": "MONTANO",
+     "en": "What's the matter, lieutenant?",
+     "ko": "무슨 일이오, 부관?"
+    },
+    {
+     "s": "CASSIO",
+     "en": "A knave teach me my duty! I'll beat the knave into a twiggen bottle.",
+     "ko": "이런 놈이 내게 임무를 가르치겠다고! 이놈을 두들겨 패서 고리버들 술병 꼴로 만들어 주겠다."
+    },
+    {
+     "s": "RODERIGO",
+     "en": "Beat me?",
+     "ko": "나를 패겠다고?"
+    },
+    {
+     "s": "CASSIO",
+     "en": "Dost thou prate, rogue?",
+     "ko": "아직도 지껄이느냐, 이 악당아?"
+    },
+    {
+     "dir": "Striking Roderigo.",
+     "ko": "로데리고를 때린다."
+    },
+    {
+     "s": "MONTANO",
+     "en": "Nay, good lieutenant;\nI pray you, sir, hold your hand.",
+     "ko": "안 되오, 부관.\n제발 손을 멈추시오."
+    },
+    {
+     "s": "CASSIO",
+     "en": "Let me go, sir,\nOr I'll knock you o'er the mazard.",
+     "ko": "놓으시오,\n안 그러면 당신 대가리도 갈겨 주겠소."
+    },
+    {
+     "s": "MONTANO",
+     "en": "Come, come, you're drunk.",
+     "ko": "이보시오, 취했구려."
+    },
+    {
+     "s": "CASSIO",
+     "en": "Drunk?",
+     "ko": "취했다고?"
+    },
+    {
+     "dir": "They fight.",
+     "ko": "둘이 싸운다."
+    },
+    {
+     "s": "IAGO",
+     "en": "Away, I say! Go out and cry a mutiny.\nHelp, ho!—Lieutenant,—sir,—Montano,—sir:—\nHelp, masters! Here's a goodly watch indeed!",
+     "ko": "(로데리고에게 몰래) 가시오! 나가서 반란이 났다고 외치시오.\n(로데리고 퇴장) 사람 살려! 부관님! 몬타노 나리!\n도와주시오, 여러분! 경비 한번 훌륭하게 서는군!"
+    },
+    {
+     "dir": "A bell rings. Enter Othello and Attendants.",
+     "ko": "종이 울린다. 오셀로와 시종들 등장."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "What is the matter here?",
+     "ko": "여기서 무슨 일이냐?"
+    },
+    {
+     "s": "MONTANO",
+     "en": "Zounds, I bleed still, I am hurt to the death.",
+     "ko": "젠장, 피가 멎지 않소. 죽을 만큼 다쳤소."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Hold, for your lives!\nWhy, how now, ho! From whence ariseth this?\nAre we turn'd Turks, and to ourselves do that\nWhich heaven hath forbid the Ottomites?\nHonest Iago, that looks dead with grieving,\nSpeak, who began this? On thy love, I charge thee.",
+     "ko": "목숨이 아깝거든 멈춰라!\n이게 무슨 짓이냐! 어쩌다 이리 되었느냐?\n우리가 튀르크인이라도 되었느냐? 하늘이 튀르크에게 막아 준 짓을\n우리끼리 서로에게 하다니?\n슬픔으로 죽은 사람처럼 보이는 정직한 이아고,\n누가 시작했는지 말하라. 나를 아끼거든 말하라."
+    },
+    {
+     "s": "IAGO",
+     "en": "Touch me not so near.\nI had rather have this tongue cut from my mouth\nThan it should do offence to Michael Cassio.\nThere comes a fellow crying out for help,\nAnd Cassio following him with determin'd sword,\nBut men are men; the best sometimes forget",
+     "ko": "그렇게 다그치지 마십시오.\n마이클 캐시오에게 해가 될 말을 하느니\n차라리 이 혀를 잘라 버리겠습니다.\n어떤 녀석이 살려 달라고 외치며 달려왔고\n캐시오가 칼을 빼 들고 그를 뒤쫓아 왔습니다.\n그러나 사람은 사람이지요. 가장 훌륭한 사람도 때로는 자신을 잊습니다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "I know, Iago,\nThy honesty and love doth mince this matter,\nMaking it light to Cassio. Cassio, I love thee,\nBut never more be officer of mine.",
+     "ko": "알겠네, 이아고.\n자네의 정직함과 우정이 이 일을 줄여 말해\n캐시오의 죄를 가볍게 하는구먼. 캐시오, 나는 자네를 아끼지만\n이제 다시는 내 부하가 아닐세."
+    },
+    {
+     "dir": "Enter Desdemona, attended.",
+     "ko": "데스데모나, 시종을 거느리고 등장."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Come, Desdemona: 'tis the soldiers' life\nTo have their balmy slumbers wak'd with strife.",
+     "ko": "갑시다, 데스데모나. 단잠이 싸움 소리에 깨는 것,\n그게 군인의 삶이라오."
+    },
+    {
+     "dir": "Exeunt all but Iago and Cassio.",
+     "ko": "이아고와 캐시오만 남고 모두 퇴장."
+    },
+    {
+     "s": "IAGO",
+     "en": "What, are you hurt, lieutenant?",
+     "ko": "아니, 다치셨습니까, 부관님?"
+    },
+    {
+     "s": "CASSIO",
+     "en": "Ay, past all surgery.",
+     "ko": "그래, 어떤 의술로도 고칠 수 없게."
+    },
+    {
+     "s": "IAGO",
+     "en": "Marry, Heaven forbid!",
+     "ko": "아이고, 저런!"
+    },
+    {
+     "s": "CASSIO",
+     "en": "Reputation, reputation, reputation! O, I have lost my reputation! I have lost the immortal part of myself, and what remains is bestial. My reputation, Iago, my reputation!",
+     "ko": "명예, 명예, 명예! 아, 나는 명예를 잃었네! 나 자신의 죽지 않는 부분을 잃었고, 남은 건 짐승 같은 것뿐이야. 내 명예, 이아고, 내 명예!"
+    },
+    {
+     "s": "IAGO",
+     "en": "As I am an honest man, I thought you had received some bodily wound; there is more sense in that than in reputation. Reputation is an idle and most false imposition, oft got without merit and lost without deserving.",
+     "ko": "정직한 사람으로서 말씀드리지만, 저는 몸을 다치신 줄 알았습니다. 그게 명예보다 훨씬 더 아픈 거지요. 명예란 쓸데없고 아주 엉터리 같은 겉치레입니다. 공로 없이 얻기도 하고 잘못 없이 잃기도 하지요."
+    },
+    {
+     "s": "CASSIO",
+     "en": "O thou invisible spirit of wine, if thou hast no name to be known by, let us call thee devil!\nO God, that men should put an enemy in their mouths to steal away their brains!",
+     "ko": "오, 눈에 보이지 않는 술의 정령이여, 네게 붙일 이름이 없다면 너를 악마라 부르마!\n오, 하느님, 사람이 제 입속에 원수를 들여보내 제 머리를 훔쳐 가게 하다니!"
+    },
+    {
+     "s": "IAGO",
+     "en": "I'll tell you what you shall do. Our general's wife is now the general\nConfess yourself freely to her. Importune her help to put you in your place again.",
+     "ko": "어떻게 하실지 말씀드리지요. 지금은 장군의 부인이 바로 장군입니다.\n그분께 솔직히 털어놓으십시오. 자리를 되찾게 도와 달라고 간청하십시오."
+    },
+    {
+     "s": "CASSIO",
+     "en": "You advise me well.\nBetimes in the morning I will beseech the virtuous Desdemona to undertake for me\nGood night, honest Iago.",
+     "ko": "좋은 충고일세.\n내일 아침 일찍 정숙한 데스데모나 부인께 나를 도와 달라고 간청해 보겠네.\n잘 가게, 정직한 이아고."
+    },
+    {
+     "dir": "Exit Cassio.",
+     "ko": "캐시오 퇴장."
+    },
+    {
+     "s": "IAGO",
+     "en": "Divinity of hell!\nWhen devils will the blackest sins put on,\nThey do suggest at first with heavenly shows,\nAs I do now: for whiles this honest fool\nPlies Desdemona to repair his fortune,\nAnd she for him pleads strongly to the Moor,\nI'll pour this pestilence into his ear,\nThat she repeals him for her body's lust;\nAnd by how much she strives to do him good,\nShe shall undo her credit with the Moor.\nSo will I turn her virtue into pitch,\nAnd out of her own goodness make the net\nThat shall enmesh them all.",
+     "ko": "이것이 지옥의 신학이지!\n악마가 가장 시커먼 죄를 저지르려 할 때는\n처음에 천사 같은 모습으로 꾀어내는 법,\n지금 내가 그렇다. 이 정직한 바보가\n제 운을 되찾으려고 데스데모나에게 매달리고\n그녀가 그를 위해 무어에게 열심히 탄원하는 동안,\n나는 무어의 귀에 이 독을 부어 주리라.\n그녀가 정욕 때문에 그를 다시 불러들이려 한다고.\n그러면 그녀가 그를 도우려 애쓸수록\n무어의 믿음을 잃게 되겠지.\n이렇게 나는 그녀의 미덕을 시커먼 역청으로 바꾸고\n그녀의 선함으로 그물을 짜서\n그들 모두를 옭아매리라."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Reputation, reputation, reputation!",
+     "ko": "명예, 명예, 명예!",
+     "note": "체면과 평판을 목숨처럼 여기는 캐시오의 절규. 정작 평판을 비웃는 이아고는 나중에 오셀로 앞에서 정반대로 '좋은 이름'을 찬양한다."
+    },
+    {
+     "en": "put an enemy in their mouths to steal away their brains",
+     "ko": "입속에 원수를 들여보내 머리를 훔쳐 가게 하다",
+     "note": "술을 '원수'에 견준 유명한 표현. 술에 취해 이성을 잃는 어리석음을 꼬집는다."
+    },
+    {
+     "en": "Honest Iago",
+     "ko": "정직한 이아고",
+     "note": "honest는 이 극에서 가장 자주 되풀이되는 반어적인 말이다. 모두가 이아고를 '정직하다'고 부르지만 관객만은 진실을 안다."
+    },
+    {
+     "en": "Divinity of hell!",
+     "ko": "지옥의 신학이여!",
+     "note": "악마가 처음에는 천사의 얼굴로 다가온다는 생각. 이아고는 스스로를 악마와 같은 방식으로 일하는 자라고 인정한다."
+    },
+    {
+     "en": "turn her virtue into pitch",
+     "ko": "그녀의 미덕을 역청으로 바꾸다",
+     "note": "pitch는 시커먼 역청(타르). 흰 미덕을 검은 오점으로 바꾸겠다는, 이아고 계획의 핵심을 담은 대사다."
+    },
+    {
+     "en": "'Fore God / Zounds",
+     "ko": "맙소사 / 젠장",
+     "note": "'Fore God = Before God. 둘 다 술자리나 싸움에서 튀어나오는 거친 감탄사다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 3,
+   "place": "Cyprus. The garden of the castle.",
+   "place_ko": "키프로스, 성의 정원",
+   "summary": "데스데모나는 캐시오를 위해 남편에게 간청하겠다고 약속한다. 이아고는 의미심장한 말과 침묵으로 오셀로의 마음에 의심을 심고, 에밀리아가 주운 손수건을 손에 넣는다. 질투에 사로잡힌 오셀로는 '눈으로 볼 증거'를 요구하다가, 결국 이아고와 함께 복수를 맹세한다.",
+   "lines": [
+    {
+     "nar": "Next morning, Cassio comes to Desdemona, just as Iago advised.",
+     "ko": "이튿날 아침, 캐시오는 이아고가 일러 준 대로 데스데모나를 찾아온다."
+    },
+    {
+     "dir": "Enter Desdemona, Cassio and Emilia.",
+     "ko": "데스데모나, 캐시오, 에밀리아 등장."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Be thou assured, good Cassio, I will do\nAll my abilities in thy behalf.\nTherefore be merry, Cassio,\nFor thy solicitor shall rather die\nThan give thy cause away.",
+     "ko": "안심하세요, 캐시오. 당신을 위해\n제가 할 수 있는 건 다 할게요.\n그러니 기운 내세요, 캐시오.\n당신을 변호하는 저는 당신 일을 포기하느니\n차라리 죽을 테니까요."
+    },
+    {
+     "dir": "Enter Othello and Iago, at a distance.",
+     "ko": "오셀로와 이아고, 멀찍이 등장."
+    },
+    {
+     "s": "EMILIA",
+     "en": "Madam, here comes my lord.",
+     "ko": "마님, 나리께서 오십니다."
+    },
+    {
+     "dir": "Exit Cassio.",
+     "ko": "캐시오 퇴장."
+    },
+    {
+     "s": "IAGO",
+     "en": "Ha, I like not that.",
+     "ko": "흠, 저건 마음에 들지 않는군."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "What dost thou say?",
+     "ko": "뭐라고 했나?"
+    },
+    {
+     "s": "IAGO",
+     "en": "Nothing, my lord; or if—I know not what.",
+     "ko": "아무것도 아닙니다, 장군님. 혹시나…… 아니, 모르겠습니다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Was not that Cassio parted from my wife?",
+     "ko": "방금 내 아내 곁을 떠난 게 캐시오 아닌가?"
+    },
+    {
+     "s": "IAGO",
+     "en": "Cassio, my lord? No, sure, I cannot think it,\nThat he would steal away so guilty-like,\nSeeing you coming.",
+     "ko": "캐시오요, 장군님? 아니, 설마요.\n장군님이 오시는 걸 보고\n죄지은 사람처럼 몰래 빠져나갈 리가요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "I do believe 'twas he.",
+     "ko": "그 사람이었던 것 같네."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "How now, my lord?\nI have been talking with a suitor here,\nA man that languishes in your displeasure.\nWhy, your lieutenant, Cassio. Good my lord,\nI prithee call him back.",
+     "ko": "어머, 여보?\n방금 여기서 청원하는 사람과 이야기했어요.\n당신의 노여움 때문에 시들어 가는 사람이죠.\n당신의 부관 캐시오 말이에요. 여보,\n제발 그를 다시 불러 주세요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Not now, sweet Desdemon, some other time.",
+     "ko": "지금은 말고, 사랑하는 데스데모나, 다음에 합시다."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Why then tomorrow night, or Tuesday morn,\nOn Tuesday noon, or night; on Wednesday morn.\nI prithee name the time, but let it not\nExceed three days.",
+     "ko": "그럼 내일 밤이나 화요일 아침,\n화요일 낮이나 밤, 아니면 수요일 아침에요.\n언제인지 정해 주세요. 하지만\n사흘은 넘기지 마세요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Prithee no more. Let him come when he will;\nI will deny thee nothing.\nWhereon, I do beseech thee, grant me this,\nTo leave me but a little to myself.",
+     "ko": "제발 그만하오. 오고 싶을 때 오라고 하오.\n당신 청이라면 무엇이든 들어주겠소.\n그러니 부탁이오, 당신도 내 청을 들어주오.\n잠시만 나를 혼자 있게 해 주오."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Shall I deny you? No, farewell, my lord.\nEmilia, come. Be as your fancies teach you.\nWhate'er you be, I am obedient.",
+     "ko": "제가 거절하겠어요? 아니에요. 그럼 이따 봬요, 여보.\n에밀리아, 가자. 당신 마음 내키는 대로 하세요.\n당신이 어떻든 저는 따를게요."
+    },
+    {
+     "dir": "Exeunt Desdemona and Emilia.",
+     "ko": "데스데모나와 에밀리아 퇴장."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Excellent wretch! Perdition catch my soul,\nBut I do love thee! And when I love thee not,\nChaos is come again.",
+     "ko": "사랑스러운 사람! 내가 당신을 사랑하지 않는다면\n내 영혼이 지옥에 떨어져도 좋소! 내가 당신을 사랑하지 않게 되는 날,\n세상은 다시 혼돈으로 돌아가리라."
+    },
+    {
+     "s": "IAGO",
+     "en": "Did Michael Cassio, when you woo'd my lady,\nKnow of your love?",
+     "ko": "장군님이 마님께 구애하실 때\n마이클 캐시오도 그 사랑을 알았습니까?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "He did, from first to last. Why dost thou ask?",
+     "ko": "처음부터 끝까지 알았지. 왜 묻나?"
+    },
+    {
+     "s": "IAGO",
+     "en": "I did not think he had been acquainted with her.",
+     "ko": "그가 마님과 아는 사이인 줄은 몰랐습니다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "O yes, and went between us very oft.",
+     "ko": "알다마다. 우리 사이를 자주 오가며 말을 전해 주었지."
+    },
+    {
+     "s": "IAGO",
+     "en": "Indeed?",
+     "ko": "그래요?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Indeed? Ay, indeed. Discern'st thou aught in that?\nIs he not honest?",
+     "ko": "그래요? 그래, 그렇다네. 거기서 뭘 알아챘나?\n그가 정직하지 않단 말인가?"
+    },
+    {
+     "s": "IAGO",
+     "en": "Honest, my lord?",
+     "ko": "정직하냐고요, 장군님?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Honest? ay, honest.",
+     "ko": "정직하냐고? 그래, 정직하냐고."
+    },
+    {
+     "s": "IAGO",
+     "en": "My lord, for aught I know.",
+     "ko": "장군님, 제가 아는 한은요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "What dost thou think?",
+     "ko": "자네 생각은 어떤가?"
+    },
+    {
+     "s": "IAGO",
+     "en": "Think, my lord?",
+     "ko": "제 생각이요, 장군님?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Think, my lord? By heaven, he echoes me,\nAs if there were some monster in his thought\nToo hideous to be shown. Thou dost mean something.\nif thou dost love me,\nShow me thy thought.",
+     "ko": "'제 생각이요, 장군님?' 맙소사, 메아리처럼 내 말만 되받는구나.\n마치 머릿속에 너무 끔찍해서\n보여 줄 수 없는 괴물이라도 있는 것처럼. 자네 무슨 뜻이 있지?\n나를 아낀다면\n자네 생각을 보여 주게."
+    },
+    {
+     "s": "IAGO",
+     "en": "Good name in man and woman, dear my lord,\nIs the immediate jewel of their souls.\nWho steals my purse steals trash. 'Tis something, nothing;\n'Twas mine, 'tis his, and has been slave to thousands.\nBut he that filches from me my good name\nRobs me of that which not enriches him\nAnd makes me poor indeed.",
+     "ko": "장군님, 남자든 여자든 좋은 이름이야말로\n영혼의 가장 소중한 보석입니다.\n제 지갑을 훔치는 자는 쓰레기를 훔치는 것이지요. 돈은 있으나 마나 한 것,\n제 것이었다가 남의 것이 되고, 수천 사람의 종노릇을 해 왔습니다.\n그러나 제 좋은 이름을 훔쳐 가는 자는\n저에게서 자기는 조금도 부자로 만들지 못하는 것을 빼앗아\n저만 참으로 가난하게 만듭니다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "By heaven, I'll know thy thoughts.",
+     "ko": "하늘에 맹세코, 자네 생각을 알아야겠네."
+    },
+    {
+     "s": "IAGO",
+     "en": "O, beware, my lord, of jealousy;\nIt is the green-ey'd monster which doth mock\nThe meat it feeds on. That cuckold lives in bliss\nWho, certain of his fate, loves not his wronger;\nBut O, what damned minutes tells he o'er\nWho dotes, yet doubts, suspects, yet strongly loves!",
+     "ko": "오, 장군님, 질투를 조심하십시오.\n질투는 초록 눈의 괴물이라 제가 먹는 먹이를\n조롱합니다. 아내에게 배신당한 남편이라도\n제 처지를 확실히 알고 배신자를 사랑하지 않는다면 차라리 행복합니다.\n그러나 오, 사랑에 빠져 있으면서도 의심하고,\n의심하면서도 깊이 사랑하는 자는 얼마나 지옥 같은 순간들을 세어야 하는지!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "O misery!\nWhy, why is this?\nThink'st thou I'd make a life of jealousy,\nTo follow still the changes of the moon\nWith fresh suspicions? No. To be once in doubt\nIs once to be resolv'd\nFor she had eyes, and chose me. No, Iago,\nI'll see before I doubt; when I doubt, prove;\nAnd on the proof, there is no more but this:\nAway at once with love or jealousy!",
+     "ko": "오, 비참하구나!\n왜, 왜 그런 말을 하나?\n내가 달이 바뀔 때마다\n새로운 의심을 품으며\n질투 속에 살 거라고 생각하나? 아닐세. 한번 의심이 들면\n그 자리에서 결판을 낼 걸세.\n그녀는 눈이 있었고, 나를 골랐네. 아니, 이아고,\n나는 의심하기 전에 보겠네. 의심이 들면 증명하겠네.\n그리고 증명이 되면 할 일은 하나뿐,\n사랑이든 질투든 단번에 끝내는 것이지!"
+    },
+    {
+     "s": "IAGO",
+     "en": "She did deceive her father, marrying you;\nAnd when she seem'd to shake and fear your looks,\nShe loved them most.",
+     "ko": "부인은 장군님과 결혼하면서 아버지를 속였습니다.\n장군님의 얼굴을 두려워하며 떠는 듯 보일 때\n오히려 가장 사랑했지요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Leave me, Iago.",
+     "ko": "혼자 있게 해 주게, 이아고."
+    },
+    {
+     "dir": "Exit Iago.",
+     "ko": "이아고 퇴장."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Why did I marry? This honest creature doubtless\nSees and knows more, much more, than he unfolds.\nThis fellow's of exceeding honesty,\nHaply, for I am black,\nAnd have not those soft parts of conversation\nThat chamberers have, or for I am declin'd\nInto the vale of years,—yet that's not much—\nShe's gone, I am abus'd, and my relief\nMust be to loathe her.\nDesdemona comes.\nIf she be false, O, then heaven mocks itself!\nI'll not believe't.",
+     "ko": "내가 왜 결혼했던가? 저 정직한 사람은 틀림없이\n털어놓은 것보다 훨씬, 훨씬 더 많이 보고 알고 있다.\n저 친구는 누구보다 정직하니까.\n어쩌면 내가 검고,\n귀부인 방을 드나드는 한량들처럼\n부드럽게 말할 줄 몰라서, 아니면 내가\n나이의 골짜기로 접어들어서, 그래 봐야 대단한 나이도 아니지만,\n그녀는 떠났고 나는 속았다. 이제 나를 구할 길은\n그녀를 미워하는 것뿐.\n데스데모나가 온다.\n그녀가 부정하다면, 오, 하늘이 스스로를 조롱하는 것이다!\n믿지 않으리라."
+    },
+    {
+     "dir": "Enter Desdemona and Emilia.",
+     "ko": "데스데모나와 에밀리아 등장."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Why do you speak so faintly?\nAre you not well?",
+     "ko": "왜 그렇게 힘없이 말씀하세요?\n어디 편찮으세요?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "I have a pain upon my forehead here.",
+     "ko": "이마가 좀 아프오."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Let me but bind it hard, within this hour\nIt will be well.",
+     "ko": "제가 단단히 동여매 드릴게요. 한 시간도 안 돼\n나으실 거예요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Your napkin is too little;\nLet it alone. Come, I'll go in with you.",
+     "ko": "당신 손수건은 너무 작소.\n(손수건을 밀어내자 데스데모나가 떨어뜨린다) 그냥 두오. 자, 함께 들어갑시다."
+    },
+    {
+     "dir": "Exeunt Othello and Desdemona. The handkerchief lies on the ground.",
+     "ko": "오셀로와 데스데모나 퇴장. 손수건이 바닥에 떨어져 있다."
+    },
+    {
+     "s": "EMILIA",
+     "en": "I am glad I have found this napkin;\nThis was her first remembrance from the Moor.\nMy wayward husband hath a hundred times\nWoo'd me to steal it.",
+     "ko": "이 손수건을 주워서 다행이야.\n무어 나리가 마님께 처음 준 정표지.\n심술궂은 우리 남편이 이걸 훔쳐 오라고\n백 번은 졸랐어."
+    },
+    {
+     "dir": "Enter Iago.",
+     "ko": "이아고 등장."
+    },
+    {
+     "s": "EMILIA",
+     "en": "What will you give me now\nFor that same handkerchief?",
+     "ko": "이제 그 손수건을 드리면\n뭘 주실래요?"
+    },
+    {
+     "s": "IAGO",
+     "en": "What handkerchief?",
+     "ko": "무슨 손수건?"
+    },
+    {
+     "s": "EMILIA",
+     "en": "Why, that the Moor first gave to Desdemona,\nThat which so often you did bid me steal.",
+     "ko": "무어 나리가 데스데모나 마님께 처음 준 것,\n당신이 그렇게 훔쳐 오라고 했던 거요."
+    },
+    {
+     "s": "IAGO",
+     "en": "A good wench, give it me.",
+     "ko": "착하기도 하지. 이리 주오."
+    },
+    {
+     "dir": "Snatching it.",
+     "ko": "손수건을 낚아챈다."
+    },
+    {
+     "s": "IAGO",
+     "en": "Be not acknown on't, I have use for it.\nGo, leave me.",
+     "ko": "모르는 척하오. 쓸 데가 있소.\n가 보시오."
+    },
+    {
+     "dir": "Exit Emilia.",
+     "ko": "에밀리아 퇴장."
+    },
+    {
+     "s": "IAGO",
+     "en": "I will in Cassio's lodging lose this napkin,\nAnd let him find it. Trifles light as air\nAre to the jealous confirmations strong\nAs proofs of holy writ. This may do something.\nLook, where he comes. Not poppy, nor mandragora,\nNor all the drowsy syrups of the world,\nShall ever medicine thee to that sweet sleep\nWhich thou ow'dst yesterday.",
+     "ko": "이 손수건을 캐시오의 숙소에 슬쩍 떨어뜨려\n그가 줍게 해야지. 공기처럼 가벼운 하찮은 것도\n질투에 빠진 자에게는\n성경 말씀만큼 확실한 증거가 되는 법. 이게 한몫하겠군.\n저기 오는군. 양귀비도, 맨드레이크도,\n세상의 어떤 잠 오는 약도\n어제까지 네가 누리던 그 달콤한 잠을\n다시는 가져다주지 못하리라."
+    },
+    {
+     "dir": "Enter Othello.",
+     "ko": "오셀로 등장."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Avaunt! be gone! Thou hast set me on the rack.\nI swear 'tis better to be much abus'd\nThan but to know't a little.",
+     "ko": "물러가라! 꺼져라! 네가 나를 고문대에 올려놓았다.\n맹세코, 조금 아는 것보다\n차라리 실컷 속는 편이 낫다."
+    },
+    {
+     "s": "IAGO",
+     "en": "I am sorry to hear this.",
+     "ko": "그런 말씀을 들으니 마음이 아픕니다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "O, now, for ever\nFarewell the tranquil mind! Farewell content!\nFarewell the plumed troops and the big wars\nThat make ambition virtue! O, farewell,\nFarewell the neighing steed and the shrill trump,\nThe spirit-stirring drum, the ear-piercing fife,\nThe royal banner, and all quality,\nPride, pomp, and circumstance of glorious war!\nFarewell! Othello's occupation's gone!",
+     "ko": "오, 이제 영원히\n잘 있거라, 평온한 마음이여! 잘 있거라, 만족이여!\n잘 있거라, 깃털 장식 단 군대여, 야망을 미덕으로 만드는\n큰 전쟁이여! 오, 잘 있거라,\n잘 있거라, 히힝 우는 군마와 날카로운 나팔,\n가슴 뛰게 하는 북과 귀를 찌르는 피리,\n임금의 깃발과 영광스러운 전쟁의\n온갖 자랑과 위엄과 화려한 의식이여!\n잘 있거라! 오셀로의 할 일은 끝났다!"
+    },
+    {
+     "s": "IAGO",
+     "en": "Is't possible, my lord?",
+     "ko": "어찌 이러십니까, 장군님?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Villain, be sure thou prove my love a whore;\nBe sure of it. Give me the ocular proof,\nOr, by the worth of man's eternal soul,\nThou hadst been better have been born a dog\nThan answer my wak'd wrath.\nGive me a living reason she's disloyal.",
+     "ko": "악당아, 내 사랑이 부정한 여자라는 걸 반드시 증명해라.\n반드시 해라. 내 눈으로 볼 수 있는 증거를 내놔라.\n그러지 못하면, 사람의 영원한 영혼을 걸고 말하건대,\n깨어난 내 분노를 받느니\n차라리 개로 태어나는 게 나았을 것이다.\n그녀가 부정하다는 생생한 이유를 대라."
+    },
+    {
+     "s": "IAGO",
+     "en": "I lay with Cassio lately,\nThere are a kind of men so loose of soul,\nThat in their sleeps will mutter their affairs.\nOne of this kind is Cassio:\nIn sleep I heard him say, “Sweet Desdemona,\nLet us be wary, let us hide our loves;”\nCried “Cursed fate that gave thee to the Moor!”",
+     "ko": "얼마 전 캐시오와 한방에서 잤습니다.\n세상에는 마음이 헤픈 사람들이 있어서\n잠결에 제 비밀을 중얼거리지요.\n캐시오가 바로 그런 사람입니다.\n잠결에 그가 '사랑하는 데스데모나,\n조심합시다. 우리 사랑을 숨깁시다'라고 하더니\n'당신을 무어에게 준 저주받을 운명이여!' 하고 외치더군요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "O monstrous! monstrous!",
+     "ko": "오, 끔찍하다! 끔찍해!"
+    },
+    {
+     "s": "IAGO",
+     "en": "Nay, this was but his dream.\nTell me but this,\nHave you not sometimes seen a handkerchief\nSpotted with strawberries in your wife's hand?",
+     "ko": "아니, 그저 꿈일 뿐이었습니다.\n이것만 말씀해 주십시오.\n딸기 무늬가 수놓인 손수건을\n부인 손에서 보신 적이 없으십니까?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "I gave her such a one, 'twas my first gift.",
+     "ko": "내가 그런 걸 주었지. 내 첫 선물이었네."
+    },
+    {
+     "s": "IAGO",
+     "en": "I know not that: but such a handkerchief\n(I am sure it was your wife's) did I today\nSee Cassio wipe his beard with.",
+     "ko": "그건 몰랐습니다만, 그런 손수건으로,\n분명 부인의 것이었는데, 오늘\n캐시오가 수염을 닦는 걸 보았습니다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "O, that the slave had forty thousand lives!\nOne is too poor, too weak for my revenge!\nNow do I see 'tis true. Look here, Iago;\nAll my fond love thus do I blow to heaven.\n'Tis gone.\nArise, black vengeance, from thy hollow hell!",
+     "ko": "오, 그놈에게 목숨이 사만 개라도 있었으면!\n하나로는 내 복수에 너무 모자라고 약하다!\n이제 사실임을 알겠다. 보아라, 이아고.\n내 어리석은 사랑을 이렇게 하늘로 불어 날려 보낸다.\n사라졌다.\n일어나라, 시커먼 복수여, 텅 빈 지옥에서!"
+    },
+    {
+     "s": "IAGO",
+     "en": "Patience, I say. Your mind perhaps may change.",
+     "ko": "참으십시오. 마음이 바뀌실지도 모릅니다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Never, Iago. Like to the Pontic Sea,\nWhose icy current and compulsive course\nNe'er feels retiring ebb, but keeps due on\nTo the Propontic and the Hellespont;\nEven so my bloody thoughts, with violent pace\nShall ne'er look back, ne'er ebb to humble love,\nTill that a capable and wide revenge\nSwallow them up. Now by yond marble heaven,\nIn the due reverence of a sacred vow\nI here engage my words.",
+     "ko": "절대로, 이아고. 흑해의 차가운 물살이\n썰물 한번 없이 거침없이\n마르마라 바다와 헬레스폰토스로\n줄곧 흘러가듯이,\n내 피비린내 나는 생각도 사납게 내달려\n뒤돌아보지도, 겸손한 사랑으로 물러나지도 않으리라.\n크고 넉넉한 복수가\n그것을 삼켜 버릴 때까지. 이제 저 대리석 같은 하늘에 걸고,\n(무릎을 꿇는다) 거룩한 맹세의 마땅한 경건함으로\n여기 내 말을 바친다."
+    },
+    {
+     "s": "IAGO",
+     "en": "Do not rise yet.\nWitness, you ever-burning lights above,\nWitness that here Iago doth give up\nThe execution of his wit, hands, heart,\nTo wrong'd Othello's service!",
+     "ko": "아직 일어나지 마십시오. (무릎을 꿇는다)\n증인이 되어 다오, 영원히 타오르는 저 위의 별들이여,\n이 이아고가 머리와 손과 마음을 다해\n억울한 일을 당한 오셀로를 섬기겠노라\n맹세하는 것을 보아 다오!"
+    },
+    {
+     "dir": "They rise.",
+     "ko": "둘이 일어선다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Within these three days let me hear thee say\nThat Cassio's not alive.",
+     "ko": "사흘 안에 캐시오가 살아 있지 않다는\n말을 자네 입으로 듣게 해 주게."
+    },
+    {
+     "s": "IAGO",
+     "en": "My friend is dead. 'Tis done at your request.\nBut let her live.",
+     "ko": "제 친구는 이제 죽은 목숨입니다. 명하신 대로 하겠습니다.\n하지만 부인은 살려 두십시오."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Damn her, lewd minx! O, damn her, damn her!\nCome, go with me apart, I will withdraw\nTo furnish me with some swift means of death\nFor the fair devil. Now art thou my lieutenant.",
+     "ko": "저주받아라, 음탕한 계집! 오, 저주받아라, 저주받아라!\n자, 따로 가세. 나는 물러가서\n저 아름다운 악마를 재빨리 죽일 방법을\n마련하겠네. 이제 자네가 내 부관일세."
+    },
+    {
+     "s": "IAGO",
+     "en": "I am your own for ever.",
+     "ko": "저는 영원히 장군님의 것입니다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "the green-ey'd monster",
+     "ko": "초록 눈의 괴물",
+     "note": "질투를 가리키는 가장 유명한 표현. 지금도 영어에서 'green with envy', 'the green-eyed monster'라는 말로 질투를 나타낸다."
+    },
+    {
+     "en": "Who steals my purse steals trash",
+     "ko": "내 지갑을 훔치는 자는 쓰레기를 훔치는 것",
+     "note": "돈보다 '좋은 이름(평판)'이 소중하다는 격언처럼 인용되는 대사. 2막에서 평판을 비웃던 이아고가 하는 말이라 더욱 위선적이다."
+    },
+    {
+     "en": "Think, my lord?",
+     "ko": "제 생각이요, 장군님?",
+     "note": "이아고는 오셀로의 말을 메아리처럼 되받기만 하며 무언가 숨기는 척한다. 직접 거짓말을 하지 않고 의심을 키우는 교묘한 수법이다."
+    },
+    {
+     "en": "Give me the ocular proof",
+     "ko": "눈으로 볼 증거를 내놓아라",
+     "note": "ocular는 '눈의'. 증거를 요구하지만 정작 오셀로가 받는 것은 꿈 이야기와 손수건뿐이다."
+    },
+    {
+     "en": "Trifles light as air / Are to the jealous confirmations strong / As proofs of holy writ.",
+     "ko": "공기처럼 가벼운 하찮은 것도 질투하는 자에게는 성경만큼 확실한 증거가 된다.",
+     "note": "holy writ는 '성경'. 질투의 심리를 꿰뚫는 명구로 자주 인용된다."
+    },
+    {
+     "en": "Othello's occupation's gone!",
+     "ko": "오셀로의 할 일은 끝났다!",
+     "note": "아내에 대한 믿음이 무너지자 군인으로서의 자부심과 삶의 의미까지 사라졌다고 느끼는 절규. 'pomp and circumstance(장엄한 의식)'라는 말도 이 대사에서 나왔다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 4,
+   "place": "Cyprus. Before the castle.",
+   "place_ko": "키프로스, 성 앞",
+   "summary": "오셀로는 데스데모나에게 손수건을 보여 달라고 다그치고, 그 손수건에 마법이 깃들어 있다고 말한다. 영문을 모르는 데스데모나는 캐시오 이야기만 꺼내 오셀로의 화를 돋운다. 한편 캐시오는 자기 방에서 주운 손수건을 연인 비앙카에게 건넨다.",
+   "lines": [
+    {
+     "dir": "Enter Desdemona and Emilia.",
+     "ko": "데스데모나와 에밀리아 등장."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Where should I lose that handkerchief, Emilia?",
+     "ko": "에밀리아, 그 손수건을 어디서 잃어버렸을까?"
+    },
+    {
+     "s": "EMILIA",
+     "en": "I know not, madam.\nIs he not jealous?",
+     "ko": "모르겠어요, 마님.\n나리께서는 질투를 안 하시나요?"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Who, he? I think the sun where he was born\nDrew all such humours from him.",
+     "ko": "누구, 그분이? 그분이 태어난 곳의 태양이\n그런 기질은 모두 빨아들였을 거야."
+    },
+    {
+     "dir": "Enter Othello.",
+     "ko": "오셀로 등장."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "I have sent to bid Cassio come speak with you.",
+     "ko": "캐시오에게 와서 당신과 이야기하라고 사람을 보냈어요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "I have a salt and sorry rheum offends me.\nLend me thy handkerchief.",
+     "ko": "짜고 고약한 콧물이 나서 괴롭구려.\n손수건 좀 빌려주오."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Here, my lord.",
+     "ko": "여기 있어요, 여보."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "That which I gave you.",
+     "ko": "내가 준 것 말이오."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "I have it not about me.",
+     "ko": "지금 갖고 있지 않아요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Not?",
+     "ko": "없다고?"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "No, faith, my lord.",
+     "ko": "정말 없어요, 여보."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "That is a fault. That handkerchief\nDid an Egyptian to my mother give.\nTo lose't or give't away were such perdition\nAs nothing else could match.\n'Tis true. There's magic in the web of it.",
+     "ko": "그건 잘못이오. 그 손수건은\n어느 이집트 여인이 내 어머니께 준 것이오.\n그걸 잃어버리거나 남에게 주는 것은\n그 무엇과도 견줄 수 없는 파멸이오.\n정말이오. 그 천에는 마법이 깃들어 있소."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Then would to God that I had never seen 't!",
+     "ko": "그렇다면 차라리 그걸 보지 말았더라면!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Is't lost? is't gone? speak, is it out of the way?",
+     "ko": "잃어버렸소? 없어졌소? 말해 보오, 어디로 갔소?"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "It is not lost, but what and if it were?",
+     "ko": "잃어버리지 않았어요. 하지만 잃어버렸다면 어쩌시려고요?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Fetch't, let me see 't.",
+     "ko": "가져와서 보여 주오."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Why, so I can, sir, but I will not now.\nThis is a trick to put me from my suit.\nPray you, let Cassio be receiv'd again.",
+     "ko": "그럴 수는 있지만 지금은 싫어요.\n제 부탁을 피하시려는 꾀시죠?\n제발 캐시오를 다시 받아 주세요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Fetch me the handkerchief! My mind misgives.",
+     "ko": "손수건을 가져와! 불길한 생각이 드는구나."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Come, come.\nYou'll never meet a more sufficient man.",
+     "ko": "자, 자.\n그보다 더 유능한 사람은 만나지 못하실 거예요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "The handkerchief!",
+     "ko": "손수건!"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "I pray, talk me of Cassio.",
+     "ko": "제발 캐시오 이야기를 해요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "The handkerchief!",
+     "ko": "손수건!"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "In sooth, you are to blame.",
+     "ko": "정말이지, 당신이 잘못하시는 거예요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Away!",
+     "ko": "저리 비켜!"
+    },
+    {
+     "dir": "Exit Othello.",
+     "ko": "오셀로 퇴장."
+    },
+    {
+     "s": "EMILIA",
+     "en": "Is not this man jealous?",
+     "ko": "이래도 질투하시는 게 아니라고요?"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "I ne'er saw this before.\nAlas the day, I never gave him cause!",
+     "ko": "이런 모습은 처음 봐.\n아, 어쩌면 좋아. 나는 그럴 빌미를 준 적이 없는데!"
+    },
+    {
+     "s": "EMILIA",
+     "en": "But jealous souls will not be answer'd so;\nThey are not ever jealous for the cause,\nBut jealous for they are jealous: 'tis a monster\nBegot upon itself, born on itself.",
+     "ko": "하지만 질투하는 사람은 그런 말로는 수긍하지 않아요.\n까닭이 있어서 질투하는 게 아니라\n질투하니까 질투하는 거예요. 질투는\n스스로 잉태해서 스스로 태어나는 괴물이에요."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Heaven keep that monster from Othello's mind!",
+     "ko": "하늘이시여, 그 괴물이 오셀로의 마음에 들지 않게 해 주소서!"
+    },
+    {
+     "s": "EMILIA",
+     "en": "Lady, amen.",
+     "ko": "마님, 아멘."
+    },
+    {
+     "dir": "Exeunt Desdemona and Emilia. Enter Cassio, then Bianca.",
+     "ko": "데스데모나와 에밀리아 퇴장. 캐시오 등장, 이어 비앙카 등장."
+    },
+    {
+     "s": "CASSIO",
+     "en": "How is it with you, my most fair Bianca?\nSweet Bianca,\nTake me this work out.",
+     "ko": "잘 지냈소, 아름다운 비앙카?\n(데스데모나의 손수건을 건네며) 비앙카,\n이 수 무늬를 그대로 떠 주오."
+    },
+    {
+     "s": "BIANCA",
+     "en": "O Cassio, whence came this?\nThis is some token from a newer friend.",
+     "ko": "어머, 캐시오, 이거 어디서 났어요?\n새로 생긴 여자가 준 정표로군요."
+    },
+    {
+     "s": "CASSIO",
+     "en": "I know not neither. I found it in my chamber.\nI like the work well.",
+     "ko": "나도 모르오. 내 방에서 주웠소.\n수가 마음에 들어서 그러오."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "There's magic in the web of it.",
+     "ko": "그 천에는 마법이 깃들어 있다.",
+     "note": "web은 '짜인 천'. 1막에서 마법을 썼다는 누명을 벗었던 오셀로가, 이제는 손수건의 마법을 진지하게 믿는 모습이 대조된다."
+    },
+    {
+     "en": "The handkerchief!",
+     "ko": "손수건!",
+     "note": "같은 말을 세 번 되풀이하며 데스데모나의 '캐시오' 이야기와 엇갈리는 장면. 두 사람이 전혀 다른 이야기를 하고 있다는 비극적 아이러니가 드러난다."
+    },
+    {
+     "en": "jealous for they are jealous",
+     "ko": "질투하니까 질투한다",
+     "note": "for = because. 질투에는 까닭이 필요 없다는 에밀리아의 통찰. 3막 3장의 '초록 눈의 괴물'과 짝을 이루는 대사다."
+    },
+    {
+     "en": "would to God that I had never seen 't",
+     "ko": "차라리 그걸 보지 말았더라면",
+     "note": "would to God = I wish(~라면 좋을 텐데). 소원이나 후회를 나타내는 옛 표현이다."
+    },
+    {
+     "en": "Take me this work out.",
+     "ko": "이 무늬를 그대로 떠 주오.",
+     "note": "take out은 '수놓은 무늬를 베껴 뜨다'. me는 '나를 위해'라는 뜻으로 덧붙는 옛 영어의 용법(ethical dative)이다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 1,
+   "place": "Cyprus. Before the castle.",
+   "place_ko": "키프로스, 성 앞",
+   "summary": "이아고의 거짓말에 오셀로는 정신을 잃고 쓰러진다. 숨어서 엿보던 오셀로는 캐시오가 비앙카 이야기를 하며 웃는 것을 자기 아내 이야기로 오해하고, 비앙카가 들고 온 손수건을 보고 아내를 죽이기로 결심한다. 베네치아에서 온 로도비코 앞에서 오셀로는 데스데모나를 때린다.",
+   "lines": [
+    {
+     "nar": "Iago pours more lies into Othello's ears, until Othello falls down in a fit. When he wakes, Iago hides him where he can watch Cassio.",
+     "ko": "이아고가 오셀로의 귀에 거짓말을 더 쏟아붓자 오셀로는 발작을 일으켜 쓰러진다. 그가 깨어나자 이아고는 캐시오를 엿볼 수 있는 곳에 그를 숨긴다."
+    },
+    {
+     "dir": "Enter Othello and Iago.",
+     "ko": "오셀로와 이아고 등장."
+    },
+    {
+     "s": "IAGO",
+     "en": "Do but encave yourself,\nAnd mark the fleers, the gibes, and notable scorns,\nThat dwell in every region of his face",
+     "ko": "숨어 계시기만 하십시오.\n그리고 그자의 얼굴 구석구석에 떠오르는\n비웃음과 조롱과 멸시를 잘 보십시오."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "I will be found most cunning in my patience;\nBut,—dost thou hear?—most bloody.",
+     "ko": "나는 아주 교활하게 참겠네.\n하지만, 듣고 있나? 아주 잔인하게."
+    },
+    {
+     "dir": "Othello withdraws.",
+     "ko": "오셀로가 몸을 숨긴다."
+    },
+    {
+     "dir": "Enter Cassio.",
+     "ko": "캐시오 등장."
+    },
+    {
+     "s": "IAGO",
+     "en": "Now, if this suit lay in Bianca's power,\nHow quickly should you speed!",
+     "ko": "(목소리를 낮추어) 만일 이 청이 비앙카 손에 달려 있다면\n얼마나 빨리 이루어지겠습니까!"
+    },
+    {
+     "s": "CASSIO",
+     "en": "Alas, poor caitiff!",
+     "ko": "아이고, 불쌍한 것!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Look how he laughs already!",
+     "ko": "(방백) 보라, 벌써 웃는구나!"
+    },
+    {
+     "s": "IAGO",
+     "en": "I never knew a woman love man so.",
+     "ko": "여자가 남자를 그렇게 사랑하는 건 처음 봅니다."
+    },
+    {
+     "s": "CASSIO",
+     "en": "Alas, poor rogue! I think, i' faith, she loves me.",
+     "ko": "아이고, 가엾은 것! 정말 나를 사랑하는 것 같기는 해."
+    },
+    {
+     "s": "IAGO",
+     "en": "She gives it out that you shall marry her.\nDo you intend it?",
+     "ko": "부관님이 자기와 결혼할 거라고 떠들고 다니던데요.\n그럴 생각이십니까?"
+    },
+    {
+     "s": "CASSIO",
+     "en": "Ha, ha, ha!",
+     "ko": "하, 하, 하!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Do you triumph, Roman? Do you triumph?",
+     "ko": "(방백) 개선장군처럼 뽐내느냐, 로마 놈아? 뽐내느냐?"
+    },
+    {
+     "dir": "Enter Bianca.",
+     "ko": "비앙카 등장."
+    },
+    {
+     "s": "BIANCA",
+     "en": "What did you mean by that same handkerchief you gave me even now?\nThis is some minx's token, and I must take out the work? There, give it your hobby-horse.",
+     "ko": "아까 나한테 준 손수건은 대체 무슨 뜻이에요?\n이건 어떤 여우 같은 계집이 준 정표인데, 나더러 이 무늬를 떠 달라고요? 자, 당신 애인한테나 줘요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "By heaven, that should be my handkerchief!",
+     "ko": "(방백) 맙소사, 저건 내 손수건이 틀림없다!"
+    },
+    {
+     "dir": "Exit Bianca; Cassio follows her.",
+     "ko": "비앙카 퇴장. 캐시오가 그 뒤를 따라 나간다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "How shall I murder him, Iago?\nI would have him nine years a-killing. A fine woman, a fair woman, a sweet woman!\nNo, my heart is turned to stone; I strike it, and it hurts my hand. O, the world hath not a sweeter creature.\nBut yet the pity of it, Iago! O Iago, the pity of it, Iago!\nGet me some poison, Iago; this night.",
+     "ko": "(앞으로 나서며) 그놈을 어떻게 죽일까, 이아고?\n그놈은 구 년에 걸쳐 천천히 죽여야 한다. 훌륭한 여자, 아름다운 여자, 사랑스러운 여자였는데!\n아니다, 내 심장은 돌로 변했다. 두드리면 내 손이 아프다. 오, 세상에 그보다 더 사랑스러운 사람은 없는데.\n그래도 너무나 안타깝구나, 이아고! 오, 이아고, 너무나 안타깝구나, 이아고!\n독약을 구해 주게, 이아고. 오늘 밤에."
+    },
+    {
+     "s": "IAGO",
+     "en": "Do it not with poison, strangle her in her bed, even the bed she hath contaminated.",
+     "ko": "독약은 쓰지 마십시오. 침대에서 목을 조르십시오. 부인이 더럽힌 바로 그 침대에서요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Good, good. The justice of it pleases. Very good.",
+     "ko": "좋아, 좋아. 그거야말로 정의로운 벌이구나. 아주 좋아."
+    },
+    {
+     "s": "IAGO",
+     "en": "And for Cassio, let me be his undertaker.",
+     "ko": "그리고 캐시오는 제가 맡겠습니다."
+    },
+    {
+     "dir": "A trumpet. Enter Lodovico, Desdemona and Attendants.",
+     "ko": "나팔 소리. 로도비코, 데스데모나, 시종들 등장."
+    },
+    {
+     "s": "LODOVICO",
+     "en": "The duke and senators of Venice greet you.",
+     "ko": "베네치아 공작과 원로들께서 안부를 전하십니다."
+    },
+    {
+     "dir": "Gives him a letter. Othello reads.",
+     "ko": "편지를 건넨다. 오셀로가 읽는다."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "And what's the news, good cousin Lodovico?",
+     "ko": "무슨 소식이에요, 로도비코 오라버니?"
+    },
+    {
+     "s": "LODOVICO",
+     "en": "For, as I think, they do command him home,\nDeputing Cassio in his government.",
+     "ko": "내 생각에는 장군을 본국으로 부르고\n캐시오에게 이곳 총독 자리를 맡기는 것 같소."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Trust me, I am glad on't.",
+     "ko": "어머, 그거 정말 반가운 일이네요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Indeed!",
+     "ko": "그렇겠지!"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "My lord?",
+     "ko": "여보?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "I am glad to see you mad.",
+     "ko": "당신이 미쳐 날뛰는 걸 보니 나도 반갑소."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Why, sweet Othello?",
+     "ko": "왜 그러세요, 오셀로?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Devil!",
+     "ko": "이 악마!"
+    },
+    {
+     "dir": "Striking her.",
+     "ko": "그녀를 때린다."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "I have not deserv'd this.",
+     "ko": "이런 일을 당할 짓은 하지 않았어요."
+    },
+    {
+     "s": "LODOVICO",
+     "en": "My lord, this would not be believ'd in Venice,\nThough I should swear I saw't: 'tis very much.\nMake her amends. She weeps.",
+     "ko": "장군, 이 일은 베네치아에서 내가 직접 보았다고 맹세해도\n아무도 믿지 않을 거요. 너무 심하오.\n부인을 달래 주시오. 울고 있잖소."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "O devil, devil!\nIf that the earth could teem with woman's tears,\nEach drop she falls would prove a crocodile.\nOut of my sight!",
+     "ko": "오, 악마, 악마!\n여자의 눈물로 땅이 새끼를 밴다면\n저 여자가 흘리는 눈물방울마다 악어가 태어날 것이다.\n내 눈앞에서 사라져라!"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "I will not stay to offend you.",
+     "ko": "더 있어서 당신을 불쾌하게 하지 않을게요."
+    },
+    {
+     "dir": "Exit Desdemona; then Othello.",
+     "ko": "데스데모나 퇴장. 이어 오셀로 퇴장."
+    },
+    {
+     "s": "LODOVICO",
+     "en": "Is this the noble Moor, whom our full senate\nCall all in all sufficient? Is this the nature\nWhom passion could not shake?",
+     "ko": "이 사람이 우리 원로원이 한목소리로\n완벽하다고 하던 그 고귀한 무어란 말이오? 격정에도\n흔들리지 않던 그 성품이란 말이오?"
+    },
+    {
+     "s": "IAGO",
+     "en": "He is much chang'd.",
+     "ko": "많이 변하셨습니다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "the pity of it, Iago!",
+     "ko": "너무나 안타깝구나, 이아고!",
+     "note": "아내를 죽이기로 마음먹으면서도 사랑을 놓지 못하는 오셀로의 탄식. 증오와 사랑이 한 문장 안에서 부딪친다."
+    },
+    {
+     "en": "my heart is turned to stone; I strike it, and it hurts my hand",
+     "ko": "내 심장은 돌로 변해 두드리면 손이 아프다",
+     "note": "마음이 굳어 버렸다는 것을 몸의 감각으로 생생하게 그려 낸 비유다."
+    },
+    {
+     "en": "Do you triumph, Roman?",
+     "ko": "개선장군처럼 뽐내느냐, 로마 놈아?",
+     "note": "triumph는 로마 장군의 '개선 행진'. 이탈리아 사람 캐시오의 웃음을 승리의 뽐냄으로 오해한 오셀로의 빈정거림이다."
+    },
+    {
+     "en": "Each drop she falls would prove a crocodile.",
+     "ko": "눈물방울마다 악어가 태어날 것이다.",
+     "note": "악어는 먹이를 먹으며 거짓 눈물을 흘린다는 옛 믿음에서 '악어의 눈물(crocodile tears)'이라는 말이 나왔다."
+    },
+    {
+     "en": "a-killing",
+     "ko": "죽이는 중",
+     "note": "동사 앞에 a-를 붙여 진행을 나타내는 옛 영어. 'nine years a-killing'은 '구 년에 걸쳐 죽이다'라는 뜻이다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 2,
+   "place": "Cyprus. A room in the castle.",
+   "place_ko": "키프로스, 성안의 방",
+   "summary": "오셀로는 영문을 모르는 데스데모나를 부정한 여자라고 몰아세운다. 상처 입은 데스데모나는 이아고에게 도움을 청하고, 에밀리아는 누군가 악당이 거짓말을 꾸몄을 것이라고 소리친다. 그 악당이 바로 자기 남편인 줄은 모른 채.",
+   "lines": [
+    {
+     "dir": "Enter Othello and Desdemona.",
+     "ko": "오셀로와 데스데모나 등장."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "My lord, what is your will?",
+     "ko": "여보, 무슨 일이세요?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Pray, chuck, come hither.",
+     "ko": "이리 와 보오, 귀여운 사람."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "What is your pleasure?",
+     "ko": "무엇을 원하세요?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Let me see your eyes.\nLook in my face.",
+     "ko": "당신 눈을 보여 주오.\n내 얼굴을 보오."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Upon my knees, what doth your speech import?\nI understand a fury in your words,\nBut not the words.",
+     "ko": "무릎 꿇고 여쭐게요. 그 말씀이 무슨 뜻이에요?\n말 속에 분노가 담긴 것은 알겠지만\n말뜻은 모르겠어요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Why, what art thou?",
+     "ko": "그래, 당신은 누구요?"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Your wife, my lord, your true and loyal wife.",
+     "ko": "당신의 아내예요. 진실하고 충실한 당신의 아내."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Swear thou art honest.",
+     "ko": "정숙하다고 맹세해 보오."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Heaven doth truly know it.",
+     "ko": "하늘이 참으로 아세요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Heaven truly knows that thou art false as hell.",
+     "ko": "하늘은 당신이 지옥처럼 거짓되다는 걸 참으로 알고 있소."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "To whom, my lord? With whom? How am I false?",
+     "ko": "누구에게요, 여보? 누구와요? 제가 어떻게 거짓되다는 거예요?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "O Desdemona, away! away! away!\nHad it pleas'd heaven\nTo try me with affliction, had they rain'd\nAll kinds of sores and shames on my bare head,\nSteep'd me in poverty to the very lips,\nI should have found in some place of my soul\nA drop of patience.\nBut there, where I have garner'd up my heart,\nWhere either I must live or bear no life,\nThe fountain from the which my current runs,\nOr else dries up, to be discarded thence",
+     "ko": "오, 데스데모나, 저리 가오! 저리! 저리!\n하늘이 나를 고난으로\n시험하려 했다면, 온갖 병과 수치를\n내 맨머리 위에 비처럼 퍼부었다면,\n입술까지 가난에 잠기게 했다면,\n내 영혼 어딘가에서\n한 방울의 인내는 찾아냈을 것이오.\n그러나 내 마음을 고이 쌓아 둔 곳,\n내가 살아갈 수 있느냐 없느냐가 달린 곳,\n내 삶의 물줄기가 흘러나오는 샘,\n아니면 말라 버릴 그 샘에서 쫓겨나다니!"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "I hope my noble lord esteems me honest.",
+     "ko": "제 고귀한 남편께서는 저를 정숙하다고 여기시겠지요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "O thou weed,\nWho art so lovely fair, and smell'st so sweet,\nThat the sense aches at thee,\nWould thou hadst ne'er been born!",
+     "ko": "오, 너 잡초여,\n그토록 곱고 향기로워\n감각이 아플 지경이구나.\n차라리 태어나지 말았더라면!"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Alas, what ignorant sin have I committed?",
+     "ko": "아, 제가 모르고 무슨 죄를 지었나요?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Was this fair paper, this most goodly book,\nMade to write “whore” upon?",
+     "ko": "이 하얀 종이, 이 아름다운 책이\n'창녀'라는 글자를 쓰라고 만들어졌단 말이냐?"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "By heaven, you do me wrong.",
+     "ko": "하늘에 맹세코, 당신은 저를 오해하고 계세요."
+    },
+    {
+     "dir": "Exit Othello. Enter Emilia and Iago.",
+     "ko": "오셀로 퇴장. 에밀리아와 이아고 등장."
+    },
+    {
+     "s": "EMILIA",
+     "en": "I will be hang'd, if some eternal villain,\nSome busy and insinuating rogue,\nSome cogging, cozening slave, to get some office,\nHave not devis'd this slander. I'll be hang'd else.",
+     "ko": "목을 걸고 말하지만, 어떤 지독한 악당이,\n남의 일에 끼어들어 알랑거리는 어떤 망나니가,\n한자리 얻으려고 속이고 꾀는 어떤 비열한 놈이\n이런 모함을 꾸민 게 틀림없어요. 아니면 내 목을 매달아도 좋아요."
+    },
+    {
+     "s": "IAGO",
+     "en": "Fie, there is no such man. It is impossible.",
+     "ko": "쯧, 그런 놈은 없소. 그럴 리가 없지."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "If any such there be, heaven pardon him!\nAlas, Iago,\nWhat shall I do to win my lord again?\nGood friend, go to him. For by this light of heaven,\nI know not how I lost him.\nUnkindness may do much;\nAnd his unkindness may defeat my life,\nBut never taint my love.",
+     "ko": "그런 사람이 있다면 하늘이 그를 용서해 주시길!\n아, 이아고,\n어떻게 해야 남편의 마음을 되찾을 수 있을까요?\n좋은 친구, 그이에게 가 주세요. 하늘의 빛에 맹세코\n어쩌다 그이를 잃었는지 모르겠어요.\n모진 마음은 많은 것을 할 수 있지요.\n그이의 모진 마음이 제 목숨을 앗아 갈 수는 있어도\n제 사랑을 더럽히지는 못할 거예요."
+    },
+    {
+     "s": "IAGO",
+     "en": "I pray you, be content. 'Tis but his humour.\nGo in, and weep not. All things shall be well.",
+     "ko": "진정하십시오. 그저 기분이 언짢으셔서 그렇습니다.\n들어가셔서 울지 마십시오. 다 잘될 겁니다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Was this fair paper, this most goodly book, / Made to write “whore” upon?",
+     "ko": "이 하얀 종이, 이 아름다운 책이 '창녀'라고 쓰라고 만들어졌단 말이냐?",
+     "note": "데스데모나의 순결해 보이는 모습을 흰 종이에 견준 비유. 가장 가혹한 말을 하면서도 그녀의 아름다움을 놓지 못하는 오셀로의 분열이 보인다."
+    },
+    {
+     "en": "I understand a fury in your words, / But not the words.",
+     "ko": "말 속의 분노는 알겠는데 말뜻은 모르겠어요.",
+     "note": "무고한 데스데모나가 남편의 비난을 이해조차 못 하는 처지를 짧고 정확하게 보여 준다."
+    },
+    {
+     "en": "chuck",
+     "ko": "귀여운 사람",
+     "note": "닭 우는 소리에서 나온 옛 애칭으로 'chick'과 비슷하다. 다정한 말을 쓰면서 아내를 시험하는 장면이라 더 섬뜩하다."
+    },
+    {
+     "en": "some eternal villain ... Have not devis'd this slander",
+     "ko": "어떤 지독한 악당이 이 모함을 꾸몄다",
+     "note": "에밀리아는 범인의 모습을 정확히 그려 내지만, 그것이 바로 곁에 선 자기 남편이라는 것은 모른다. 극적 아이러니의 대표적 장면이다."
+    },
+    {
+     "en": "Fie",
+     "ko": "쯧, 원 참",
+     "note": "못마땅함이나 부끄러움을 나타내는 옛 감탄사다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 3,
+   "place": "Cyprus. Another room in the castle.",
+   "place_ko": "키프로스, 성안의 다른 방",
+   "summary": "오셀로는 데스데모나에게 먼저 자리에 들라고 명령한다. 불길한 예감에 싸인 데스데모나는 어머니의 하녀가 부르던 '버드나무 노래'를 부르고, 에밀리아는 남편들의 잘못을 꼬집으며 아내도 남편과 똑같은 사람이라고 말한다.",
+   "lines": [
+    {
+     "dir": "Enter Desdemona and Emilia.",
+     "ko": "데스데모나와 에밀리아 등장."
+    },
+    {
+     "s": "EMILIA",
+     "en": "How goes it now? He looks gentler than he did.",
+     "ko": "이제 좀 어떠세요? 나리께서 아까보다는 누그러지신 것 같던데요."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "He says he will return incontinent,\nHe hath commanded me to go to bed,\nAnd bade me to dismiss you.",
+     "ko": "곧 돌아오시겠대.\n나더러 먼저 자리에 들고\n너는 물러가게 하라셨어."
+    },
+    {
+     "s": "EMILIA",
+     "en": "Dismiss me?",
+     "ko": "저를 물러가게 하라고요?"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "It was his bidding. Therefore, good Emilia,\nGive me my nightly wearing, and adieu.\nWe must not now displease him.",
+     "ko": "그분 명령이야. 그러니 에밀리아,\n잠옷을 가져다주고 물러가렴.\n지금은 그분 마음을 상하게 하면 안 돼."
+    },
+    {
+     "s": "EMILIA",
+     "en": "I would you had never seen him!",
+     "ko": "차라리 나리를 만나지 마셨더라면!"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "So would not I. My love doth so approve him,\nThat even his stubbornness, his checks, his frowns,—\nPrithee, unpin me,—have grace and favour in them.",
+     "ko": "나는 그렇게 생각하지 않아. 나는 그분을 너무 사랑해서\n그분의 고집도, 꾸지람도, 찌푸린 얼굴도,\n이것 좀 풀어 줘, 다 사랑스럽고 아름다워 보여."
+    },
+    {
+     "s": "EMILIA",
+     "en": "I have laid those sheets you bade me on the bed.",
+     "ko": "말씀하신 그 이불을 침대에 깔아 두었어요."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "If I do die before thee, prithee, shroud me\nIn one of those same sheets.",
+     "ko": "내가 너보다 먼저 죽거든\n그 이불로 나를 감싸 줘."
+    },
+    {
+     "s": "EMILIA",
+     "en": "Come, come, you talk.",
+     "ko": "어머, 무슨 말씀을 그렇게 하세요."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "My mother had a maid call'd Barbary,\nShe was in love, and he she lov'd prov'd mad\nAnd did forsake her. She had a song of “willow”,\nAn old thing 'twas, but it express'd her fortune,\nAnd she died singing it. That song tonight\nWill not go from my mind.\nThe poor soul sat sighing by a sycamore tree,\nSing all a green willow.\nHer hand on her bosom, her head on her knee,\nSing willow, willow, willow.\nThe fresh streams ran by her, and murmur'd her moans,\nSing willow, willow, willow;",
+     "ko": "우리 어머니께 바버리라는 하녀가 있었어.\n그 애는 사랑에 빠졌는데, 사랑하던 남자가 변덕을 부려\n그 애를 버렸지. 그 애는 '버드나무' 노래를 불렀어.\n오래된 노래였지만 그 애의 운명을 그대로 담고 있었고,\n그 애는 그 노래를 부르다 죽었어. 오늘 밤엔 그 노래가\n머리에서 떠나지 않아.\n(노래한다) 가엾은 여인 무화과나무 곁에 앉아 한숨짓네,\n푸른 버들을 노래하세.\n손은 가슴에, 머리는 무릎에,\n버들, 버들, 버들을 노래하세.\n맑은 시냇물이 곁을 흐르며 그녀의 신음을 속삭였네,\n버들, 버들, 버들을 노래하세."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Dost thou in conscience think,—tell me, Emilia,—\nThat there be women do abuse their husbands\nIn such gross kind?",
+     "ko": "에밀리아, 솔직히 말해 봐.\n남편을 그렇게 지독하게 속이는 여자들이\n정말 있다고 생각하니?"
+    },
+    {
+     "s": "EMILIA",
+     "en": "There be some such, no question.",
+     "ko": "있고말고요."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Wouldst thou do such a deed for all the world?",
+     "ko": "너는 온 세상을 준다면 그런 짓을 하겠니?"
+    },
+    {
+     "s": "EMILIA",
+     "en": "The world's a huge thing. It is a great price\nFor a small vice.\nBut I do think it is their husbands' faults\nIf wives do fall\nLet husbands know\nTheir wives have sense like them: they see, and smell\nAnd have their palates both for sweet and sour,\nAs husbands have.\nThen let them use us well: else let them know,\nThe ills we do, their ills instruct us so.",
+     "ko": "세상은 엄청나게 큰 거예요. 작은 잘못 하나에\n그렇게 큰 값이라니요.\n하지만 아내가 잘못을 저지른다면\n그건 남편들 탓이라고 생각해요.\n남편들은 알아야 해요.\n아내도 남편처럼 감각이 있다는 걸요. 아내도 보고 냄새 맡고\n단맛 쓴맛을 다 느낄 줄 알아요.\n남편들과 똑같이요.\n그러니 우리를 잘 대하라고 하세요. 아니면 알아 두라고 하세요.\n우리가 저지르는 잘못은 다 남편들의 잘못에서 배운 거라고요."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Good night, good night. Heaven me such usage send,\nNot to pick bad from bad, but by bad mend!",
+     "ko": "잘 자, 잘 자. 하늘이시여, 제게 은혜를 주소서.\n나쁜 것에서 나쁜 것을 배우지 않고, 나쁜 것을 보고 오히려 바르게 되도록!"
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Sing willow, willow, willow",
+     "ko": "버들, 버들, 버들을 노래하세",
+     "note": "버드나무는 옛 영국에서 버림받은 사랑과 슬픔을 상징했다. 실제로 전해 오던 민요를 셰익스피어가 극에 넣은 것이다."
+    },
+    {
+     "en": "Their wives have sense like them",
+     "ko": "아내도 남편처럼 감각이 있다",
+     "note": "에밀리아의 이 대사는 남녀가 똑같은 인간이라는 주장으로, 당시로서는 매우 대담한 목소리로 평가된다."
+    },
+    {
+     "en": "incontinent",
+     "ko": "곧, 즉시",
+     "note": "옛 영어에서 incontinent(ly)는 '즉시'라는 뜻. 1막에서 로데리고가 쓴 'incontinently'도 같은 뜻이다."
+    },
+    {
+     "en": "If I do die before thee, prithee, shroud me / In one of those same sheets.",
+     "ko": "내가 너보다 먼저 죽거든 그 이불로 나를 감싸 줘.",
+     "note": "shroud는 '수의로 감싸다', prithee는 'I pray thee(부탁이야)'의 준말. 결혼 첫날밤의 이불을 수의로 삼아 달라는 말이 비극을 예고한다."
+    },
+    {
+     "en": "The world's a huge thing. It is a great price / For a small vice.",
+     "ko": "세상은 엄청나게 큰 것이에요. 작은 잘못 하나에 그렇게 큰 값이라니요.",
+     "note": "price와 vice의 운을 살린 에밀리아의 재치 있는 대답. 순진한 데스데모나와 세상 물정에 밝은 에밀리아가 대조된다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 1,
+   "place": "Cyprus. A street.",
+   "place_ko": "키프로스, 거리",
+   "summary": "이아고의 꾐에 넘어간 로데리고가 어둠 속에서 캐시오를 습격하지만 실패하고, 이아고가 몰래 캐시오의 다리를 벤다. 비명을 들은 오셀로는 캐시오가 죽은 줄 알고 아내에게 향한다. 이아고는 입막음을 위해 로데리고를 찔러 죽인다.",
+   "lines": [
+    {
+     "nar": "Roderigo complains that his jewels for Desdemona have bought him nothing. Iago persuades him that if Cassio dies tonight, Desdemona can still be his.",
+     "ko": "로데리고는 데스데모나에게 보낸 보석이 아무 소용 없었다고 따진다. 이아고는 오늘 밤 캐시오만 죽으면 데스데모나를 얻을 수 있다고 그를 구슬린다."
+    },
+    {
+     "dir": "Night. Enter Iago and Roderigo.",
+     "ko": "밤. 이아고와 로데리고 등장."
+    },
+    {
+     "s": "IAGO",
+     "en": "Here, stand behind this bulk. Straight will he come.\nWear thy good rapier bare, and put it home.",
+     "ko": "여기, 이 가게 진열대 뒤에 서 있으시오. 곧 그자가 올 거요.\n칼을 뽑아 들고 있다가 깊숙이 찌르시오."
+    },
+    {
+     "s": "RODERIGO",
+     "en": "I have no great devotion to the deed;\nAnd yet he hath given me satisfying reasons.\n'Tis but a man gone. Forth, my sword; he dies.",
+     "ko": "이 일이 썩 내키지는 않지만\n그래도 그가 그럴듯한 이유를 댔으니까.\n사람 하나 죽는 것뿐이다. 나와라, 내 칼아. 그놈은 죽는다."
+    },
+    {
+     "s": "IAGO",
+     "en": "Now, whether he kill Cassio,\nOr Cassio him, or each do kill the other,\nEvery way makes my gain.\nIf Cassio do remain,\nHe hath a daily beauty in his life\nThat makes me ugly.",
+     "ko": "(방백) 이 녀석이 캐시오를 죽이든,\n캐시오가 이 녀석을 죽이든, 서로 죽이든\n어느 쪽이든 내게 이득이다.\n캐시오가 살아 있으면\n그자의 삶에 날마다 빛나는 아름다움이\n나를 추하게 만든다."
+    },
+    {
+     "dir": "Enter Cassio.",
+     "ko": "캐시오 등장."
+    },
+    {
+     "s": "RODERIGO",
+     "en": "I know his gait; 'tis he. Villain, thou diest!",
+     "ko": "저 걸음걸이를 알지. 그놈이다. 악당아, 죽어라!"
+    },
+    {
+     "dir": "Rushes out, and makes a pass at Cassio.",
+     "ko": "뛰어나가 캐시오를 찌른다."
+    },
+    {
+     "s": "CASSIO",
+     "en": "That thrust had been mine enemy indeed,\nBut that my coat is better than thou know'st.",
+     "ko": "내 갑옷이 네가 아는 것보다 튼튼하지 않았다면\n그 칼에 정말 죽을 뻔했구나."
+    },
+    {
+     "dir": "Draws, and wounds Roderigo.",
+     "ko": "칼을 뽑아 로데리고를 벤다."
+    },
+    {
+     "s": "RODERIGO",
+     "en": "O, I am slain!",
+     "ko": "아, 나는 죽는다!"
+    },
+    {
+     "dir": "Iago, from behind, cuts Cassio in the leg, and exits.",
+     "ko": "이아고가 뒤에서 캐시오의 다리를 베고 달아난다."
+    },
+    {
+     "s": "CASSIO",
+     "en": "I am maim'd forever. Help, ho! murder, murder!",
+     "ko": "평생 불구가 되었구나. 사람 살려! 살인이야, 살인!"
+    },
+    {
+     "dir": "Falls. Enter Othello, apart.",
+     "ko": "쓰러진다. 오셀로, 멀찍이 등장."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "The voice of Cassio. Iago keeps his word.\n'Tis he. O brave Iago, honest and just,\nThat hast such noble sense of thy friend's wrong!\nStrumpet, I come!",
+     "ko": "캐시오의 목소리다. 이아고가 약속을 지켰구나.\n그놈이다. 오, 용감한 이아고, 정직하고 의로운 자여,\n친구가 당한 억울함을 그토록 고귀하게 느끼다니!\n음탕한 여자여, 이제 내가 간다!"
+    },
+    {
+     "dir": "Exit Othello. Enter Iago with a light.",
+     "ko": "오셀로 퇴장. 이아고가 등불을 들고 등장."
+    },
+    {
+     "s": "IAGO",
+     "en": "Who's there? Whose noise is this that cries on murder?",
+     "ko": "거기 누구요? 살인이라고 외치는 게 누구요?"
+    },
+    {
+     "s": "CASSIO",
+     "en": "Iago? O, I am spoil'd, undone by villains!\nGive me some help.",
+     "ko": "이아고인가? 아, 악당들에게 당해 끝장났네!\n좀 도와주게."
+    },
+    {
+     "s": "IAGO",
+     "en": "O me, lieutenant! What villains have done this?",
+     "ko": "아이고, 부관님! 어떤 악당들이 이런 짓을 했습니까?"
+    },
+    {
+     "s": "RODERIGO",
+     "en": "O, help me here!",
+     "ko": "아, 여기 좀 도와주시오!"
+    },
+    {
+     "s": "CASSIO",
+     "en": "That's one of them.",
+     "ko": "저놈이 그중 하나야."
+    },
+    {
+     "s": "IAGO",
+     "en": "O murderous slave! O villain!",
+     "ko": "이 살인마 놈! 이 악당!"
+    },
+    {
+     "dir": "Stabs Roderigo.",
+     "ko": "로데리고를 찌른다."
+    },
+    {
+     "s": "RODERIGO",
+     "en": "O damn'd Iago! O inhuman dog!",
+     "ko": "이 저주받을 이아고! 이 짐승 같은 개!"
+    },
+    {
+     "dir": "Roderigo dies. Others come with lights and carry Cassio away.",
+     "ko": "로데리고가 죽는다. 사람들이 등불을 들고 와서 캐시오를 데려간다."
+    },
+    {
+     "s": "IAGO",
+     "en": "This is the night\nThat either makes me or fordoes me quite.",
+     "ko": "(방백) 오늘 밤이\n나를 일으키든지 아주 망치든지 하겠지."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "He hath a daily beauty in his life / That makes me ugly.",
+     "ko": "그자의 삶에 날마다 빛나는 아름다움이 나를 추하게 만든다.",
+     "note": "이아고가 드물게 속마음을 드러내는 대사. 그의 악행 밑바닥에 남의 선함에 대한 질투가 있음을 보여 준다."
+    },
+    {
+     "en": "makes me or fordoes me quite",
+     "ko": "나를 일으키든지 아주 망치든지",
+     "note": "fordo는 '파멸시키다'. 오늘 밤 일이 자기를 크게 일으키든지 완전히 무너뜨리든지 할 것이라는, '모 아니면 도'의 각오를 담은 말이다."
+    },
+    {
+     "en": "'Tis but a man gone.",
+     "ko": "사람 하나 죽는 것뿐이다.",
+     "note": "사람의 목숨을 가볍게 여기는 말로 스스로를 달래는 로데리고. 그 역시 이아고의 꼭두각시일 뿐이다."
+    },
+    {
+     "en": "O brave Iago, honest and just",
+     "ko": "오, 용감한 이아고, 정직하고 의로운 자여",
+     "note": "오셀로가 이아고를 칭찬할수록 관객이 느끼는 아이러니는 커진다. 이 극에서 honest가 마지막으로 크게 뒤집히기 직전이다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 2,
+   "place": "Cyprus. A bedchamber in the castle.",
+   "place_ko": "키프로스, 성의 침실",
+   "summary": "오셀로는 잠든 데스데모나에게 입 맞추고, 결백을 호소하는 그녀를 끝내 목 졸라 죽인다. 달려온 에밀리아가 손수건의 진실을 밝히자 이아고는 아내를 찌르고 달아났다가 붙잡힌다. 모든 것을 깨달은 오셀로는 마지막 말을 남기고 스스로 목숨을 끊는다.",
+   "lines": [
+    {
+     "dir": "Desdemona in bed asleep; a light burning. Enter Othello.",
+     "ko": "데스데모나가 침대에서 잠들어 있고 등불이 켜져 있다. 오셀로 등장."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "It is the cause, it is the cause, my soul,\nLet me not name it to you, you chaste stars!\nIt is the cause. Yet I'll not shed her blood,\nYet she must die, else she'll betray more men.\nPut out the light, and then put out the light:\nIf I quench thee, thou flaming minister,\nI can again thy former light restore,\nShould I repent me. But once put out thy light,\nThou cunning'st pattern of excelling nature,\nI know not where is that Promethean heat\nThat can thy light relume. When I have pluck'd thy rose,\nI cannot give it vital growth again,\nIt must needs wither. I'll smell it on the tree.\nO, balmy breath, that dost almost persuade\nJustice to break her sword! One more, one more.\nSo sweet was ne'er so fatal. I must weep,\nBut they are cruel tears.\nShe wakes.",
+     "ko": "그 까닭 때문이다, 그 까닭 때문이다, 내 영혼아.\n순결한 별들아, 너희에게 그 이름을 말하지 않으마!\n그 까닭 때문이다. 하지만 그녀의 피는 흘리지 않으리라.\n그래도 그녀는 죽어야 한다. 그러지 않으면 더 많은 남자를 배신할 테니.\n불을 끄자, 그리고 그 불을 끄자.\n타오르는 시종인 너, 등불을 끄더라도\n뉘우치면 다시\n예전의 빛을 되살릴 수 있다. 그러나 너의 빛을 한번 끄면,\n자연이 빚은 가장 뛰어난 작품인 너여,\n그 빛을 다시 밝힐 프로메테우스의 불이\n어디 있는지 나는 모른다. 장미를 한번 꺾으면\n다시 살아 자라게 할 수 없고\n시들 수밖에 없다. 가지에 달려 있을 때 향기를 맡아 두자.\n(입 맞춘다) 오, 향기로운 숨결이여, 정의의 여신마저\n칼을 꺾게 만들 것 같구나! 한 번 더, 한 번 더.\n이토록 달콤한 것이 이토록 치명적인 적은 없었다. 눈물이 나는구나.\n하지만 이건 잔인한 눈물이다.\n깨어나는구나."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Who's there? Othello?",
+     "ko": "누구세요? 오셀로?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Ay, Desdemona.",
+     "ko": "그렇소, 데스데모나."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Will you come to bed, my lord?",
+     "ko": "이제 주무시겠어요, 여보?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Have you pray'd tonight, Desdemona?",
+     "ko": "오늘 밤 기도는 했소, 데스데모나?"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Ay, my lord.",
+     "ko": "네, 여보."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "If you bethink yourself of any crime\nUnreconcil'd as yet to heaven and grace,\nSolicit for it straight.\nI would not kill thy unprepared spirit,\nNo, heaven forfend! I would not kill thy soul.",
+     "ko": "아직 하늘의 은총으로 용서받지 못한 죄가\n생각나거든\n당장 용서를 비시오.\n준비도 되지 않은 당신의 영혼을 죽이고 싶지는 않소.\n아니, 하늘이 막아 주시길! 당신의 영혼까지 죽이고 싶지는 않소."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Talk you of killing?",
+     "ko": "죽인다고 하셨어요?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Ay, I do.",
+     "ko": "그렇소."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Then heaven have mercy on me!",
+     "ko": "그렇다면 하늘이시여, 저를 불쌍히 여기소서!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Amen, with all my heart!\nThink on thy sins.",
+     "ko": "진심으로 아멘!\n당신의 죄를 생각하오."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "They are loves I bear to you.",
+     "ko": "제 죄라면 당신을 사랑한 것뿐이에요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Ay, and for that thou diest.",
+     "ko": "그렇지, 그래서 당신은 죽는 거요."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "That death's unnatural that kills for loving.",
+     "ko": "사랑했다고 죽이다니, 그건 천리에 어긋난 죽음이에요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "That handkerchief which I so loved and gave thee,\nThou gav'st to Cassio.",
+     "ko": "내가 그토록 아껴 당신에게 준 그 손수건을\n당신은 캐시오에게 주었소."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "No, by my life and soul!\nSend for the man and ask him.",
+     "ko": "아니에요, 제 목숨과 영혼을 걸고!\n그 사람을 불러서 물어보세요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "No, his mouth is stopp'd.\nHonest Iago hath ta'en order for 't.",
+     "ko": "아니, 그놈의 입은 막혔소.\n정직한 이아고가 손을 썼지."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Alas, he is betray'd, and I undone!",
+     "ko": "아, 그 사람은 모함을 당했고 저는 끝났군요!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Out, strumpet! Weep'st thou for him to my face?",
+     "ko": "닥쳐라, 음탕한 여자! 내 앞에서 그놈 때문에 우느냐?"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "O, banish me, my lord, but kill me not!",
+     "ko": "아, 저를 쫓아내세요, 여보. 하지만 죽이지는 마세요!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Down, strumpet!",
+     "ko": "엎드려라, 음탕한 여자!"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Kill me tomorrow, let me live tonight!",
+     "ko": "내일 죽이시고 오늘 밤만 살려 주세요!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Nay, if you strive,—",
+     "ko": "안 돼, 버둥거린다면……"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "But half an hour!",
+     "ko": "반 시간만!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Being done, there is no pause.",
+     "ko": "이미 시작한 일, 멈출 수 없소."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "But while I say one prayer!",
+     "ko": "기도 한 번 드릴 동안만이라도!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "It is too late.",
+     "ko": "너무 늦었소."
+    },
+    {
+     "dir": "Smothers her.",
+     "ko": "그녀를 질식시킨다."
+    },
+    {
+     "s": "EMILIA",
+     "en": "My lord, my lord! what, ho! my lord, my lord!",
+     "ko": "(밖에서) 나리, 나리! 여보세요! 나리, 나리!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "What noise is this? Not dead? Not yet quite dead?\nMy wife! my wife! what wife? I have no wife.\nO, insupportable! O heavy hour!",
+     "ko": "이게 무슨 소리냐? 죽지 않았나? 아직 완전히 죽지 않았나?\n내 아내! 내 아내! 무슨 아내? 나에게는 아내가 없다.\n오, 견딜 수가 없구나! 오, 무거운 시간이여!"
+    },
+    {
+     "dir": "He opens the door. Enter Emilia.",
+     "ko": "문을 연다. 에밀리아 등장."
+    },
+    {
+     "s": "EMILIA",
+     "en": "O, my good lord, yonder's foul murders done!\nCassio, my lord, hath kill'd a young Venetian\nCall'd Roderigo.",
+     "ko": "아, 나리, 저기서 끔찍한 살인이 났어요!\n나리, 캐시오가 로데리고라는\n젊은 베네치아 사람을 죽였어요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Roderigo kill'd?\nAnd Cassio kill'd?",
+     "ko": "로데리고가 죽었다고?\n그럼 캐시오도 죽었느냐?"
+    },
+    {
+     "s": "EMILIA",
+     "en": "No, Cassio is not kill'd.",
+     "ko": "아니요, 캐시오는 죽지 않았어요."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Not Cassio kill'd! Then murder's out of tune,\nAnd sweet revenge grows harsh.",
+     "ko": "캐시오가 죽지 않았다고! 그렇다면 살인이 엇박자가 났구나.\n달콤한 복수가 쓰디쓰게 되었구나."
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "O, falsely, falsely murder'd!",
+     "ko": "아, 억울하게, 억울하게 죽는구나!"
+    },
+    {
+     "s": "EMILIA",
+     "en": "Out, and alas! That was my lady's voice.\nHelp! help, ho! help! O lady, speak again,\nSweet Desdemona! O sweet mistress, speak!",
+     "ko": "아, 저런! 마님 목소리예요.\n사람 살려! 사람 살려요! 아, 마님, 다시 말씀해 보세요.\n데스데모나 마님! 아, 마님, 말씀 좀 해 보세요!"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "A guiltless death I die.",
+     "ko": "나는 죄 없이 죽어."
+    },
+    {
+     "s": "EMILIA",
+     "en": "O, who hath done this deed?",
+     "ko": "아, 누가 이런 짓을 했어요?"
+    },
+    {
+     "s": "DESDEMONA",
+     "en": "Nobody; I myself. Farewell.\nCommend me to my kind lord. O, farewell!",
+     "ko": "아무도 아니야. 내가 그랬어. 잘 있어.\n다정한 내 남편에게 안부 전해 줘. 아, 잘 있어!"
+    },
+    {
+     "dir": "She dies.",
+     "ko": "숨을 거둔다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "She's like a liar, gone to burning hell.\n'Twas I that kill'd her.",
+     "ko": "저 여자는 거짓말쟁이답게 불타는 지옥으로 갔다.\n내가 죽였다."
+    },
+    {
+     "s": "EMILIA",
+     "en": "O, the more angel she,\nAnd you the blacker devil!",
+     "ko": "아, 그렇다면 마님은 더욱 천사이고\n당신은 더욱 시커먼 악마예요!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Thy husband knew it all.\nAy, 'twas he that told me first.\nMy friend, thy husband, honest, honest Iago.",
+     "ko": "네 남편이 다 알고 있었다.\n그래, 처음 내게 알려 준 사람이 바로 그였다.\n내 친구, 네 남편, 정직하고 정직한 이아고 말이다."
+    },
+    {
+     "s": "EMILIA",
+     "en": "If he say so, may his pernicious soul\nRot half a grain a day! he lies to the heart.\nHelp! help, ho! help!\nThe Moor hath kill'd my mistress! Murder, murder!",
+     "ko": "그 사람이 그렇게 말했다면 그 몹쓸 영혼은\n하루에 반 알씩 썩어 문드러지길! 새빨간 거짓말이에요.\n사람 살려! 사람 살려요!\n무어가 마님을 죽였어요! 살인이야, 살인!"
+    },
+    {
+     "dir": "Enter Montano and Iago, with others.",
+     "ko": "몬타노, 이아고, 사람들 등장."
+    },
+    {
+     "s": "EMILIA",
+     "en": "Disprove this villain, if thou be'st a man.\nHe says thou told'st him that his wife was false.\nI know thou didst not, thou'rt not such a villain.",
+     "ko": "당신이 사내라면 이 악당의 말이 거짓이라고 밝혀요.\n이 사람 말로는 당신이 자기 아내가 부정하다고 일러 줬대요.\n당신은 그러지 않았겠죠. 당신이 그런 악당은 아니잖아요."
+    },
+    {
+     "s": "IAGO",
+     "en": "I told him what I thought, and told no more\nThan what he found himself was apt and true.",
+     "ko": "나는 내 생각을 말했을 뿐이오. 그리고 장군께서\n스스로 그럴듯하고 사실이라고 여기신 것 이상은 말하지 않았소."
+    },
+    {
+     "s": "EMILIA",
+     "en": "But did you ever tell him she was false?",
+     "ko": "그래도 마님이 부정하다고 말한 적이 있어요?"
+    },
+    {
+     "s": "IAGO",
+     "en": "I did.",
+     "ko": "있소."
+    },
+    {
+     "s": "EMILIA",
+     "en": "You told a lie, an odious, damned lie;\nUpon my soul, a lie; a wicked lie.",
+     "ko": "거짓말을 했군요. 끔찍하고 저주받을 거짓말을.\n내 영혼을 걸고 말하지만 거짓말이에요. 사악한 거짓말!"
+    },
+    {
+     "s": "IAGO",
+     "en": "Go to, charm your tongue.",
+     "ko": "그만두시오. 입 다무시오."
+    },
+    {
+     "s": "EMILIA",
+     "en": "I will not charm my tongue; I am bound to speak.\nMy mistress here lies murder'd in her bed.",
+     "ko": "입 다물지 않겠어요. 말해야만 해요.\n마님께서 여기 침대에서 살해당해 누워 계세요."
+    },
+    {
+     "s": "MONTANO",
+     "en": "O monstrous act!",
+     "ko": "오, 끔찍한 짓이로다!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "I saw it in his hand.\nIt was a handkerchief, an antique token\nMy father gave my mother.",
+     "ko": "나는 그것을 그놈 손에서 보았다.\n손수건이었다. 내 아버지가 어머니께 드린\n오래된 정표였다."
+    },
+    {
+     "dir": "Iago draws his sword on his wife.",
+     "ko": "이아고가 아내에게 칼을 겨눈다."
+    },
+    {
+     "s": "EMILIA",
+     "en": "O thou dull Moor, that handkerchief thou speak'st of\nI found by fortune and did give my husband;\nFor often with a solemn earnestness,\nMore than indeed belong'd to such a trifle,\nHe begg'd of me to steal it.",
+     "ko": "아, 이 어리석은 무어여, 당신이 말하는 그 손수건은\n내가 우연히 주워서 내 남편에게 준 거예요.\n그 사람이 그런 하찮은 물건에는 어울리지 않을 만큼\n몹시 진지하게\n그걸 훔쳐 달라고 여러 번 졸랐거든요."
+    },
+    {
+     "s": "IAGO",
+     "en": "Filth, thou liest!",
+     "ko": "더러운 것, 거짓말 마라!"
+    },
+    {
+     "s": "EMILIA",
+     "en": "By heaven, I do not, I do not, gentlemen.",
+     "ko": "하늘에 맹세코 거짓말이 아니에요, 아니에요, 여러분."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Are there not stones in heaven\nBut what serve for thunder? Precious villain!",
+     "ko": "하늘에는 천둥 칠 때 쓰는 벼락 말고는\n돌이 없단 말인가? 이 지독한 악당!"
+    },
+    {
+     "dir": "Iago stabs Emilia and runs out. Montano follows him.",
+     "ko": "이아고가 에밀리아를 찌르고 달아난다. 몬타노가 뒤쫓는다."
+    },
+    {
+     "s": "EMILIA",
+     "en": "Ay, ay. O, lay me by my mistress' side.\nWillow, willow, willow.\nMoor, she was chaste. She lov'd thee, cruel Moor,\nSo come my soul to bliss, as I speak true;\nSo speaking as I think, I die, I die.",
+     "ko": "그래요, 그래요. 아, 나를 마님 곁에 눕혀 주세요.\n(노래한다) 버들, 버들, 버들.\n무어여, 마님은 정숙하셨어요. 당신을 사랑하셨어요, 잔인한 무어여.\n내 말이 참이라면 내 영혼이 천국에 가기를.\n생각한 그대로 말하며 나는 죽어요, 죽어요."
+    },
+    {
+     "dir": "She dies.",
+     "ko": "숨을 거둔다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Now, how dost thou look now? O ill-starr'd wench,\nCold, cold, my girl!\nEven like thy chastity.\nO Desdemon! Dead, Desdemon! dead! Oh, oh!",
+     "ko": "이제 당신 얼굴은 어떠한가? 오, 박복한 여인이여,\n차갑다, 차가워, 내 사랑!\n당신의 정절처럼 차갑구나.\n오, 데스데모나! 죽었구나, 데스데모나! 죽었어! 아, 아!"
+    },
+    {
+     "dir": "Enter Lodovico, Montano, Cassio carried in a chair, and Officers with Iago prisoner.",
+     "ko": "로도비코, 몬타노, 의자에 실린 캐시오, 이아고를 끌고 온 관리들 등장."
+    },
+    {
+     "s": "LODOVICO",
+     "en": "Where is this rash and most unfortunate man?",
+     "ko": "그 경솔하고 불행하기 짝이 없는 사람은 어디 있소?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "That's he that was Othello. Here I am.",
+     "ko": "오셀로였던 자는 여기 있소."
+    },
+    {
+     "s": "LODOVICO",
+     "en": "Where is that viper? Bring the villain forth.",
+     "ko": "그 독사 같은 놈은 어디 있느냐? 악당을 끌고 오너라."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "If that thou be'st a devil, I cannot kill thee.",
+     "ko": "네가 악마라면 나는 너를 죽일 수 없겠지."
+    },
+    {
+     "dir": "Wounds Iago. The officers disarm Othello.",
+     "ko": "이아고를 찌른다. 관리들이 오셀로의 칼을 빼앗는다."
+    },
+    {
+     "s": "IAGO",
+     "en": "I bleed, sir, but not kill'd.",
+     "ko": "피는 나지만 죽지는 않았소."
+    },
+    {
+     "s": "LODOVICO",
+     "en": "O thou Othello, that wert once so good,\nFall'n in the practice of a damned slave,\nWhat shall be said to thee?",
+     "ko": "오, 한때 그토록 훌륭했던 오셀로여,\n저주받을 놈의 흉계에 빠지고 말았으니\n그대에게 무슨 말을 해야 하겠소?"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Why, anything;\nAn honourable murderer, if you will.\nFor naught did I in hate, but all in honour.",
+     "ko": "무슨 말이든 하시오.\n명예로운 살인자라 불러도 좋소.\n나는 무엇 하나 미움으로 하지 않았고, 모두 명예를 위해 했으니까."
+    },
+    {
+     "s": "CASSIO",
+     "en": "Dear general, I never gave you cause.",
+     "ko": "장군님, 저는 결코 그럴 빌미를 드린 적이 없습니다."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "I do believe it, and I ask your pardon.\nWill you, I pray, demand that demi-devil\nWhy he hath thus ensnar'd my soul and body?",
+     "ko": "믿네. 그리고 자네에게 용서를 비네.\n부탁이니, 저 반쯤 악마인 놈에게 물어봐 주게.\n왜 내 영혼과 몸을 이렇게 옭아맸는지."
+    },
+    {
+     "s": "IAGO",
+     "en": "Demand me nothing. What you know, you know.\nFrom this time forth I never will speak word.",
+     "ko": "내게 아무것도 묻지 마시오. 아는 건 이미 다 알지 않소.\n지금부터 나는 한마디도 하지 않겠소."
+    },
+    {
+     "s": "LODOVICO",
+     "en": "You must forsake this room, and go with us.\nYour power and your command is taken off,\nAnd Cassio rules in Cyprus.",
+     "ko": "그대는 이 방을 떠나 우리와 함께 가야 하오.\n그대의 권한과 지휘권은 박탈되었고\n이제 키프로스는 캐시오가 다스리오."
+    },
+    {
+     "s": "OTHELLO",
+     "en": "Soft you; a word or two before you go.\nI have done the state some service, and they know't.\nNo more of that. I pray you, in your letters,\nWhen you shall these unlucky deeds relate,\nSpeak of me as I am. Nothing extenuate,\nNor set down aught in malice. Then must you speak\nOf one that loved not wisely, but too well;\nOf one not easily jealous, but being wrought,\nPerplex'd in the extreme; of one whose hand,\nLike the base Judean, threw a pearl away\nRicher than all his tribe; of one whose subdu'd eyes,\nAlbeit unused to the melting mood,\nDrop tears as fast as the Arabian trees\nTheir medicinal gum. Set you down this.\nAnd say besides, that in Aleppo once,\nWhere a malignant and a turban'd Turk\nBeat a Venetian and traduc'd the state,\nI took by the throat the circumcised dog,\nAnd smote him, thus.",
+     "ko": "잠깐, 가기 전에 한두 마디만 하겠소.\n나는 나라에 얼마간 공을 세웠고, 나라도 그것을 알고 있소.\n그 이야기는 그만두지요. 부탁하건대, 이 불행한 일을\n편지에 적어 보낼 때에는\n나를 있는 그대로 말해 주시오. 아무것도 덜어 내지 말고\n악의로 보태지도 마시오. 그러면 이렇게 말해야 할 것이오.\n현명하게가 아니라 너무나 깊이 사랑한 사람,\n쉽게 질투하지 않았으나 꾐에 빠져\n극도로 혼란에 빠진 사람, 그 손으로\n어리석은 유대인처럼 자기 온 겨레보다 귀한 진주를\n내던져 버린 사람, 눈물에 익숙하지 않던 눈을\n떨군 채\n아라비아 나무가 약이 되는 진을 흘리듯\n눈물을 줄줄 흘리는 사람이라고. 이렇게 적어 주시오.\n그리고 덧붙여 주시오. 언젠가 알레포에서\n터번을 두른 사악한 튀르크인 하나가\n베네치아 사람을 때리고 이 나라를 모욕했을 때\n내가 그 이교도 개놈의 멱살을 잡아\n이렇게 찔렀다고."
+    },
+    {
+     "dir": "Stabs himself.",
+     "ko": "스스로를 찌른다."
+    },
+    {
+     "s": "LODOVICO",
+     "en": "O bloody period!",
+     "ko": "오, 피로 맺는 끝이로다!"
+    },
+    {
+     "s": "OTHELLO",
+     "en": "I kiss'd thee ere I kill'd thee. No way but this,\nKilling myself, to die upon a kiss.",
+     "ko": "당신을 죽이기 전에 입 맞추었지. 이제 길은 이것뿐,\n나를 죽여 입맞춤 위에서 죽는 것."
+    },
+    {
+     "dir": "Falling upon Desdemona, he dies.",
+     "ko": "데스데모나 위에 쓰러져 숨을 거둔다."
+    },
+    {
+     "s": "CASSIO",
+     "en": "This did I fear, but thought he had no weapon,\nFor he was great of heart.",
+     "ko": "이럴까 두려웠지만 무기가 없으신 줄 알았소.\n그분은 마음이 큰 분이었으니까."
+    },
+    {
+     "s": "LODOVICO",
+     "en": "O Spartan dog,\nLook on the tragic loading of this bed.\nThis is thy work.\nMyself will straight aboard, and to the state\nThis heavy act with heavy heart relate.",
+     "ko": "(이아고에게) 이 스파르타의 사냥개 같은 놈,\n이 침대에 실린 비극의 짐을 보아라.\n이것이 네 짓이다.\n나는 곧 배를 타고 가서 나라에\n이 무거운 일을 무거운 마음으로 알리겠소."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Put out the light, and then put out the light",
+     "ko": "불을 끄자, 그리고 그 불을 끄자",
+     "note": "앞의 light는 등불, 뒤의 light는 데스데모나의 생명. 등불은 다시 켤 수 있지만 생명은 되살릴 수 없다는 말장난이자 비극의 핵심 이미지다."
+    },
+    {
+     "en": "Promethean heat",
+     "ko": "프로메테우스의 불",
+     "note": "프로메테우스는 하늘에서 불을 훔쳐 인간에게 준 그리스 신화의 거인. 생명을 불어넣는 불을 뜻한다."
+    },
+    {
+     "en": "one that loved not wisely, but too well",
+     "ko": "현명하게가 아니라 너무나 깊이 사랑한 사람",
+     "note": "오셀로가 자신을 요약하는 마지막 대사 가운데 가장 유명한 구절로, 지금도 자주 인용된다."
+    },
+    {
+     "en": "I took by the throat the circumcised dog, / And smote him, thus.",
+     "ko": "그 이교도 개놈의 멱살을 잡아 이렇게 찔렀다.",
+     "note": "베네치아의 적을 처단했던 옛일을 말하며 그대로 자신을 찌른다. 오셀로가 스스로를 '나라의 적'으로 심판하는 장면으로, 당시의 종교적 적대감이 담긴 말이다."
+    },
+    {
+     "en": "Nobody; I myself.",
+     "ko": "아무도 아니야. 내가 그랬어.",
+     "note": "죽어 가면서도 남편을 감싸는 데스데모나의 마지막 말. 끝까지 변하지 않는 사랑을 보여 준다."
+    },
+    {
+     "en": "honest, honest Iago",
+     "ko": "정직하고 정직한 이아고",
+     "note": "극 내내 되풀이된 honest가 마지막으로 등장하는 순간, 에밀리아의 폭로로 그 말의 거짓이 낱낱이 드러난다."
+    }
+   ]
+  }
+ ]
+}

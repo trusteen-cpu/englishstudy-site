@@ -1,0 +1,3170 @@
+{
+ "id": "macbeth",
+ "title": "Macbeth",
+ "ko": "맥베스",
+ "genre": "비극",
+ "year": "1606년 무렵",
+ "source": "pg1533",
+ "about": "스코틀랜드의 용맹한 장군 맥베스가 '장차 왕이 되리라'는 마녀들의 예언을 듣고, 아내의 부추김을 받아 덩컨 왕을 죽이고 왕위에 오른다. 그러나 한 번 저지른 살인은 또 다른 살인을 부르고, 맥베스 부부는 잠을 잃은 채 죄책감과 두려움 속에서 무너져 간다. 셰익스피어의 4대 비극 가운데 가장 짧고 빠르게 달려가는 작품으로, 야망과 양심, 겉과 속, 빛과 어둠의 대비가 강렬하다. 이 각색본은 원문을 고치지 않고 장면과 대사를 덜어 내어 약 1시간 분량으로 줄였으며, '단검 독백', '내일, 그리고 내일', 몽유병 장면, 마녀들의 가마솥 주문 같은 유명한 대목은 모두 살렸다. 줄인 부분(2막 4장 등)은 짧은 해설로 이어 붙여 줄거리가 끊기지 않게 했다.",
+ "staging": "대사가 있는 배역은 25개지만, 겹치기 배역을 쓰면 12~14명으로 공연할 수 있다(예: 덩컨→의사, 세 마녀→세 환영, 문지기→시턴, 도널베인→전령, 플리언스→맥더프의 아들, 자객 둘→병사). 무대는 빈 무대에 의자 몇 개와 탁자(연회), 가마솥 하나면 충분하고, 조명을 어둡게 하거나 촛불·횃불로 밤 장면을 살리면 좋다. 시간은 1막 약 16분, 2막 12분, 3막 11분, 4막 10분, 5막 15분 정도로, 막 사이에 쉬지 않고 이어서 약 60분이다.",
+ "cast": [
+  {
+   "name": "MACBETH",
+   "ko": "맥베스",
+   "desc": "스코틀랜드의 장군, 글래미스 영주. 뒤에 왕이 된다"
+  },
+  {
+   "name": "LADY MACBETH",
+   "ko": "맥베스 부인",
+   "desc": "맥베스의 아내. 남편을 부추겨 왕을 죽이게 한다"
+  },
+  {
+   "name": "BANQUO",
+   "ko": "뱅코우",
+   "desc": "맥베스의 동료 장군. 그 자손이 왕이 되리라는 예언을 받는다"
+  },
+  {
+   "name": "FLEANCE",
+   "ko": "플리언스",
+   "desc": "뱅코우의 아들"
+  },
+  {
+   "name": "DUNCAN",
+   "ko": "덩컨",
+   "desc": "스코틀랜드의 왕"
+  },
+  {
+   "name": "MALCOLM",
+   "ko": "맬컴",
+   "desc": "덩컨의 맏아들, 왕위 계승자"
+  },
+  {
+   "name": "DONALBAIN",
+   "ko": "도널베인",
+   "desc": "덩컨의 둘째 아들"
+  },
+  {
+   "name": "MACDUFF",
+   "ko": "맥더프",
+   "desc": "파이프 영주. 맥베스에 맞서는 귀족"
+  },
+  {
+   "name": "LADY MACDUFF",
+   "ko": "맥더프 부인",
+   "desc": "맥더프의 아내"
+  },
+  {
+   "name": "SON",
+   "ko": "맥더프의 아들",
+   "desc": "맥더프의 어린 아들"
+  },
+  {
+   "name": "ROSS",
+   "ko": "로스",
+   "desc": "스코틀랜드의 귀족, 소식을 전하는 사람"
+  },
+  {
+   "name": "LENNOX",
+   "ko": "레녹스",
+   "desc": "스코틀랜드의 귀족"
+  },
+  {
+   "name": "FIRST WITCH",
+   "ko": "첫째 마녀",
+   "desc": "운명의 세 자매 가운데 하나"
+  },
+  {
+   "name": "SECOND WITCH",
+   "ko": "둘째 마녀",
+   "desc": "운명의 세 자매 가운데 하나"
+  },
+  {
+   "name": "THIRD WITCH",
+   "ko": "셋째 마녀",
+   "desc": "운명의 세 자매 가운데 하나"
+  },
+  {
+   "name": "FIRST APPARITION",
+   "ko": "첫째 환영",
+   "desc": "투구를 쓴 머리"
+  },
+  {
+   "name": "SECOND APPARITION",
+   "ko": "둘째 환영",
+   "desc": "피투성이 아이"
+  },
+  {
+   "name": "THIRD APPARITION",
+   "ko": "셋째 환영",
+   "desc": "왕관을 쓰고 나뭇가지를 든 아이"
+  },
+  {
+   "name": "PORTER",
+   "ko": "문지기",
+   "desc": "맥베스 성의 술 취한 문지기"
+  },
+  {
+   "name": "FIRST MURDERER",
+   "ko": "첫째 자객",
+   "desc": "맥베스가 부리는 자객"
+  },
+  {
+   "name": "SECOND MURDERER",
+   "ko": "둘째 자객",
+   "desc": "맥베스가 부리는 자객"
+  },
+  {
+   "name": "DOCTOR",
+   "ko": "의사",
+   "desc": "맥베스 부인을 돌보는 의사"
+  },
+  {
+   "name": "GENTLEWOMAN",
+   "ko": "시녀",
+   "desc": "맥베스 부인의 시녀"
+  },
+  {
+   "name": "SEYTON",
+   "ko": "시턴",
+   "desc": "맥베스를 섬기는 장교"
+  },
+  {
+   "name": "MESSENGER",
+   "ko": "전령",
+   "desc": "소식을 전하는 사람"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "An open place.",
+   "place_ko": "황량한 들판",
+   "summary": "천둥과 번개 속에 세 마녀가 나타나, 전쟁이 끝나면 황야에서 맥베스를 만나기로 약속한다.",
+   "lines": [
+    {
+     "dir": "Thunder and lightning. Enter three Witches.",
+     "ko": "천둥과 번개. 세 마녀 등장."
+    },
+    {
+     "s": "FIRST WITCH",
+     "en": "When shall we three meet again?\nIn thunder, lightning, or in rain?",
+     "ko": "우리 셋, 언제 다시 만날까?\n천둥 칠 때, 번개 칠 때, 아니면 비 올 때?"
+    },
+    {
+     "s": "SECOND WITCH",
+     "en": "When the hurlyburly’s done,\nWhen the battle’s lost and won.",
+     "ko": "이 난리가 끝나고 나면,\n싸움에서 누가 지고 누가 이기면."
+    },
+    {
+     "s": "THIRD WITCH",
+     "en": "That will be ere the set of sun.",
+     "ko": "그건 해 지기 전이 되겠지."
+    },
+    {
+     "s": "FIRST WITCH",
+     "en": "Where the place?",
+     "ko": "어디서?"
+    },
+    {
+     "s": "SECOND WITCH",
+     "en": "Upon the heath.",
+     "ko": "저 황야에서."
+    },
+    {
+     "s": "THIRD WITCH",
+     "en": "There to meet with Macbeth.",
+     "ko": "거기서 맥베스를 만나자."
+    },
+    {
+     "s": "FIRST WITCH",
+     "en": "I come, Graymalkin!",
+     "ko": "간다, 회색 고양이야!"
+    },
+    {
+     "s": "SECOND WITCH",
+     "en": "Paddock calls.",
+     "ko": "두꺼비가 부르네."
+    },
+    {
+     "s": "THIRD WITCH",
+     "en": "Anon.",
+     "ko": "곧 가마."
+    },
+    {
+     "s": "ALL",
+     "en": "Fair is foul, and foul is fair:\nHover through the fog and filthy air.",
+     "ko": "고운 것은 더럽고, 더러운 것은 곱다.\n안개와 탁한 공기 속을 떠돌아라."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "When shall we three meet again?",
+     "ko": "우리 셋, 언제 다시 만날까?",
+     "note": "극 전체의 첫 줄. 마녀들의 대사는 한 줄 네 박자(강약) 운율로 되어 있어 사람들의 대사(약강 5보격)와 소리부터 다르다."
+    },
+    {
+     "en": "hurlyburly",
+     "ko": "소동, 난리",
+     "note": "소리를 겹쳐 만든 말로 '왁자지껄한 혼란'을 뜻한다. 여기서는 전쟁을 가리킨다."
+    },
+    {
+     "en": "ere",
+     "ko": "~전에 (= before)",
+     "note": "옛 영어의 전치사·접속사. 'ere the set of sun'은 'before sunset'."
+    },
+    {
+     "en": "Graymalkin / Paddock",
+     "ko": "회색 고양이 / 두꺼비",
+     "note": "마녀를 부리는 짐승 정령(familiar)의 이름. 무대 밖에서 이들이 부르는 소리에 대답하는 것이다."
+    },
+    {
+     "en": "Fair is foul, and foul is fair",
+     "ko": "고운 것은 더럽고, 더러운 것은 곱다",
+     "note": "겉과 속, 선과 악이 뒤집히는 이 극의 주제를 한 줄로 담은 유명 구절. 맥베스의 첫 대사 'So foul and fair a day'와 메아리처럼 이어진다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "A camp near Forres.",
+   "place_ko": "포레스 근처의 진영",
+   "summary": "로스가 덩컨 왕에게 맥베스가 노르웨이 군과 반역자 코더 영주를 무찔렀다고 알린다. 왕은 코더 영주를 처형하고 그 작위를 맥베스에게 주라고 명한다.",
+   "lines": [
+    {
+     "dir": "Alarum within. Enter King Duncan, Malcolm, Lennox, with Attendants. Enter Ross.",
+     "ko": "안에서 전투 나팔 소리. 덩컨 왕, 맬컴, 레녹스, 시종들 등장. 이어 로스 등장."
+    },
+    {
+     "s": "ROSS",
+     "en": "God save the King!",
+     "ko": "전하, 만수무강하소서!"
+    },
+    {
+     "s": "DUNCAN",
+     "en": "Whence cam’st thou, worthy thane?",
+     "ko": "어디서 오는 길인가, 영주?"
+    },
+    {
+     "s": "ROSS",
+     "en": "From Fife, great King,\nNorway himself, with terrible numbers,\nAssisted by that most disloyal traitor,\nThe Thane of Cawdor, began a dismal conflict;\nTill that Bellona’s bridegroom, lapp’d in proof,\nConfronted him with self-comparisons,\nCurbing his lavish spirit: and, to conclude,\nThe victory fell on us.",
+     "ko": "파이프에서 왔습니다, 전하.\n노르웨이 왕이 엄청난 대군을 몰고,\n저 가장 불충한 반역자,\n코더 영주의 도움을 받아 처참한 싸움을 걸었습니다.\n그러나 전쟁 여신의 신랑 같은 분이 갑옷을 두르고\n그와 맞서 힘을 겨루어\n그 방자한 기세를 꺾었습니다. 결론을 말씀드리면,\n승리는 우리 것이 되었습니다."
+    },
+    {
+     "s": "DUNCAN",
+     "en": "Great happiness!",
+     "ko": "참으로 기쁘도다!"
+    },
+    {
+     "s": "DUNCAN",
+     "en": "No more that Thane of Cawdor shall deceive\nOur bosom interest. Go pronounce his present death,\nAnd with his former title greet Macbeth.",
+     "ko": "다시는 그 코더 영주가 짐의 깊은 신뢰를\n저버리지 못하리라. 가서 즉시 처형을 선고하고,\n그의 옛 작위로 맥베스를 맞이하라."
+    },
+    {
+     "s": "ROSS",
+     "en": "I’ll see it done.",
+     "ko": "그리 시행하겠습니다."
+    },
+    {
+     "s": "DUNCAN",
+     "en": "What he hath lost, noble Macbeth hath won.",
+     "ko": "그자가 잃은 것을 고결한 맥베스가 얻었도다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Thane",
+     "ko": "영주",
+     "note": "스코틀랜드의 귀족 작위로, 한 지방을 다스리는 영주. 글래미스 영주, 코더 영주처럼 지명 앞에 붙는다."
+    },
+    {
+     "en": "Whence cam’st thou?",
+     "ko": "어디서 왔는가?",
+     "note": "whence = from where, cam'st = came(thou에 붙는 동사 꼴). 현대 영어로는 'Where did you come from?'"
+    },
+    {
+     "en": "Bellona’s bridegroom",
+     "ko": "전쟁 여신의 신랑",
+     "note": "벨로나는 로마 신화의 전쟁 여신. 그 신랑이라 할 만큼 용맹한 장수, 곧 맥베스를 가리킨다."
+    },
+    {
+     "en": "What he hath lost, noble Macbeth hath won.",
+     "ko": "그자가 잃은 것을 맥베스가 얻었다",
+     "note": "hath = has. 1장의 'lost and won'이 되풀이된다. 배신자의 작위를 받는 맥베스가 그 운명까지 물려받게 된다는 아이러니가 담겼다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 3,
+   "place": "A heath.",
+   "place_ko": "황야",
+   "summary": "마녀들이 맥베스를 글래미스 영주, 코더 영주, 장차 왕이 될 사람이라 부르고, 뱅코우에게는 그 자손이 왕이 되리라 예언한다. 곧 로스가 와서 맥베스가 코더 영주가 되었다고 전하자 맥베스의 마음에 왕위에 대한 어두운 생각이 싹튼다.",
+   "lines": [
+    {
+     "dir": "Thunder. Enter the three Witches.",
+     "ko": "천둥. 세 마녀 등장."
+    },
+    {
+     "dir": "Drum within.",
+     "ko": "안에서 북소리."
+    },
+    {
+     "s": "THIRD WITCH",
+     "en": "A drum, a drum!\nMacbeth doth come.",
+     "ko": "북소리다, 북소리!\n맥베스가 온다."
+    },
+    {
+     "s": "ALL",
+     "en": "The Weird Sisters, hand in hand,\nPosters of the sea and land,\nThus do go about, about:\nThrice to thine, and thrice to mine,\nAnd thrice again, to make up nine.\nPeace!—the charm’s wound up.",
+     "ko": "운명의 세 자매, 손에 손 잡고,\n바다와 땅을 날쌔게 오가며,\n이렇게 빙글, 빙글 돈다.\n네 쪽으로 세 번, 내 쪽으로 세 번,\n또 세 번 돌아 아홉을 채우자.\n쉿! 주문이 다 감겼다."
+    },
+    {
+     "dir": "Enter Macbeth and Banquo.",
+     "ko": "맥베스와 뱅코우 등장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "So foul and fair a day I have not seen.",
+     "ko": "이토록 험하고도 좋은 날은 처음 보는군."
+    },
+    {
+     "s": "BANQUO",
+     "en": "What are these,\nSo wither’d, and so wild in their attire,\nThat look not like the inhabitants o’ th’ earth,\nAnd yet are on’t?\nYou should be women,\nAnd yet your beards forbid me to interpret\nThat you are so.",
+     "ko": "저것들은 뭐지?\n저리 쭈글쭈글하고 차림새는 저리 괴상하니,\n이 땅에 사는 것들 같지 않은데\n분명 땅 위에 서 있군.\n여자들 같기는 한데\n수염이 있으니 여자라고\n말할 수도 없군."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Speak, if you can;—what are you?",
+     "ko": "말할 수 있거든 말해 보라. 너희는 무엇이냐?"
+    },
+    {
+     "s": "FIRST WITCH",
+     "en": "All hail, Macbeth! hail to thee, Thane of Glamis!",
+     "ko": "만세, 맥베스! 글래미스 영주님, 만세!"
+    },
+    {
+     "s": "SECOND WITCH",
+     "en": "All hail, Macbeth! hail to thee, Thane of Cawdor!",
+     "ko": "만세, 맥베스! 코더 영주님, 만세!"
+    },
+    {
+     "s": "THIRD WITCH",
+     "en": "All hail, Macbeth! that shalt be king hereafter!",
+     "ko": "만세, 맥베스! 장차 왕이 되실 분이여!"
+    },
+    {
+     "s": "BANQUO",
+     "en": "Good sir, why do you start and seem to fear\nThings that do sound so fair?\nIf you can look into the seeds of time,\nAnd say which grain will grow, and which will not,\nSpeak then to me, who neither beg nor fear\nYour favours nor your hate.",
+     "ko": "이보게, 왜 그리 움찔하며 겁을 내나,\n이토록 듣기 좋은 말에?\n(마녀들에게) 너희가 시간의 씨앗을 들여다보고\n어느 낟알이 자라고 어느 것이 못 자랄지 안다면\n내게도 말해 보라. 나는 너희의 호의를 구걸하지도,\n너희의 미움을 두려워하지도 않는다."
+    },
+    {
+     "s": "FIRST WITCH",
+     "en": "Hail!",
+     "ko": "만세!"
+    },
+    {
+     "s": "SECOND WITCH",
+     "en": "Hail!",
+     "ko": "만세!"
+    },
+    {
+     "s": "THIRD WITCH",
+     "en": "Hail!",
+     "ko": "만세!"
+    },
+    {
+     "s": "FIRST WITCH",
+     "en": "Lesser than Macbeth, and greater.",
+     "ko": "맥베스보다 낮으면서, 더 높은 분."
+    },
+    {
+     "s": "SECOND WITCH",
+     "en": "Not so happy, yet much happier.",
+     "ko": "그만큼 운이 좋지는 않으나, 훨씬 더 복된 분."
+    },
+    {
+     "s": "THIRD WITCH",
+     "en": "Thou shalt get kings, though thou be none:\nSo all hail, Macbeth and Banquo!",
+     "ko": "그대는 왕이 못 되나 왕들을 낳으리라.\n그러니 만세, 맥베스와 뱅코우!"
+    },
+    {
+     "s": "FIRST WITCH",
+     "en": "Banquo and Macbeth, all hail!",
+     "ko": "뱅코우와 맥베스, 만세!"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Stay, you imperfect speakers, tell me more.\nBut how of Cawdor? The Thane of Cawdor lives,\nA prosperous gentleman; and to be king\nStands not within the prospect of belief,\nNo more than to be Cawdor.\nSpeak, I charge you.",
+     "ko": "멈춰라, 말을 하다 마는 것들아, 더 말해 보라.\n코더라니? 코더 영주는 살아 있다,\n잘나가는 귀족으로. 게다가 왕이 된다는 건\n믿을 수 있는 일이 아니다.\n코더가 되는 것만큼이나.\n말하라, 명령이다."
+    },
+    {
+     "dir": "Witches vanish.",
+     "ko": "마녀들, 사라진다."
+    },
+    {
+     "s": "BANQUO",
+     "en": "The earth hath bubbles, as the water has,\nAnd these are of them. Whither are they vanish’d?",
+     "ko": "물에 거품이 있듯 땅에도 거품이 있는데\n저것들이 그런 것이었나 보오. 어디로 사라졌지?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Into the air; and what seem’d corporal,\nMelted as breath into the wind.\nWould they had stay’d!",
+     "ko": "허공으로. 몸이 있는 듯 보이던 것이\n입김처럼 바람 속에 녹아 버렸소.\n좀 더 머물렀으면 좋았을 것을!"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Your children shall be kings.",
+     "ko": "당신 자손들이 왕이 된답니다."
+    },
+    {
+     "s": "BANQUO",
+     "en": "You shall be king.",
+     "ko": "당신은 왕이 된다지요."
+    },
+    {
+     "s": "MACBETH",
+     "en": "And Thane of Cawdor too; went it not so?",
+     "ko": "그리고 코더 영주도. 그렇게 말하지 않았소?"
+    },
+    {
+     "s": "BANQUO",
+     "en": "To the selfsame tune and words. Who’s here?",
+     "ko": "곡조도 가사도 꼭 그대로였소. 누가 오는군?"
+    },
+    {
+     "dir": "Enter Ross.",
+     "ko": "로스 등장."
+    },
+    {
+     "s": "ROSS",
+     "en": "And, for an earnest of a greater honour,\nHe bade me, from him, call thee Thane of Cawdor:\nIn which addition, hail, most worthy thane,\nFor it is thine.",
+     "ko": "그리고 더 큰 영예의 첫 증표로\n전하를 대신해 그대를 코더 영주라 부르라 하셨소.\n그 새 칭호로 인사드리오. 만세, 훌륭한 영주여,\n그 작위는 이제 그대의 것이오."
+    },
+    {
+     "s": "BANQUO",
+     "en": "What, can the devil speak true?",
+     "ko": "뭐라고, 악마가 참말을 한단 말인가?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "The Thane of Cawdor lives: why do you dress me\nIn borrow’d robes?",
+     "ko": "코더 영주는 살아 있소. 어찌 내게\n남의 옷을 빌려 입히시오?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Glamis, and Thane of Cawdor:\nThe greatest is behind.",
+     "ko": "(방백) 글래미스, 그리고 코더 영주.\n가장 큰 것은 아직 뒤에 남았다."
+    },
+    {
+     "s": "BANQUO",
+     "en": "But ’tis strange:\nAnd oftentimes to win us to our harm,\nThe instruments of darkness tell us truths;\nWin us with honest trifles, to betray’s\nIn deepest consequence.",
+     "ko": "(로스에게) 하지만 이상한 일이오.\n어둠의 앞잡이들은 흔히 우리를 해치려고\n참말을 들려주지요.\n사소한 일로는 정직하게 믿음을 얻고서\n가장 중대한 일에서 우리를 배신하는 거요."
+    },
+    {
+     "s": "MACBETH",
+     "en": "This supernatural soliciting\nCannot be ill; cannot be good. If ill,\nWhy hath it given me earnest of success,\nCommencing in a truth? I am Thane of Cawdor:\nIf good, why do I yield to that suggestion\nWhose horrid image doth unfix my hair,\nAnd make my seated heart knock at my ribs,\nAgainst the use of nature? Present fears\nAre less than horrible imaginings.\nMy thought, whose murder yet is but fantastical,\nShakes so my single state of man\nThat function is smother’d in surmise,\nAnd nothing is but what is not.",
+     "ko": "(방백) 이 초자연의 유혹은\n나쁜 것일 수 없고, 좋은 것일 수도 없다. 나쁜 것이라면\n어찌 참말로 시작하여\n성공의 증표를 주었는가? 나는 코더 영주가 되었다.\n좋은 것이라면, 어찌 나는 그 꼬드김에 넘어가는가?\n그 끔찍한 모습에 머리털이 곤두서고\n가만있던 심장이 갈빗대를 쾅쾅 두드리니,\n이게 어디 자연스러운 일인가? 눈앞의 공포는\n머릿속의 끔찍한 상상보다 덜하구나.\n살인은 아직 생각 속의 환상일 뿐인데\n그 생각이 나라는 사람을 이리 뒤흔드니\n온갖 추측에 몸과 마음이 얼어붙고,\n있는 것은 없고 없는 것만 있구나."
+    },
+    {
+     "s": "MACBETH",
+     "en": "If chance will have me king, why, chance may crown me\nWithout my stir.",
+     "ko": "(방백) 운명이 나를 왕으로 삼으려 한다면, 그래, 운명이\n내가 손 하나 까딱 안 해도 왕관을 씌워 주겠지."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Come what come may,\nTime and the hour runs through the roughest day.",
+     "ko": "(방백) 올 테면 오라지.\n아무리 험한 날도 시간은 흘러가는 법."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Let us toward the King.\nCome, friends.",
+     "ko": "전하께 갑시다.\n자, 여러분."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "So foul and fair a day",
+     "ko": "이토록 험하고도 좋은 날",
+     "note": "날씨는 험하지만(foul) 승리했으니 좋은(fair) 날이라는 뜻. 맥베스는 모르고 마녀들의 'Fair is foul'을 되풀이하고 있다."
+    },
+    {
+     "en": "All hail",
+     "ko": "만세, 환영합니다",
+     "note": "격식 있는 인사말. 'hail to thee'는 '그대에게 축복을'. thee는 thou의 목적격(= you)."
+    },
+    {
+     "en": "shalt / thou shalt get kings",
+     "ko": "~하게 되리라 / 그대는 왕들을 낳으리라",
+     "note": "shalt는 thou에 붙는 shall. get은 여기서 '자식을 보다(beget)'라는 뜻이다."
+    },
+    {
+     "en": "borrow’d robes",
+     "ko": "빌린 옷",
+     "note": "남의 작위나 지위를 옷에 빗댄 표현. 이 극에는 '맞지 않는 옷' 이미지가 거듭 나온다."
+    },
+    {
+     "en": "The instruments of darkness tell us truths",
+     "ko": "어둠의 앞잡이들은 참말을 한다",
+     "note": "작은 진실로 믿음을 얻은 뒤 큰일에서 배신한다는 뱅코우의 경고. 극의 결말을 미리 보여 주는 대사다."
+    },
+    {
+     "en": "Come what come may",
+     "ko": "올 테면 오라",
+     "note": "지금도 쓰는 관용구 'come what may(무슨 일이 있어도)'의 옛 형태."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 4,
+   "place": "Forres. A room in the palace.",
+   "place_ko": "포레스, 왕궁의 방",
+   "summary": "덩컨은 맥베스와 뱅코우를 따뜻이 맞이한 뒤, 맏아들 맬컴을 왕위 계승자인 컴벌랜드 공으로 선포한다. 맥베스는 그것이 자신이 넘어야 할 계단임을 깨닫는다.",
+   "lines": [
+    {
+     "dir": "Flourish. Enter Duncan, Malcolm, Lennox and Attendants.",
+     "ko": "나팔 소리. 덩컨, 맬컴, 레녹스, 시종들 등장."
+    },
+    {
+     "s": "DUNCAN",
+     "en": "Is execution done on Cawdor?",
+     "ko": "코더의 처형은 끝났느냐?"
+    },
+    {
+     "s": "MALCOLM",
+     "en": "My liege,\nThey are not yet come back. But I have spoke\nWith one that saw him die.\nNothing in his life\nBecame him like the leaving it.",
+     "ko": "전하,\n집행하러 간 이들은 아직 돌아오지 않았습니다. 하지만\n그의 죽음을 본 사람과 이야기를 나누었습니다.\n그의 삶에서 삶을 떠나는 모습만큼\n그에게 어울린 것은 없었다고 합니다."
+    },
+    {
+     "s": "DUNCAN",
+     "en": "There’s no art\nTo find the mind’s construction in the face:\nHe was a gentleman on whom I built\nAn absolute trust.",
+     "ko": "얼굴을 보고 마음속을 읽어 내는\n기술은 없구나.\n그는 내가 온전히 믿음을 쌓았던\n귀족이었다."
+    },
+    {
+     "dir": "Enter Macbeth, Banquo and Ross.",
+     "ko": "맥베스, 뱅코우, 로스 등장."
+    },
+    {
+     "s": "DUNCAN",
+     "en": "O worthiest cousin!\nMore is thy due than more than all can pay.",
+     "ko": "오, 가장 훌륭한 아우여!\n그대가 받을 몫은 내가 가진 모든 것보다 크다네."
+    },
+    {
+     "s": "DUNCAN",
+     "en": "Sons, kinsmen, thanes,\nAnd you whose places are the nearest, know,\nWe will establish our estate upon\nOur eldest, Malcolm; whom we name hereafter\nThe Prince of Cumberland.\nFrom hence to Inverness,\nAnd bind us further to you.",
+     "ko": "아들들, 친척들, 영주들,\n그리고 짐 곁에 가장 가까이 있는 이들이여, 들으라.\n짐은 왕위를\n맏아들 맬컴에게 물려주기로 하고, 이제부터 그를\n컴벌랜드 공이라 부르노라.\n자, 여기서 인버네스로 가자.\n(맥베스에게) 그대에게 더 큰 신세를 지러."
+    },
+    {
+     "s": "MACBETH",
+     "en": "I’ll be myself the harbinger, and make joyful\nThe hearing of my wife with your approach;\nSo, humbly take my leave.",
+     "ko": "제가 먼저 가서 전하께서 오신다는 기쁜 소식을\n아내에게 알리겠습니다.\n그럼, 삼가 물러가겠습니다."
+    },
+    {
+     "s": "DUNCAN",
+     "en": "My worthy Cawdor!",
+     "ko": "훌륭한 코더 영주!"
+    },
+    {
+     "s": "MACBETH",
+     "en": "The Prince of Cumberland!—That is a step\nOn which I must fall down, or else o’erleap,\nFor in my way it lies. Stars, hide your fires!\nLet not light see my black and deep desires.\nThe eye wink at the hand, yet let that be,\nWhich the eye fears, when it is done, to see.",
+     "ko": "(방백) 컴벌랜드 공이라! 저것은 계단이다.\n거기서 굴러떨어지든지, 아니면 뛰어넘어야 한다.\n내 길을 가로막고 있으니. 별들아, 너희 불을 감춰라!\n빛이 내 검고 깊은 욕망을 보지 못하게.\n눈은 손이 하는 짓을 못 본 척하라. 그래도 일은 이루어져라,\n다 이루어진 뒤에는 눈이 보기 두려워할 그 일이."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    },
+    {
+     "dir": "Flourish. Exeunt.",
+     "ko": "나팔 소리. 모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Nothing in his life / Became him like the leaving it",
+     "ko": "삶을 떠나는 모습만큼 그에게 어울린 것은 없었다",
+     "note": "become = ~에게 어울리다. 배신자 코더가 죽을 때만은 훌륭했다는 유명한 말이다."
+    },
+    {
+     "en": "There’s no art / To find the mind’s construction in the face",
+     "ko": "얼굴로 마음을 읽는 기술은 없다",
+     "note": "덩컨이 이 말을 하는 순간 새 '코더', 곧 맥베스가 들어온다. 무대 위의 강한 아이러니다."
+    },
+    {
+     "en": "cousin",
+     "ko": "친척, 아우",
+     "note": "셰익스피어 시대에 cousin은 사촌만이 아니라 친척이나 동료 귀족을 다정하게 부르는 말이었다. 맥베스는 실제로 덩컨의 사촌이다."
+    },
+    {
+     "en": "o’erleap",
+     "ko": "뛰어넘다 (= overleap)",
+     "note": "o'er는 over를 줄인 꼴. 운율을 맞추려고 한 음절로 줄였다."
+    },
+    {
+     "en": "Stars, hide your fires!",
+     "ko": "별들아, 너희 불을 감춰라!",
+     "note": "맥베스와 맥베스 부인은 악을 꾸밀 때마다 어둠을 부른다. 빛과 어둠의 대비가 극 전체를 이끈다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 5,
+   "place": "Inverness. A room in Macbeth’s castle.",
+   "place_ko": "인버네스, 맥베스의 성 안 방",
+   "summary": "맥베스 부인은 남편의 편지로 예언을 알게 되고, 그날 밤 왕이 성에 온다는 말을 듣자 악령들에게 자신을 잔혹하게 만들어 달라고 빈다. 돌아온 맥베스에게 '오늘 밤 일은 내게 맡기라'고 말한다.",
+   "lines": [
+    {
+     "dir": "Enter Lady Macbeth, reading a letter.",
+     "ko": "맥베스 부인, 편지를 읽으며 등장."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "“They met me in the day of success; and I have learned by the perfect’st report they have more in them than mortal knowledge.\nWhiles I stood rapt in the wonder of it, came missives from the King, who all-hailed me, ‘Thane of Cawdor’; by which title, before, these Weird Sisters saluted me, and referred me to the coming on of time, with ‘Hail, king that shalt be!’”",
+     "ko": "「그들은 승리한 날 나를 만났소. 가장 확실한 증거로 알게 되었는데, 그들은 인간을 넘어서는 지식을 지니고 있었소.\n내가 놀라 넋을 잃고 서 있는 사이 왕의 사자들이 와서 나를 ‘코더 영주’라 부르며 축하했소. 바로 그 칭호로 운명의 세 자매가 먼저 나를 불렀고, 앞날을 가리키며 ‘만세, 장차 왕이 되실 분!’ 하였소.」"
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Glamis thou art, and Cawdor; and shalt be\nWhat thou art promis’d. Yet do I fear thy nature;\nIt is too full o’ th’ milk of human kindness\nTo catch the nearest way. Thou wouldst be great;\nArt not without ambition, but without\nThe illness should attend it.\nHie thee hither,\nThat I may pour my spirits in thine ear,\nAnd chastise with the valour of my tongue\nAll that impedes thee from the golden round,\nWhich fate and metaphysical aid doth seem\nTo have thee crown’d withal.",
+     "ko": "당신은 글래미스 영주, 그리고 코더 영주. 그리고 장차\n약속받은 그것이 되리라. 그러나 당신의 성품이 걱정이야.\n인정이라는 젖이 너무 넘쳐서\n지름길을 잡지 못하지. 당신은 위대해지고 싶어 하고\n야망도 없지 않지만, 야망에 따라붙어야 할\n독한 마음이 없어.\n어서 이리 와요,\n내 기백을 당신 귀에 부어 넣고\n내 혀의 용기로 꾸짖어 쫓아내게.\n운명과 초자연의 힘이 당신에게\n씌워 주려는 저 황금 왕관 앞을\n가로막는 모든 것을."
+    },
+    {
+     "dir": "Enter a Messenger.",
+     "ko": "전령 등장."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "What is your tidings?",
+     "ko": "무슨 소식이냐?"
+    },
+    {
+     "s": "MESSENGER",
+     "en": "The King comes here tonight.",
+     "ko": "전하께서 오늘 밤 이리 오십니다."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Thou’rt mad to say it.",
+     "ko": "미쳤구나, 그런 말을 하다니."
+    },
+    {
+     "s": "MESSENGER",
+     "en": "So please you, it is true. Our thane is coming.",
+     "ko": "황송하오나 사실입니다. 영주님도 오고 계십니다."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "He brings great news.",
+     "ko": "큰 소식을 가져왔구나."
+    },
+    {
+     "dir": "Exit Messenger.",
+     "ko": "전령 퇴장."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "The raven himself is hoarse\nThat croaks the fatal entrance of Duncan\nUnder my battlements. Come, you spirits\nThat tend on mortal thoughts, unsex me here,\nAnd fill me, from the crown to the toe, top-full\nOf direst cruelty! make thick my blood,\nStop up th’ access and passage to remorse,\nThat no compunctious visitings of nature\nShake my fell purpose!\nCome, thick night,\nAnd pall thee in the dunnest smoke of hell\nThat my keen knife see not the wound it makes,\nNor heaven peep through the blanket of the dark\nTo cry, “Hold, hold!”",
+     "ko": "까마귀조차 목이 쉬었구나,\n덩컨이 내 성벽 아래로 들어와 죽을 운명이라고\n까악까악 우느라. 오너라, 살인의 생각을\n돌보는 정령들아, 여기서 나를 여자 아닌 것으로 만들어\n정수리부터 발끝까지 가득\n가장 무서운 잔인함으로 채워라! 내 피를 걸쭉하게 하여\n뉘우침이 들어올 길을 막아라.\n양심의 가책 따위가 찾아와\n내 잔혹한 뜻을 흔들지 못하게!\n오너라, 짙은 밤이여,\n지옥의 가장 시커먼 연기로 너를 휘감아라.\n내 날선 칼이 자기가 낸 상처를 보지 못하게,\n하늘이 어둠의 담요 틈으로 엿보고\n‘멈춰라, 멈춰라!’ 외치지 못하게!"
+    },
+    {
+     "dir": "Enter Macbeth.",
+     "ko": "맥베스 등장."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Great Glamis, worthy Cawdor!\nGreater than both, by the all-hail hereafter!",
+     "ko": "위대한 글래미스, 훌륭한 코더 영주!\n장차 받을 만세로 그 둘보다 더 위대하신 분!"
+    },
+    {
+     "s": "MACBETH",
+     "en": "My dearest love,\nDuncan comes here tonight.",
+     "ko": "사랑하는 당신,\n덩컨이 오늘 밤 이리 오오."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "And when goes hence?",
+     "ko": "그럼 언제 떠나죠?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Tomorrow, as he purposes.",
+     "ko": "내일, 그럴 작정이라오."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "O, never\nShall sun that morrow see!\nYour face, my thane, is as a book where men\nMay read strange matters. To beguile the time,\nLook like the time; bear welcome in your eye,\nYour hand, your tongue: look like the innocent flower,\nBut be the serpent under’t. He that’s coming\nMust be provided for; and you shall put\nThis night’s great business into my dispatch.",
+     "ko": "오, 그 내일의 해는\n결코 뜨지 못하리라!\n여보, 당신 얼굴은 책과 같아서 사람들이\n수상한 속내를 읽어 낼 수 있어요. 세상을 속이려면\n세상과 같은 얼굴을 하세요. 눈에도, 손에도,\n혀에도 환영을 담으세요. 순진한 꽃처럼 보이되\n그 밑의 뱀이 되세요. 오시는 분은\n잘 ‘대접’해 드려야지요. 오늘 밤의 큰일은\n제게 맡기세요."
+    },
+    {
+     "s": "MACBETH",
+     "en": "We will speak further.",
+     "ko": "더 이야기해 봅시다."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Only look up clear;\nTo alter favour ever is to fear.\nLeave all the rest to me.",
+     "ko": "얼굴만 맑게 하세요.\n낯빛이 변하면 두려움이 드러나는 법이에요.\n나머지는 다 제게 맡기세요."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "the milk of human kindness",
+     "ko": "인정이라는 젖",
+     "note": "지금도 '따뜻한 인정'이라는 뜻의 관용구로 쓰인다. 원래는 맥베스가 너무 착해서 탈이라는 맥베스 부인의 비난이다."
+    },
+    {
+     "en": "Hie thee hither",
+     "ko": "어서 이리 오라",
+     "note": "hie = 서두르다, hither = 이리로. 옛 영어의 명령문 꼴이다."
+    },
+    {
+     "en": "unsex me here",
+     "ko": "나를 여자 아닌 것으로 만들라",
+     "note": "당대에 여성다움으로 여겨진 연민과 부드러움을 없애 달라는 기원. 맥베스 부인의 가장 유명한 독백의 핵심 구절이다."
+    },
+    {
+     "en": "look like the innocent flower, / But be the serpent under’t",
+     "ko": "순진한 꽃처럼 보이되 그 밑의 뱀이 되라",
+     "note": "겉과 속이 다른 위선을 그린 유명한 비유. under't = under it."
+    },
+    {
+     "en": "He that’s coming / Must be provided for",
+     "ko": "오시는 분은 잘 대접해야 한다",
+     "note": "provide for는 '손님을 대접하다'와 '처리하다(죽이다)'의 두 뜻으로 읽히는 섬뜩한 말장난이다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 7,
+   "place": "The same. A lobby in the castle.",
+   "place_ko": "같은 곳, 성 안 복도",
+   "summary": "맥베스는 왕을 죽일 이유가 없다며 망설이다 그만두겠다고 말한다. 그러나 맥베스 부인이 남자답지 못하다고 몰아세우며 계획을 내놓자 결심을 굳힌다.",
+   "lines": [
+    {
+     "nar": "That night King Duncan arrives at Macbeth’s castle, praises its sweet air, and is graciously welcomed by Lady Macbeth.",
+     "ko": "그날 밤 덩컨 왕이 맥베스의 성에 도착해 상쾌한 공기를 칭찬하고, 맥베스 부인의 극진한 환영을 받는다."
+    },
+    {
+     "dir": "Hautboys and torches. Servants pass over with dishes. Then enter Macbeth.",
+     "ko": "오보에 소리와 횃불. 하인들이 음식을 들고 지나간다. 이어 맥베스 등장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "If it were done when ’tis done, then ’twere well\nIt were done quickly. If th’ assassination\nCould trammel up the consequence, and catch\nWith his surcease success; that but this blow\nMight be the be-all and the end-all—here,\nBut here, upon this bank and shoal of time,\nWe’d jump the life to come.\nBesides, this Duncan\nHath borne his faculties so meek, hath been\nSo clear in his great office, that his virtues\nWill plead like angels, trumpet-tongued, against\nThe deep damnation of his taking-off;\nAnd pity, like a naked new-born babe,\nStriding the blast, or heaven’s cherubin, hors’d\nUpon the sightless couriers of the air,\nShall blow the horrid deed in every eye,\nThat tears shall drown the wind.—I have no spur\nTo prick the sides of my intent, but only\nVaulting ambition, which o’erleaps itself\nAnd falls on th’ other—",
+     "ko": "해치우는 것으로 다 끝나는 일이라면\n빨리 해치우는 게 낫겠지. 암살이\n그 뒤탈을 그물로 모조리 거둬들이고,\n그가 죽는 것으로 성공을 붙잡을 수 있다면, 이 한 번의 칼질이\n모든 것의 시작이자 끝이 될 수만 있다면, 여기서,\n바로 여기, 시간의 이 얕은 여울에서라면\n저세상 일쯤은 모험해 볼 텐데.\n게다가 덩컨은\n왕의 권세를 그토록 온화하게 쓰고\n그 높은 자리에서 그토록 깨끗했으니, 그의 덕이\n나팔 같은 혀를 지닌 천사들처럼 호소하리라,\n그를 없앤 저주받을 죄악을.\n그리고 연민이, 벌거벗은 갓난아기처럼\n폭풍을 타고, 혹은 하늘의 아기 천사들이\n보이지 않는 바람의 말을 타고\n이 끔찍한 짓을 모든 사람의 눈에 불어넣어\n그 눈물에 바람마저 잠기리라. 내 뜻의 옆구리를\n찔러 몰아갈 박차는 없다. 오직\n제멋대로 날뛰는 야망뿐인데, 그건 너무 높이 뛰다가\n반대편으로 고꾸라지고 말지."
+    },
+    {
+     "dir": "Enter Lady Macbeth.",
+     "ko": "맥베스 부인 등장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "How now! what news?",
+     "ko": "어찌 되었소? 무슨 일이오?"
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "He has almost supp’d. Why have you left the chamber?",
+     "ko": "식사가 거의 끝나 가요. 왜 자리를 뜨셨어요?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Hath he ask’d for me?",
+     "ko": "나를 찾으셨소?"
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Know you not he has?",
+     "ko": "찾으신 걸 모르세요?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "We will proceed no further in this business:\nHe hath honour’d me of late; and I have bought\nGolden opinions from all sorts of people,\nWhich would be worn now in their newest gloss,\nNot cast aside so soon.",
+     "ko": "이 일은 더 진행하지 맙시다.\n그분은 근래 내게 영예를 내리셨고, 나는\n온갖 사람들에게서 황금 같은 평판을 얻었소.\n그 평판은 새 옷처럼 지금 한창 빛날 때 입어야지,\n이렇게 빨리 벗어 던질 게 아니오."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Was the hope drunk\nWherein you dress’d yourself? Hath it slept since?\nAnd wakes it now, to look so green and pale\nAt what it did so freely?\nArt thou afeard\nTo be the same in thine own act and valour\nAs thou art in desire?",
+     "ko": "당신이 걸쳤던 그 희망은\n술에 취해 있었나요? 그동안 잠들어 있다가\n이제 깨어나서는, 그토록 선뜻 했던 일을 보고\n파랗게 질린 건가요?\n두려운가요,\n바라는 마음만큼 행동과 용기도\n똑같이 보여 주기가?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Pr’ythee, peace!\nI dare do all that may become a man;\nWho dares do more is none.",
+     "ko": "제발 그만하시오!\n나는 사내에게 어울리는 일이라면 무엇이든 감히 하오.\n그 이상을 감히 하는 자는 사람이 아니오."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "What beast was’t, then,\nThat made you break this enterprise to me?\nWhen you durst do it, then you were a man.\nI have given suck, and know\nHow tender ’tis to love the babe that milks me:\nI would, while it was smiling in my face,\nHave pluck’d my nipple from his boneless gums\nAnd dash’d the brains out, had I so sworn as you\nHave done to this.",
+     "ko": "그럼 어떤 짐승이었나요,\n내게 이 일을 털어놓게 한 건?\n그 일을 감히 하려 했을 때 당신은 사내였어요.\n나는 젖을 먹여 봤고\n내 젖을 빠는 아기를 사랑하는 게 얼마나 애틋한지 알아요.\n그래도 나는, 그 아기가 내 얼굴을 보며 방긋 웃을 때\n이도 안 난 잇몸에서 젖꼭지를 빼내고\n머리를 내동댕이쳤을 거예요, 당신이 이 일을 맹세했듯\n내가 그렇게 맹세했다면."
+    },
+    {
+     "s": "MACBETH",
+     "en": "If we should fail?",
+     "ko": "만약 실패하면?"
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "We fail?\nBut screw your courage to the sticking-place,\nAnd we’ll not fail. When Duncan is asleep,\nhis two chamberlains\nWill I with wine and wassail so convince\nThat memory, the warder of the brain,\nShall be a fume.\nWhat cannot you and I perform upon\nTh’ unguarded Duncan? what not put upon\nHis spongy officers; who shall bear the guilt\nOf our great quell?",
+     "ko": "실패라고요?\n용기를 끝까지 바짝 조여 매기만 하면\n실패하지 않아요. 덩컨이 잠들면\n그 시종 두 놈을\n내가 술과 잔치로 곯아떨어지게 해서\n머리를 지키는 파수꾼인 기억이\n연기가 되어 버리게 하겠어요.\n당신과 내가 무방비한 덩컨에게\n무슨 짓인들 못 하겠어요? 술에 전 시종들에게\n무슨 죄인들 못 덮어씌우겠어요?\n우리의 큰 살인의 죄를?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "I am settled, and bend up\nEach corporal agent to this terrible feat.\nAway, and mock the time with fairest show:\nFalse face must hide what the false heart doth know.",
+     "ko": "마음을 정했소. 이 몸의 온 힘을\n이 무서운 일에 팽팽히 당기겠소.\n갑시다, 더없이 고운 낯으로 세상을 속입시다.\n거짓 마음이 아는 것은 거짓 얼굴이 감춰야 하오."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "If it were done when ’tis done",
+     "ko": "해치우는 것으로 다 끝나는 일이라면",
+     "note": "done을 세 번 되풀이하며 '끝내다'와 '해치우다'를 겹쳐 쓴 유명한 독백의 첫 줄. 'tis = it is, 'twere = it were."
+    },
+    {
+     "en": "the be-all and the end-all",
+     "ko": "모든 것의 시작이자 끝",
+     "note": "이 대사에서 나와 지금도 '가장 중요한 것, 전부'라는 뜻의 관용구로 쓰인다."
+    },
+    {
+     "en": "Vaulting ambition, which o’erleaps itself",
+     "ko": "너무 높이 뛰다 고꾸라지는 야망",
+     "note": "말에 뛰어오르다 반대편으로 떨어지는 기수에 빗댄 표현. 지나친 야망이 스스로를 망친다는 뜻으로 자주 인용된다."
+    },
+    {
+     "en": "Golden opinions",
+     "ko": "황금 같은 평판",
+     "note": "아주 좋은 평판. 평판을 '새 옷'처럼 입는다는 옷 이미지와 이어진다."
+    },
+    {
+     "en": "afeard",
+     "ko": "두려워하는 (= afraid)",
+     "note": "afraid의 옛 형태. 'Art thou afeard?'는 'Are you afraid?'로, 남편의 용기를 시험하는 도발적인 질문이다."
+    },
+    {
+     "en": "screw your courage to the sticking-place",
+     "ko": "용기를 바짝 조여 매라",
+     "note": "활시위나 악기 줄을 조여 고정하는 데서 온 표현. 지금도 '용기를 내라'는 뜻으로 인용된다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 1,
+   "place": "Inverness. Court within the castle.",
+   "place_ko": "인버네스, 성 안뜰",
+   "summary": "깊은 밤, 뱅코우는 마녀들의 꿈을 꾸었다고 말하지만 맥베스는 모르는 척한다. 홀로 남은 맥베스 앞에 피 묻은 단검의 환영이 떠오르고, 종소리를 신호로 그는 왕의 침실로 향한다.",
+   "lines": [
+    {
+     "dir": "Enter Banquo and Fleance with a torch before him.",
+     "ko": "뱅코우, 그리고 횃불을 든 플리언스 등장."
+    },
+    {
+     "s": "BANQUO",
+     "en": "How goes the night, boy?",
+     "ko": "밤이 얼마나 깊었느냐, 얘야?"
+    },
+    {
+     "s": "FLEANCE",
+     "en": "The moon is down; I have not heard the clock.",
+     "ko": "달은 졌어요. 시계 치는 소리는 못 들었어요."
+    },
+    {
+     "s": "BANQUO",
+     "en": "And she goes down at twelve.",
+     "ko": "달은 열두 시에 지지."
+    },
+    {
+     "s": "FLEANCE",
+     "en": "I take’t, ’tis later, sir.",
+     "ko": "그보다 더 늦은 것 같아요, 아버지."
+    },
+    {
+     "s": "BANQUO",
+     "en": "Hold, take my sword.—There’s husbandry in heaven;\nTheir candles are all out. Take thee that too.\nA heavy summons lies like lead upon me,\nAnd yet I would not sleep. Merciful powers,\nRestrain in me the cursed thoughts that nature\nGives way to in repose!",
+     "ko": "자, 내 칼을 받아라. 하늘도 살림을 아끼는구나,\n촛불을 다 꺼 버렸으니. 이것도 받아라.\n잠이 납덩이처럼 무겁게 짓누르는데\n잠들고 싶지가 않구나. 자비로운 하늘이여,\n잠들면 고개를 드는 저주받은 생각들을\n제 안에서 붙들어 주소서!"
+    },
+    {
+     "dir": "Enter Macbeth and a Servant with a torch.",
+     "ko": "맥베스, 그리고 횃불을 든 하인 등장."
+    },
+    {
+     "s": "BANQUO",
+     "en": "Give me my sword.—Who’s there?",
+     "ko": "칼을 다오. 거기 누구냐?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "A friend.",
+     "ko": "친구요."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Good repose the while!",
+     "ko": "그럼 편히 쉬시오!"
+    },
+    {
+     "s": "BANQUO",
+     "en": "Thanks, sir: the like to you.",
+     "ko": "고맙소. 그대도."
+    },
+    {
+     "dir": "Exeunt Banquo and Fleance.",
+     "ko": "뱅코우와 플리언스 퇴장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Go bid thy mistress, when my drink is ready,\nShe strike upon the bell. Get thee to bed.",
+     "ko": "마님께 가서, 내 마실 것이 준비되면\n종을 치시라고 전해라. 그리고 너는 가서 자라."
+    },
+    {
+     "dir": "Exit Servant.",
+     "ko": "하인 퇴장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Is this a dagger which I see before me,\nThe handle toward my hand? Come, let me clutch thee:—\nI have thee not, and yet I see thee still.\nArt thou not, fatal vision, sensible\nTo feeling as to sight? or art thou but\nA dagger of the mind, a false creation,\nProceeding from the heat-oppressed brain?\nI see thee yet, in form as palpable\nAs this which now I draw.\nThou marshall’st me the way that I was going;\nAnd such an instrument I was to use.\nI see thee still;\nAnd on thy blade and dudgeon, gouts of blood,\nWhich was not so before.—There’s no such thing.\nIt is the bloody business which informs\nThus to mine eyes.—Now o’er the one half-world\nNature seems dead, and wicked dreams abuse\nThe curtain’d sleep.\nWhiles I threat, he lives.\nWords to the heat of deeds too cold breath gives.",
+     "ko": "내 눈앞에 보이는 이것이 단검인가?\n손잡이가 내 손 쪽으로 향해 있는? 오너라, 움켜쥐어 보자.\n잡히지 않는데, 여전히 보이는구나.\n불길한 환영아, 너는 눈에 보이는 만큼\n손에도 만져지지 않느냐? 아니면 너는\n마음이 빚은 단검, 거짓으로 지어낸 것,\n열에 들뜬 머리에서 솟아난 것이냐?\n아직도 보이는구나, 지금 내가 뽑아 든\n이 칼만큼이나 또렷한 모습으로.\n너는 내가 가려던 길로 나를 이끄는구나.\n바로 그런 연장을 내가 쓰려던 참이었다.\n아직도 보인다.\n칼날과 손잡이에 핏방울이 맺혔구나,\n아까는 없던 것이. 아니야, 그런 건 없다.\n피비린내 나는 그 일이 내 눈에\n이런 모양을 보여 주는 거다. 지금 세상의 절반은\n자연이 죽은 듯하고, 사악한 꿈들이\n장막 친 잠을 괴롭히는구나.\n내가 이렇게 으르기만 하는 동안 그는 살아 있다.\n말은 뜨거운 행동에 차가운 입김만 불어넣을 뿐."
+    },
+    {
+     "dir": "A bell rings.",
+     "ko": "종소리가 울린다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "I go, and it is done. The bell invites me.\nHear it not, Duncan, for it is a knell\nThat summons thee to heaven or to hell.",
+     "ko": "간다. 그러면 끝난다. 종이 나를 부르는구나.\n듣지 마오, 덩컨. 저것은 조종이오,\n당신을 천국으로, 아니면 지옥으로 부르는."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "There’s husbandry in heaven",
+     "ko": "하늘도 살림을 아낀다",
+     "note": "husbandry는 '알뜰한 살림'. 별(하늘의 촛불)이 하나도 없는 캄캄한 밤을 재치 있게 표현했다."
+    },
+    {
+     "en": "Is this a dagger which I see before me",
+     "ko": "내 눈앞에 보이는 이것이 단검인가",
+     "note": "극에서 가장 유명한 독백 가운데 하나. 죄책감과 욕망이 만들어 낸 환영을 실제 칼과 견주며 망설이다가 결국 행동으로 나아간다."
+    },
+    {
+     "en": "A dagger of the mind",
+     "ko": "마음이 빚은 단검",
+     "note": "실제로 없는, 상상이 만들어 낸 것을 가리키는 표현으로 지금도 인용된다."
+    },
+    {
+     "en": "Whiles I threat, he lives",
+     "ko": "내가 으르기만 하는 동안 그는 살아 있다",
+     "note": "whiles = while. 말만 하고 있으면 일이 이루어지지 않는다는 자각이다."
+    },
+    {
+     "en": "knell",
+     "ko": "조종(弔鐘)",
+     "note": "사람이 죽었을 때 울리는 종. 맥베스 부인이 치는 신호의 종을 덩컨의 장례 종으로 바꿔 부른다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 2,
+   "place": "The same.",
+   "place_ko": "같은 곳",
+   "summary": "맥베스는 덩컨을 죽이고 피 묻은 단검을 든 채 돌아와 겁에 질린다. 맥베스 부인은 단검을 되돌려 놓고 시종들에게 피를 묻히고 온다. 그때 성문을 두드리는 소리가 들린다.",
+   "lines": [
+    {
+     "dir": "Enter Lady Macbeth.",
+     "ko": "맥베스 부인 등장."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "That which hath made them drunk hath made me bold:\nWhat hath quench’d them hath given me fire.—Hark!—Peace!\nIt was the owl that shriek’d, the fatal bellman,\nWhich gives the stern’st good night. He is about it.",
+     "ko": "그들을 취하게 한 술이 나를 대담하게 하는구나.\n그들의 불을 끈 것이 내게는 불을 지폈다. 쉿! 조용히!\n올빼미가 울었구나, 죽음을 알리는 야경꾼,\n가장 무서운 작별 인사를 하는 놈. 그이가 지금 하고 있어."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Who’s there?—what, ho!",
+     "ko": "(안에서) 누구냐? 거기!"
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Alack! I am afraid they have awak’d,\nAnd ’tis not done.\nHad he not resembled\nMy father as he slept, I had done’t.—My husband!",
+     "ko": "아아! 그들이 깨어났는데\n일은 못 끝낸 게 아닐까.\n잠든 얼굴이 내 아버지를\n닮지만 않았어도 내가 해치웠을 텐데. 여보!"
+    },
+    {
+     "dir": "Enter Macbeth, with bloody daggers.",
+     "ko": "맥베스, 피 묻은 단검을 들고 등장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "I have done the deed.—Didst thou not hear a noise?",
+     "ko": "해치웠소. 무슨 소리 못 들었소?"
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "I heard the owl scream and the crickets cry.\nDid not you speak?",
+     "ko": "올빼미 우는 소리랑 귀뚜라미 소리만 들었어요.\n당신이 말하지 않았어요?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "When?",
+     "ko": "언제?"
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Now.",
+     "ko": "방금."
+    },
+    {
+     "s": "MACBETH",
+     "en": "As I descended?",
+     "ko": "내려올 때?"
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Ay.",
+     "ko": "네."
+    },
+    {
+     "s": "MACBETH",
+     "en": "This is a sorry sight.",
+     "ko": "(손을 보며) 참 비참한 꼴이로군."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "A foolish thought, to say a sorry sight.",
+     "ko": "비참한 꼴이라니, 어리석은 생각이에요."
+    },
+    {
+     "s": "MACBETH",
+     "en": "One cried, “God bless us!” and, “Amen,” the other,\nAs they had seen me with these hangman’s hands.\nList’ning their fear, I could not say “Amen,”\nWhen they did say, “God bless us.”",
+     "ko": "하나가 ‘하느님, 우리를 축복하소서!’ 하니 다른 하나가 ‘아멘’ 했소,\n사형 집행인 같은 이 손을 한 나를 보기라도 한 듯이.\n그 겁에 질린 소리를 들으며, 그들이 ‘축복하소서’ 할 때\n나는 ‘아멘’ 소리를 낼 수가 없었소."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Consider it not so deeply.",
+     "ko": "그렇게 깊이 생각하지 마세요."
+    },
+    {
+     "s": "MACBETH",
+     "en": "But wherefore could not I pronounce “Amen”?\nI had most need of blessing, and “Amen”\nStuck in my throat.",
+     "ko": "그런데 어째서 나는 ‘아멘’이라고 못 했을까?\n누구보다 축복이 필요한 사람이 나인데,\n‘아멘’이 목에 걸려 나오질 않았소."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "These deeds must not be thought\nAfter these ways; so, it will make us mad.",
+     "ko": "이런 일은 그런 식으로\n생각하면 안 돼요. 그러다간 우리가 미쳐요."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Methought I heard a voice cry, “Sleep no more!\nMacbeth does murder sleep,”—the innocent sleep;\nSleep that knits up the ravell’d sleave of care,\nThe death of each day’s life, sore labour’s bath,\nBalm of hurt minds, great nature’s second course,\nChief nourisher in life’s feast.",
+     "ko": "어떤 목소리가 외치는 것 같았소. ‘더는 잠들지 못하리라!\n맥베스가 잠을 죽였다.’ 저 죄 없는 잠을.\n근심으로 헝클어진 실타래를 풀어 짜 주는 잠,\n하루하루 삶의 죽음이요, 고된 노동을 씻어 주는 목욕,\n상처 입은 마음의 향유요, 위대한 자연의 둘째 요리,\n삶의 잔치에서 가장 큰 자양분인 잠을."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Who was it that thus cried? Why, worthy thane,\nYou do unbend your noble strength to think\nSo brainsickly of things. Go get some water,\nAnd wash this filthy witness from your hand.—\nWhy did you bring these daggers from the place?\nThey must lie there: go carry them, and smear\nThe sleepy grooms with blood.",
+     "ko": "누가 그렇게 외쳤다는 거예요? 여보,\n그렇게 병든 머리로 생각하다간\n당신의 그 굳센 힘이 다 풀려 버려요. 가서 물을 떠다\n손에 묻은 이 더러운 증거를 씻으세요.\n그런데 이 단검들은 왜 가지고 나왔어요?\n거기 있어야 해요. 도로 가져가서\n잠든 시종들에게 피를 칠하세요."
+    },
+    {
+     "s": "MACBETH",
+     "en": "I’ll go no more:\nI am afraid to think what I have done;\nLook on’t again I dare not.",
+     "ko": "다시는 못 가오.\n내가 한 짓을 생각하기도 무섭소.\n그걸 다시 볼 엄두가 안 나오."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Infirm of purpose!\nGive me the daggers. The sleeping and the dead\nAre but as pictures. ’Tis the eye of childhood\nThat fears a painted devil. If he do bleed,\nI’ll gild the faces of the grooms withal,\nFor it must seem their guilt.",
+     "ko": "이 우유부단한 양반!\n단검을 이리 줘요. 잠든 사람과 죽은 사람은\n그림과 다를 게 없어요. 그림 속 악마를 무서워하는 건\n어린애 눈이나 그렇지요. 그가 아직 피를 흘리고 있다면\n그 피로 시종들 얼굴을 칠해 놓겠어요.\n그들 죄로 보여야 하니까."
+    },
+    {
+     "dir": "Exit. Knocking within.",
+     "ko": "퇴장. 안에서 문 두드리는 소리."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Whence is that knocking?\nHow is’t with me, when every noise appals me?\nWhat hands are here? Ha, they pluck out mine eyes!\nWill all great Neptune’s ocean wash this blood\nClean from my hand? No, this my hand will rather\nThe multitudinous seas incarnadine,\nMaking the green one red.",
+     "ko": "어디서 두드리는 소리지?\n내가 왜 이러나, 소리 하나하나에 이리 소스라치다니?\n이게 무슨 손이냐? 아, 이 손이 내 눈을 뽑아내는구나!\n위대한 넵투누스의 바다를 다 쏟아부으면 이 피가\n내 손에서 말끔히 씻길까? 아니, 오히려 이 손이\n끝없이 출렁이는 바다를 핏빛으로 물들여\n푸른 바다를 붉게 만들겠지."
+    },
+    {
+     "dir": "Enter Lady Macbeth.",
+     "ko": "맥베스 부인 등장."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "My hands are of your color, but I shame\nTo wear a heart so white.\nI hear knocking\nAt the south entry:—retire we to our chamber.\nA little water clears us of this deed:\nHow easy is it then!",
+     "ko": "내 손도 당신 손과 같은 빛깔이 되었어요. 하지만 나는\n당신처럼 하얗게 질린 심장은 부끄러워요.\n남쪽 문에서 두드리는 소리가 나요.\n침실로 물러가요.\n물 조금이면 이 일은 씻겨 나가요.\n그럼 얼마나 쉬워요!"
+    },
+    {
+     "s": "MACBETH",
+     "en": "To know my deed, ’twere best not know myself.\nWake Duncan with thy knocking! I would thou couldst!",
+     "ko": "내가 한 짓을 알고 사느니, 차라리 나 자신을 모르는 게 낫겠소.\n(문 두드리는 소리) 그 소리로 덩컨을 깨워라! 그럴 수만 있다면!"
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Methought",
+     "ko": "~인 것 같았다",
+     "note": "옛 영어로 'it seemed to me'. me + thought(seemed)가 붙은 말이다."
+    },
+    {
+     "en": "Macbeth does murder sleep",
+     "ko": "맥베스가 잠을 죽였다",
+     "note": "이후 맥베스 부부는 정말로 잠을 이루지 못한다. 5막의 몽유병 장면으로 이어지는 중요한 복선이다."
+    },
+    {
+     "en": "knits up the ravell’d sleave of care",
+     "ko": "근심으로 헝클어진 실타래를 풀어 짠다",
+     "note": "sleave는 엉킨 명주실 타래. 잠이 하루의 근심을 정리해 준다는 아름다운 비유다."
+    },
+    {
+     "en": "Infirm of purpose!",
+     "ko": "이 우유부단한 사람!",
+     "note": "infirm = 약한, purpose = 결심. 뜻이 약하다고 남편을 꾸짖는 말."
+    },
+    {
+     "en": "The multitudinous seas incarnadine",
+     "ko": "끝없는 바다를 핏빛으로 물들이다",
+     "note": "incarnadine은 '붉게 물들이다'라는 동사. 라틴어에서 온 긴 단어 뒤에 'Making the green one red'라는 쉬운 말로 다시 풀어 준다."
+    },
+    {
+     "en": "A little water clears us of this deed",
+     "ko": "물 조금이면 이 일은 씻긴다",
+     "note": "맥베스 부인의 자신감이 드러나는 말. 5막에서 그녀는 아무리 씻어도 지워지지 않는 핏자국에 시달리게 된다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 3,
+   "place": "The same.",
+   "place_ko": "같은 곳",
+   "summary": "술 취한 문지기가 자신을 지옥 문지기라 상상하며 문을 연다. 맥더프가 왕의 시신을 발견하고, 맥베스는 시종들을 죽였다고 밝힌다. 왕자 맬컴과 도널베인은 위험을 느껴 잉글랜드와 아일랜드로 달아난다.",
+   "lines": [
+    {
+     "dir": "Enter a Porter. Knocking within.",
+     "ko": "문지기 등장. 안에서 문 두드리는 소리."
+    },
+    {
+     "s": "PORTER",
+     "en": "Here’s a knocking indeed! If a man were porter of hell gate, he should have old turning the key.\nKnock, knock, knock. Who’s there, i’ th’ name of Belzebub?\nKnock, knock! Who’s there, i’ th’ other devil’s name? Faith, here’s an equivocator, that could swear in both the scales against either scale, who committed treason enough for God’s sake, yet could not equivocate to heaven: O, come in, equivocator.\nBut this place is too cold for hell. I’ll devil-porter it no further: I had thought to have let in some of all professions, that go the primrose way to th’ everlasting bonfire.\nAnon, anon! I pray you, remember the porter.",
+     "ko": "거참 요란하게도 두드리는군! 지옥 문지기라면 열쇠 돌리느라 쉴 틈이 없겠어.\n똑, 똑, 똑. 누구요, 바알세불의 이름으로 묻노니?\n똑, 똑! 누구요, 또 다른 악마의 이름으로 묻노니? 아하, 얼버무리기 선수로군. 저울 양쪽 어느 편에 대고도 맹세할 수 있는 놈, 하느님 핑계로 반역은 실컷 저질렀지만 하늘을 상대로는 얼버무리지 못했지. 자, 들어오게, 얼버무리기 선수.\n그런데 여긴 지옥치고는 너무 춥구먼. 악마 문지기 노릇은 이제 그만두련다. 온갖 직업 가진 놈들을 다 들여보내 줄 생각이었는데, 앵초 핀 꽃길을 따라 영원한 모닥불로 걸어가는 놈들 말이야.\n갑니다, 가요! 부디 문지기 수고비 잊지 마시고."
+    },
+    {
+     "dir": "Opens the gate. Enter Macduff and Lennox.",
+     "ko": "문을 연다. 맥더프와 레녹스 등장."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Is thy master stirring?",
+     "ko": "주인은 일어나셨나?"
+    },
+    {
+     "dir": "Enter Macbeth.",
+     "ko": "맥베스 등장."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Our knocking has awak’d him; here he comes.",
+     "ko": "우리가 두드리는 소리에 깨셨군. 저기 오시네."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Is the King stirring, worthy thane?",
+     "ko": "전하께서는 일어나셨습니까, 영주?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Not yet.",
+     "ko": "아직이오."
+    },
+    {
+     "s": "MACBETH",
+     "en": "I’ll bring you to him.\nThis is the door.",
+     "ko": "모셔다 드리겠소.\n이 문이오."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "I’ll make so bold to call.\nFor ’tis my limited service.",
+     "ko": "실례를 무릅쓰고 깨워 드리겠습니다.\n그게 제 맡은 일이니까요."
+    },
+    {
+     "dir": "Exit Macduff.",
+     "ko": "맥더프 퇴장."
+    },
+    {
+     "dir": "Enter Macduff.",
+     "ko": "맥더프 등장."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "O horror, horror, horror!\nTongue nor heart cannot conceive nor name thee!",
+     "ko": "오, 끔찍하다, 끔찍하다, 끔찍하다!\n혀로도 마음으로도 헤아릴 수도, 이름 붙일 수도 없구나!"
+    },
+    {
+     "s": "ALL",
+     "en": "What’s the matter?",
+     "ko": "(맥베스, 레녹스) 무슨 일이오?"
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Confusion now hath made his masterpiece!\nMost sacrilegious murder hath broke ope\nThe Lord’s anointed temple, and stole thence\nThe life o’ th’ building.",
+     "ko": "파멸이 이제 최고의 걸작을 만들었소!\n가장 신성 모독적인 살인이\n주께서 기름 부으신 성전을 부수고 들어가\n그 건물의 생명을 훔쳐 갔소."
+    },
+    {
+     "s": "MACBETH",
+     "en": "What is’t you say? the life?",
+     "ko": "무슨 말이오? 생명이라니?"
+    },
+    {
+     "s": "LENNOX",
+     "en": "Mean you his majesty?",
+     "ko": "전하 말씀입니까?"
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Approach the chamber, and destroy your sight\nWith a new Gorgon. Do not bid me speak.\nSee, and then speak yourselves.",
+     "ko": "침실에 가서 새로운 메두사를 보고\n눈이 멀어 보시오. 내게 말하라 하지 마오.\n직접 보고 그대들이 말하시오."
+    },
+    {
+     "dir": "Exeunt Macbeth and Lennox.",
+     "ko": "맥베스와 레녹스 퇴장."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Awake, awake!—\nRing the alarum bell.—Murder and treason!\nBanquo and Donalbain! Malcolm! awake!\nShake off this downy sleep, death’s counterfeit,\nAnd look on death itself!",
+     "ko": "일어나라, 일어나라!\n경종을 울려라! 살인이다, 반역이다!\n뱅코우, 도널베인! 맬컴! 일어나시오!\n죽음을 흉내 낸 이 포근한 잠을 떨치고\n진짜 죽음을 보시오!"
+    },
+    {
+     "dir": "Alarum-bell rings. Enter Lady Macbeth and Banquo.",
+     "ko": "경종이 울린다. 맥베스 부인과 뱅코우 등장."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "O Banquo, Banquo!\nOur royal master’s murder’d!",
+     "ko": "오, 뱅코우, 뱅코우!\n우리 전하께서 시해되셨소!"
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Woe, alas!\nWhat, in our house?",
+     "ko": "아, 이럴 수가!\n뭐라고요, 우리 집에서?"
+    },
+    {
+     "s": "BANQUO",
+     "en": "Too cruel anywhere.—\nDear Duff, I pr’ythee, contradict thyself,\nAnd say it is not so.",
+     "ko": "어디서든 너무 잔인한 일이오.\n맥더프, 제발 그 말을 뒤집어\n그렇지 않다고 말해 주오."
+    },
+    {
+     "dir": "Enter Macbeth and Lennox with Ross.",
+     "ko": "맥베스와 레녹스, 로스와 함께 등장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Had I but died an hour before this chance,\nI had liv’d a blessed time; for, from this instant\nThere’s nothing serious in mortality.\nAll is but toys: renown and grace is dead;\nThe wine of life is drawn, and the mere lees\nIs left this vault to brag of.",
+     "ko": "이 일이 있기 한 시간 전에 죽었더라면\n복된 삶을 살았다 하련만. 이 순간부터\n인생에 진지한 것은 아무것도 없소.\n모든 것이 장난감일 뿐, 명예도 은총도 죽었소.\n생명의 포도주는 다 따라 마셨고, 남은 찌꺼기만이\n이 지하 창고에서 뽐내고 있구려."
+    },
+    {
+     "dir": "Enter Malcolm and Donalbain.",
+     "ko": "맬컴과 도널베인 등장."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Your royal father’s murder’d.",
+     "ko": "부왕께서 시해되셨습니다."
+    },
+    {
+     "s": "MALCOLM",
+     "en": "O, by whom?",
+     "ko": "오, 누가 그랬소?"
+    },
+    {
+     "s": "LENNOX",
+     "en": "Those of his chamber, as it seem’d, had done’t:\nTheir hands and faces were all badg’d with blood;\nSo were their daggers, which, unwip’d, we found\nUpon their pillows.",
+     "ko": "보아하니 침실의 시종들이 저지른 것 같습니다.\n손과 얼굴이 온통 피로 얼룩져 있었고\n단검도 마찬가지였는데, 닦지도 않은 채\n베개 위에 놓여 있었습니다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "O, yet I do repent me of my fury,\nThat I did kill them.",
+     "ko": "아, 그래도 내가 분을 못 참아\n그들을 죽인 것이 후회되는구려."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Wherefore did you so?",
+     "ko": "어째서 그렇게 하셨소?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Who can be wise, amaz’d, temperate, and furious,\nLoyal and neutral, in a moment? No man.\nHere lay Duncan,\nHis silver skin lac’d with his golden blood;\nAnd his gash’d stabs look’d like a breach in nature\nFor ruin’s wasteful entrance: there, the murderers,\nSteep’d in the colours of their trade, their daggers\nUnmannerly breech’d with gore. Who could refrain,\nThat had a heart to love, and in that heart\nCourage to make’s love known?",
+     "ko": "누가 한순간에 지혜로우면서 넋이 나가고, 침착하면서 격분하고,\n충성스러우면서 냉정할 수 있겠소? 아무도 못 하오.\n여기엔 덩컨이 누워 계셨소,\n은빛 살결에 금빛 피가 수놓인 채.\n갈라진 상처들은 자연에 뚫린 구멍 같아\n파멸이 마구 쳐들어온 듯했소. 저기엔 살인자들이\n제 짓거리의 빛깔에 흠뻑 젖어 있었고, 단검들은\n흉하게도 피를 뒤집어쓰고 있었소. 사랑하는 마음이 있고,\n그 마음에 사랑을 드러낼 용기가 있는 사람이라면\n누가 참을 수 있었겠소?"
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Help me hence, ho!",
+     "ko": "날 좀 데려가 줘요, 아!"
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Look to the lady.",
+     "ko": "부인을 돌봐 드려라."
+    },
+    {
+     "dir": "Lady Macbeth is carried out.",
+     "ko": "맥베스 부인, 부축받아 나간다."
+    },
+    {
+     "dir": "Exeunt all but Malcolm and Donalbain.",
+     "ko": "맬컴과 도널베인만 남고 모두 퇴장."
+    },
+    {
+     "s": "MALCOLM",
+     "en": "What will you do? Let’s not consort with them:\nTo show an unfelt sorrow is an office\nWhich the false man does easy. I’ll to England.",
+     "ko": "어떻게 할 테냐? 저들과 어울리지 말자.\n느끼지도 않는 슬픔을 내보이는 건\n거짓된 자에겐 쉬운 일이다. 나는 잉글랜드로 가겠다."
+    },
+    {
+     "s": "DONALBAIN",
+     "en": "To Ireland, I. Our separated fortune\nShall keep us both the safer. Where we are,\nThere’s daggers in men’s smiles: the near in blood,\nThe nearer bloody.",
+     "ko": "저는 아일랜드로 가겠어요. 서로 갈라져 있어야\n둘 다 더 안전할 테니. 우리가 있는 이곳엔\n사람들 미소 속에 단검이 숨어 있어요. 피가 가까울수록\n피를 볼 날도 가까운 법이죠."
+    },
+    {
+     "s": "MALCOLM",
+     "en": "Therefore to horse;\nAnd let us not be dainty of leave-taking,\nBut shift away.",
+     "ko": "그러니 말을 타자.\n작별 인사 따위에 꾸물대지 말고\n몰래 빠져나가자."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Knock, knock! Who’s there?",
+     "ko": "똑똑! 누구세요?",
+     "note": "문지기 장면은 비극 한가운데의 우스운 막간이다. 오늘날 영어권의 '똑똑 농담(knock-knock joke)'을 떠올리게 하는 대목이다."
+    },
+    {
+     "en": "equivocator",
+     "ko": "얼버무리는 사람",
+     "note": "두 가지 뜻으로 말해 진실을 피해 가는 사람. 마녀들의 애매한 예언처럼 '말 속임수'라는 극의 주제와 이어진다."
+    },
+    {
+     "en": "the primrose way",
+     "ko": "앵초 꽃길",
+     "note": "즐겁고 쉬운, 그러나 파멸로 이어지는 길. 지금도 '쾌락의 길'이라는 뜻으로 쓰인다."
+    },
+    {
+     "en": "Confusion now hath made his masterpiece!",
+     "ko": "파멸이 이제 최고의 걸작을 만들었다!",
+     "note": "confusion은 여기서 '혼란'보다 강한 '파멸, 멸망'. 왕의 살해를 악마의 '걸작'에 빗댄 표현이다."
+    },
+    {
+     "en": "There’s daggers in men’s smiles",
+     "ko": "사람들 미소 속에 단검이 숨어 있다",
+     "note": "웃는 얼굴 뒤에 살의가 숨어 있다는 뜻. 1막의 '꽃 밑의 뱀'과 같은 겉과 속의 주제를 이어 간다."
+    },
+    {
+     "en": "Wherefore",
+     "ko": "어째서 (= why)",
+     "note": "'where'가 아니라 'why'의 뜻이다. 'Wherefore did you so?' = 'Why did you do so?'"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 1,
+   "place": "Forres. A room in the palace.",
+   "place_ko": "포레스, 왕궁의 방",
+   "summary": "왕이 된 맥베스는 예언대로라면 뱅코우의 자손이 왕위를 잇게 될까 두려워한다. 그는 뱅코우를 연회에 초대하는 척하며 그와 아들 플리언스를 죽이라고 자객들에게 명한다.",
+   "lines": [
+    {
+     "nar": "Suspicion falls on the King’s fled sons. Macbeth is named king and crowned at Scone, but Macduff refuses to attend.",
+     "ko": "달아난 왕자들에게 의심이 쏠린다. 맥베스는 왕으로 추대되어 스콘에서 즉위하지만, 맥더프는 대관식에 가지 않는다."
+    },
+    {
+     "dir": "Enter Banquo.",
+     "ko": "뱅코우 등장."
+    },
+    {
+     "s": "BANQUO",
+     "en": "Thou hast it now, King, Cawdor, Glamis, all,\nAs the Weird Women promis’d; and, I fear,\nThou play’dst most foully for’t; yet it was said\nIt should not stand in thy posterity;\nBut that myself should be the root and father\nOf many kings.\nBut hush; no more.",
+     "ko": "이제 다 손에 넣었군, 왕, 코더, 글래미스, 모든 것을.\n운명의 여자들이 약속한 대로. 그리고 아무래도\n그것을 얻으려고 더러운 수를 쓴 것 같구나. 하지만 그들은\n왕위가 그대 자손에게 이어지지는 않고\n바로 내가 많은 왕들의 뿌리요\n조상이 되리라 했지.\n쉿, 그만두자."
+    },
+    {
+     "dir": "Sennet sounded. Enter Macbeth as King, Lady Macbeth as Queen, Lennox, Ross, Lords and Attendants.",
+     "ko": "나팔 소리. 왕이 된 맥베스, 왕비가 된 맥베스 부인, 레녹스, 로스, 귀족들과 시종들 등장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Here’s our chief guest.",
+     "ko": "여기 우리의 가장 귀한 손님이 계시군."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Tonight we hold a solemn supper, sir,\nAnd I’ll request your presence.",
+     "ko": "오늘 밤 성대한 만찬을 여니\n꼭 참석해 주시오."
+    },
+    {
+     "s": "BANQUO",
+     "en": "Let your Highness\nCommand upon me.",
+     "ko": "전하께서\n분부만 내리십시오."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Fail not our feast.",
+     "ko": "연회에 빠지지 마시오."
+    },
+    {
+     "s": "BANQUO",
+     "en": "My lord, I will not.",
+     "ko": "전하, 빠지지 않겠습니다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Goes Fleance with you?",
+     "ko": "플리언스도 함께 가오?"
+    },
+    {
+     "s": "BANQUO",
+     "en": "Ay, my good lord: our time does call upon’s.",
+     "ko": "그렇습니다, 전하. 이제 떠날 시간입니다."
+    },
+    {
+     "dir": "Exit Banquo. Exeunt all but Macbeth.",
+     "ko": "뱅코우 퇴장. 맥베스만 남고 모두 퇴장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "To be thus is nothing,\nBut to be safely thus. Our fears in Banquo\nStick deep.\nThen, prophet-like,\nThey hail’d him father to a line of kings:\nUpon my head they plac’d a fruitless crown,\nAnd put a barren sceptre in my gripe,\nThence to be wrench’d with an unlineal hand,\nNo son of mine succeeding. If’t be so,\nFor Banquo’s issue have I fil’d my mind;\nFor them the gracious Duncan have I murder’d;\nTo make them kings, the seed of Banquo kings!\nRather than so, come, fate, into the list,\nAnd champion me to th’ utterance!",
+     "ko": "이렇게 왕이 된 것만으로는 아무것도 아니다.\n안전하게 왕이어야 한다. 뱅코우가 두려운 마음이\n깊이 박혀 있다.\n그것들은 예언자처럼\n그를 왕들의 계보의 아버지라 부르며 환호했다.\n내 머리에는 열매 없는 왕관을 씌우고\n내 손에는 대를 잇지 못할 홀을 쥐여 주었으니\n언젠가 핏줄이 다른 손에 빼앗기고\n내 아들은 왕위를 잇지 못하리라. 그렇다면\n나는 뱅코우의 자손을 위해 내 마음을 더럽히고,\n그들을 위해 인자한 덩컨을 죽였단 말인가.\n그들을 왕으로, 뱅코우의 씨를 왕으로 만들려고!\n그렇게 될 바에야, 운명아, 결투장으로 나오너라.\n죽을 때까지 나와 맞붙어 보자!"
+    },
+    {
+     "dir": "Enter two Murderers.",
+     "ko": "자객 두 명 등장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Both of you\nKnow Banquo was your enemy.",
+     "ko": "너희 둘 다\n뱅코우가 너희 원수였음을 알겠지."
+    },
+    {
+     "s": "BOTH",
+     "en": "True, my lord.",
+     "ko": "(자객들) 그렇습니다, 전하."
+    },
+    {
+     "s": "MACBETH",
+     "en": "So is he mine.",
+     "ko": "내게도 원수다."
+    },
+    {
+     "s": "SECOND MURDERER",
+     "en": "We shall, my lord,\nPerform what you command us.",
+     "ko": "전하,\n명하시는 대로 하겠습니다."
+    },
+    {
+     "s": "FIRST MURDERER",
+     "en": "Though our lives—",
+     "ko": "목숨을 걸고라도—"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Your spirits shine through you.\nfor’t must be done tonight\nAnd something from the palace.\nAnd with him\n(To leave no rubs nor botches in the work)\nFleance his son, that keeps him company,\nWhose absence is no less material to me\nThan is his father’s, must embrace the fate\nOf that dark hour.",
+     "ko": "너희 기백이 얼굴에 환히 드러나는구나.\n일은 오늘 밤 해치워야 하고,\n왕궁에서 좀 떨어진 곳이어야 한다.\n그리고 그와 함께,\n일에 흠이나 실수가 남지 않도록,\n그와 동행하는 아들 플리언스도\n그 아비 못지않게 없애야 할 놈이니\n그 어두운 시각의 운명을\n함께 맞게 하라."
+    },
+    {
+     "s": "BOTH",
+     "en": "We are resolv’d, my lord.",
+     "ko": "(자객들) 각오했습니다, 전하."
+    },
+    {
+     "dir": "Exeunt Murderers.",
+     "ko": "자객들 퇴장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "It is concluded. Banquo, thy soul’s flight,\nIf it find heaven, must find it out tonight.",
+     "ko": "결정되었다. 뱅코우, 네 영혼이 날아가\n천국을 찾을 거라면, 오늘 밤 찾게 되리라."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "To be thus is nothing, / But to be safely thus",
+     "ko": "이렇게 된 것만으로는 아무것도 아니다, 안전하게 그래야 한다",
+     "note": "thus는 '이렇게(왕인 상태로)'. 왕위를 얻은 뒤 끝없는 불안이 시작되었음을 보여 주는 첫 줄이다."
+    },
+    {
+     "en": "a fruitless crown / a barren sceptre",
+     "ko": "열매 없는 왕관 / 대를 잇지 못할 홀",
+     "note": "fruitless와 barren 모두 '자식이 없는'을 뜻한다. 맥베스에게 후계자가 없다는 사실이 그를 괴롭힌다."
+    },
+    {
+     "en": "issue",
+     "ko": "자손",
+     "note": "issue에는 '문제' 말고도 '자식, 후손'이라는 뜻이 있다. 법률 영어에는 지금도 이 뜻이 남아 있다."
+    },
+    {
+     "en": "Fail not our feast.",
+     "ko": "연회에 빠지지 마시오.",
+     "note": "fail은 여기서 '~에 빠지다(miss)'. 뱅코우는 이 약속을 유령이 되어 지키게 된다."
+    },
+    {
+     "en": "come, fate, into the list",
+     "ko": "운명아, 결투장으로 나오라",
+     "note": "list는 중세 기마 시합장. 운명과 맞붙겠다는 맥베스의 오만한 도전이다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 2,
+   "place": "The same. Another room in the palace.",
+   "place_ko": "같은 곳, 왕궁의 다른 방",
+   "summary": "왕비가 된 맥베스 부인도 마음의 평화를 얻지 못한다. 맥베스는 잠 못 이루는 괴로움을 털어놓고, 오늘 밤 무서운 일이 벌어지리라고 암시하지만 아내에게도 무슨 일인지 알려 주지 않는다.",
+   "lines": [
+    {
+     "dir": "Enter Lady Macbeth.",
+     "ko": "맥베스 부인 등장."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Naught’s had, all’s spent,\nWhere our desire is got without content:\n’Tis safer to be that which we destroy,\nThan by destruction dwell in doubtful joy.",
+     "ko": "얻은 건 없고 다 잃었구나,\n바라던 것을 얻었는데도 만족이 없으니.\n남을 죽여 놓고 불안한 기쁨 속에 사느니\n차라리 죽임을 당한 쪽이 되는 게 마음 편하겠다."
+    },
+    {
+     "dir": "Enter Macbeth.",
+     "ko": "맥베스 등장."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "How now, my lord, why do you keep alone?\nThings without all remedy\nShould be without regard: what’s done is done.",
+     "ko": "어쩐 일이세요, 왜 혼자 계세요?\n어떻게 해도 돌이킬 수 없는 일은\n마음에 두지 말아야 해요. 이미 끝난 일은 끝난 거예요."
+    },
+    {
+     "s": "MACBETH",
+     "en": "We have scorch’d the snake, not kill’d it.\nBetter be with the dead,\nWhom we, to gain our peace, have sent to peace,\nThan on the torture of the mind to lie\nIn restless ecstasy. Duncan is in his grave;\nAfter life’s fitful fever he sleeps well;\nTreason has done his worst: nor steel, nor poison,\nMalice domestic, foreign levy, nothing\nCan touch him further.",
+     "ko": "우리는 뱀을 다치게 했을 뿐 죽이지는 못했소.\n차라리 죽은 자들과 함께 있는 게 낫겠소,\n우리가 평화를 얻으려고 평화 속으로 보낸 그들과.\n마음의 고문대 위에 누워\n쉴 새 없이 몸부림치느니. 덩컨은 무덤 속에 있소.\n열병 같은 삶을 끝내고 편히 잠들었지.\n반역이 할 짓을 다 했으니, 이제 칼도, 독도,\n안의 음모도, 바깥의 군대도, 그 무엇도\n그를 더는 건드리지 못하오."
+    },
+    {
+     "s": "MACBETH",
+     "en": "O, full of scorpions is my mind, dear wife!\nThou know’st that Banquo, and his Fleance, lives.",
+     "ko": "오, 내 마음은 전갈로 가득하오, 여보!\n뱅코우와 그 아들 플리언스가 살아 있는 걸 알잖소."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "But in them nature’s copy’s not eterne.",
+     "ko": "하지만 그들의 목숨도 영원하지는 않아요."
+    },
+    {
+     "s": "MACBETH",
+     "en": "There’s comfort yet; they are assailable.\nThen be thou jocund.\nthere shall be done\nA deed of dreadful note.",
+     "ko": "그게 위안이 되는구려. 그들도 칠 수 있는 자들이니.\n그러니 즐거워하시오.\n오늘 밤 엄청난 일이\n벌어질 거요."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "What’s to be done?",
+     "ko": "무슨 일인데요?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Be innocent of the knowledge, dearest chuck,\nTill thou applaud the deed. Come, seeling night,\nScarf up the tender eye of pitiful day,\nAnd with thy bloody and invisible hand\nCancel and tear to pieces that great bond\nWhich keeps me pale!—Light thickens; and the crow\nMakes wing to th’ rooky wood.\nGood things of day begin to droop and drowse,\nWhiles night’s black agents to their preys do rouse.\nThou marvell’st at my words: but hold thee still;\nThings bad begun make strong themselves by ill.\nSo, pr’ythee, go with me.",
+     "ko": "모르는 채로 있구려, 귀여운 사람.\n일이 끝나면 박수나 쳐 주시오. 오라, 눈을 꿰매는 밤이여,\n가여워하는 낮의 여린 눈을 가려라.\n그리고 보이지 않는 피 묻은 손으로\n나를 창백하게 만드는 그 굳은 약속을\n지워 갈가리 찢어 버려라! 빛이 짙어지고, 까마귀는\n떼까마귀 숲으로 날아간다.\n낮의 선한 것들은 고개를 떨구고 졸기 시작하고\n밤의 검은 사자들은 먹이를 찾아 깨어난다.\n내 말에 놀랐구려. 하지만 가만있으시오.\n악으로 시작한 일은 악으로 굳히는 법이오.\n그러니, 자, 나와 함께 갑시다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "what’s done is done",
+     "ko": "이미 끝난 일은 끝난 것",
+     "note": "지금도 그대로 쓰이는 관용구. 5막에서 맥베스 부인은 몽유병 속에서 'What's done cannot be undone'이라고 다시 말한다."
+    },
+    {
+     "en": "After life’s fitful fever he sleeps well",
+     "ko": "열병 같은 삶을 끝내고 편히 잠들었다",
+     "note": "잠을 잃은 맥베스가 죽은 덩컨의 '잠'을 부러워하는 역설적인 대사다."
+    },
+    {
+     "en": "full of scorpions is my mind",
+     "ko": "내 마음은 전갈로 가득하다",
+     "note": "끊임없이 쏘아 대는 불안과 의심을 전갈에 빗댄 표현. 어순을 뒤집어 강조했다."
+    },
+    {
+     "en": "dearest chuck",
+     "ko": "귀여운 사람",
+     "note": "chuck은 병아리(chick)에서 온 애칭. 무서운 계획을 숨기며 아내를 다정하게 부르는 대비가 섬뜩하다."
+    },
+    {
+     "en": "Things bad begun make strong themselves by ill",
+     "ko": "악으로 시작한 일은 악으로 굳힌다",
+     "note": "한 번 죄를 지으면 그것을 지키려고 더 큰 죄를 짓게 된다는 맥베스의 변화가 담긴 말이다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 3,
+   "place": "A park near the palace.",
+   "place_ko": "왕궁 근처 공원",
+   "summary": "어둠 속에서 자객들이 뱅코우를 습격해 죽인다. 그러나 횃불이 꺼진 틈에 아들 플리언스는 달아난다.",
+   "lines": [
+    {
+     "dir": "Enter the Murderers.",
+     "ko": "자객들 등장."
+    },
+    {
+     "s": "SECOND MURDERER",
+     "en": "A light, a light!",
+     "ko": "불빛이다, 불빛!"
+    },
+    {
+     "dir": "Enter Banquo and Fleance with a torch.",
+     "ko": "뱅코우와 플리언스, 횃불을 들고 등장."
+    },
+    {
+     "s": "BANQUO",
+     "en": "It will be rain tonight.",
+     "ko": "오늘 밤 비가 오겠구나."
+    },
+    {
+     "s": "FIRST MURDERER",
+     "en": "Let it come down.",
+     "ko": "퍼부으라지."
+    },
+    {
+     "dir": "They assault Banquo.",
+     "ko": "자객들이 뱅코우를 덮친다."
+    },
+    {
+     "s": "BANQUO",
+     "en": "O, treachery! Fly, good Fleance, fly, fly, fly!\nThou mayst revenge—O slave!",
+     "ko": "오, 배신이다! 도망쳐라, 플리언스, 어서, 어서, 어서!\n네가 원수를 갚을 수 있으리라. 오, 이 비열한 놈!"
+    },
+    {
+     "dir": "Banquo dies. Fleance escapes.",
+     "ko": "뱅코우 죽는다. 플리언스는 달아난다."
+    },
+    {
+     "s": "SECOND MURDERER",
+     "en": "We have lost best half of our affair.",
+     "ko": "우리 일의 더 중요한 절반을 놓쳤군."
+    },
+    {
+     "s": "FIRST MURDERER",
+     "en": "Well, let’s away, and say how much is done.",
+     "ko": "할 수 없지. 가서 해낸 만큼이라도 보고하자."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Fly, good Fleance, fly, fly, fly!",
+     "ko": "도망쳐라, 플리언스!",
+     "note": "fly는 '날다'가 아니라 '달아나다(flee)'. 플리언스가 살아남아 '뱅코우의 자손이 왕이 된다'는 예언이 이어진다."
+    },
+    {
+     "en": "It will be rain tonight. / Let it come down.",
+     "ko": "오늘 밤 비가 오겠구나. / 퍼부으라지.",
+     "note": "자객은 '비'를 '칼날의 비'로 받아치는 섬뜩한 말장난을 한다."
+    },
+    {
+     "en": "mayst",
+     "ko": "~할 수 있으리라 (= may)",
+     "note": "thou에 붙는 may의 꼴. 플리언스가 살아남아 왕들의 조상이 된다는 예언과 이어진다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 4,
+   "place": "The same. A room of state in the palace.",
+   "place_ko": "같은 곳, 왕궁의 큰방",
+   "summary": "연회에서 맥베스는 자객에게 플리언스가 달아났다는 말을 듣는다. 이어 뱅코우의 유령이 그의 자리에 앉자 맥베스는 귀족들 앞에서 미친 듯 소리친다. 연회가 깨진 뒤 그는 마녀들을 다시 찾아가겠다고 결심한다.",
+   "lines": [
+    {
+     "dir": "A banquet prepared. Enter Macbeth, Lady Macbeth, Ross, Lennox, Lords and Attendants. They sit.",
+     "ko": "연회가 차려져 있다. 맥베스, 맥베스 부인, 로스, 레녹스, 귀족들과 시종들 등장. 자리에 앉는다."
+    },
+    {
+     "dir": "Enter First Murderer to the door.",
+     "ko": "첫째 자객, 문가에 나타난다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "There’s blood upon thy face.",
+     "ko": "(자객에게) 얼굴에 피가 묻었구나."
+    },
+    {
+     "s": "FIRST MURDERER",
+     "en": "’Tis Banquo’s then.",
+     "ko": "그럼 뱅코우의 피일 겁니다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Is he dispatch’d?",
+     "ko": "처치했느냐?"
+    },
+    {
+     "s": "FIRST MURDERER",
+     "en": "My lord, his throat is cut. That I did for him.",
+     "ko": "전하, 목을 땄습니다. 그건 제가 해치웠습니다."
+    },
+    {
+     "s": "FIRST MURDERER",
+     "en": "Most royal sir,\nFleance is ’scap’d.",
+     "ko": "지존하신 전하,\n플리언스는 달아났습니다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Then comes my fit again: I had else been perfect;\nWhole as the marble, founded as the rock,\nAs broad and general as the casing air:\nBut now I am cabin’d, cribb’d, confin’d, bound in\nTo saucy doubts and fears. But Banquo’s safe?",
+     "ko": "그럼 다시 발작이 도지는구나. 아니었으면 완벽했을 텐데.\n대리석처럼 온전하고, 바위처럼 든든하고,\n온 누리를 감싼 공기처럼 거칠 것 없었을 텐데.\n이제 나는 오두막에 갇히고, 우리에 갇히고, 묶여서\n뻔뻔한 의심과 두려움에 매여 있구나. 그래도 뱅코우는 확실하냐?"
+    },
+    {
+     "s": "FIRST MURDERER",
+     "en": "Ay, my good lord. Safe in a ditch he bides,\nWith twenty trenched gashes on his head;\nThe least a death to nature.",
+     "ko": "예, 전하. 도랑에 확실하게 누워 있습니다.\n머리에 깊게 팬 상처가 스무 군데나 되는데\n가장 작은 것도 목숨을 앗기에 충분합니다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Thanks for that.\nThere the grown serpent lies; the worm that’s fled\nHath nature that in time will venom breed,\nNo teeth for th’ present.—Get thee gone.",
+     "ko": "수고했다.\n다 자란 뱀은 거기 누워 있고, 달아난 새끼 뱀은\n언젠가 독을 품을 성질을 지녔지만\n지금은 이빨이 없다. 이제 가 보아라."
+    },
+    {
+     "dir": "Exit Murderer.",
+     "ko": "자객 퇴장."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "My royal lord,\nYou do not give the cheer.",
+     "ko": "전하,\n손님들께 흥을 돋워 주지 않으시는군요."
+    },
+    {
+     "dir": "The Ghost of Banquo rises, and sits in Macbeth’s place.",
+     "ko": "뱅코우의 유령이 나타나 맥베스의 자리에 앉는다."
+    },
+    {
+     "s": "LENNOX",
+     "en": "May’t please your Highness sit.",
+     "ko": "전하, 앉으시지요."
+    },
+    {
+     "s": "MACBETH",
+     "en": "The table’s full.",
+     "ko": "자리가 꽉 찼소."
+    },
+    {
+     "s": "LENNOX",
+     "en": "Here is a place reserv’d, sir.",
+     "ko": "여기 자리를 비워 두었습니다, 전하."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Where?",
+     "ko": "어디?"
+    },
+    {
+     "s": "LENNOX",
+     "en": "Here, my good lord. What is’t that moves your Highness?",
+     "ko": "여기 말입니다, 전하. 무엇 때문에 그리 놀라십니까?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Which of you have done this?",
+     "ko": "누가 이런 짓을 했느냐?"
+    },
+    {
+     "s": "ALL",
+     "en": "What, my good lord?",
+     "ko": "(귀족들) 무슨 말씀이십니까, 전하?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Thou canst not say I did it. Never shake\nThy gory locks at me.",
+     "ko": "(유령에게) 내가 했다고는 못 하겠지. 그 피 엉긴 머리채를\n내게 흔들지 마라."
+    },
+    {
+     "s": "ROSS",
+     "en": "Gentlemen, rise; his Highness is not well.",
+     "ko": "여러분, 일어나십시오. 전하께서 편찮으십니다."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Sit, worthy friends. My lord is often thus,\nAnd hath been from his youth.\nFeed, and regard him not.—Are you a man?",
+     "ko": "앉으세요, 여러분. 전하께서는 자주 이러세요.\n젊을 때부터 그러셨어요.\n드시고, 신경 쓰지 마세요. (맥베스에게) 당신 사내 맞아요?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Ay, and a bold one, that dare look on that\nWhich might appal the devil.",
+     "ko": "그렇소, 그것도 대담한 사내요. 악마라도 질겁할\n저것을 감히 보고 있으니."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "O proper stuff!\nThis is the very painting of your fear:\nThis is the air-drawn dagger which you said,\nLed you to Duncan.\nWhen all’s done,\nYou look but on a stool.",
+     "ko": "오, 참 잘났어요!\n그건 당신의 두려움이 그려 낸 그림일 뿐이에요.\n덩컨에게 당신을 이끌었다던\n허공에 그려진 그 단검과 똑같아요.\n결국 당신이 보고 있는 건\n빈 의자일 뿐이에요."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Pr’ythee, see there!\nBehold! look! lo! how say you?\nWhy, what care I? If thou canst nod, speak too.—",
+     "ko": "제발, 저길 보오!\n봐! 보라고! 저걸! 어떻소?\n뭐, 내가 알 게 뭐냐? 고개를 끄덕일 수 있다면 말도 해 보아라."
+    },
+    {
+     "dir": "Ghost disappears.",
+     "ko": "유령이 사라진다."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "What, quite unmann’d in folly?",
+     "ko": "뭐예요, 어리석음에 사내다움을 완전히 잃었나요?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "If I stand here, I saw him.",
+     "ko": "내가 여기 서 있는 게 분명하듯, 나는 그를 보았소."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Fie, for shame!",
+     "ko": "에이, 부끄러운 줄 아세요!"
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "My worthy lord,\nYour noble friends do lack you.",
+     "ko": "전하,\n귀한 손님들이 전하를 기다리십니다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "I do forget.—\nCome, love and health to all;\nThen I’ll sit down.—Give me some wine, fill full.—\nI drink to the general joy o’ th’ whole table,\nAnd to our dear friend Banquo, whom we miss:\nWould he were here.",
+     "ko": "깜빡했구려.\n자, 모두에게 우정과 건강을!\n그리고 앉겠소. 술을 다오, 가득 채워라.\n이 자리에 모인 모든 이의 기쁨을 위해,\n그리고 이 자리에 없어 아쉬운 우리 벗 뱅코우를 위해 마시겠소.\n그가 여기 있다면 좋으련만."
+    },
+    {
+     "dir": "Ghost rises again.",
+     "ko": "유령이 다시 나타난다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Avaunt! and quit my sight! let the earth hide thee!\nThy bones are marrowless, thy blood is cold;\nThou hast no speculation in those eyes\nWhich thou dost glare with!",
+     "ko": "꺼져라! 내 눈앞에서 사라져라! 땅속에 숨어라!\n네 뼈에는 골수가 없고, 네 피는 차갑다.\n노려보는 그 눈에는\n보는 힘이 없다!"
+    },
+    {
+     "s": "MACBETH",
+     "en": "What man dare, I dare:\nApproach thou like the rugged Russian bear,\nThe arm’d rhinoceros, or th’ Hyrcan tiger;\nTake any shape but that, and my firm nerves\nShall never tremble.\nHence, horrible shadow!\nUnreal mock’ry, hence!",
+     "ko": "사람이 감히 하는 일이라면 나도 감히 한다.\n사나운 러시아 곰이든,\n갑옷 두른 코뿔소든, 히르카니아 호랑이든 그 모습으로 덤벼라.\n그 모습만 아니라면 무엇이든, 내 굳센 힘줄은\n결코 떨지 않으리라.\n꺼져라, 끔찍한 그림자야!\n실체 없는 허깨비야, 꺼져라!"
+    },
+    {
+     "dir": "Ghost disappears.",
+     "ko": "유령이 사라진다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Why, so;—being gone,\nI am a man again.—Pray you, sit still.",
+     "ko": "그래, 이제 사라졌으니\n나는 다시 사내다. 부디 그대로 앉아 계시오."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "You have displaced the mirth, broke the good meeting\nWith most admir’d disorder.",
+     "ko": "당신이 흥을 다 깨 버렸어요. 참 해괴한 소동으로\n좋은 자리를 망쳐 버렸어요."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "At once, good night:—\nStand not upon the order of your going,\nBut go at once.",
+     "ko": "(귀족들에게) 다들 안녕히 가세요.\n나가는 순서는 따지지 마시고\n한꺼번에 나가 주세요."
+    },
+    {
+     "dir": "Exeunt all Lords and Attendants.",
+     "ko": "귀족들과 시종들 모두 퇴장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "It will have blood, they say, blood will have blood.\nHow say’st thou, that Macduff denies his person\nAt our great bidding?",
+     "ko": "피는 피를 부른다고들 하지. 피는 피를 부르는 법.\n맥더프가 짐의 부름을 받고도\n오지 않은 걸 어떻게 생각하오?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "I will tomorrow\n(And betimes I will) to the Weird Sisters:\nMore shall they speak; for now I am bent to know,\nBy the worst means, the worst. For mine own good,\nAll causes shall give way: I am in blood\nStepp’d in so far that, should I wade no more,\nReturning were as tedious as go o’er.",
+     "ko": "내일\n아침 일찍 운명의 세 자매를 찾아가겠소.\n그들에게 더 듣고 말겠소. 이제는 가장 나쁜 수단으로라도\n가장 나쁜 일을 알아야겠소. 나를 위해서라면\n모든 것이 길을 비켜야 하오. 나는 피 속에\n너무 깊이 들어와 버려서, 더 건너가지 않고\n되돌아가는 것도 건너가는 것만큼이나 힘드오."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "You lack the season of all natures, sleep.",
+     "ko": "당신은 모든 생명을 살리는 양념, 잠이 모자라요."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Come, we’ll to sleep.\nWe are yet but young in deed.",
+     "ko": "자, 잠자리에 듭시다.\n우리는 아직 이 일에 서툰 풋내기일 뿐이오."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "cabin’d, cribb’d, confin’d",
+     "ko": "오두막에 갇히고, 우리에 갇히고, 묶이다",
+     "note": "c 소리로 시작하는 말을 잇달아 써서 갇힌 답답함을 소리로도 느끼게 했다(두운)."
+    },
+    {
+     "en": "There’s blood upon thy face. / ’Tis Banquo’s then.",
+     "ko": "얼굴에 피가 묻었구나. / 그럼 뱅코우의 피일 겁니다.",
+     "note": "연회 한가운데서 오가는 짧고 섬뜩한 대화. 축제와 살인이 한 무대에 겹친다."
+    },
+    {
+     "en": "Avaunt!",
+     "ko": "꺼져라!",
+     "note": "악령이나 싫은 것을 쫓아낼 때 쓰던 옛 감탄사. 현대 영어로는 'Go away!'"
+    },
+    {
+     "en": "blood will have blood",
+     "ko": "피는 피를 부른다",
+     "note": "살인은 또 다른 살인을 부른다는 옛 속담. 지금도 자주 인용된다."
+    },
+    {
+     "en": "I am in blood / Stepp’d in so far",
+     "ko": "피 속에 너무 깊이 들어왔다",
+     "note": "강을 건너는 이미지. 이미 너무 멀리 와서 되돌아갈 수 없다는 맥베스의 체념이 담긴 유명한 대목이다."
+    },
+    {
+     "en": "Stand not upon the order of your going",
+     "ko": "나가는 순서는 따지지 마라",
+     "note": "stand upon = ~을 고집하다. 신분 순서대로 나가는 예법을 생략하라는 뜻이다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 1,
+   "place": "A dark cave. In the middle, a cauldron boiling.",
+   "place_ko": "어두운 동굴, 가운데에 펄펄 끓는 가마솥",
+   "summary": "마녀들이 가마솥에 주문을 거는 곳으로 맥베스가 찾아온다. 세 환영이 나타나 '맥더프를 조심하라', '여자가 낳은 자는 맥베스를 해치지 못한다', '버넘 숲이 던시네인 언덕으로 오기 전에는 지지 않는다'고 말한다. 맥더프가 잉글랜드로 달아났다는 소식을 들은 맥베스는 그의 가족을 몰살하기로 한다.",
+   "lines": [
+    {
+     "dir": "Thunder. Enter the three Witches.",
+     "ko": "천둥. 세 마녀 등장."
+    },
+    {
+     "s": "FIRST WITCH",
+     "en": "Thrice the brinded cat hath mew’d.",
+     "ko": "얼룩 고양이가 세 번 울었다."
+    },
+    {
+     "s": "SECOND WITCH",
+     "en": "Thrice, and once the hedge-pig whin’d.",
+     "ko": "세 번, 그리고 고슴도치가 한 번 낑낑댔다."
+    },
+    {
+     "s": "THIRD WITCH",
+     "en": "Harpier cries:—’Tis time, ’tis time.",
+     "ko": "하피어가 외친다. 때가 됐다, 때가 됐다."
+    },
+    {
+     "s": "FIRST WITCH",
+     "en": "Round about the cauldron go;\nIn the poison’d entrails throw.",
+     "ko": "가마솥 둘레를 빙빙 돌며\n독 오른 내장을 던져 넣어라."
+    },
+    {
+     "s": "ALL",
+     "en": "Double, double, toil and trouble;\nFire, burn; and cauldron, bubble.",
+     "ko": "곱절로, 곱절로, 수고와 재앙을.\n불아 타올라라, 가마솥아 끓어라."
+    },
+    {
+     "s": "SECOND WITCH",
+     "en": "Fillet of a fenny snake,\nIn the cauldron boil and bake;\nEye of newt, and toe of frog,\nWool of bat, and tongue of dog,\nAdder’s fork, and blind-worm’s sting,\nLizard’s leg, and howlet’s wing,\nFor a charm of powerful trouble,\nLike a hell-broth boil and bubble.",
+     "ko": "늪에 사는 뱀 토막이여,\n가마솥에서 끓고 졸아라.\n도롱뇽 눈알, 개구리 발가락,\n박쥐 털, 개 혓바닥,\n독사의 갈래 혀, 발 없는 도마뱀 침,\n도마뱀 다리, 올빼미 날개,\n무서운 재앙의 주문이 되도록\n지옥의 국처럼 끓고 부글거려라."
+    },
+    {
+     "s": "ALL",
+     "en": "Double, double, toil and trouble;\nFire, burn; and cauldron, bubble.",
+     "ko": "곱절로, 곱절로, 수고와 재앙을.\n불아 타올라라, 가마솥아 끓어라."
+    },
+    {
+     "s": "SECOND WITCH",
+     "en": "By the pricking of my thumbs,\nSomething wicked this way comes.\nOpen, locks,\nWhoever knocks!",
+     "ko": "엄지손가락이 따끔따끔한 걸 보니\n뭔가 사악한 것이 이리 오는구나.\n열려라, 자물쇠야,\n누가 두드리든!"
+    },
+    {
+     "dir": "Enter Macbeth.",
+     "ko": "맥베스 등장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "How now, you secret, black, and midnight hags!\nWhat is’t you do?",
+     "ko": "이봐라, 은밀하고 시커먼 한밤의 노파들아!\n무엇을 하고 있느냐?"
+    },
+    {
+     "s": "ALL",
+     "en": "A deed without a name.",
+     "ko": "이름 없는 일을."
+    },
+    {
+     "s": "MACBETH",
+     "en": "I conjure you, by that which you profess,\n(Howe’er you come to know it) answer me.",
+     "ko": "너희가 섬기는 그 마술의 이름으로 명하노니,\n어떻게 알게 되었든 상관없다, 대답하라."
+    },
+    {
+     "s": "FIRST WITCH",
+     "en": "Speak.",
+     "ko": "말하라."
+    },
+    {
+     "s": "SECOND WITCH",
+     "en": "Demand.",
+     "ko": "물어라."
+    },
+    {
+     "s": "THIRD WITCH",
+     "en": "We’ll answer.",
+     "ko": "대답하마."
+    },
+    {
+     "dir": "Thunder. An Apparition of an armed Head rises.",
+     "ko": "천둥. 투구를 쓴 머리의 환영이 솟아오른다."
+    },
+    {
+     "s": "FIRST APPARITION",
+     "en": "Macbeth! Macbeth! Macbeth! Beware Macduff;\nBeware the Thane of Fife.—Dismiss me.—Enough.",
+     "ko": "맥베스! 맥베스! 맥베스! 맥더프를 조심하라.\n파이프 영주를 조심하라. 나를 보내 다오. 그만."
+    },
+    {
+     "dir": "Descends.",
+     "ko": "내려간다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Whate’er thou art, for thy good caution, thanks;\nThou hast harp’d my fear aright.—But one word more.",
+     "ko": "네가 무엇이든, 좋은 경고를 해 주어 고맙다.\n내 두려움을 정확히 짚었구나. 한마디만 더."
+    },
+    {
+     "dir": "Thunder. An Apparition of a bloody Child rises.",
+     "ko": "천둥. 피투성이 아이의 환영이 솟아오른다."
+    },
+    {
+     "s": "SECOND APPARITION",
+     "en": "Macbeth! Macbeth! Macbeth!",
+     "ko": "맥베스! 맥베스! 맥베스!"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Had I three ears, I’d hear thee.",
+     "ko": "귀가 셋이라도 다 열어 듣겠다."
+    },
+    {
+     "s": "SECOND APPARITION",
+     "en": "Be bloody, bold, and resolute. Laugh to scorn\nThe power of man, for none of woman born\nShall harm Macbeth.",
+     "ko": "잔인하고 대담하고 단호하라. 사람의 힘을\n비웃어라. 여자가 낳은 자는 아무도\n맥베스를 해치지 못하리라."
+    },
+    {
+     "dir": "Descends.",
+     "ko": "내려간다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Then live, Macduff: what need I fear of thee?\nBut yet I’ll make assurance double sure,\nAnd take a bond of fate. Thou shalt not live.",
+     "ko": "그렇다면 살아라, 맥더프. 내가 너를 두려워할 게 뭐냐?\n하지만 그래도 확실한 걸 곱절로 확실히 해 두자.\n운명에게서 보증을 받아 두자. 너는 살려 두지 않겠다."
+    },
+    {
+     "dir": "Thunder. An Apparition of a Child crowned, with a tree in his hand, rises.",
+     "ko": "천둥. 왕관을 쓰고 손에 나뭇가지를 든 아이의 환영이 솟아오른다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "What is this,\nThat rises like the issue of a king,\nAnd wears upon his baby brow the round\nAnd top of sovereignty?",
+     "ko": "이것은 무엇이냐,\n왕의 자손처럼 솟아올라\n어린 이마에 왕권의 둥근 관을\n쓰고 있는 이것은?"
+    },
+    {
+     "s": "ALL",
+     "en": "Listen, but speak not to’t.",
+     "ko": "들어라, 하지만 말을 걸지는 마라."
+    },
+    {
+     "s": "THIRD APPARITION",
+     "en": "Be lion-mettled, proud, and take no care\nWho chafes, who frets, or where conspirers are:\nMacbeth shall never vanquish’d be, until\nGreat Birnam wood to high Dunsinane hill\nShall come against him.",
+     "ko": "사자의 기상으로 당당하라. 누가 성내든,\n누가 불평하든, 음모자들이 어디 있든 개의치 마라.\n맥베스는 결코 패하지 않으리라,\n저 큰 버넘 숲이 높은 던시네인 언덕으로\n그를 치러 올라오기 전에는."
+    },
+    {
+     "dir": "Descends.",
+     "ko": "내려간다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "That will never be:\nWho can impress the forest; bid the tree\nUnfix his earth-bound root? Sweet bodements, good!\nYet my heart\nThrobs to know one thing:\nshall Banquo’s issue ever\nReign in this kingdom?",
+     "ko": "그런 일은 절대 없으리라.\n누가 숲을 징집하고, 나무에게\n땅에 박힌 뿌리를 뽑으라고 명할 수 있겠느냐? 달콤한 징조로다, 좋구나!\n하지만 내 가슴이\n한 가지를 알고 싶어 두근거린다.\n뱅코우의 자손이 언젠가\n이 나라를 다스리게 되느냐?"
+    },
+    {
+     "s": "ALL",
+     "en": "Seek to know no more.",
+     "ko": "더는 알려 하지 마라."
+    },
+    {
+     "s": "MACBETH",
+     "en": "I will be satisfied: deny me this,\nAnd an eternal curse fall on you! Let me know.",
+     "ko": "꼭 알아야겠다. 이걸 거절하면\n너희에게 영원한 저주가 내리리라! 알려 다오."
+    },
+    {
+     "s": "ALL",
+     "en": "Show his eyes, and grieve his heart;\nCome like shadows, so depart!",
+     "ko": "그의 눈에 보여 주고, 그의 가슴을 아프게 하라.\n그림자처럼 왔다가 그렇게 사라져라!"
+    },
+    {
+     "dir": "A show of eight kings appear, and pass over in order, the last with a glass in his hand; Banquo’s Ghost following.",
+     "ko": "여덟 왕의 환영이 차례로 지나간다. 마지막 왕은 거울을 들고 있다. 뱅코우의 유령이 뒤따른다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Thou are too like the spirit of Banquo. Down!\nThy crown does sear mine eyeballs.\nWhat, will the line stretch out to th’ crack of doom?\nHorrible sight!—Now I see ’tis true;\nFor the blood-bolter’d Banquo smiles upon me,\nAnd points at them for his.",
+     "ko": "너는 뱅코우의 혼령과 너무 닮았다. 꺼져라!\n네 왕관이 내 눈알을 태우는구나.\n뭐냐, 이 줄이 최후 심판의 날까지 이어진단 말이냐?\n끔찍한 광경이다! 이제 알겠다, 그게 사실이로구나.\n피범벅이 된 뱅코우가 나를 보고 웃으며\n저들이 제 자손이라고 가리키는구나."
+    },
+    {
+     "dir": "The Witches vanish.",
+     "ko": "마녀들, 사라진다."
+    },
+    {
+     "dir": "Enter Lennox.",
+     "ko": "레녹스 등장."
+    },
+    {
+     "s": "LENNOX",
+     "en": "’Tis two or three, my lord, that bring you word\nMacduff is fled to England.",
+     "ko": "전하, 두세 사람이 와서 알리기를\n맥더프가 잉글랜드로 달아났다고 합니다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Fled to England!",
+     "ko": "잉글랜드로 달아났다고!"
+    },
+    {
+     "s": "LENNOX",
+     "en": "Ay, my good lord.",
+     "ko": "그렇습니다, 전하."
+    },
+    {
+     "s": "MACBETH",
+     "en": "The castle of Macduff I will surprise;\nSeize upon Fife; give to th’ edge o’ th’ sword\nHis wife, his babes, and all unfortunate souls\nThat trace him in his line. No boasting like a fool;\nThis deed I’ll do before this purpose cool.",
+     "ko": "(방백) 맥더프의 성을 기습하여\n파이프를 빼앗고, 칼날 아래 쓰러뜨리리라,\n그의 아내와 어린것들과, 그의 핏줄을 잇는\n모든 불운한 목숨을. 바보처럼 큰소리만 치지는 않겠다.\n이 결심이 식기 전에 해치우리라."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Double, double, toil and trouble",
+     "ko": "곱절로, 곱절로, 수고와 재앙을",
+     "note": "마녀 하면 떠오르는 가장 유명한 주문. toil과 trouble, burn과 bubble처럼 소리를 맞춘 말놀이가 주문의 맛을 낸다."
+    },
+    {
+     "en": "Eye of newt, and toe of frog",
+     "ko": "도롱뇽 눈알, 개구리 발가락",
+     "note": "마녀의 재료 목록. 지금도 마녀나 괴상한 요리를 장난스럽게 말할 때 인용된다."
+    },
+    {
+     "en": "Something wicked this way comes",
+     "ko": "뭔가 사악한 것이 이리 온다",
+     "note": "마녀가 맥베스 자신을 '사악한 것'이라 부르는 대목. 레이 브래드버리의 소설 제목으로도 쓰였다."
+    },
+    {
+     "en": "none of woman born / Shall harm Macbeth",
+     "ko": "여자가 낳은 자는 아무도 맥베스를 해치지 못한다",
+     "note": "모든 사람이 여자에게서 태어나니 맥베스는 무적이라고 믿게 된다. 그러나 이 말에는 함정이 숨어 있다(5막 8장)."
+    },
+    {
+     "en": "Birnam wood to high Dunsinane hill",
+     "ko": "버넘 숲이 던시네인 언덕으로",
+     "note": "숲이 움직일 리 없다고 믿게 만드는 '애매한 예언'. 문지기가 말한 'equivocator(얼버무리는 자)'가 바로 마녀들이다."
+    },
+    {
+     "en": "make assurance double sure",
+     "ko": "확실한 것을 곱절로 확실히 하다",
+     "note": "지금도 '만전을 기하다'라는 뜻으로 쓰이는 표현이다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 2,
+   "place": "Fife. A room in Macduff’s castle.",
+   "place_ko": "파이프, 맥더프의 성 안 방",
+   "summary": "남편이 가족을 두고 달아났다는 소식에 맥더프 부인은 원망을 쏟아낸다. 어린 아들과 애틋한 말을 주고받던 중 자객들이 들이닥쳐 아들을 죽이고 부인을 쫓아간다.",
+   "lines": [
+    {
+     "dir": "Enter Lady Macduff, her Son, and Ross.",
+     "ko": "맥더프 부인, 그 아들, 로스 등장."
+    },
+    {
+     "s": "LADY MACDUFF",
+     "en": "What had he done, to make him fly the land?",
+     "ko": "그이가 무슨 짓을 했기에 나라를 버리고 달아났나요?"
+    },
+    {
+     "s": "ROSS",
+     "en": "You must have patience, madam.",
+     "ko": "참으셔야 합니다, 부인."
+    },
+    {
+     "s": "LADY MACDUFF",
+     "en": "He had none:\nHis flight was madness: when our actions do not,\nOur fears do make us traitors.",
+     "ko": "그이는 참지 못했어요.\n그렇게 달아나다니 미친 짓이에요. 행동이 아니라\n두려움이 우리를 반역자로 만드는 거예요."
+    },
+    {
+     "s": "LADY MACDUFF",
+     "en": "Wisdom! to leave his wife, to leave his babes,\nHis mansion, and his titles, in a place\nFrom whence himself does fly? He loves us not:\nHe wants the natural touch; for the poor wren,\nThe most diminutive of birds, will fight,\nHer young ones in her nest, against the owl.",
+     "ko": "지혜라고요! 아내를 두고, 어린것들을 두고,\n집도 작위도 다 버려둔 채 자기만\n그곳에서 달아나는 게? 그이는 우리를 사랑하지 않아요.\n그이에겐 타고난 정이 없어요. 가엾은 굴뚝새도,\n새들 가운데 가장 작은 새도,\n둥지에 새끼가 있으면 올빼미와 맞서 싸우는데."
+    },
+    {
+     "s": "ROSS",
+     "en": "I take my leave at once.",
+     "ko": "이만 곧 물러가겠습니다."
+    },
+    {
+     "dir": "Exit Ross.",
+     "ko": "로스 퇴장."
+    },
+    {
+     "s": "LADY MACDUFF",
+     "en": "Sirrah, your father’s dead.\nAnd what will you do now? How will you live?",
+     "ko": "얘야, 네 아버지는 죽었단다.\n이제 어떻게 할 거니? 어떻게 살아갈래?"
+    },
+    {
+     "s": "SON",
+     "en": "As birds do, mother.",
+     "ko": "새들처럼요, 어머니."
+    },
+    {
+     "s": "LADY MACDUFF",
+     "en": "What, with worms and flies?",
+     "ko": "뭐, 벌레랑 파리를 먹고?"
+    },
+    {
+     "s": "SON",
+     "en": "With what I get, I mean; and so do they.",
+     "ko": "제가 얻는 걸로요. 새들도 그렇잖아요."
+    },
+    {
+     "s": "SON",
+     "en": "My father is not dead, for all your saying.",
+     "ko": "어머니가 뭐라 하셔도 아버지는 안 돌아가셨어요."
+    },
+    {
+     "s": "LADY MACDUFF",
+     "en": "Yes, he is dead: how wilt thou do for a father?",
+     "ko": "아니, 돌아가셨어. 아버지 없이 어떻게 할래?"
+    },
+    {
+     "s": "SON",
+     "en": "Was my father a traitor, mother?",
+     "ko": "아버지가 반역자였어요, 어머니?"
+    },
+    {
+     "s": "LADY MACDUFF",
+     "en": "Ay, that he was.",
+     "ko": "그래, 그랬단다."
+    },
+    {
+     "s": "SON",
+     "en": "What is a traitor?",
+     "ko": "반역자가 뭔데요?"
+    },
+    {
+     "s": "LADY MACDUFF",
+     "en": "Why, one that swears and lies.",
+     "ko": "맹세하고는 지키지 않는 사람이지."
+    },
+    {
+     "s": "LADY MACDUFF",
+     "en": "Now, God help thee, poor monkey!",
+     "ko": "아이고, 하느님 이 녀석을 도우소서, 요 원숭이 같은 것!"
+    },
+    {
+     "dir": "Enter Murderers.",
+     "ko": "자객들 등장."
+    },
+    {
+     "s": "LADY MACDUFF",
+     "en": "What are these faces?",
+     "ko": "이 사람들은 누구지?"
+    },
+    {
+     "s": "FIRST MURDERER",
+     "en": "Where is your husband?",
+     "ko": "네 남편은 어디 있느냐?"
+    },
+    {
+     "s": "FIRST MURDERER",
+     "en": "He’s a traitor.",
+     "ko": "그놈은 반역자다."
+    },
+    {
+     "s": "SON",
+     "en": "Thou liest, thou shag-ear’d villain!",
+     "ko": "거짓말 마, 이 털북숭이 악당아!"
+    },
+    {
+     "s": "FIRST MURDERER",
+     "en": "What, you egg!\nYoung fry of treachery!",
+     "ko": "뭐, 이 알 같은 놈이!\n(찌른다) 반역자의 새끼 놈!"
+    },
+    {
+     "s": "SON",
+     "en": "He has kill’d me, mother:\nRun away, I pray you!",
+     "ko": "저 사람이 절 죽였어요, 어머니.\n어서 도망치세요, 제발!"
+    },
+    {
+     "dir": "Son dies. Exit Lady Macduff, crying “Murder!” and pursued by the Murderers.",
+     "ko": "아들 죽는다. 맥더프 부인, ‘살인이야!’ 외치며 달아나고 자객들이 뒤쫓는다."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Sirrah",
+     "ko": "얘야, 이 녀석",
+     "note": "아랫사람이나 아이를 부르는 말. 여기서는 엄마가 아들을 다정하게 부르는 말이다."
+    },
+    {
+     "en": "the poor wren",
+     "ko": "가엾은 굴뚝새",
+     "note": "가장 작은 새도 새끼를 지키려 맹금과 싸운다는 비유로, 가족을 두고 떠난 남편을 원망한다."
+    },
+    {
+     "en": "Thou liest",
+     "ko": "거짓말 마라",
+     "note": "liest는 thou에 붙는 lie(거짓말하다)의 꼴. 어린 아들이 아버지를 지키려 자객에게 맞서는 장면이다."
+    },
+    {
+     "en": "you egg! / Young fry",
+     "ko": "이 알 같은 놈 / 새끼 놈",
+     "note": "egg와 fry(갓 깬 물고기 새끼) 모두 어린아이를 깔보는 말. 아직 자라지도 못한 생명을 죽이는 잔인함이 드러난다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 3,
+   "place": "England. Before the King’s palace.",
+   "place_ko": "잉글랜드, 왕궁 앞",
+   "summary": "잉글랜드로 간 맥더프는 맬컴에게 함께 맥베스를 치자고 한다. 맬컴은 맥더프의 충성을 시험한 뒤 그를 믿게 된다. 그때 로스가 와서 맥더프의 아내와 아이들이 모두 살해되었다고 전하고, 맥더프는 슬픔을 복수의 결의로 바꾼다.",
+   "lines": [
+    {
+     "dir": "Enter Malcolm and Macduff.",
+     "ko": "맬컴과 맥더프 등장."
+    },
+    {
+     "s": "MALCOLM",
+     "en": "Let us seek out some desolate shade and there\nWeep our sad bosoms empty.",
+     "ko": "어디 쓸쓸한 그늘을 찾아가\n슬픈 가슴이 텅 빌 때까지 울기나 합시다."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Let us rather\nHold fast the mortal sword, and, like good men,\nBestride our down-fall’n birthdom. Each new morn\nNew widows howl, new orphans cry; new sorrows\nStrike heaven on the face.",
+     "ko": "그보다는\n죽음의 칼을 굳게 쥐고, 사내답게\n쓰러진 조국을 지켜 섭시다. 새 아침마다\n새 과부들이 울부짖고, 새 고아들이 울고, 새 슬픔들이\n하늘의 뺨을 칩니다."
+    },
+    {
+     "nar": "Malcolm fears that Macduff may be Macbeth’s spy, so he tests him, pretending to be even more wicked than Macbeth.",
+     "ko": "맬컴은 맥더프가 맥베스의 첩자일까 두려워, 자신이 맥베스보다 더 악한 사람인 척하며 그를 시험한다."
+    },
+    {
+     "s": "MALCOLM",
+     "en": "If such a one be fit to govern, speak:\nI am as I have spoken.",
+     "ko": "이런 사람이 다스리기에 알맞은지 말해 보시오.\n나는 내가 말한 그대로의 사람이오."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Fit to govern?\nNo, not to live.—O nation miserable,\nWhen shalt thou see thy wholesome days again?\nFare thee well!\nO my breast,\nThy hope ends here!",
+     "ko": "다스리기에 알맞으냐고요?\n아니오, 살아 있기에도 알맞지 않소. 오, 비참한 나라여,\n너는 언제 다시 건강한 날을 보겠느냐?\n안녕히 계시오!\n오, 내 가슴이여,\n네 희망은 여기서 끝나는구나!"
+    },
+    {
+     "s": "MALCOLM",
+     "en": "Macduff, this noble passion,\nChild of integrity, hath from my soul\nWiped the black scruples.\nmy first false speaking\nWas this upon myself.\nOld Siward, with ten thousand warlike men,\nAlready at a point, was setting forth.\nNow we’ll together.",
+     "ko": "맥더프, 이 고귀한 격정은\n정직함에서 태어난 것이니, 내 영혼에서\n검은 의심을 닦아 주었소.\n내가 처음으로 거짓말을 한 것이\n바로 나 자신에 대한 이 말이었소.\n노장 시워드가 만 명의 용맹한 군사를 이끌고\n이미 출정 채비를 마쳤소.\n이제 우리 함께 갑시다."
+    },
+    {
+     "dir": "Enter Ross.",
+     "ko": "로스 등장."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "My ever-gentle cousin, welcome hither.\nStands Scotland where it did?",
+     "ko": "언제나 다정한 벗이여, 어서 오시오.\n스코틀랜드는 예전 그대로요?"
+    },
+    {
+     "s": "ROSS",
+     "en": "Alas, poor country,\nAlmost afraid to know itself! It cannot\nBe call’d our mother, but our grave.",
+     "ko": "아, 가엾은 나라,\n제 모습을 알기조차 두려워합니다! 이제는\n우리의 어머니가 아니라 무덤이라 불러야 합니다."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "How does my wife?",
+     "ko": "내 아내는 어떻소?"
+    },
+    {
+     "s": "ROSS",
+     "en": "Why, well.",
+     "ko": "그야, 잘 있지요."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "And all my children?",
+     "ko": "아이들도 다?"
+    },
+    {
+     "s": "ROSS",
+     "en": "Well too.",
+     "ko": "다들 잘 있습니다."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "The tyrant has not batter’d at their peace?",
+     "ko": "폭군이 그들의 평화를 짓밟지는 않았소?"
+    },
+    {
+     "s": "ROSS",
+     "en": "No; they were well at peace when I did leave ’em.",
+     "ko": "아니오. 제가 떠날 때 그들은 평화롭게 잘 있었습니다."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Be not a niggard of your speech: how goes’t?",
+     "ko": "말을 아끼지 마오. 어떻게 된 거요?"
+    },
+    {
+     "s": "ROSS",
+     "en": "Your castle is surpris’d; your wife and babes\nSavagely slaughter’d.",
+     "ko": "당신의 성이 기습을 당했습니다. 부인과 아이들이\n무참히 살해되었습니다."
+    },
+    {
+     "s": "MALCOLM",
+     "en": "Merciful heaven!—\nWhat, man! ne’er pull your hat upon your brows.\nGive sorrow words. The grief that does not speak\nWhispers the o’er-fraught heart, and bids it break.",
+     "ko": "자비로운 하늘이여!\n이보시오! 모자를 눈썹까지 눌러쓰지 마오.\n슬픔을 말로 터뜨리시오. 말하지 못한 슬픔은\n가득 찬 가슴에 속삭여 터지게 만드는 법이오."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "My children too?",
+     "ko": "내 아이들도?"
+    },
+    {
+     "s": "ROSS",
+     "en": "Wife, children, servants, all\nThat could be found.",
+     "ko": "부인, 아이들, 하인들, 눈에 띈\n모든 사람이."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "And I must be from thence!\nMy wife kill’d too?",
+     "ko": "그런데 나는 그 자리에 없었다니!\n내 아내도 죽었소?"
+    },
+    {
+     "s": "ROSS",
+     "en": "I have said.",
+     "ko": "말씀드린 그대로입니다."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "He has no children.—All my pretty ones?\nDid you say all?—O hell-kite!—All?\nWhat, all my pretty chickens and their dam\nAt one fell swoop?",
+     "ko": "그자에게는 자식이 없소. 내 귀여운 것들이 모두?\n모두라고 했소? 오, 지옥의 솔개 같은 놈! 모두?\n뭐라고, 내 귀여운 병아리들과 그 어미를\n단 한 번의 잔인한 덮침으로?"
+    },
+    {
+     "s": "MALCOLM",
+     "en": "Dispute it like a man.",
+     "ko": "사내답게 맞서 싸우시오."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "I shall do so;\nBut I must also feel it as a man:\nI cannot but remember such things were,\nThat were most precious to me.—Did heaven look on,\nAnd would not take their part? Sinful Macduff,\nThey were all struck for thee!",
+     "ko": "그러겠소.\n하지만 사람으로서 이 슬픔을 느껴야 하오.\n내게 가장 소중했던 것들이 있었다는 걸\n기억하지 않을 수가 없소. 하늘은 보고만 있었단 말인가,\n그들 편을 들어 주지 않고? 죄 많은 맥더프,\n그들은 모두 너 때문에 죽었다!"
+    },
+    {
+     "s": "MALCOLM",
+     "en": "Be this the whetstone of your sword. Let grief\nConvert to anger; blunt not the heart, enrage it.",
+     "ko": "이 일을 그대 칼의 숫돌로 삼으시오. 슬픔을\n분노로 바꾸시오. 마음을 무디게 하지 말고 불태우시오."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "But, gentle heavens,\nCut short all intermission; front to front,\nBring thou this fiend of Scotland and myself;\nWithin my sword’s length set him; if he ’scape,\nHeaven forgive him too!",
+     "ko": "자비로운 하늘이여,\n지체하지 마시고, 얼굴과 얼굴을 맞대게\n스코틀랜드의 이 악마와 나를 데려다 놓으소서.\n내 칼이 닿는 거리에 그를 세워 주소서. 그때 그가 살아 나간다면\n하늘이 그자마저 용서하신 것이겠지요!"
+    },
+    {
+     "s": "MALCOLM",
+     "en": "This tune goes manly.\nMacbeth\nIs ripe for shaking, and the powers above\nPut on their instruments. Receive what cheer you may;\nThe night is long that never finds the day.",
+     "ko": "이제야 사내다운 가락이구려.\n맥베스는\n흔들어 떨어뜨릴 만큼 무르익었고, 하늘의 힘들도\n무기를 들었소. 힘을 내시오.\n아무리 긴 밤도 아침은 오는 법이오."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Stands Scotland where it did?",
+     "ko": "스코틀랜드는 예전 그대로인가?",
+     "note": "나라의 형편을 묻는 짧고 함축적인 질문. 현대 영어로는 'Is Scotland still as it was?'"
+    },
+    {
+     "en": "Give sorrow words",
+     "ko": "슬픔을 말로 터뜨려라",
+     "note": "슬픔을 속에 담아 두면 마음이 무너진다는 뜻. 애도에 관한 명구로 자주 인용된다."
+    },
+    {
+     "en": "At one fell swoop",
+     "ko": "단 한 번의 잔인한 덮침으로",
+     "note": "fell은 '잔인한', swoop은 맹금이 먹이를 덮치는 것. 지금은 '단번에, 한꺼번에'라는 뜻의 관용구로 쓰인다."
+    },
+    {
+     "en": "Dispute it like a man / feel it as a man",
+     "ko": "사내답게 맞서라 / 사람으로서 느껴야 한다",
+     "note": "'사내다움(man)'이 극 내내 문제가 된다. 맥베스 부인이 말한 잔인함과 달리, 맥더프는 슬픔을 느끼는 것도 사람다움이라고 말한다."
+    },
+    {
+     "en": "The night is long that never finds the day",
+     "ko": "아침을 맞지 못하는 밤은 없다",
+     "note": "직역하면 '낮을 찾지 못하는 밤은 길다'. 어떤 어둠도 끝이 있다는 희망의 격언이다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 1,
+   "place": "Dunsinane. A room in the castle.",
+   "place_ko": "던시네인, 성 안 방",
+   "summary": "의사와 시녀가 지켜보는 가운데, 맥베스 부인이 잠든 채 촛불을 들고 걸어 나와 보이지 않는 핏자국을 씻으려 하며 지난 죄를 중얼거린다.",
+   "lines": [
+    {
+     "dir": "Enter a Doctor of Physic and a Waiting-Gentlewoman.",
+     "ko": "의사와 시녀 등장."
+    },
+    {
+     "s": "DOCTOR",
+     "en": "I have two nights watched with you, but can perceive no truth in your report. When was it she last walked?",
+     "ko": "이틀 밤을 당신과 함께 지켜봤지만 당신 말이 사실인지 알 수가 없군요. 마님께서 마지막으로 걸어 다니신 게 언제였소?"
+    },
+    {
+     "s": "GENTLEWOMAN",
+     "en": "Since his Majesty went into the field, I have seen her rise from her bed, throw her nightgown upon her, unlock her closet, take forth paper, fold it, write upon’t, read it, afterwards seal it, and again return to bed; yet all this while in a most fast sleep.",
+     "ko": "전하께서 싸움터로 나가신 뒤로, 마님께서 침대에서 일어나 잠옷을 걸치시고, 벽장을 여시고, 종이를 꺼내 접으시고, 글을 쓰시고, 읽으시고, 봉인하신 다음 다시 침대로 돌아가시는 걸 보았어요. 그러는 내내 깊이 잠드신 채로요."
+    },
+    {
+     "dir": "Enter Lady Macbeth with a taper.",
+     "ko": "맥베스 부인, 촛불을 들고 등장."
+    },
+    {
+     "s": "GENTLEWOMAN",
+     "en": "Lo you, here she comes! This is her very guise; and, upon my life, fast asleep. Observe her; stand close.",
+     "ko": "보세요, 저기 오세요! 늘 저런 모습이세요. 맹세코 깊이 잠드신 거예요. 잘 보세요. 숨으세요."
+    },
+    {
+     "s": "DOCTOR",
+     "en": "You see, her eyes are open.",
+     "ko": "보시오, 눈을 뜨고 있소."
+    },
+    {
+     "s": "GENTLEWOMAN",
+     "en": "Ay, but their sense are shut.",
+     "ko": "네, 하지만 눈의 감각은 닫혀 있지요."
+    },
+    {
+     "s": "DOCTOR",
+     "en": "What is it she does now? Look how she rubs her hands.",
+     "ko": "지금 뭘 하시는 거요? 저렇게 손을 비비시다니."
+    },
+    {
+     "s": "GENTLEWOMAN",
+     "en": "It is an accustomed action with her, to seem thus washing her hands. I have known her continue in this a quarter of an hour.",
+     "ko": "늘 저렇게 손을 씻는 시늉을 하세요. 십오 분이나 저러고 계신 적도 있어요."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Yet here’s a spot.",
+     "ko": "아직도 여기 얼룩이 있네."
+    },
+    {
+     "s": "DOCTOR",
+     "en": "Hark, she speaks.",
+     "ko": "쉿, 말씀하시오."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Out, damned spot! out, I say! One; two. Why, then ’tis time to do’t. Hell is murky! Fie, my lord, fie! a soldier, and afeard? What need we fear who knows it, when none can call our power to account? Yet who would have thought the old man to have had so much blood in him?",
+     "ko": "지워져라, 이 망할 얼룩! 지워지라니까! 하나, 둘. 자, 이제 해치울 시간이야. 지옥은 캄캄하구나! 에이, 여보, 에이! 군인이 겁을 내요? 누가 알면 어때요, 아무도 우리 권력을 심판할 수 없는데? 그런데 그 늙은이 몸에 피가 그렇게 많을 줄 누가 알았겠어?"
+    },
+    {
+     "s": "DOCTOR",
+     "en": "Do you mark that?",
+     "ko": "들었소?"
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "The Thane of Fife had a wife. Where is she now?—What, will these hands ne’er be clean? No more o’ that, my lord, no more o’ that: you mar all with this starting.",
+     "ko": "파이프 영주에게는 아내가 있었지. 그 여자는 지금 어디 있지? 뭐야, 이 손은 영영 깨끗해지지 않는 거야? 그만해요, 여보, 그만. 그렇게 깜짝깜짝 놀라면 다 망쳐요."
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Here’s the smell of the blood still: all the perfumes of Arabia will not sweeten this little hand. Oh, oh, oh!",
+     "ko": "아직도 피 냄새가 나. 아라비아의 향수를 다 뿌려도 이 작은 손을 향기롭게 하지는 못할 거야. 아, 아, 아!"
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "Wash your hands, put on your nightgown; look not so pale. I tell you yet again, Banquo’s buried; he cannot come out on’s grave.",
+     "ko": "손을 씻어요, 잠옷을 입어요. 그렇게 창백한 얼굴 하지 말고. 다시 말하지만 뱅코우는 묻혔어요. 무덤에서 나올 수 없어요."
+    },
+    {
+     "s": "DOCTOR",
+     "en": "Even so?",
+     "ko": "그랬단 말인가?"
+    },
+    {
+     "s": "LADY MACBETH",
+     "en": "To bed, to bed. There’s knocking at the gate. Come, come, come, come, give me your hand. What’s done cannot be undone. To bed, to bed, to bed.",
+     "ko": "자러 가요, 자러 가요. 문 두드리는 소리가 나요. 어서, 어서, 어서, 어서, 손을 줘요. 이미 한 일은 되돌릴 수 없어요. 자러 가요, 자러 가요, 자러 가요."
+    },
+    {
+     "dir": "Exit Lady Macbeth.",
+     "ko": "맥베스 부인 퇴장."
+    },
+    {
+     "s": "DOCTOR",
+     "en": "Foul whisp’rings are abroad. Unnatural deeds\nDo breed unnatural troubles: infected minds\nTo their deaf pillows will discharge their secrets.\nMore needs she the divine than the physician.—\nGod, God, forgive us all!\nI think, but dare not speak.",
+     "ko": "흉흉한 소문이 나돌고 있소. 자연을 거스른 짓은\n자연을 거스른 고통을 낳는 법. 병든 마음은\n듣지 못하는 베개에 대고 비밀을 털어놓지요.\n마님께는 의사보다 신부가 더 필요하오.\n하느님, 하느님, 우리 모두를 용서하소서!\n생각은 있으나 감히 말은 못 하겠소."
+    },
+    {
+     "s": "GENTLEWOMAN",
+     "en": "Good night, good doctor.",
+     "ko": "안녕히 가세요, 선생님."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Out, damned spot!",
+     "ko": "지워져라, 이 망할 얼룩!",
+     "note": "몽유병 장면의 가장 유명한 대사. 2막에서 '물 조금이면 씻긴다'고 했던 맥베스 부인이 이제는 지워지지 않는 죄책감에 시달린다."
+    },
+    {
+     "en": "all the perfumes of Arabia",
+     "ko": "아라비아의 향수를 다 뿌려도",
+     "note": "2막에서 맥베스가 '바다를 다 부어도 이 피가 씻길까' 했던 말과 짝을 이룬다. 부부가 같은 죄책감에 사로잡혔음을 보여 준다."
+    },
+    {
+     "en": "What’s done cannot be undone",
+     "ko": "이미 한 일은 되돌릴 수 없다",
+     "note": "3막의 'what's done is done'이 메아리친다. 이제 위로가 아니라 절망의 말이 되었다."
+    },
+    {
+     "en": "who would have thought the old man to have had so much blood in him?",
+     "ko": "그 늙은이 몸에 피가 그렇게 많을 줄 누가 알았겠어?",
+     "note": "덩컨 살해의 기억이 잠결에 튀어나온 말. 씻어도 씻어도 끝나지 않는 피의 이미지가 절정에 이른다."
+    },
+    {
+     "en": "More needs she the divine than the physician",
+     "ko": "의사보다 성직자가 더 필요하다",
+     "note": "the divine은 '성직자'. 몸의 병이 아니라 영혼의 병이라는 뜻이다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 3,
+   "place": "Dunsinane. A room in the castle.",
+   "place_ko": "던시네인, 성 안 방",
+   "summary": "귀족들이 하나둘 떠나고 잉글랜드 군이 다가오지만, 맥베스는 예언을 믿고 큰소리친다. 그러나 속으로는 늙어 가는 삶의 허무를 느낀다. 그는 의사에게 아내의 병든 마음을 고쳐 달라고 한다.",
+   "lines": [
+    {
+     "nar": "The Scottish lords desert Macbeth and join Malcolm’s English army near Birnam wood.",
+     "ko": "스코틀랜드 귀족들은 맥베스를 버리고 버넘 숲 근처에서 맬컴의 잉글랜드 군과 합류한다."
+    },
+    {
+     "dir": "Enter Macbeth, Doctor and Attendants.",
+     "ko": "맥베스, 의사, 시종들 등장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Bring me no more reports; let them fly all:\nTill Birnam wood remove to Dunsinane\nI cannot taint with fear. What’s the boy Malcolm?\nWas he not born of woman?\nThe mind I sway by, and the heart I bear,\nShall never sag with doubt nor shake with fear.",
+     "ko": "더는 보고를 가져오지 마라. 다 달아나라지.\n버넘 숲이 던시네인으로 옮겨 오기 전에는\n나는 두려움에 물들지 않는다. 맬컴 그 애송이가 뭐냐?\n그도 여자가 낳은 놈 아니냐?\n나를 다스리는 정신과 내가 품은 심장은\n의심에 처지지도, 두려움에 떨리지도 않으리라."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Seyton!—I am sick at heart.\nI have liv’d long enough: my way of life\nIs fall’n into the sere, the yellow leaf;\nAnd that which should accompany old age,\nAs honour, love, obedience, troops of friends,\nI must not look to have; but, in their stead,\nCurses, not loud but deep, mouth-honour, breath,\nWhich the poor heart would fain deny, and dare not.\nSeyton!—",
+     "ko": "시턴! 마음이 병들었구나.\n나는 살 만큼 살았다. 내 삶의 길은\n시들어 누렇게 바랜 낙엽이 되었다.\n늙으면 마땅히 함께 따라와야 할 것들,\n명예, 사랑, 순종, 벗들의 무리를\n나는 바랄 수 없다. 그 대신 내게 남은 건\n소리 없이 깊은 저주와, 입에 발린 존경, 빈 숨결뿐,\n가엾은 마음은 그것마저 거절하고 싶지만 감히 그러지 못한다.\n시턴!"
+    },
+    {
+     "dir": "Enter Seyton.",
+     "ko": "시턴 등장."
+    },
+    {
+     "s": "SEYTON",
+     "en": "What’s your gracious pleasure?",
+     "ko": "무슨 분부이십니까?"
+    },
+    {
+     "s": "MACBETH",
+     "en": "What news more?",
+     "ko": "또 무슨 소식이 있느냐?"
+    },
+    {
+     "s": "SEYTON",
+     "en": "All is confirm’d, my lord, which was reported.",
+     "ko": "전하, 보고된 일이 모두 사실로 확인되었습니다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "I’ll fight till from my bones my flesh be hack’d.\nGive me my armour.",
+     "ko": "뼈에서 살이 다 떨어져 나갈 때까지 싸우겠다.\n갑옷을 가져오너라."
+    },
+    {
+     "s": "MACBETH",
+     "en": "How does your patient, doctor?",
+     "ko": "환자는 어떤가, 의사?"
+    },
+    {
+     "s": "DOCTOR",
+     "en": "Not so sick, my lord,\nAs she is troubled with thick-coming fancies,\nThat keep her from her rest.",
+     "ko": "몸이 아프신 것보다는\n잇달아 몰려오는 환상에 시달리셔서\n쉬지 못하시는 것입니다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Cure her of that:\nCanst thou not minister to a mind diseas’d,\nPluck from the memory a rooted sorrow,\nRaze out the written troubles of the brain,\nAnd with some sweet oblivious antidote\nCleanse the stuff’d bosom of that perilous stuff\nWhich weighs upon the heart?",
+     "ko": "그걸 고쳐라.\n병든 마음은 치료할 수 없느냐?\n기억 속에 뿌리박힌 슬픔을 뽑아내고,\n머릿속에 새겨진 괴로움을 지워 버리고,\n모든 것을 잊게 하는 달콤한 해독제로\n가슴을 짓누르는 그 위험한 것을\n꽉 막힌 가슴에서 씻어 낼 수는 없느냐?"
+    },
+    {
+     "s": "DOCTOR",
+     "en": "Therein the patient\nMust minister to himself.",
+     "ko": "그것만은\n환자가 스스로 다스려야 합니다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Throw physic to the dogs, I’ll none of it.\nCome, put mine armour on.\nI will not be afraid of death and bane,\nTill Birnam forest come to Dunsinane.",
+     "ko": "의술 따위는 개에게나 던져 줘라. 나는 필요 없다.\n자, 갑옷을 입혀라.\n나는 죽음도 파멸도 두렵지 않다,\n버넘 숲이 던시네인으로 오기 전에는."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "the sere, the yellow leaf",
+     "ko": "시들어 누렇게 바랜 낙엽",
+     "note": "sere는 '시든, 마른'. 인생의 늦가을에 접어들었다는 비유로 자주 인용된다."
+    },
+    {
+     "en": "troops of friends",
+     "ko": "벗들의 무리",
+     "note": "명예·사랑·순종·친구는 맥베스가 왕위와 맞바꿔 잃어버린 것들이다."
+    },
+    {
+     "en": "minister to a mind diseas’d",
+     "ko": "병든 마음을 치료하다",
+     "note": "minister to = 돌보다, 치료하다. 아내 이야기 같지만 사실은 맥베스 자신의 병든 마음에 대한 호소이기도 하다."
+    },
+    {
+     "en": "Throw physic to the dogs",
+     "ko": "의술 따위는 개에게나 줘라",
+     "note": "physic은 '약, 의술'. 지금의 physics(물리학)와 다른 뜻이다."
+    },
+    {
+     "en": "bane",
+     "ko": "파멸, 독",
+     "note": "옛 영어로 '죽음을 부르는 것'. 지금도 'the bane of my life(골칫거리)'처럼 쓴다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 4,
+   "place": "Country near Dunsinane: a wood in view.",
+   "place_ko": "던시네인 근처 들판, 숲이 보이는 곳",
+   "summary": "버넘 숲에 다다른 맬컴은 병사들에게 나뭇가지를 꺾어 들고 행군하라고 명한다. 적이 아군의 수를 헤아리지 못하게 하려는 것이다.",
+   "lines": [
+    {
+     "dir": "Enter, with drum and colours, Malcolm, Macduff, Ross, Lennox and Soldiers, marching.",
+     "ko": "북소리와 깃발. 맬컴, 맥더프, 로스, 레녹스, 병사들 행진하며 등장."
+    },
+    {
+     "s": "MALCOLM",
+     "en": "Cousins, I hope the days are near at hand\nThat chambers will be safe.",
+     "ko": "여러분, 머지않아\n침실에서 편히 잘 수 있는 날이 오기를 바라오."
+    },
+    {
+     "s": "MALCOLM",
+     "en": "Let every soldier hew him down a bough,\nAnd bear’t before him. Thereby shall we shadow\nThe numbers of our host, and make discovery\nErr in report of us.",
+     "ko": "병사마다 나뭇가지를 하나씩 베어\n앞에 들고 가게 하라. 그렇게 해서\n우리 군의 수를 가리고, 적의 정찰병이\n우리 형편을 잘못 보고하게 만들자."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Let our just censures\nAttend the true event, and put we on\nIndustrious soldiership.",
+     "ko": "옳고 그름의 판단은\n결과가 나온 뒤로 미루고, 지금은\n병사로서 부지런히 싸웁시다."
+    },
+    {
+     "dir": "Exeunt, marching.",
+     "ko": "행진하며 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "hew him down a bough",
+     "ko": "나뭇가지를 베다",
+     "note": "hew = 베다, bough = 큰 나뭇가지. 여기서 him은 '자기 자신을 위해(for himself)'라는 옛 용법이다."
+    },
+    {
+     "en": "Birnam wood",
+     "ko": "버넘 숲",
+     "note": "병사들이 가지를 들고 오니 '숲이 움직이는' 것처럼 보이게 된다. 마녀의 예언이 뜻밖의 방식으로 이루어진다."
+    },
+    {
+     "en": "host",
+     "ko": "군대",
+     "note": "host는 '주인' 말고도 '대군, 무리'라는 뜻이 있다. 'the heavenly host(천군)'에도 쓰인다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 5,
+   "place": "Dunsinane. Within the castle.",
+   "place_ko": "던시네인, 성 안",
+   "summary": "포위를 비웃던 맥베스는 왕비가 죽었다는 소식을 듣고 삶의 허무를 노래한다. 곧이어 버넘 숲이 움직인다는 보고를 받자, 그는 마녀들의 말장난을 깨닫고 죽기를 각오한 채 싸우러 나간다.",
+   "lines": [
+    {
+     "dir": "Enter with drum and colours, Macbeth, Seyton and Soldiers.",
+     "ko": "북소리와 깃발. 맥베스, 시턴, 병사들 등장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Hang out our banners on the outward walls;\nThe cry is still, “They come!” Our castle’s strength\nWill laugh a siege to scorn: here let them lie\nTill famine and the ague eat them up.",
+     "ko": "바깥 성벽에 우리 깃발을 내걸어라.\n아직도 ‘적이 온다!’는 소리뿐이구나. 우리 성은 튼튼하니\n포위 따위는 비웃어 주리라. 저들이 여기 진을 치고 있다가\n굶주림과 열병에 다 잡아먹히게 내버려 둬라."
+    },
+    {
+     "dir": "A cry of women within.",
+     "ko": "안에서 여자들의 비명 소리."
+    },
+    {
+     "s": "MACBETH",
+     "en": "What is that noise?",
+     "ko": "무슨 소리냐?"
+    },
+    {
+     "s": "SEYTON",
+     "en": "It is the cry of women, my good lord.",
+     "ko": "여인들이 우는 소리입니다, 전하."
+    },
+    {
+     "dir": "Exit Seyton.",
+     "ko": "시턴 퇴장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "I have almost forgot the taste of fears.\nThe time has been, my senses would have cool’d\nTo hear a night-shriek; and my fell of hair\nWould at a dismal treatise rouse and stir\nAs life were in’t. I have supp’d full with horrors;\nDireness, familiar to my slaughterous thoughts,\nCannot once start me.",
+     "ko": "두려움의 맛을 거의 잊어버렸구나.\n한때는 한밤의 비명만 들어도\n온몸이 싸늘해지고, 무서운 이야기를 들으면\n머리털이 살아 있는 것처럼\n곤두서던 때가 있었다. 이제 나는 공포를 배불리 먹었다.\n끔찍한 것도 살육을 생각하는 내 머리에는 익숙해져서\n이제 나를 한 번도 놀라게 하지 못한다."
+    },
+    {
+     "dir": "Enter Seyton.",
+     "ko": "시턴 등장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Wherefore was that cry?",
+     "ko": "왜 그런 비명이 났느냐?"
+    },
+    {
+     "s": "SEYTON",
+     "en": "The Queen, my lord, is dead.",
+     "ko": "전하, 왕비 마마께서 돌아가셨습니다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "She should have died hereafter.\nThere would have been a time for such a word.\nTomorrow, and tomorrow, and tomorrow,\nCreeps in this petty pace from day to day,\nTo the last syllable of recorded time;\nAnd all our yesterdays have lighted fools\nThe way to dusty death. Out, out, brief candle!\nLife’s but a walking shadow; a poor player,\nThat struts and frets his hour upon the stage,\nAnd then is heard no more: it is a tale\nTold by an idiot, full of sound and fury,\nSignifying nothing.",
+     "ko": "언젠가는 죽을 사람이었다.\n그런 말을 들을 때가 언젠가는 왔겠지.\n내일, 그리고 내일, 그리고 또 내일이\n하루하루 이렇게 좀스러운 걸음으로 기어간다,\n기록된 시간의 마지막 한 음절까지.\n그리고 우리의 모든 어제는 바보들에게\n먼지 같은 죽음으로 가는 길을 비춰 주었을 뿐. 꺼져라, 꺼져라, 짧은 촛불아!\n인생은 걸어 다니는 그림자일 뿐, 서툰 배우일 뿐,\n주어진 시간 동안 무대 위에서 으스대고 안달하다가\n그다음엔 아무 소리도 들리지 않는. 인생은\n바보가 지껄이는 이야기, 소리와 분노로 가득하지만\n아무 뜻도 없는 이야기."
+    },
+    {
+     "dir": "Enter a Messenger.",
+     "ko": "전령 등장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Thou com’st to use thy tongue; thy story quickly.",
+     "ko": "할 말이 있어 왔구나. 어서 말해라."
+    },
+    {
+     "s": "MESSENGER",
+     "en": "Gracious my lord,\nI should report that which I say I saw,\nBut know not how to do’t.",
+     "ko": "자비로우신 전하,\n제가 본 것을 아뢰어야 하는데\n어떻게 말씀드려야 할지 모르겠습니다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Well, say, sir.",
+     "ko": "그래, 말해 보아라."
+    },
+    {
+     "s": "MESSENGER",
+     "en": "As I did stand my watch upon the hill,\nI look’d toward Birnam, and anon, methought,\nThe wood began to move.",
+     "ko": "언덕 위에서 보초를 서다가\n버넘 쪽을 바라보는데, 갑자기, 제 눈에는,\n숲이 움직이기 시작했습니다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Liar, and slave!",
+     "ko": "거짓말쟁이, 이 천한 놈!"
+    },
+    {
+     "s": "MESSENGER",
+     "en": "Let me endure your wrath, if’t be not so.\nWithin this three mile may you see it coming;\nI say, a moving grove.",
+     "ko": "사실이 아니면 어떤 벌이든 받겠습니다.\n삼 마일 안쪽으로 다가오는 게 보이실 겁니다.\n정말로, 움직이는 숲입니다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "If thou speak’st false,\nUpon the next tree shalt thou hang alive,\nTill famine cling thee: if thy speech be sooth,\nI care not if thou dost for me as much.—\nI pull in resolution; and begin\nTo doubt th’ equivocation of the fiend,\nThat lies like truth. “Fear not, till Birnam wood\nDo come to Dunsinane;” and now a wood\nComes toward Dunsinane.—Arm, arm, and out!—\nI ’gin to be aweary of the sun,\nAnd wish th’ estate o’ th’ world were now undone.—\nRing the alarum bell!—Blow, wind! come, wrack!\nAt least we’ll die with harness on our back.",
+     "ko": "거짓말이라면\n가장 가까운 나무에 산 채로 매달아\n굶어 말라붙게 하리라. 네 말이 참이라면\n네가 나를 그렇게 매달아도 상관없다.\n결심이 흔들리는구나. 이제야\n참말처럼 거짓말하는 악마의 말장난이 의심스럽다.\n‘두려워 마라, 버넘 숲이 던시네인으로 오기 전에는.’\n그런데 지금 숲이 던시네인으로 오고 있다. 무장하라, 무장하고 나가라!\n이제 해를 보는 것도 지겨워지는구나.\n차라리 이 세상의 질서가 다 무너져 버렸으면.\n경종을 울려라! 불어라, 바람아! 오너라, 파멸아!\n적어도 갑옷은 등에 걸친 채 죽으리라."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Tomorrow, and tomorrow, and tomorrow",
+     "ko": "내일, 그리고 내일, 그리고 또 내일",
+     "note": "셰익스피어 작품에서 가장 유명한 독백 가운데 하나. 아내의 죽음 앞에서 삶 전체가 의미 없다고 느끼는 맥베스의 절망이 담겼다."
+    },
+    {
+     "en": "Out, out, brief candle!",
+     "ko": "꺼져라, 꺼져라, 짧은 촛불아!",
+     "note": "짧은 인생을 촛불에 빗댄 표현. 맥베스 부인이 늘 곁에 두던 촛불(5막 1장)을 떠올리게도 한다."
+    },
+    {
+     "en": "a poor player, / That struts and frets his hour upon the stage",
+     "ko": "무대 위에서 으스대고 안달하는 서툰 배우",
+     "note": "player는 '배우'. 인생을 연극에 빗대는 것은 셰익스피어가 즐겨 쓴 비유다."
+    },
+    {
+     "en": "full of sound and fury, / Signifying nothing",
+     "ko": "소리와 분노로 가득하지만 아무 뜻도 없는",
+     "note": "포크너의 소설 『소리와 분노』의 제목이 여기서 나왔다."
+    },
+    {
+     "en": "equivocation of the fiend, / That lies like truth",
+     "ko": "참말처럼 거짓말하는 악마의 말장난",
+     "note": "드디어 맥베스가 마녀들의 예언이 '두 가지 뜻으로 속이는 말'이었음을 깨닫는다."
+    },
+    {
+     "en": "die with harness on our back",
+     "ko": "갑옷을 입은 채 죽다",
+     "note": "harness는 여기서 '갑옷'. 끝까지 싸우다 죽겠다는 뜻으로 'die in harness(일하다 죽다)'라는 관용구와도 통한다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 7,
+   "place": "The same. Another part of the plain.",
+   "place_ko": "같은 곳, 들판의 다른 곳",
+   "summary": "말뚝에 묶인 곰처럼 궁지에 몰린 맥베스는 여전히 '여자가 낳지 않은 자'만 두려워하면 된다고 믿는다. 맥더프는 오직 맥베스만을 찾아 싸움터를 헤맨다.",
+   "lines": [
+    {
+     "dir": "Alarums. Enter Macbeth.",
+     "ko": "전투 나팔 소리. 맥베스 등장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "They have tied me to a stake. I cannot fly,\nBut, bear-like I must fight the course.—What’s he\nThat was not born of woman? Such a one\nAm I to fear, or none.",
+     "ko": "놈들이 나를 말뚝에 묶어 놓았구나. 달아날 수는 없으니\n곰처럼 끝까지 싸울 수밖에. 여자가 낳지 않은 자가\n도대체 누구냐? 내가 두려워할 자는\n그런 자뿐이다. 아니면 아무도 없다."
+    },
+    {
+     "dir": "Exit. Alarums. Enter Macduff.",
+     "ko": "퇴장. 전투 나팔 소리. 맥더프 등장."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "That way the noise is.—Tyrant, show thy face!\nIf thou be’st slain and with no stroke of mine,\nMy wife and children’s ghosts will haunt me still.\nLet me find him, Fortune!\nAnd more I beg not.",
+     "ko": "저쪽에서 소리가 난다. 폭군아, 얼굴을 보여라!\n네가 내 칼이 아닌 다른 칼에 죽는다면\n내 아내와 아이들의 혼령이 두고두고 나를 괴롭히리라.\n운명의 여신이여, 그자를 찾게 해 주소서!\n더는 아무것도 바라지 않습니다."
+    },
+    {
+     "dir": "Exit. Alarums.",
+     "ko": "퇴장. 전투 나팔 소리."
+    }
+   ],
+   "notes": [
+    {
+     "en": "They have tied me to a stake",
+     "ko": "나를 말뚝에 묶어 놓았다",
+     "note": "당시 인기 있던 '곰 놀리기' 구경거리에서 온 비유. 말뚝에 묶인 곰이 사냥개들과 싸우듯 맥베스도 달아날 곳이 없다."
+    },
+    {
+     "en": "fight the course",
+     "ko": "한 판을 끝까지 싸우다",
+     "note": "course는 곰 놀리기에서 개들이 한 번 덤벼드는 '한 판'을 가리킨다."
+    },
+    {
+     "en": "be’st",
+     "ko": "~이다 (= are)",
+     "note": "if 뒤에서 thou와 함께 쓰인 be의 옛 꼴. 'If thou be'st slain' = 'If you are slain'."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 8,
+   "place": "The same. Another part of the field.",
+   "place_ko": "같은 곳, 싸움터의 다른 곳",
+   "summary": "마침내 맥더프와 맞선 맥베스는 자신이 마법에 걸린 목숨이라고 큰소리치지만, 맥더프가 어머니 배를 가르고 나온 사람이라는 말을 듣고 무너진다. 그래도 항복하지 않고 끝까지 싸우다 죽는다. 맥더프가 맥베스의 머리를 들고 와 맬컴을 스코틀랜드 왕으로 맞이한다.",
+   "lines": [
+    {
+     "dir": "Enter Macbeth.",
+     "ko": "맥베스 등장."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Why should I play the Roman fool, and die\nOn mine own sword? whiles I see lives, the gashes\nDo better upon them.",
+     "ko": "내가 왜 로마의 바보처럼 내 칼에\n엎어져 죽겠느냐? 살아 있는 놈들이 보이는 한\n그놈들에게 상처를 내는 편이 낫지."
+    },
+    {
+     "dir": "Enter Macduff.",
+     "ko": "맥더프 등장."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Turn, hell-hound, turn!",
+     "ko": "돌아서라, 지옥의 개야, 돌아서라!"
+    },
+    {
+     "s": "MACBETH",
+     "en": "Of all men else I have avoided thee:\nBut get thee back; my soul is too much charg’d\nWith blood of thine already.",
+     "ko": "다른 누구보다 너만은 피해 왔다.\n하지만 물러가라. 내 영혼은 이미 네 집안의 피로\n너무 무겁게 짓눌려 있다."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "I have no words;\nMy voice is in my sword: thou bloodier villain\nThan terms can give thee out!",
+     "ko": "할 말은 없다.\n내 목소리는 이 칼에 있다. 말로는 다 표현할 수 없을 만큼\n피에 굶주린 악당아!"
+    },
+    {
+     "dir": "They fight.",
+     "ko": "두 사람이 싸운다."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Thou losest labour:\nAs easy mayst thou the intrenchant air\nWith thy keen sword impress, as make me bleed:\nLet fall thy blade on vulnerable crests;\nI bear a charmed life, which must not yield\nTo one of woman born.",
+     "ko": "헛수고다.\n네 날선 칼로 베어지지 않는 공기에\n자국을 내는 게 차라리 쉬울 거다, 나를 피 흘리게 하느니.\n네 칼은 다칠 수 있는 투구 위에나 내리쳐라.\n내 목숨은 마법에 걸려 있어서\n여자가 낳은 자에게는 굴하지 않는다."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Despair thy charm;\nAnd let the angel whom thou still hast serv’d\nTell thee, Macduff was from his mother’s womb\nUntimely ripp’d.",
+     "ko": "그 마법에 절망해라.\n네가 줄곧 섬겨 온 그 악령더러\n말해 달라고 해라, 이 맥더프는 달이 차기도 전에\n어머니 배를 가르고 나왔다고."
+    },
+    {
+     "s": "MACBETH",
+     "en": "Accursed be that tongue that tells me so,\nFor it hath cow’d my better part of man!\nAnd be these juggling fiends no more believ’d,\nThat palter with us in a double sense;\nThat keep the word of promise to our ear,\nAnd break it to our hope!—I’ll not fight with thee.",
+     "ko": "그 말을 하는 혀에 저주가 내리기를!\n그 말이 내 안의 사내다움을 꺾어 버렸구나!\n이제 다시는 저 요술 부리는 악마들을 믿지 마라.\n두 가지 뜻을 지닌 말로 우리를 놀리고,\n귀에는 약속을 지키면서\n희망에는 그 약속을 깨는 것들이다! 너와는 싸우지 않겠다."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Then yield thee, coward,\nAnd live to be the show and gaze o’ th’ time.\nWe’ll have thee, as our rarer monsters are,\nPainted upon a pole, and underwrit,\n“Here may you see the tyrant.”",
+     "ko": "그럼 항복해라, 이 겁쟁이야.\n살아서 세상의 구경거리가 되어라.\n진기한 괴물들처럼 네 모습을\n장대 위 간판에 그려 걸고, 그 밑에 써 붙이리라.\n‘여기 폭군을 구경하시오.’"
+    },
+    {
+     "s": "MACBETH",
+     "en": "I will not yield,\nTo kiss the ground before young Malcolm’s feet,\nAnd to be baited with the rabble’s curse.\nThough Birnam wood be come to Dunsinane,\nAnd thou oppos’d, being of no woman born,\nYet I will try the last. Before my body\nI throw my warlike shield: lay on, Macduff;\nAnd damn’d be him that first cries, “Hold, enough!”",
+     "ko": "항복하지 않겠다.\n애송이 맬컴의 발 앞에 엎드려 땅에 입 맞추고\n천한 무리의 욕설에 시달리지는 않겠다.\n버넘 숲이 던시네인으로 왔고,\n여자가 낳지 않은 네가 내 앞을 막아섰지만\n그래도 나는 끝까지 싸우겠다. 내 몸 앞에\n이 전사의 방패를 들어 올린다. 덤벼라, 맥더프.\n먼저 ‘그만, 됐다!’ 외치는 놈은 지옥에 떨어져라!"
+    },
+    {
+     "dir": "Exeunt fighting. Alarums. Retreat. Flourish. Enter, with drum and colours, Malcolm, Ross, Lennox, Thanes and Soldiers.",
+     "ko": "싸우며 퇴장. 전투 나팔 소리. 퇴각 신호. 나팔 소리. 북소리와 깃발. 맬컴, 로스, 레녹스, 영주들, 병사들 등장."
+    },
+    {
+     "s": "MALCOLM",
+     "en": "I would the friends we miss were safe arriv’d.\nMacduff is missing.",
+     "ko": "보이지 않는 벗들이 무사히 돌아오면 좋으련만.\n맥더프가 보이지 않는구려."
+    },
+    {
+     "dir": "Enter Macduff with Macbeth’s head.",
+     "ko": "맥더프, 맥베스의 머리를 들고 등장."
+    },
+    {
+     "s": "MACDUFF",
+     "en": "Hail, King, for so thou art. Behold, where stands\nTh’ usurper’s cursed head: the time is free.\nHail, King of Scotland!",
+     "ko": "만세, 전하. 이제 전하께서 왕이십니다. 보십시오,\n왕위를 빼앗은 자의 저주받은 머리를. 이제 세상은 자유입니다.\n만세, 스코틀랜드의 왕이시여!"
+    },
+    {
+     "s": "ALL",
+     "en": "Hail, King of Scotland!",
+     "ko": "만세, 스코틀랜드의 왕이시여!"
+    },
+    {
+     "dir": "Flourish.",
+     "ko": "나팔 소리."
+    },
+    {
+     "s": "MALCOLM",
+     "en": "My thanes and kinsmen,\nHenceforth be earls, the first that ever Scotland\nIn such an honour nam’d. What’s more to do,\nAs calling home our exil’d friends abroad,\nThat fled the snares of watchful tyranny;\nProducing forth the cruel ministers\nOf this dead butcher, and his fiend-like queen,\nWho, as ’tis thought, by self and violent hands\nTook off her life;—this, and what needful else\nThat calls upon us, by the grace of Grace,\nWe will perform in measure, time, and place.\nSo thanks to all at once, and to each one,\nWhom we invite to see us crown’d at Scone.",
+     "ko": "영주들과 친척들이여,\n이제부터 그대들은 백작이오. 스코틀랜드에서\n처음으로 그런 영예를 받는 것이오. 앞으로 할 일,\n곧 폭정의 감시와 덫을 피해\n외국으로 망명한 벗들을 고국으로 불러들이는 일,\n죽은 이 도살자와 악마 같은 그 왕비,\n소문대로라면 제 손으로 스스로\n목숨을 끊은 그 왕비의 잔인한 앞잡이들을 찾아내는 일,\n그리고 우리가 해야 할 그 밖의 모든 일을\n하느님의 은총으로\n알맞은 정도와 때와 장소에 맞게 해 나가겠소.\n모두에게, 그리고 한 사람 한 사람에게 감사하며\n스콘에서 열릴 짐의 대관식에 그대들을 초대하오."
+    },
+    {
+     "dir": "Flourish. Exeunt.",
+     "ko": "나팔 소리. 모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "the Roman fool",
+     "ko": "로마의 바보",
+     "note": "패배하면 제 칼로 자결하는 것을 명예로 여긴 로마 장군들(브루투스, 안토니우스 등)을 가리킨다."
+    },
+    {
+     "en": "from his mother’s womb / Untimely ripp’d",
+     "ko": "달이 차기 전에 어머니 배를 가르고 나왔다",
+     "note": "제왕 절개로 태어났으니 '여자가 낳은(born)' 자가 아니라는 뜻. 마녀의 예언 속 함정이 여기서 드러난다."
+    },
+    {
+     "en": "palter with us in a double sense",
+     "ko": "두 가지 뜻으로 우리를 놀린다",
+     "note": "palter = 얼버무리다, 속이다. '귀에는 약속을 지키고 희망에는 깬다'는 다음 줄과 함께 '애매한 예언'의 본질을 요약한다."
+    },
+    {
+     "en": "lay on, Macduff",
+     "ko": "덤벼라, 맥더프",
+     "note": "lay on = 힘껏 치다. 흔히 'Lead on'으로 잘못 인용되지만 원래는 'Lay on'이다."
+    },
+    {
+     "en": "the time is free",
+     "ko": "이제 세상은 자유다",
+     "note": "the time은 '이 시대, 세상'. 폭정이 끝났음을 선언하는 말이다."
+    },
+    {
+     "en": "fiend-like queen",
+     "ko": "악마 같은 왕비",
+     "note": "맥베스 부인의 죽음은 자살이었다는 소문으로만 전해진다. 극은 '왕 만세'로 시작해 '왕 만세'로 끝나며 질서가 회복된다."
+    }
+   ]
+  }
+ ]
+}

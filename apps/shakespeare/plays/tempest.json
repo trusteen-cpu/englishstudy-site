@@ -1,0 +1,2197 @@
+{
+ "id": "tempest",
+ "title": "The Tempest",
+ "ko": "템페스트",
+ "genre": "로맨스",
+ "year": "1611년 무렵",
+ "source": "pg1540",
+ "about": "『템페스트』는 셰익스피어가 홀로 쓴 마지막 희곡으로 꼽히는 작품이다. 동생 안토니오에게 밀라노 공작 자리를 빼앗기고 딸 미란다와 함께 외딴섬으로 쫓겨난 프로스페로는 열두 해 동안 마법을 익혀, 원수들이 탄 배를 폭풍으로 섬에 끌어들인다. 공기의 정령 에어리얼과 섬의 원주민 캘리번, 첫눈에 사랑에 빠지는 미란다와 퍼디난드, 왕을 죽이려는 음모와 술 취한 하인들의 소동이 한 섬, 하루 안에 펼쳐진다. 복수 대신 용서를 고르는 결말과 “우리는 꿈과 같은 재료로 만들어졌다”는 대사, 관객에게 박수를 청하는 에필로그는 셰익스피어가 무대에 건네는 작별 인사로도 읽힌다. 이 각색본은 원문을 고치지 않고 줄이기만 해서 약 1시간 분량으로 만들었으며, 유명한 대사(“Full fathom five”, “Be not afeard”, “Our revels now are ended”, “Ye elves of hills”, “O brave new world”, 에필로그)는 모두 살렸다. 아드리안·프란시스코·선장 같은 작은 역은 빼고, 가면극은 주노와 케레스의 축복 노래만 남겼다.",
+ "staging": "말하는 배역은 14명이고, 선원들과 정령들(잔칫상을 나르는 형상, 가면극의 요정·추수꾼, 사냥개 정령)은 대사 없이 여러 명이 함께 맡는다. 무대는 프로스페로의 동굴 앞 하나로 두고, 1막 1장의 배는 조명·소리·흔들리는 천으로 보여 주면 충분하다. 시간은 1막 약 24분, 2막 약 12분, 3막 약 12분, 4막 약 6분, 5막과 에필로그 약 11분으로 어림했다(노래와 춤에 따라 조금 늘어남). 겹치기 배역으로는 갑판장이 주노나 케레스를 함께 맡을 수 있고, 에어리얼은 노래를 잘하는 배우에게 맡기면 좋다.",
+ "cast": [
+  {
+   "name": "PROSPERO",
+   "ko": "프로스페로",
+   "desc": "쫓겨난 밀라노의 정당한 공작, 섬의 마법사"
+  },
+  {
+   "name": "MIRANDA",
+   "ko": "미란다",
+   "desc": "프로스페로의 딸, 섬에서 자란 처녀"
+  },
+  {
+   "name": "ARIEL",
+   "ko": "에어리얼",
+   "desc": "프로스페로를 섬기는 공기의 정령"
+  },
+  {
+   "name": "CALIBAN",
+   "ko": "캘리번",
+   "desc": "마녀 시코랙스의 아들, 프로스페로의 노예"
+  },
+  {
+   "name": "FERDINAND",
+   "ko": "퍼디난드",
+   "desc": "나폴리 왕의 아들"
+  },
+  {
+   "name": "ALONSO",
+   "ko": "알론소",
+   "desc": "나폴리의 왕"
+  },
+  {
+   "name": "SEBASTIAN",
+   "ko": "세바스찬",
+   "desc": "알론소의 동생"
+  },
+  {
+   "name": "ANTONIO",
+   "ko": "안토니오",
+   "desc": "프로스페로의 동생, 공작 자리를 빼앗은 밀라노 공작"
+  },
+  {
+   "name": "GONZALO",
+   "ko": "곤살로",
+   "desc": "정직한 늙은 고문관"
+  },
+  {
+   "name": "TRINCULO",
+   "ko": "트린큘로",
+   "desc": "왕의 어릿광대"
+  },
+  {
+   "name": "STEPHANO",
+   "ko": "스테파노",
+   "desc": "술 취한 집사"
+  },
+  {
+   "name": "BOATSWAIN",
+   "ko": "갑판장",
+   "desc": "왕의 배의 갑판장"
+  },
+  {
+   "name": "JUNO",
+   "ko": "주노",
+   "desc": "가면극에서 정령이 맡은 신들의 여왕"
+  },
+  {
+   "name": "CERES",
+   "ko": "케레스",
+   "desc": "가면극에서 정령이 맡은 곡식의 여신"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "On a ship at sea; a tempestuous noise of thunder and lightning heard.",
+   "place_ko": "바다 위의 배, 천둥과 번개가 요란하다",
+   "summary": "나폴리 왕 일행이 탄 배가 무서운 폭풍을 만난다. 갑판장은 왕이고 귀족이고 따지지 않고 호통치며 배를 살리려 애쓰지만, 끝내 배가 갈라진다는 비명이 울린다.",
+   "lines": [
+    {
+     "dir": "Thunder and lightning. Enter a Boatswain and Mariners.",
+     "ko": "천둥과 번개. 갑판장과 선원들 등장."
+    },
+    {
+     "s": "BOATSWAIN",
+     "en": "Heigh, my hearts! cheerly, cheerly, my hearts! yare, yare! Take in the topsail. Tend to th' master's whistle. Blow till thou burst thy wind, if room enough.",
+     "ko": "어이, 친구들! 힘내, 힘내라! 빨리, 빨리! 중간 돛 걷어! 선장 호루라기 잘 들어! 바람아, 터질 때까지 불어 봐라. 배 돌릴 바다만 넉넉하면 상관없다!"
+    },
+    {
+     "dir": "Enter Alonso, Sebastian, Antonio, Ferdinand, Gonzalo and others.",
+     "ko": "알론소, 세바스찬, 안토니오, 퍼디난드, 곤살로와 일행 등장."
+    },
+    {
+     "s": "ALONSO",
+     "en": "Good boatswain, have care. Where's the master?\nPlay the men.",
+     "ko": "갑판장, 조심하게. 선장은 어디 있나?\n사내답게들 굴어라."
+    },
+    {
+     "s": "BOATSWAIN",
+     "en": "I pray now, keep below.",
+     "ko": "제발 좀 아래로 내려가 계세요."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Where is the master, boson?",
+     "ko": "선장은 어디 있느냐, 갑판장?"
+    },
+    {
+     "s": "BOATSWAIN",
+     "en": "Do you not hear him? You mar our labour: keep your cabins: you do assist the storm.",
+     "ko": "저 호루라기 소리 안 들려요? 일 방해하지 말고 선실에 계세요. 당신들이 폭풍 편을 들고 있다니까요."
+    },
+    {
+     "s": "GONZALO",
+     "en": "Nay, good, be patient.",
+     "ko": "이보게, 좀 참게."
+    },
+    {
+     "s": "BOATSWAIN",
+     "en": "When the sea is. Hence! What cares these roarers for the name of king? To cabin! silence! Trouble us not.",
+     "ko": "바다가 참으면 나도 참지요. 비켜요! 이 성난 파도가 왕이라는 이름을 알아주기나 한답니까? 선실로! 조용히! 귀찮게 말고!"
+    },
+    {
+     "s": "GONZALO",
+     "en": "Good, yet remember whom thou hast aboard.",
+     "ko": "좋아, 하지만 이 배에 누가 타셨는지는 잊지 말게."
+    },
+    {
+     "s": "BOATSWAIN",
+     "en": "None that I more love than myself. You are a counsellor: if you can command these elements to silence, and work the peace of the present, we will not hand a rope more. Use your authority: if you cannot, give thanks you have lived so long, and make yourself ready in your cabin for the mischance of the hour, if it so hap.—Cheerly, good hearts!—Out of our way, I say.",
+     "ko": "나보다 더 아끼는 분은 아무도 안 탔소. 당신은 고문관이시지요. 이 비바람한테 조용하라고 명령해서 당장 평화를 가져올 수 있다면, 우린 밧줄 하나 더 안 만지겠소. 그 권위를 써 보시오! 못 하겠거든 이만큼 오래 산 걸 감사하고, 선실에 들어가 이 시각의 불행에 대비나 하시오. 일이 그렇게 된다면 말이오. —힘내라, 친구들! —비키라니까요!"
+    },
+    {
+     "dir": "Exit Boatswain.",
+     "ko": "갑판장 퇴장."
+    },
+    {
+     "s": "GONZALO",
+     "en": "I have great comfort from this fellow. Methinks he hath no drowning mark upon him. His complexion is perfect gallows. Stand fast, good Fate, to his hanging! Make the rope of his destiny our cable, for our own doth little advantage! If he be not born to be hang'd, our case is miserable.",
+     "ko": "저 친구를 보니 큰 위안이 되는군. 물에 빠져 죽을 상은 아니야. 얼굴이 영락없이 교수대 상이거든. 운명의 여신이여, 저자의 교수형을 꼭 지켜 주소서! 저자 운명의 밧줄을 우리 닻줄로 삼게 해 주소서. 우리 밧줄은 쓸모가 없으니까! 저자가 목매달려 죽을 팔자가 아니라면 우리 처지는 참으로 비참하겠구나."
+    },
+    {
+     "dir": "Exeunt. Re-enter Boatswain; then Sebastian, Antonio and Gonzalo.",
+     "ko": "모두 퇴장. 갑판장이 다시 등장하고, 이어서 세바스찬, 안토니오, 곤살로 등장."
+    },
+    {
+     "s": "BOATSWAIN",
+     "en": "Yet again! What do you here? Shall we give o'er, and drown? Have you a mind to sink?",
+     "ko": "또 왔어요! 여기서 뭘 하시오? 손 놓고 다 같이 빠져 죽을까요? 가라앉고 싶어서 그래요?"
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "A pox o' your throat, you bawling, blasphemous, incharitable dog!",
+     "ko": "네 목구멍에 염병이나 걸려라, 이 고래고래 소리 지르는 불경하고 인정머리 없는 개 같은 놈!"
+    },
+    {
+     "s": "BOATSWAIN",
+     "en": "Work you, then.",
+     "ko": "그럼 당신이 일해 보시든가."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Hang, cur, hang, you whoreson, insolent noisemaker! We are less afraid to be drowned than thou art.",
+     "ko": "목이나 매달려라, 이 똥개야, 건방지게 떠드는 개자식! 우린 너보다 물에 빠지는 게 덜 무섭다."
+    },
+    {
+     "dir": "Enter Mariners, wet.",
+     "ko": "선원들, 흠뻑 젖은 채 등장."
+    },
+    {
+     "s": "ALL",
+     "en": "All lost! to prayers, to prayers! all lost!",
+     "ko": "(선원들) 다 끝났다! 기도해, 기도하라고! 다 끝났어!"
+    },
+    {
+     "s": "GONZALO",
+     "en": "The King and Prince at prayers! Let's assist them,\nFor our case is as theirs.",
+     "ko": "임금님과 왕자님이 기도하고 계시네! 우리도 함께 기도합시다.\n우리 처지도 그분들과 같으니."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "I am out of patience.",
+     "ko": "더는 못 참겠군."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "We are merely cheated of our lives by drunkards.\nThis wide-chapp'd rascal—would thou might'st lie drowning\nThe washing of ten tides!",
+     "ko": "우린 술주정뱅이들 손에 목숨을 고스란히 빼앗기는 거야.\n저 입 찢어진 악당 놈—너 같은 놈은 물에 빠진 채\n밀물 썰물을 열 번은 뒤집어써야 해!"
+    },
+    {
+     "dir": "A confused noise within: “Mercy on us!”—“We split, we split!”—“Farewell, my wife and children!”—“Farewell, brother!”",
+     "ko": "안에서 뒤엉킨 외침: “살려 줘!” “배가 갈라진다, 갈라진다!” “잘 있어, 여보, 얘들아!” “잘 가, 형!”"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Let's all sink wi' th' King.",
+     "ko": "다 함께 임금님과 가라앉읍시다."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "Let's take leave of him.",
+     "ko": "형님께 작별 인사나 하러 가세."
+    },
+    {
+     "dir": "Exeunt Antonio and Sebastian.",
+     "ko": "안토니오와 세바스찬 퇴장."
+    },
+    {
+     "s": "GONZALO",
+     "en": "Now would I give a thousand furlongs of sea for an acre of barren ground. Long heath, brown furze, anything. The wills above be done! but I would fain die a dry death.",
+     "ko": "지금이라면 바다 천 마장을 주고 메마른 땅 한 뙈기라도 사겠다. 잡초 우거진 황무지든, 시든 가시덤불 땅이든, 뭐든 좋아. 하늘의 뜻대로 되겠지! 그래도 죽을 바엔 뭍에서 마른 채로 죽고 싶구나."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "yare",
+     "ko": "빨리, 재빠르게",
+     "note": "뱃사람들이 쓰던 옛말로 '민첩하게, 준비됐다'는 뜻이다. 5막에서 배가 'tight and yare(튼튼하고 말짱하게)' 돌아왔다는 말로 다시 나온다."
+    },
+    {
+     "en": "What cares these roarers for the name of king?",
+     "ko": "이 성난 파도가 왕이라는 이름을 알아주랴?",
+     "note": "roarers는 '고함치는 것들', 곧 거친 파도다. 자연 앞에서는 왕의 권위도 소용없다는 이 대사는 권력과 질서라는 작품 전체의 주제를 처음부터 던진다."
+    },
+    {
+     "en": "His complexion is perfect gallows.",
+     "ko": "얼굴이 영락없이 교수대 상이다",
+     "note": "'목매달릴 팔자는 물에 빠져 죽지 않는다(He that is born to be hanged will never be drowned)'는 옛 속담을 비튼 농담이다. complexion은 여기서 '안색, 생김새'."
+    },
+    {
+     "en": "Methinks",
+     "ko": "내 생각엔 ~인 것 같다",
+     "note": "'It seems to me'라는 뜻의 옛 영어. me가 주어 자리에 오는 특이한 형태로, 셰익스피어 작품에 자주 나온다."
+    },
+    {
+     "en": "I would fain die a dry death.",
+     "ko": "차라리 마른 채로 죽고 싶다",
+     "note": "fain은 '기꺼이, 차라리'라는 옛말. would fain + 동사 = '~하고 싶다'. 물에 빠져 죽는 것만은 피하고 싶다는 곤살로의 익살스러운 체념이다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "The Island. Before the cell of Prospero.",
+   "place_ko": "섬, 프로스페로의 동굴 앞",
+   "summary": "프로스페로는 딸 미란다에게 열두 해 전 동생에게 공작 자리를 빼앗기고 쫓겨난 이야기를 들려주고, 폭풍은 원수들을 섬으로 데려오려는 자신의 마법이었다고 밝힌다. 정령 에어리얼은 자유를 달라 조르고, 노예 캘리번은 섬을 빼앗겼다며 저주를 퍼붓는다. 노래에 이끌려 온 나폴리 왕자 퍼디난드와 미란다는 첫눈에 사랑에 빠지고, 프로스페로는 일부러 퍼디난드를 가혹하게 다룬다.",
+   "lines": [
+    {
+     "dir": "Enter Prospero and Miranda.",
+     "ko": "프로스페로와 미란다 등장."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "If by your art, my dearest father, you have\nPut the wild waters in this roar, allay them.\nThe sky, it seems, would pour down stinking pitch,\nBut that the sea, mounting to th' welkin's cheek,\nDashes the fire out. O! I have suffered\nWith those that I saw suffer! A brave vessel,\nWho had, no doubt, some noble creature in her,\nDash'd all to pieces. O, the cry did knock\nAgainst my very heart. Poor souls, they perish'd.",
+     "ko": "사랑하는 아버지, 아버지의 마법으로\n저 사나운 바다를 이렇게 울부짖게 하셨다면, 이제 잠재워 주세요.\n하늘은 시커먼 역청이라도 쏟아부을 듯한데,\n바다가 하늘 뺨까지 치솟아 올라\n그 불길을 꺼 버려요. 아! 저는 괴로워하는 사람들을 보며\n함께 괴로웠어요! 멋진 배 한 척이,\n틀림없이 귀한 분들을 태웠을 배가\n산산조각이 났어요. 아, 그 비명이\n제 가슴을 두드렸어요. 가엾은 사람들, 다 죽었겠지요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Be collected:\nNo more amazement: tell your piteous heart\nThere's no harm done.",
+     "ko": "마음을 가라앉혀라.\n그만 놀라거라. 가엾어하는 네 마음에 일러 주어라,\n아무도 다치지 않았다고."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "O, woe the day!",
+     "ko": "아, 이 슬픈 날!"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "'Tis time\nI should inform thee farther. Lend thy hand,\nAnd pluck my magic garment from me.—So:",
+     "ko": "이제\n더 알려 줄 때가 되었다. 손을 빌려 다오.\n내 마법 옷을 벗겨 다오. —그래."
+    },
+    {
+     "dir": "Lays down his mantle.",
+     "ko": "망토를 내려놓는다."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Lie there my art. Wipe thou thine eyes; have comfort.\nSit down;\nFor thou must now know farther.\nCanst thou remember\nA time before we came unto this cell?\nI do not think thou canst, for then thou wast not\nOut three years old.",
+     "ko": "거기 누워 있거라, 나의 마법이여. 눈물을 닦고 안심하거라.\n앉거라.\n이제 너는 더 알아야 한다.\n너는 기억하느냐,\n우리가 이 동굴에 오기 전의 시절을?\n기억하지 못하겠지. 그때 너는\n세 살도 다 차지 않았으니."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "Certainly, sir, I can.",
+     "ko": "기억해요, 아버지. 분명히요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "By what? By any other house, or person?\nOf anything the image, tell me, that\nHath kept with thy remembrance.",
+     "ko": "무엇으로? 다른 집이나 사람이라도 생각나느냐?\n네 기억 속에 남아 있는 것이 있거든\n그 모습을 말해 보거라."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "'Tis far off,\nAnd rather like a dream than an assurance\nThat my remembrance warrants. Had I not\nFour or five women once that tended me?",
+     "ko": "아주 아득해요.\n기억이 틀림없다고 장담할 만한 것이라기보다는\n꿈같아요. 예전에 저를 돌봐 주던\n여자들이 네다섯 명 있지 않았나요?"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Thou hadst, and more, Miranda. But how is it\nThat this lives in thy mind? What seest thou else\nIn the dark backward and abysm of time?\nTwelve year since, Miranda, twelve year since,\nThy father was the Duke of Milan, and\nA prince of power.",
+     "ko": "있었지, 그보다 더 많이. 미란다, 그런데\n그게 어떻게 네 마음에 남아 있을까? 시간의 어두운 뒤편,\n그 깊은 심연 속에서 또 무엇이 보이느냐?\n열두 해 전, 미란다, 열두 해 전에\n네 아버지는 밀라노의 공작이었다.\n권세 있는 군주였지."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "O, the heavens!\nWhat foul play had we that we came from thence?\nOr blessed was't we did?",
+     "ko": "아, 세상에!\n무슨 흉계를 당했기에 거길 떠나왔나요?\n아니면 떠나온 게 오히려 축복이었나요?"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Both, both, my girl.\nBy foul play, as thou say'st, were we heav'd thence;\nBut blessedly holp hither.\nMy brother and thy uncle, call'd Antonio—\nI pray thee, mark me, that a brother should\nBe so perfidious!—he whom next thyself\nOf all the world I lov'd, and to him put\nThe manage of my state;\nThe government I cast upon my brother,\nAnd to my state grew stranger, being transported\nAnd rapt in secret studies. Thy false uncle—\nDost thou attend me?",
+     "ko": "둘 다란다, 얘야.\n네 말대로 흉계 때문에 거기서 쫓겨났지만,\n축복 덕분에 여기까지 왔지.\n내 동생이자 네 삼촌, 안토니오라는 자가—\n잘 들어라, 동생이란 자가\n어찌 그리 배신할 수 있단 말이냐!—세상에서\n너 다음으로 내가 사랑한 그 녀석에게\n나는 나라 살림을 맡겼다.\n정사는 동생에게 떠맡기고\n비밀스러운 연구에 넋을 잃은 채\n내 나라에 점점 낯선 사람이 되어 갔지. 너의 그 간악한 삼촌은—\n내 말을 듣고 있느냐?"
+    },
+    {
+     "s": "MIRANDA",
+     "en": "Sir, most heedfully.",
+     "ko": "네, 아주 귀 기울여 듣고 있어요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "To have no screen between this part he play'd\nAnd him he play'd it for, he needs will be\nAbsolute Milan. Me, poor man, my library\nWas dukedom large enough:",
+     "ko": "자기가 대신 맡은 역할과\n그 역할의 진짜 주인 사이에 가림막 하나 없도록,\n녀석은 기어이 밀라노의 주인 자체가 되려 했다. 가엾은 나에겐\n서재 하나면 충분히 넓은 영토였는데 말이다."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "O the heavens!",
+     "ko": "아, 하늘이시여!"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "This King of Naples, being an enemy\nTo me inveterate, hearkens my brother's suit;\nA treacherous army levied, one midnight\nFated to th' purpose, did Antonio open\nThe gates of Milan; and, i' th' dead of darkness,\nThe ministers for th' purpose hurried thence\nMe and thy crying self.",
+     "ko": "이 나폴리 왕은 나와는\n뿌리 깊은 원수였기에 내 동생의 청을 들어주었다.\n반역의 군대가 모였고, 그 일을 위해 정해 둔\n어느 한밤중에 안토니오가\n밀라노의 성문을 열었다. 칠흑 같은 어둠 속에서\n그 일을 맡은 자들이 나와\n울고 있던 너를 끌어냈다."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "Wherefore did they not\nThat hour destroy us?",
+     "ko": "왜 그들은 그때\n우리를 죽이지 않았나요?"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Well demanded, wench:\nMy tale provokes that question. Dear, they durst not,\nSo dear the love my people bore me,\nIn few, they hurried us aboard a bark,\nBore us some leagues to sea, where they prepared\nA rotten carcass of a butt, not rigg'd,\nNor tackle, sail, nor mast; the very rats\nInstinctively have quit it.",
+     "ko": "잘 물었다, 얘야.\n내 이야기를 들으면 그런 물음이 나오지. 얘야, 그들은 감히 그러지 못했다.\n백성들이 나를 그토록 아꼈으니까.\n간단히 말하면, 그들은 우리를 작은 배에 태워\n바다로 몇십 리 끌고 나가서, 미리 마련해 둔\n썩어 빠진 통 같은 배에 옮겨 실었다. 밧줄도\n돛도 돛대도 없는 배였지. 쥐들조차\n본능으로 알고 달아난 배였다."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "Alack, what trouble\nWas I then to you!",
+     "ko": "아, 그때 제가 아버지께\n얼마나 짐이 되었을까요!"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "O, a cherubin\nThou wast that did preserve me. Thou didst smile,\nInfused with a fortitude from heaven,\nWhen I have deck'd the sea with drops full salt,",
+     "ko": "아니다, 너는 나를 살려 준\n아기 천사였다. 내가 짠 눈물방울로 바다를 꾸밀 때,\n너는 하늘이 불어넣어 준 용기로\n방긋 웃어 주었지."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "How came we ashore?",
+     "ko": "어떻게 뭍에 닿았나요?"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "By Providence divine.\nSome food we had and some fresh water that\nA noble Neapolitan, Gonzalo,\nOut of his charity, who being then appointed\nMaster of this design, did give us, with\nRich garments, linens, stuffs, and necessaries,\nWhich since have steaded much: so, of his gentleness,\nKnowing I lov'd my books, he furnish'd me\nFrom mine own library with volumes that\nI prize above my dukedom.",
+     "ko": "하늘의 섭리 덕분이었다.\n먹을 것과 맑은 물이 조금 있었는데,\n그 일을 맡았던 나폴리의 귀족 곤살로가\n자비를 베풀어 넣어 준 것이었다.\n좋은 옷과 천과 옷감과 살림살이도 함께 주었는데,\n그동안 아주 요긴하게 썼지. 게다가 그 친절한 사람은\n내가 책을 사랑하는 걸 알고\n내 서재에서 책들을 챙겨 주었다.\n내가 공국보다 더 귀하게 여기는 책들을."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "Would I might\nBut ever see that man!",
+     "ko": "그분을 꼭 한번\n뵐 수 있으면 좋겠어요!"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Now I arise.\nSit still, and hear the last of our sea-sorrow.\nHere in this island we arriv'd;",
+     "ko": "이제 나는 일어서마.\n가만히 앉아 바다에서 겪은 슬픔의 끝을 들어라.\n그렇게 우리는 이 섬에 닿았다."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "Heavens thank you for 't! And now, I pray you, sir,\nFor still 'tis beating in my mind, your reason\nFor raising this sea-storm?",
+     "ko": "하늘이 그 은혜를 갚아 주시길! 그런데 아버지,\n아직도 마음속에서 쿵쿵 울리는 게 있어요.\n왜 이 바다 폭풍을 일으키셨나요?"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Know thus far forth.\nBy accident most strange, bountiful Fortune,\nNow my dear lady, hath mine enemies\nBrought to this shore;\nHere cease more questions;\nThou art inclin'd to sleep; 'tis a good dulness,\nAnd give it way. I know thou canst not choose.",
+     "ko": "여기까지만 알아 두어라.\n참으로 기이한 우연으로, 이제는 내 편이 된\n너그러운 운명의 여신이\n내 원수들을 이 바닷가로 데려왔다.\n이제 묻지 마라.\n졸음이 오지? 기분 좋은 나른함이니\n그냥 잠들거라. 너는 거스를 수 없을 게다."
+    },
+    {
+     "dir": "Miranda sleeps.",
+     "ko": "미란다, 잠이 든다."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Come away, servant, come! I am ready now.\nApproach, my Ariel. Come!",
+     "ko": "이리 오너라, 내 종아, 오너라! 이제 준비가 되었다.\n가까이 오너라, 나의 에어리얼. 오너라!"
+    },
+    {
+     "dir": "Enter Ariel.",
+     "ko": "에어리얼 등장."
+    },
+    {
+     "s": "ARIEL",
+     "en": "All hail, great master! grave sir, hail! I come\nTo answer thy best pleasure; be't to fly,\nTo swim, to dive into the fire, to ride\nOn the curl'd clouds, to thy strong bidding task\nAriel and all his quality.",
+     "ko": "만세, 위대한 주인님! 존엄하신 주인님, 만세! 왔습니다.\n무엇이든 분부만 내리십시오. 날아가는 일이든,\n헤엄치는 일이든, 불속에 뛰어드는 일이든,\n뭉게구름을 타는 일이든, 주인님의 엄한 명령에\n에어리얼과 그 무리가 모두 따르겠습니다."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Hast thou, spirit,\nPerform'd to point the tempest that I bade thee?",
+     "ko": "정령아,\n내가 명한 폭풍을 하나도 빠짐없이 해냈느냐?"
+    },
+    {
+     "s": "ARIEL",
+     "en": "To every article.\nI boarded the King's ship; now on the beak,\nNow in the waist, the deck, in every cabin,\nI flam'd amazement;",
+     "ko": "한 조목도 빠짐없이요.\n왕의 배에 올라가 뱃머리에서,\n배 한가운데에서, 갑판에서, 선실마다\n불꽃이 되어 사람들을 놀라게 했지요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "My brave spirit!\nWho was so firm, so constant, that this coil\nWould not infect his reason?",
+     "ko": "장하다, 내 정령아!\n그 소동 속에서 정신이 흔들리지 않을 만큼\n굳세고 침착한 자가 있었느냐?"
+    },
+    {
+     "s": "ARIEL",
+     "en": "Not a soul\nBut felt a fever of the mad, and play'd\nSome tricks of desperation. All but mariners\nPlunged in the foaming brine and quit the vessel,\nThen all afire with me: the King's son, Ferdinand,\nWith hair up-staring—then like reeds, not hair—\nWas the first man that leapt; cried “Hell is empty,\nAnd all the devils are here.”",
+     "ko": "한 사람도 없었어요.\n모두 미친 듯 열에 들떠\n절망에 빠진 짓을 했지요. 선원들 말고는 다\n거품 이는 바다에 뛰어들어 배를 버렸어요.\n배는 저 때문에 온통 불타고 있었으니까요. 왕자 퍼디난드는\n머리카락이 곤두서서—머리카락이 아니라 갈대 같았지요—\n맨 먼저 뛰어내리며 외쳤어요. “지옥은 텅 비었다,\n악마들이 모조리 여기 와 있구나!”"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Why, that's my spirit!\nBut are they, Ariel, safe?",
+     "ko": "옳지, 그래야 내 정령이지!\n그래, 에어리얼, 그들은 무사하냐?"
+    },
+    {
+     "s": "ARIEL",
+     "en": "Not a hair perish'd;\nOn their sustaining garments not a blemish,\nBut fresher than before: and, as thou bad'st me,\nIn troops I have dispers'd them 'bout the isle.\nThe King's son have I landed by himself,",
+     "ko": "머리카락 한 올 다치지 않았어요.\n그들을 물에 띄워 준 옷에도 얼룩 하나 없고\n오히려 전보다 더 산뜻해요. 분부하신 대로\n무리 지어 섬 여기저기에 흩어 놓았고,\n왕자는 따로 뭍에 올려놓았어요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Ariel, thy charge\nExactly is perform'd; but there's more work.",
+     "ko": "에어리얼, 네게 맡긴 일은\n한 치 어김없이 해냈구나. 하지만 할 일이 더 있다."
+    },
+    {
+     "s": "ARIEL",
+     "en": "Is there more toil? Since thou dost give me pains,\nLet me remember thee what thou hast promis'd,\nWhich is not yet perform'd me.",
+     "ko": "일이 더 있다고요? 이렇게 고생을 시키시니\n약속하신 걸 다시 일깨워 드려야겠어요.\n아직 지켜 주지 않으신 그 약속 말이에요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "How now! moody?\nWhat is't thou canst demand?",
+     "ko": "뭐라고! 심통이 났느냐?\n네가 대체 무엇을 요구할 수 있단 말이냐?"
+    },
+    {
+     "s": "ARIEL",
+     "en": "My liberty.",
+     "ko": "제 자유요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Before the time be out? No more!",
+     "ko": "기한이 차기도 전에? 그만둬라!"
+    },
+    {
+     "s": "ARIEL",
+     "en": "I prithee,\nRemember I have done thee worthy service;\nTold thee no lies, made no mistakings, serv'd\nWithout or grudge or grumblings: thou didst promise\nTo bate me a full year.",
+     "ko": "부탁이에요,\n제가 얼마나 충실히 섬겼는지 기억해 주세요.\n거짓말 한 번 안 하고, 실수 한 번 안 하고,\n원망도 투덜거림도 없이 섬겼어요. 꼬박 한 해를\n줄여 주겠다고 약속하셨잖아요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Dost thou forget\nFrom what a torment I did free thee?",
+     "ko": "너는 잊었느냐,\n내가 너를 어떤 고통에서 풀어 주었는지?"
+    },
+    {
+     "s": "ARIEL",
+     "en": "No.",
+     "ko": "아니요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "This blue-ey'd hag was hither brought with child,\nAnd here was left by th' sailors. Thou, my slave,\nAs thou report'st thyself, wast then her servant;\nRefusing her grand hests, she did confine thee,\nInto a cloven pine; within which rift\nImprison'd, thou didst painfully remain\nA dozen years;\nThen was this island—\nSave for the son that she did litter here,\nA freckl'd whelp, hag-born—not honour'd with\nA human shape.",
+     "ko": "눈두덩이 퍼런 그 노파는 아이를 밴 채 이리로 끌려와\n선원들에게 버려졌다. 내 종인 너는\n네 입으로 말했듯 그때 그 마녀의 종이었지.\n네가 그 엄한 분부를 거절하자, 마녀는 너를\n갈라진 소나무 속에 가두었다. 그 틈에\n갇혀 너는 고통스럽게\n열두 해를 지냈다.\n그때 이 섬에는—\n마녀가 여기서 낳은 아들,\n주근깨투성이 마녀의 새끼 말고는—\n사람 모습을 한 것이 하나도 없었다."
+    },
+    {
+     "s": "ARIEL",
+     "en": "Yes, Caliban her son.",
+     "ko": "네, 그 아들 캘리번이요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Dull thing, I say so; he, that Caliban,\nWhom now I keep in service.\nit was mine art,\nWhen I arriv'd and heard thee, that made gape\nThe pine, and let thee out.",
+     "ko": "둔한 것, 내 말이 그 말이다. 그놈, 그 캘리번,\n지금 내가 부리는 그놈 말이다.\n내가 이 섬에 와서 네 신음을 듣고\n그 소나무를 쩍 벌려 너를 꺼내 준 것은\n바로 내 마법이었다."
+    },
+    {
+     "s": "ARIEL",
+     "en": "Pardon, master:\nI will be correspondent to command,\nAnd do my spriting gently.",
+     "ko": "용서하세요, 주인님.\n분부대로 따르겠어요.\n정령 노릇도 고분고분 하겠어요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Do so; and after two days\nI will discharge thee.",
+     "ko": "그렇게 하거라. 그러면 이틀 뒤에\n너를 풀어 주마."
+    },
+    {
+     "s": "ARIEL",
+     "en": "That's my noble master!\nWhat shall I do? Say what? What shall I do?",
+     "ko": "역시 고귀한 우리 주인님!\n무얼 할까요? 말씀하세요, 무얼요? 무얼 할까요?"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Go make thyself like a nymph o' th' sea. Be subject\nTo no sight but thine and mine; invisible\nTo every eyeball else. Go, take this shape,\nAnd hither come in 't. Go, hence with diligence!",
+     "ko": "가서 바다 요정의 모습으로 변하거라. 너와 나 말고는\n아무 눈에도 보이지 않게 하고,\n다른 모든 눈에는 보이지 않게 해라. 가서 그 모습으로\n이리 돌아오너라. 가거라, 서둘러!"
+    },
+    {
+     "dir": "Exit Ariel.",
+     "ko": "에어리얼 퇴장."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Awake, dear heart, awake! thou hast slept well;\nAwake!\nWe'll visit Caliban my slave, who never\nYields us kind answer.\nWhat ho! slave! Caliban!\nThou earth, thou! Speak.",
+     "ko": "일어나라, 얘야, 일어나! 잘 잤구나.\n일어나거라!\n내 노예 캘리번을 만나러 가자. 그놈은\n한 번도 고운 대답을 한 적이 없지.\n여봐라! 노예! 캘리번!\n이 흙덩이 같은 놈! 대답해라."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "There's wood enough within.",
+     "ko": "(안에서) 장작은 안에 넉넉하다고."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Thou poisonous slave, got by the devil himself\nUpon thy wicked dam, come forth!",
+     "ko": "악마가 네 사악한 어미에게서 낳은\n독 같은 노예 놈아, 썩 나오너라!"
+    },
+    {
+     "dir": "Enter Caliban.",
+     "ko": "캘리번 등장."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "As wicked dew as e'er my mother brush'd\nWith raven's feather from unwholesome fen\nDrop on you both! A south-west blow on ye,\nAnd blister you all o'er!\nI must eat my dinner.\nThis island's mine, by Sycorax my mother,\nWhich thou tak'st from me. When thou cam'st first,\nThou strok'st me and made much of me; wouldst give me\nWater with berries in 't; and teach me how\nTo name the bigger light, and how the less,\nThat burn by day and night: and then I lov'd thee,\nAnd show'd thee all the qualities o' th' isle,\nThe fresh springs, brine-pits, barren place, and fertile.\nCurs'd be I that did so! All the charms\nOf Sycorax, toads, beetles, bats, light on you!\nFor I am all the subjects that you have,\nWhich first was mine own King; and here you sty me\nIn this hard rock, whiles you do keep from me\nThe rest o' th' island.",
+     "ko": "우리 어미가 독한 늪에서\n까마귀 깃털로 쓸어 모으던 고약한 이슬이\n너희 둘 위에 떨어져라! 남서풍이 너희한테 불어닥쳐\n온몸에 물집이나 잡혀라!\n난 밥이나 먹어야겠다.\n이 섬은 내 거야. 내 어미 시코랙스한테 물려받은 섬인데\n네가 빼앗았지. 네가 처음 왔을 땐\n날 쓰다듬고 귀여워했지. 열매 띄운 물도 주고,\n낮과 밤에 타오르는\n큰 빛과 작은 빛을 뭐라고 부르는지도 가르쳐 줬어. 그래서 난 널 사랑했고,\n이 섬의 좋은 것들을 다 보여 줬지.\n맑은 샘, 소금 웅덩이, 메마른 땅과 기름진 땅까지.\n그랬던 내가 저주받아 마땅하지! 시코랙스의 온갖 마법,\n두꺼비, 딱정벌레, 박쥐가 다 너한테 떨어져라!\n지금 네 백성이라곤 나 하나뿐인데,\n난 원래 내가 나의 왕이었어. 그런데 넌 날\n이 딱딱한 바위 굴에 돼지처럼 가둬 놓고\n섬의 나머지는 못 쓰게 하잖아."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Abhorred slave,\nI pitied thee,\nTook pains to make thee speak, taught thee each hour\nOne thing or other: when thou didst not, savage,\nKnow thine own meaning, but wouldst gabble like\nA thing most brutish, I endow'd thy purposes\nWith words that made them known.",
+     "ko": "가증스러운 노예 놈!\n나는 너를 가엾게 여겨\n애써 말을 가르쳤고, 시간마다\n이것저것을 가르쳤다. 이 야만스러운 놈아, 너는\n네 뜻조차 몰라서 짐승처럼\n지껄이기만 했지. 그런 네 생각에\n말을 입혀 알아듣게 해 준 것이 바로 나다."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "You taught me language, and my profit on 't\nIs, I know how to curse. The red plague rid you,\nFor learning me your language!",
+     "ko": "네가 말을 가르쳐 줬지. 그래서 내가 얻은 거라곤\n욕하는 법을 안다는 것뿐이야. 나한테 네 말을 가르친 죄로\n붉은 역병에나 걸려 죽어라!"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Hag-seed, hence!\nFetch us in fuel;",
+     "ko": "마녀의 씨앗아, 꺼져라!\n땔감이나 해 오너라."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "I must obey. His art is of such power,\nIt would control my dam's god, Setebos,\nAnd make a vassal of him.",
+     "ko": "(방백) 따를 수밖에 없지. 저놈 마법은 어찌나 센지\n우리 어미가 섬기던 신 세테보스도 휘어잡아\n제 종으로 만들 거야."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "So, slave, hence!",
+     "ko": "됐다, 노예 놈, 꺼져라!"
+    },
+    {
+     "dir": "Exit Caliban. Re-enter Ariel, invisible, playing and singing; Ferdinand following.",
+     "ko": "캘리번 퇴장. 에어리얼이 보이지 않는 모습으로 악기를 타며 노래하며 다시 등장하고, 퍼디난드가 뒤따른다."
+    },
+    {
+     "s": "ARIEL",
+     "en": "Come unto these yellow sands,\nAnd then take hands:\nCurtsied when you have, and kiss'd\nThe wild waves whist.\nFoot it featly here and there,\nAnd sweet sprites bear\nThe burden. Hark, hark!",
+     "ko": "(노래) 이 노란 모래밭으로 오세요,\n그리고 손을 맞잡아요.\n무릎 굽혀 인사하고 입 맞추면\n사나운 파도도 잠잠해져요.\n여기저기 사뿐사뿐 춤추면\n고운 요정들이\n후렴을 받아 불러요. 들어 봐요, 들어 봐요!"
+    },
+    {
+     "s": "FERDINAND",
+     "en": "Where should this music be? i' th' air or th' earth?\nThis music crept by me upon the waters,\nAllaying both their fury and my passion\nWith its sweet air: thence I have follow'd it,\nOr it hath drawn me rather,—but 'tis gone.\nNo, it begins again.",
+     "ko": "이 음악은 어디서 오는 걸까? 하늘일까, 땅일까?\n이 음악이 물 위로 살며시 다가와\n그 고운 가락으로 파도의 분노도\n내 슬픔도 달래 주었지. 그래서 따라왔어.\n아니, 음악이 나를 끌어왔다고 해야겠지. —아, 사라졌구나.\n아니, 다시 시작한다."
+    },
+    {
+     "s": "ARIEL",
+     "en": "Full fathom five thy father lies.\nOf his bones are coral made.\nThose are pearls that were his eyes.\nNothing of him that doth fade\nBut doth suffer a sea-change\nInto something rich and strange.\nSea-nymphs hourly ring his knell:\nDing-dong.\nHark! now I hear them: ding-dong, bell.",
+     "ko": "(노래) 다섯 길 깊은 바닷속에 네 아버지가 누워 있네.\n그의 뼈는 산호가 되었고\n그의 두 눈은 진주가 되었네.\n그의 몸 어느 것도 스러지지 않고\n바다의 조화로 바뀌어\n귀하고 신비로운 것이 되었네.\n바다 요정들이 시간마다 조종을 울리네.\n(후렴) 딩동.\n들어 봐! 이제 들려, 딩동, 종소리."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "The ditty does remember my drown'd father.\nThis is no mortal business, nor no sound\nThat the earth owes:—I hear it now above me.",
+     "ko": "노래가 물에 빠지신 아버님 이야기를 하는구나.\n이건 사람이 하는 일이 아니야. 이 땅에서 나는\n소리도 아니고. —이제는 내 머리 위에서 들리는구나."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "The fringed curtains of thine eye advance,\nAnd say what thou seest yond.",
+     "ko": "속눈썹 달린 네 눈의 휘장을 들어 올려\n저기 보이는 것이 무엇인지 말해 보거라."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "What is't? a spirit?\nLord, how it looks about! Believe me, sir,\nIt carries a brave form. But 'tis a spirit.",
+     "ko": "저게 뭐예요? 정령인가요?\n어머나, 두리번거리는 것 좀 봐! 정말이에요, 아버지,\n모습이 참 늠름해요. 그래도 정령이겠지요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "No, wench; it eats and sleeps and hath such senses\nAs we have, such. This gallant which thou seest\nWas in the wrack; and, but he's something stain'd\nWith grief,—that's beauty's canker,—thou mightst call him\nA goodly person: he hath lost his fellows\nAnd strays about to find 'em.",
+     "ko": "아니다, 얘야. 저 사람도 먹고 자고, 우리와 똑같은\n감각을 지녔다. 네가 보는 저 젊은이는\n난파당한 배에 타고 있었지. 슬픔에 조금 얼룩지지만 않았다면—\n슬픔은 아름다움을 갉아먹는 벌레란다—\n훌륭한 사람이라 부를 만하다. 일행을 잃고\n그들을 찾아 헤매고 있는 거다."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "I might call him\nA thing divine; for nothing natural\nI ever saw so noble.",
+     "ko": "저는 저분을\n신이라고 부르겠어요. 이 세상 것 가운데\n저렇게 고귀한 건 본 적이 없거든요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "It goes on, I see,\nAs my soul prompts it. Spirit, fine spirit! I'll free thee\nWithin two days for this.",
+     "ko": "(방백) 일이 내 마음먹은 대로\n잘 굴러가는구나. 정령아, 훌륭한 정령아! 이 일로\n이틀 안에 너를 풀어 주마."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "Most sure, the goddess\nOn whom these airs attend!\nmy prime request,\nWhich I do last pronounce, is, O you wonder!\nIf you be maid or no?",
+     "ko": "틀림없이 이 노래들이 모시는\n여신이시군요!\n가장 먼저 묻고 싶었지만\n마지막에 여쭙는 것은, 오, 놀라운 분이여!\n당신은 처녀이신가요, 아닌가요?"
+    },
+    {
+     "s": "MIRANDA",
+     "en": "No wonder, sir;\nBut certainly a maid.",
+     "ko": "놀라운 존재는 아니에요.\n하지만 처녀인 건 틀림없어요."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "My language! Heavens!\nI am the best of them that speak this speech,\nWere I but where 'tis spoken.",
+     "ko": "내 나라 말이다! 맙소사!\n이 말을 쓰는 나라에 있기만 하다면\n나는 이 말을 쓰는 사람 중 가장 높은 사람인데."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "At the first sight\nThey have changed eyes. Delicate Ariel,\nI'll set thee free for this.",
+     "ko": "(방백) 첫눈에\n두 사람이 눈길을 주고받았구나. 날렵한 에어리얼,\n이 일로 너를 풀어 주마."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "A word, good sir.\nI fear you have done yourself some wrong: a word.",
+     "ko": "(퍼디난드에게) 여보시오, 한마디 합시다.\n당신 말에 뭔가 잘못이 있는 것 같소. 한마디 하리다."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "Why speaks my father so ungently? This\nIs the third man that e'er I saw; the first\nThat e'er I sigh'd for. Pity move my father\nTo be inclin'd my way!",
+     "ko": "아버지는 왜 저렇게 쌀쌀맞게 말씀하실까? 저분은\n내가 평생 본 세 번째 남자이고,\n내가 처음으로 한숨지은 남자인데. 아버지가 측은한 마음으로\n내 편이 되어 주시면 좋으련만!"
+    },
+    {
+     "s": "FERDINAND",
+     "en": "O! if a virgin,\nAnd your affection not gone forth, I'll make you\nThe Queen of Naples.",
+     "ko": "오! 당신이 처녀이고\n아직 마음을 누구에게도 주지 않았다면,\n당신을 나폴리의 왕비로 삼겠소."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Soft, sir; one word more.\nThey are both in either's powers. But this swift business\nI must uneasy make, lest too light winning\nMake the prize light.",
+     "ko": "잠깐, 젊은이, 한마디만 더.\n(방백) 둘이 서로에게 홀딱 빠졌구나. 하지만 이리 빠른 일은\n좀 어렵게 만들어야겠다. 너무 쉽게 얻으면\n얻은 것을 가볍게 여길 테니."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "One word more. I charge thee\nThat thou attend me. Thou dost here usurp\nThe name thou ow'st not; and hast put thyself\nUpon this island as a spy, to win it\nFrom me, the lord on 't.",
+     "ko": "(퍼디난드에게) 한마디만 더. 명하노니\n내 말을 잘 들어라. 너는 지금 네 것도 아닌\n이름을 가로채고 있다. 그리고 첩자로 이 섬에 숨어들어\n이 섬의 주인인 나에게서\n섬을 빼앗으려 하고 있다."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "No, as I am a man.",
+     "ko": "아니오, 사나이로서 맹세하오."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "There's nothing ill can dwell in such a temple:\nIf the ill spirit have so fair a house,\nGood things will strive to dwell with 't.",
+     "ko": "저렇게 아름다운 성전에는 악한 것이 살 수 없어요.\n악한 영혼이 저토록 고운 집에 산다면\n선한 것들이 앞다투어 함께 살려고 할 거예요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Follow me.—\nSpeak not you for him; he's a traitor.\nCome;\nI'll manacle thy neck and feet together:\nFollow.",
+     "ko": "(퍼디난드에게) 따라오너라.—\n(미란다에게) 저자 편을 들지 마라. 반역자다.\n(퍼디난드에게) 가자.\n네 목과 발을 한데 묶어 놓겠다.\n따라와라."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "No;\nI will resist such entertainment till\nMine enemy has more power.",
+     "ko": "싫소.\n그런 대접은 거부하겠소.\n적이 나보다 힘이 세다는 게 드러나기 전까지는."
+    },
+    {
+     "dir": "He draws, and is charmed from moving.",
+     "ko": "퍼디난드가 칼을 빼지만, 마법에 걸려 꼼짝하지 못한다."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "O dear father!\nMake not too rash a trial of him, for\nHe's gentle, and not fearful.",
+     "ko": "아, 아버지!\n저분을 너무 성급하게 시험하지 마세요.\n점잖은 분이고 위험하지도 않아요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "What! I say,\nMy foot my tutor? Put thy sword up, traitor;\nFor I can here disarm thee with this stick\nAnd make thy weapon drop.\nSilence! One word more\nShall make me chide thee, if not hate thee.\nThou think'st there is no more such shapes as he,\nHaving seen but him and Caliban: foolish wench!\nTo th' most of men this is a Caliban,\nAnd they to him are angels.",
+     "ko": "뭐라고! 발이\n머리를 가르치려 드느냐? 칼을 집어넣어라, 반역자야.\n이 지팡이 하나로도 너를 무장 해제시켜\n칼을 떨어뜨리게 할 수 있으니.\n조용히 해라! 한마디만 더 하면\n너를 꾸짖을 게다. 미워하지는 않더라도.\n너는 저 사람과 캘리번밖에 본 적이 없으니\n저런 모습의 사내가 또 없는 줄 아는구나. 어리석은 것!\n세상 남자들 대부분에 비하면 저자는 캘리번이고,\n그들은 저자에 비하면 천사다."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "My affections\nAre then most humble; I have no ambition\nTo see a goodlier man.",
+     "ko": "그렇다면 제 마음은\n아주 소박한가 봐요. 저보다 더 잘생긴 사람을\n보고 싶은 마음은 조금도 없으니까요."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "My spirits, as in a dream, are all bound up.\nMy father's loss, the weakness which I feel,\nThe wrack of all my friends, nor this man's threats,\nTo whom I am subdued, are but light to me,\nMight I but through my prison once a day\nBehold this maid:",
+     "ko": "꿈속에서처럼 온 기운이 꽁꽁 묶였구나.\n아버님을 잃은 슬픔도, 지금 느끼는 이 무력함도,\n친구들이 모두 난파당한 일도, 나를 굴복시킨\n이 사람의 위협도 내겐 다 가볍기만 하다.\n감옥 창살 사이로 하루에 한 번만이라도\n이 아가씨를 볼 수 있다면."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "It works.\nCome on.\nThou hast done well, fine Ariel!\nFollow me.",
+     "ko": "(방백) 잘 먹혀드는구나.\n(퍼디난드에게) 가자.\n(에어리얼에게) 잘했다, 훌륭한 에어리얼!\n(퍼디난드에게) 따라오너라."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "the dark backward and abysm of time",
+     "ko": "시간의 어두운 뒤편, 그 깊은 심연",
+     "note": "abysm은 abyss(심연)의 옛 형태. 아득한 과거를 깊은 구렁에 빗댄 표현으로, 영어권에서 '먼 옛날'을 가리키는 시적인 구절로 자주 인용된다."
+    },
+    {
+     "en": "thou / thee / thy / art / wast",
+     "ko": "너 / 너를 / 너의 / ~이다 / ~이었다",
+     "note": "thou는 친한 사이나 아랫사람에게 쓰는 2인칭이고, you는 정중한 말이다. 프로스페로는 딸과 정령, 노예에게 thou를 쓰고, 처음 만난 퍼디난드에게는 you를 쓰다가 그를 몰아세울 때 thou로 바꾼다."
+    },
+    {
+     "en": "Hell is empty, / And all the devils are here.",
+     "ko": "지옥은 텅 비었다, 악마들이 모두 여기 있다",
+     "note": "불타는 배에서 퍼디난드가 외친 말을 에어리얼이 전한다. 오늘날에도 세상이 엉망일 때 농담 삼아 자주 인용하는 유명한 구절이다."
+    },
+    {
+     "en": "You taught me language, and my profit on 't / Is, I know how to curse.",
+     "ko": "말을 가르쳐 줬더니 얻은 건 욕하는 법뿐",
+     "note": "on 't = on it. 식민 지배자와 원주민의 관계로 읽히기도 하는 캘리번의 대표 대사다. 가르침을 받은 쪽의 원망과 분노가 날카롭게 드러난다."
+    },
+    {
+     "en": "Full fathom five thy father lies",
+     "ko": "다섯 길 깊은 바닷속에 네 아버지가 누워 있네",
+     "note": "fathom(길)은 약 1.8미터 되는 물 깊이 단위. 이 노래에서 나온 sea-change(바다의 변화)는 지금도 '완전한 탈바꿈'이라는 뜻의 일상 영어로 쓰인다."
+    },
+    {
+     "en": "At the first sight / They have changed eyes.",
+     "ko": "첫눈에 서로 눈길을 주고받았다",
+     "note": "changed eyes는 '눈을 맞바꾸다', 곧 서로에게 반했다는 뜻이다. at first sight(첫눈에)는 오늘날 love at first sight라는 관용구로 남아 있다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 1,
+   "place": "Another part of the island.",
+   "place_ko": "섬의 다른 곳",
+   "summary": "아들을 잃었다고 슬퍼하는 알론소 왕을 곤살로가 위로하고, 세바스찬과 안토니오는 곁에서 비아냥거린다. 에어리얼의 음악에 모두 잠들자 안토니오는 세바스찬에게 형인 왕을 죽이고 왕관을 차지하라고 부추기지만, 에어리얼이 곤살로를 깨워 음모를 막는다.",
+   "lines": [
+    {
+     "dir": "Enter Alonso, Sebastian, Antonio, Gonzalo and others.",
+     "ko": "알론소, 세바스찬, 안토니오, 곤살로와 일행 등장."
+    },
+    {
+     "s": "GONZALO",
+     "en": "Beseech you, sir, be merry; you have cause,\nSo have we all, of joy; for our escape\nIs much beyond our loss.\nthen wisely, good sir, weigh\nOur sorrow with our comfort.",
+     "ko": "전하, 제발 기운을 내십시오. 전하께도,\n저희 모두에게도 기뻐할 까닭이 있습니다. 살아남은 것이\n잃은 것보다 훨씬 크니까요.\n그러니 전하, 슬픔과 위안을\n지혜롭게 저울질해 보십시오."
+    },
+    {
+     "s": "ALONSO",
+     "en": "Prithee, peace.",
+     "ko": "제발 그만하게."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "He receives comfort like cold porridge.",
+     "ko": "형님은 위로를 식은 죽처럼 받으시는군."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "The visitor will not give him o'er so.",
+     "ko": "저 위문객 영감이 그렇게 쉽게 놓아줄 리 없지."
+    },
+    {
+     "s": "GONZALO",
+     "en": "Had I plantation of this isle, my lord,—",
+     "ko": "전하, 제가 이 섬을 개척하게 된다면—"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "He'd sow 't with nettle-seed.",
+     "ko": "쐐기풀 씨나 뿌리겠지."
+    },
+    {
+     "s": "GONZALO",
+     "en": "I' th' commonwealth I would by contraries\nExecute all things; for no kind of traffic\nWould I admit; no name of magistrate;\nLetters should not be known; riches, poverty,\nAnd use of service, none;\nNo occupation; all men idle, all;\nAnd women too, but innocent and pure;\nNo sovereignty,—",
+     "ko": "제 나라에서는 모든 일을\n세상과 거꾸로 하겠습니다. 장사라고는\n일절 허락하지 않고, 관리라는 이름도 없애고,\n글자도 모르게 하고, 부자도 가난뱅이도 없고,\n남을 부리는 일도 없게 하겠습니다.\n직업도 없고, 모두가 한가롭게 놀고,\n여자들도 그렇지만, 순박하고 깨끗하게 살 겁니다.\n임금이라는 것도 없이—"
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "Yet he would be King on't.",
+     "ko": "그래 놓고 자기가 왕이 되겠다는군."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "The latter end of his commonwealth forgets the beginning.",
+     "ko": "저 영감 나라는 끝에 가서 처음을 까먹는구먼."
+    },
+    {
+     "s": "GONZALO",
+     "en": "I would with such perfection govern, sir,\nT' excel the Golden Age.",
+     "ko": "저는 이렇게 완벽하게 다스려서\n황금시대보다 더 나은 세상을 만들겠습니다."
+    },
+    {
+     "s": "ALONSO",
+     "en": "Prithee, no more: thou dost talk nothing to me.",
+     "ko": "제발 그만하게. 자네 말은 내게 아무 의미가 없네."
+    },
+    {
+     "dir": "Enter Ariel, invisible, playing solemn music. All sleep but Alonso, Sebastian and Antonio.",
+     "ko": "에어리얼이 보이지 않는 모습으로 장엄한 음악을 연주하며 등장. 알론소, 세바스찬, 안토니오만 남고 모두 잠든다."
+    },
+    {
+     "s": "ALONSO",
+     "en": "What, all so soon asleep! I wish mine eyes\nWould, with themselves, shut up my thoughts: I find\nThey are inclin'd to do so.",
+     "ko": "아니, 다들 벌써 잠들었나! 내 눈도 감기면서\n내 근심까지 닫아 주면 좋으련만.\n나도 눈이 감기는구나."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "We two, my lord,\nWill guard your person while you take your rest,\nAnd watch your safety.",
+     "ko": "전하, 저희 둘이\n주무시는 동안 옥체를 지키고\n안전을 살피겠습니다."
+    },
+    {
+     "s": "ALONSO",
+     "en": "Thank you. Wondrous heavy!",
+     "ko": "고맙네. 몹시 졸리는구나!"
+    },
+    {
+     "dir": "Alonso sleeps. Exit Ariel.",
+     "ko": "알론소, 잠든다. 에어리얼 퇴장."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "What a strange drowsiness possesses them!",
+     "ko": "모두 이상하게 졸음에 사로잡혔군!"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "It is the quality o' th' climate.",
+     "ko": "이 섬의 날씨 탓이겠지요."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "Why\nDoth it not then our eyelids sink? I find not\nMyself dispos'd to sleep.",
+     "ko": "그럼 왜\n우리 눈꺼풀은 안 감기지? 나는\n조금도 졸리지 않은데."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Nor I. My spirits are nimble.\nThey fell together all, as by consent;\nThey dropp'd, as by a thunder-stroke. What might,\nWorthy Sebastian? O, what might?—No more.\nAnd yet methinks I see it in thy face,\nWhat thou shouldst be. Th' occasion speaks thee; and\nMy strong imagination sees a crown\nDropping upon thy head.",
+     "ko": "저도 그래요. 정신이 말똥말똥해요.\n저들은 약속이라도 한 듯 한꺼번에 쓰러졌어요.\n벼락이라도 맞은 듯 툭툭 떨어졌지요. 그렇다면 무슨 일이,\n세바스찬 공, 무슨 일이 일어날 수 있을까요? —아니, 그만두지요.\n그런데 공의 얼굴에 보이는 것 같군요,\n공이 무엇이 되어야 하는지. 때가 공을 부르고 있어요.\n내 강한 상상력에는 왕관이\n공의 머리 위로 내려앉는 게 보여요."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "What, art thou waking?",
+     "ko": "뭐라고, 자네 깨어 있는 건가?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Noble Sebastian,\nThou let'st thy fortune sleep—die rather; wink'st\nWhiles thou art waking.\nWill you grant with me\nThat Ferdinand is drown'd?",
+     "ko": "고귀한 세바스찬 공,\n공은 공의 운을 잠재우고 있어요. 아니, 죽이고 있어요.\n깨어 있으면서 눈을 감고 있는 거예요.\n퍼디난드가 물에 빠져 죽었다는 것,\n인정하시지요?"
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "He's gone.",
+     "ko": "죽었지."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Then tell me,\nWho's the next heir of Naples?",
+     "ko": "그럼 말해 보세요,\n나폴리의 다음 상속자는 누구지요?"
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "Claribel.",
+     "ko": "클라리벨."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "She that is Queen of Tunis; she that dwells\nTen leagues beyond man's life;\nWe all were sea-swallow'd, though some cast again,\nAnd by that destiny, to perform an act\nWhereof what's past is prologue, what to come\nIn yours and my discharge.",
+     "ko": "튀니스의 왕비가 된 그 공주, 사람이 평생 가도\n닿지 못할 만큼 먼 곳에 사는 그 공주 말이지요.\n우리는 모두 바다에 삼켜졌다가 몇은 다시 뱉어졌어요.\n그것도 운명이지요. 한 가지 일을 해내라는 운명.\n지나간 일은 서막일 뿐이고, 앞으로 올 일은\n공과 나의 손에 달려 있어요."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "What stuff is this! How say you?",
+     "ko": "이게 무슨 소리야! 무슨 뜻인가?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "O, that you bore\nThe mind that I do! What a sleep were this\nFor your advancement! Do you understand me?",
+     "ko": "아, 공이 내 마음을\n품기만 한다면! 공이 출세하기에\n이 얼마나 좋은 잠인가! 내 말 알아들으시겠어요?"
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "Methinks I do.\nBut, for your conscience.",
+     "ko": "알 것 같군.\n하지만 양심은 어쩌고?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Ay, sir; where lies that? If 'twere a kibe,\n'Twould put me to my slipper: but I feel not\nThis deity in my bosom:\nHere lies your brother,\nNo better than the earth he lies upon,\nWhom I, with this obedient steel, three inches of it,\nCan lay to bed for ever; whiles you, doing thus,\nTo the perpetual wink for aye might put\nThis ancient morsel, this Sir Prudence, who\nShould not upbraid our course.",
+     "ko": "아, 그거요? 그게 어디 있는데요? 발뒤꿈치 동상이라면\n슬리퍼라도 신어야겠지만, 내 가슴속엔\n양심이라는 신 같은 건 느껴지지 않아요.\n여기 공의 형님이 누워 있어요.\n깔고 누운 흙보다 나을 게 없지요.\n나는 이 고분고분한 칼날 세 치로\n저자를 영원히 잠재울 수 있어요. 그동안 공은 이렇게 해서\n이 늙은 고깃덩이, 이 신중 나리를\n영원히 눈 감게 하면 돼요.\n우리 일에 잔소리하지 못하게요."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "Thy case, dear friend,\nShall be my precedent: as thou got'st Milan,\nI'll come by Naples. Draw thy sword:",
+     "ko": "여보게, 자네가 한 일을\n내 본보기로 삼겠네. 자네가 밀라노를 얻었듯\n나는 나폴리를 얻겠어. 칼을 뽑게."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Draw together,\nAnd when I rear my hand, do you the like,\nTo fall it on Gonzalo.",
+     "ko": "함께 뽑지요.\n내가 손을 쳐들면 공도 똑같이\n곤살로에게 칼을 내리치세요."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "O, but one word.",
+     "ko": "아, 잠깐 한마디만."
+    },
+    {
+     "dir": "They converse apart. Music. Re-enter Ariel, invisible.",
+     "ko": "둘이 따로 떨어져 이야기한다. 음악. 에어리얼, 보이지 않는 모습으로 다시 등장."
+    },
+    {
+     "s": "ARIEL",
+     "en": "My master through his art foresees the danger\nThat you, his friend, are in; and sends me forth—\nFor else his project dies—to keep them living.",
+     "ko": "우리 주인님은 마법으로 내다보셨지,\n주인님의 벗인 당신이 위험에 빠질 것을. 그래서 나를 보내셨어.\n그렇지 않으면 주인님 계획도 끝장이니까. 이들을 살리라고."
+    },
+    {
+     "dir": "Sings in Gonzalo's ear.",
+     "ko": "곤살로의 귀에 대고 노래한다."
+    },
+    {
+     "s": "ARIEL",
+     "en": "While you here do snoring lie,\nOpen-ey'd conspiracy\nHis time doth take.\nIf of life you keep a care,\nShake off slumber, and beware.\nAwake! awake!",
+     "ko": "그대 여기 코 골며 누워 있는 사이\n눈 부릅뜬 음모가\n때를 노리네.\n목숨이 아깝거든\n잠을 털고 조심하라.\n깨어나라! 깨어나라!"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Then let us both be sudden.",
+     "ko": "그럼 둘이 단숨에 해치웁시다."
+    },
+    {
+     "s": "GONZALO",
+     "en": "Now, good angels\nPreserve the King!",
+     "ko": "선한 천사들이여,\n임금님을 지켜 주소서!"
+    },
+    {
+     "dir": "They wake.",
+     "ko": "모두 깨어난다."
+    },
+    {
+     "s": "ALONSO",
+     "en": "Why, how now! Ho, awake! Why are you drawn?\nWherefore this ghastly looking?",
+     "ko": "아니, 무슨 일이냐! 이보게들, 일어나게! 왜 칼을 뽑았나?\n왜 그렇게 섬뜩한 얼굴들인가?"
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "Whiles we stood here securing your repose,\nEven now, we heard a hollow burst of bellowing\nLike bulls, or rather lions; did 't not wake you?",
+     "ko": "저희가 여기서 형님 잠을 지키고 있는데,\n방금 황소, 아니 사자들이 울부짖는 듯한\n우렁찬 소리가 터져 나왔어요. 그 소리에 깨지 않으셨어요?"
+    },
+    {
+     "s": "ALONSO",
+     "en": "I heard nothing.\nLead off this ground, and let's make further search\nFor my poor son.",
+     "ko": "아무 소리도 못 들었다.\n여기를 떠나 앞장서게. 가엾은 내 아들을\n더 찾아보세."
+    },
+    {
+     "dir": "Exeunt all but Ariel.",
+     "ko": "에어리얼만 남고 모두 퇴장."
+    },
+    {
+     "s": "ARIEL",
+     "en": "Prospero my lord shall know what I have done:\nSo, King, go safely on to seek thy son.",
+     "ko": "내가 한 일을 주인님 프로스페로께 알려 드려야지.\n그러니 왕이여, 무사히 가서 아들을 찾으시오."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "He receives comfort like cold porridge.",
+     "ko": "위로를 식은 죽처럼 받는다",
+     "note": "식은 죽은 맛없고 반갑지 않은 음식이다. 곤살로의 위로가 왕에게 전혀 먹히지 않는다는 세바스찬의 비아냥으로, 이 장면 내내 이어지는 두 사람의 빈정거림을 보여 준다."
+    },
+    {
+     "en": "winding up the watch of his wit",
+     "ko": "재치의 시계태엽을 감다",
+     "note": "말할 준비를 하는 곤살로를 종 치는 시계에 빗댄 농담. 곧바로 'Sir,—'라고 입을 떼자 세바스찬이 'One(땡, 하나)'이라고 받아친다."
+    },
+    {
+     "en": "commonwealth / the Golden Age",
+     "ko": "이상 국가 / 황금시대",
+     "note": "곤살로의 이상향 연설은 몽테뉴의 수필 「식인종에 대하여」를 거의 그대로 옮긴 것으로 유명하다. 황금시대는 그리스·로마 신화에서 사람들이 일하지 않고도 풍요롭게 살았다는 첫 시대다."
+    },
+    {
+     "en": "what's past is prologue",
+     "ko": "지나간 일은 서막일 뿐",
+     "note": "앞으로 벌일 일에 비하면 지금까지는 준비 단계였다는 뜻. 오늘날 미국 국립문서보관소 건물에 'What is past is prologue'로 새겨져 있을 만큼 널리 인용된다. 원래는 살인을 부추기는 악당의 말이라는 점이 흥미롭다."
+    },
+    {
+     "en": "Methinks / prithee",
+     "ko": "내 생각엔 / 부디, 제발",
+     "note": "prithee는 'I pray thee(그대에게 청하노니)'를 줄인 말로 '제발, 부탁이니'라는 뜻이다. 셰익스피어 시대 회화에서 아주 흔하게 쓰였다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 2,
+   "place": "Another part of the island.",
+   "place_ko": "섬의 또 다른 곳",
+   "summary": "장작을 나르던 캘리번이 프로스페로를 저주하다 어릿광대 트린큘로를 보고 엎드려 숨는다. 폭풍을 피해 캘리번의 망토 밑으로 기어든 트린큘로와, 술병을 든 집사 스테파노가 다시 만난다. 처음 술맛을 본 캘리번은 스테파노를 하늘에서 내려온 신으로 떠받들고 새 주인으로 섬기겠다며 신이 나서 노래한다.",
+   "lines": [
+    {
+     "dir": "Enter Caliban with a burden of wood. A noise of thunder heard.",
+     "ko": "캘리번이 장작 짐을 지고 등장. 천둥소리."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "All the infections that the sun sucks up\nFrom bogs, fens, flats, on Prosper fall, and make him\nBy inch-meal a disease! His spirits hear me,\nAnd yet I needs must curse.\nFor every trifle are they set upon me,\nsometime am I\nAll wound with adders, who with cloven tongues\nDo hiss me into madness.",
+     "ko": "해가 늪과 습지와 갯벌에서 빨아올리는\n온갖 병독이 프로스페로한테 떨어져서\n그놈을 한 치 한 치 병덩어리로 만들어라! 그놈 정령들이 듣고 있겠지만\n그래도 저주는 해야겠다.\n별것 아닌 일에도 정령들이 나한테 덤벼들어.\n어떤 때는\n독사들이 내 몸을 칭칭 감고 갈라진 혀로\n쉭쉭거려서 미쳐 버릴 것 같아."
+    },
+    {
+     "dir": "Enter Trinculo.",
+     "ko": "트린큘로 등장."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "Lo, now, lo!\nHere comes a spirit of his, and to torment me\nFor bringing wood in slowly. I'll fall flat;\nPerchance he will not mind me.",
+     "ko": "봐, 저기, 저기!\n그놈 정령이 또 오는구나. 장작을 늦게 나른다고\n날 괴롭히러 오는 거야. 납작 엎드려야지.\n어쩌면 못 보고 지나갈지도 몰라."
+    },
+    {
+     "s": "TRINCULO",
+     "en": "Here's neither bush nor shrub to bear off any weather at all, and another storm brewing; I hear it sing i' th' wind.\nWhat have we here? a man or a fish? dead or alive? A fish: he smells like a fish; a very ancient and fish-like smell;\nA strange fish!",
+     "ko": "여긴 비바람 막아 줄 덤불 하나, 관목 하나 없는데 폭풍이 또 몰려오네. 바람 속에서 노랫소리가 들려.\n이게 뭐야? 사람이야, 물고기야? 죽었어, 살았어? 물고기다. 물고기 냄새가 나. 아주 오래 묵은 생선 냄새.\n희한한 물고기로군!"
+    },
+    {
+     "dir": "Thunder.",
+     "ko": "천둥."
+    },
+    {
+     "s": "TRINCULO",
+     "en": "Alas, the storm is come again! My best way is to creep under his gaberdine; there is no other shelter hereabout: misery acquaints a man with strange bed-fellows.",
+     "ko": "아이고, 폭풍이 또 왔다! 이놈 외투 밑으로 기어드는 게 제일 낫겠어. 이 근처엔 다른 피할 데가 없으니. 곤경에 빠지면 별 희한한 잠자리 친구를 다 만나는구나."
+    },
+    {
+     "dir": "He creeps under Caliban's cloak. Enter Stephano singing; a bottle in his hand.",
+     "ko": "캘리번의 외투 밑으로 기어든다. 스테파노가 술병을 들고 노래하며 등장."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "I shall no more to sea, to sea,\nHere shall I die ashore—\nThis is a very scurvy tune to sing at a man's funeral.\nWell, here's my comfort.",
+     "ko": "(노래) 나는 이제 바다로 안 가리, 바다로,\n여기 뭍에서 죽으리—\n사람 장례식에 부르기엔 참 형편없는 노래로군.\n자, 여기 내 위안이 있지."
+    },
+    {
+     "dir": "Drinks.",
+     "ko": "술을 마신다."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "Do not torment me: O!",
+     "ko": "날 괴롭히지 마! 아이고!"
+    },
+    {
+     "s": "STEPHANO",
+     "en": "What's the matter? Have we devils here?",
+     "ko": "뭐야? 여기 악마가 있나?"
+    },
+    {
+     "s": "CALIBAN",
+     "en": "The spirit torments me: O!",
+     "ko": "정령이 날 괴롭혀! 아이고!"
+    },
+    {
+     "s": "STEPHANO",
+     "en": "This is some monster of the isle with four legs, who hath got, as I take it, an ague. Where the devil should he learn our language? I will give him some relief, if it be but for that. If I can recover him and keep him tame, and get to Naples with him, he's a present for any emperor that ever trod on neat's-leather.",
+     "ko": "이건 이 섬에 사는 다리 넷 달린 괴물인데, 보아하니 학질에 걸렸구먼. 대체 이놈이 어디서 우리말을 배웠지? 그것 때문에라도 좀 낫게 해 줘야겠다. 이놈을 고쳐서 길들여 나폴리로 데려가기만 하면, 쇠가죽 신을 신어 본 황제라면 누구에게든 바칠 만한 선물이 되겠어."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "Do not torment me, prithee; I'll bring my wood home faster.",
+     "ko": "제발 날 괴롭히지 마. 장작은 더 빨리 날라 갈게."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "Come on your ways. Open your mouth; here is that which will give language to you, cat.",
+     "ko": "자, 이리 와. 입 벌려. 이걸 마시면 말문이 트일 거다, 이 고양이야."
+    },
+    {
+     "dir": "Gives Caliban a drink.",
+     "ko": "캘리번에게 술을 먹인다."
+    },
+    {
+     "s": "TRINCULO",
+     "en": "I should know that voice: it should be—but he is drowned; and these are devils. O, defend me!\nStephano! If thou beest Stephano, touch me, and speak to me; for I am Trinculo—be not afeared—thy good friend Trinculo.",
+     "ko": "저 목소리 아는 목소리인데. 분명히—아니야, 그 녀석은 물에 빠져 죽었어. 이건 악마들이야. 아이고, 살려 줘!\n스테파노! 네가 스테파노라면 나 좀 만져 보고 말 좀 해 봐. 나 트린큘로야. 겁먹지 마. 네 친구 트린큘로라고."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "If thou beest Trinculo, come forth.\nThou art very Trinculo indeed!",
+     "ko": "네가 트린큘로라면 나와 봐.\n(끌어낸다) 정말 트린큘로잖아!"
+    },
+    {
+     "s": "TRINCULO",
+     "en": "O Stephano, two Neapolitans scap'd!",
+     "ko": "아, 스테파노, 나폴리 사람 둘이 살아남았구나!"
+    },
+    {
+     "s": "CALIBAN",
+     "en": "These be fine things, an if they be not sprites.\nThat's a brave god, and bears celestial liquor.\nI will kneel to him.",
+     "ko": "(방백) 정령만 아니라면 멋진 것들이네.\n저건 훌륭한 신이야. 하늘의 술을 가지고 다니잖아.\n저 신 앞에 무릎을 꿇어야지."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "I escaped upon a butt of sack, which the sailors heaved o'erboard, by this bottle!",
+     "ko": "나는 선원들이 배 밖으로 던진 포도주 통을 타고 살아났지. 이 술병에 맹세코!"
+    },
+    {
+     "s": "CALIBAN",
+     "en": "I'll swear upon that bottle to be thy true subject, for the liquor is not earthly.\nHast thou not dropped from heaven?",
+     "ko": "나도 그 술병에 맹세할게. 당신의 충실한 신하가 되겠다고. 그 술은 이 세상 것이 아니야.\n당신은 하늘에서 떨어진 거 아니야?"
+    },
+    {
+     "s": "STEPHANO",
+     "en": "Out o' the moon, I do assure thee: I was the Man in the Moon, when time was.",
+     "ko": "달에서 떨어졌지, 틀림없어. 한때는 내가 달나라 사람이었거든."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "I have seen thee in her, and I do adore thee.",
+     "ko": "달 속에 있는 당신을 본 적 있어. 당신을 섬길게."
+    },
+    {
+     "s": "TRINCULO",
+     "en": "By this good light, this is a very shallow monster.\nThe Man i' the Moon! A most poor credulous monster!",
+     "ko": "이 밝은 햇빛을 걸고 말하지만, 정말 얼빠진 괴물이로군.\n달나라 사람이라니! 뭐든 곧이곧대로 믿는 한심한 괴물 같으니!"
+    },
+    {
+     "s": "CALIBAN",
+     "en": "I'll show thee every fertile inch o' the island; and I will kiss thy foot. I prithee, be my god.\nI'll show thee the best springs; I'll pluck thee berries;\nI'll fish for thee, and get thee wood enough.\nA plague upon the tyrant that I serve!\nI'll bear him no more sticks, but follow thee,\nThou wondrous man.",
+     "ko": "이 섬의 기름진 땅을 한 치도 빠짐없이 보여 줄게. 당신 발에 입도 맞출게. 제발 내 신이 되어 줘.\n제일 좋은 샘물을 알려 줄게. 열매도 따다 줄게.\n물고기도 잡아 주고, 장작도 넉넉히 해다 줄게.\n내가 섬기는 그 폭군 놈은 염병에나 걸려라!\n그놈한텐 이제 나뭇가지 하나 안 날라 주고 당신을 따를 거야.\n당신은 정말 놀라운 사람이야."
+    },
+    {
+     "s": "TRINCULO",
+     "en": "A most ridiculous monster, to make a wonder of a poor drunkard!",
+     "ko": "참 우스운 괴물이로군. 불쌍한 술주정뱅이를 놀라운 사람이라니!"
+    },
+    {
+     "s": "STEPHANO",
+     "en": "I prithee now, lead the way without any more talking. Trinculo, the King and all our company else being drowned, we will inherit here. Here, bear my bottle.",
+     "ko": "자, 이제 그만 떠들고 앞장서라. 트린큘로, 임금님도 다른 일행도 다 빠져 죽었으니 이 섬은 우리가 물려받는 거야. 자, 내 술병 들어라."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "Farewell, master; farewell, farewell!",
+     "ko": "(취해서 노래한다) 잘 있어라, 옛 주인아. 잘 있어라, 잘 있어!"
+    },
+    {
+     "s": "TRINCULO",
+     "en": "A howling monster, a drunken monster.",
+     "ko": "울부짖는 괴물, 술 취한 괴물이로군."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "No more dams I'll make for fish;\nNor fetch in firing\nAt requiring,\nNor scrape trenchering, nor wash dish;\n'Ban 'Ban, Cacaliban,\nHas a new master—Get a new man.\nFreedom, high-day! high-day, freedom! freedom, high-day, freedom!",
+     "ko": "이제 물고기 잡는 둑은 안 쌓아,\n시킨다고\n장작도 안 해 와,\n나무 접시도 안 긁고 설거지도 안 해.\n밴, 밴, 캐-캘리번에게\n새 주인이 생겼다—넌 새 종이나 구해라!\n자유다, 신난다! 신난다, 자유다! 자유다, 신난다, 자유다!"
+    },
+    {
+     "s": "STEPHANO",
+     "en": "O brave monster! lead the way.",
+     "ko": "오, 멋진 괴물이로다! 앞장서라."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "misery acquaints a man with strange bed-fellows",
+     "ko": "곤경에 빠지면 별 희한한 잠자리 친구를 만난다",
+     "note": "오늘날 'Politics makes strange bedfellows(정치는 뜻밖의 사람들을 한편으로 만든다)'라는 관용구의 원조가 된 구절이다. bedfellow는 '한 침대를 쓰는 사람, 동료'."
+    },
+    {
+     "en": "I have no long spoon",
+     "ko": "긴 숟가락이 없다",
+     "note": "'악마와 함께 밥을 먹으려면 긴 숟가락이 필요하다(He must have a long spoon that must eat with the devil)'는 속담에서 왔다. 위험한 상대와는 거리를 두라는 뜻이다."
+    },
+    {
+     "en": "moon-calf",
+     "ko": "달덩이 괴물, 기형아",
+     "note": "달의 나쁜 기운을 받아 태어났다고 여긴 기형의 생물을 가리키던 말이다. 스테파노가 '달나라 사람'인 척하는 농담과도 맞물린다."
+    },
+    {
+     "en": "a butt of sack",
+     "ko": "포도주 한 통",
+     "note": "butt는 큰 술통, sack은 스페인 등지에서 들여온 독한 백포도주다. 셰익스피어의 다른 작품에서도 폴스타프가 sack을 즐겨 마신다."
+    },
+    {
+     "en": "an if / beest / afeared",
+     "ko": "만약 ~라면 / ~이라면(be) / 겁먹은",
+     "note": "an if는 '만약'을 겹쳐 쓴 옛말이고, If thou beest는 if you are, afeard(afeared)는 afraid의 옛 형태다. 캘리번의 'Be not afeard'로 3막에서 다시 나온다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 1,
+   "place": "Before Prospero's cell.",
+   "place_ko": "프로스페로의 동굴 앞",
+   "summary": "프로스페로의 명령으로 통나무를 나르는 퍼디난드를 미란다가 안타까워한다. 몰래 지켜보는 프로스페로 앞에서 두 사람은 서로 사랑을 고백하고 결혼을 약속한다.",
+   "lines": [
+    {
+     "dir": "Enter Ferdinand, bearing a log.",
+     "ko": "퍼디난드가 통나무를 지고 등장."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "There be some sports are painful, and their labour\nDelight in them sets off: some kinds of baseness\nAre nobly undergone; and most poor matters\nPoint to rich ends. This my mean task\nWould be as heavy to me as odious, but\nThe mistress which I serve quickens what's dead,\nAnd makes my labours pleasures:",
+     "ko": "어떤 놀이는 고되지만, 그 고생 덕에\n즐거움이 더 돋보이지. 어떤 천한 일은\n고귀하게 견뎌 낼 수 있고, 하찮은 일도\n값진 결실로 이어지는 법이야. 이 하찮은 일도\n싫기도 하고 무겁기도 하겠지만,\n내가 섬기는 아가씨가 죽은 것도 살려 내듯\n이 고생을 즐거움으로 바꿔 주는구나."
+    },
+    {
+     "dir": "Enter Miranda; and Prospero at a distance, unseen.",
+     "ko": "미란다 등장. 프로스페로는 보이지 않게 멀찍이서 지켜본다."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "Alas now, pray you,\nWork not so hard: I would the lightning had\nBurnt up those logs that you are enjoin'd to pile!\nPray, set it down and rest you.\nMy father\nIs hard at study; pray, now, rest yourself:\nHe's safe for these three hours.",
+     "ko": "아, 제발\n그렇게 힘들게 일하지 마세요. 쌓으라고 하신 그 통나무들,\n차라리 번개가 다 태워 버렸으면!\n제발 내려놓고 좀 쉬세요.\n아버지는\n공부에 몰두하고 계세요. 제발 좀 쉬세요.\n앞으로 세 시간은 안 나오실 거예요."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "O most dear mistress,\nThe sun will set, before I shall discharge\nWhat I must strive to do.",
+     "ko": "오, 사랑하는 아가씨,\n해야 할 일을 다 마치기도 전에\n해가 지고 말 거예요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Poor worm! thou art infected.\nThis visitation shows it.",
+     "ko": "(방백) 가엾은 것! 단단히 옮았구나.\n이렇게 찾아온 걸 보면 알겠다."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "I do beseech you—\nChiefly that I might set it in my prayers—\nWhat is your name?",
+     "ko": "부탁이 있어요—\n무엇보다 기도할 때 부르고 싶어서요—\n이름이 무엇인가요?"
+    },
+    {
+     "s": "MIRANDA",
+     "en": "Miranda—O my father!\nI have broke your hest to say so.",
+     "ko": "미란다예요—아, 아버지!\n말하지 말라는 분부를 어겨 버렸네."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "Admir'd Miranda!\nIndeed, the top of admiration; worth\nWhat's dearest to the world!\nbut you, O you,\nSo perfect and so peerless, are created\nOf every creature's best.",
+     "ko": "감탄스러운 미란다!\n정말 감탄의 꼭대기에 선 분, 세상에서\n가장 귀한 것만큼이나 값진 분!\n그런데 당신은, 오, 당신은\n그토록 완전하고 비길 데 없이,\n모든 생명의 가장 좋은 것만 모아 빚어졌군요."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "I do not know\nOne of my sex; no woman's face remember,\nSave, from my glass, mine own; nor have I seen\nMore that I may call men than you, good friend,\nAnd my dear father:\nI would not wish\nAny companion in the world but you;",
+     "ko": "저는 여자를\n한 사람도 몰라요. 거울에 비친 제 얼굴 말고는\n여자 얼굴을 기억하지 못해요. 남자라고 부를 만한 사람도\n당신과 사랑하는 아버지 말고는\n본 적이 없어요.\n하지만 이 세상에서 당신 말고는\n어떤 짝도 바라지 않아요."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "Hear my soul speak:\nThe very instant that I saw you, did\nMy heart fly to your service; there resides,\nTo make me slave to it; and for your sake\nAm I this patient log-man.",
+     "ko": "내 영혼의 말을 들어 주세요.\n당신을 본 바로 그 순간\n내 마음은 당신을 섬기러 날아갔어요. 거기 머물며\n나를 그 종으로 만들었지요. 당신을 위해서\n나는 이렇게 참을성 있는 통나무꾼이 된 거예요."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "Do you love me?",
+     "ko": "저를 사랑하세요?"
+    },
+    {
+     "s": "FERDINAND",
+     "en": "O heaven, O earth, bear witness to this sound,\nAnd crown what I profess with kind event,\nIf I speak true; if hollowly, invert\nWhat best is boded me to mischief! I,\nBeyond all limit of what else i' the world,\nDo love, prize, honour you.",
+     "ko": "오, 하늘이여, 땅이여, 이 말의 증인이 되어 주오.\n내 말이 참이라면 내 고백에\n좋은 결실의 관을 씌워 주시고, 거짓이라면\n내게 약속된 가장 좋은 것을 불행으로 뒤집어 주오! 나는\n이 세상 그 무엇보다도 더\n당신을 사랑하고, 소중히 여기고, 존경해요."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "I am a fool\nTo weep at what I am glad of.",
+     "ko": "저는 바보인가 봐요.\n기쁜 일에 눈물이 나다니."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Fair encounter\nOf two most rare affections! Heavens rain grace\nOn that which breeds between 'em!",
+     "ko": "(방백) 참으로 아름다운 만남이로구나,\n귀하디귀한 두 마음의! 하늘이여, 저 둘 사이에\n자라나는 사랑 위에 은총을 비처럼 내리소서!"
+    },
+    {
+     "s": "FERDINAND",
+     "en": "Wherefore weep you?",
+     "ko": "왜 우세요?"
+    },
+    {
+     "s": "MIRANDA",
+     "en": "At mine unworthiness, that dare not offer\nWhat I desire to give;\nHence, bashful cunning!\nAnd prompt me, plain and holy innocence!\nI am your wife if you will marry me;\nIf not, I'll die your maid:",
+     "ko": "제가 부족해서요. 드리고 싶은 것을\n감히 드리겠다고 말하지 못하니까요.\n수줍은 꾀는 물러가라!\n솔직하고 거룩한 순수함이여, 내게 말을 일러 다오!\n저와 결혼해 주신다면 저는 당신의 아내예요.\n그렇지 않다면 평생 당신을 위해 처녀로 죽겠어요."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "My mistress, dearest;\nAnd I thus humble ever.",
+     "ko": "나의 아가씨, 가장 사랑하는 이여,\n나는 언제까지나 이렇게 당신 앞에 무릎 꿇겠어요."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "My husband, then?",
+     "ko": "그럼, 제 남편이 되어 주시는 거죠?"
+    },
+    {
+     "s": "FERDINAND",
+     "en": "Ay, with a heart as willing\nAs bondage e'er of freedom: here's my hand.",
+     "ko": "그래요, 갇힌 자가 자유를 바라는 것만큼\n간절한 마음으로요. 자, 내 손을 받아요."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "And mine, with my heart in 't: and now farewell\nTill half an hour hence.",
+     "ko": "제 손도요, 제 마음을 담아서. 그럼 이제 안녕,\n반 시간 뒤에 만나요."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "A thousand thousand!",
+     "ko": "천 번, 만 번 안녕!"
+    },
+    {
+     "dir": "Exeunt Ferdinand and Miranda severally.",
+     "ko": "퍼디난드와 미란다, 서로 다른 쪽으로 퇴장."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "So glad of this as they, I cannot be,\nWho are surpris'd withal; but my rejoicing\nAt nothing can be more.",
+     "ko": "저 아이들처럼 깜짝 놀라며 기뻐할 수야 없지만,\n이보다 더 기쁜 일은\n내게 없을 것이다."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Admir'd Miranda!",
+     "ko": "감탄스러운 미란다!",
+     "note": "Miranda라는 이름은 라틴어 mirari(감탄하다)에서 왔다. '감탄스러운 미란다'는 이름 자체를 가지고 하는 말장난이고, 바로 뒤의 'the top of admiration(감탄의 꼭대기)'으로 이어진다."
+    },
+    {
+     "en": "I have broke your hest",
+     "ko": "분부를 어겼다",
+     "note": "hest는 behest(명령)의 옛 형태다. broke는 오늘날이라면 broken을 쓸 자리인데, 셰익스피어 시대에는 과거분사로 broke를 흔히 썼다."
+    },
+    {
+     "en": "Wherefore weep you?",
+     "ko": "왜 우세요?",
+     "note": "wherefore는 '어디서'가 아니라 '왜(why)'라는 뜻이다. 의문문에서 do를 쓰지 않고 동사를 주어 앞으로 내보내는 것(weep you)도 옛 영어의 특징이다."
+    },
+    {
+     "en": "I am your wife if you will marry me; / If not, I'll die your maid",
+     "ko": "결혼해 주시면 당신의 아내, 아니면 당신을 위한 처녀로 죽겠다",
+     "note": "maid는 '처녀'와 '하녀' 두 뜻을 함께 품는다. 수줍음을 떨치고 먼저 청혼하는 미란다의 솔직함이 돋보이는 대목이다."
+    },
+    {
+     "en": "A thousand thousand!",
+     "ko": "천 번, 만 번 (안녕)!",
+     "note": "앞 대사의 farewell을 받아 '천 번의 천 배만큼 잘 가요'라고 말하는 것이다. 헤어지기 아쉬운 연인의 마음을 짧게 담았다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 2,
+   "place": "Another part of the island.",
+   "place_ko": "섬의 다른 곳",
+   "summary": "술에 취한 캘리번은 스테파노에게 프로스페로를 죽이고 섬과 미란다를 차지하라고 부추긴다. 보이지 않는 에어리얼이 “거짓말!” 하고 끼어드는 바람에 트린큘로가 엉뚱하게 얻어맞고, 에어리얼의 음악에 겁먹은 스테파노에게 캘리번은 이 섬의 아름다운 소리를 이야기한다.",
+   "lines": [
+    {
+     "dir": "Enter Caliban, Stephano and Trinculo, drinking. Then enter Ariel, invisible.",
+     "ko": "캘리번, 스테파노, 트린큘로가 술을 마시며 등장. 이어서 에어리얼이 보이지 않는 모습으로 등장."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "As I told thee before, I am subject to a tyrant, a sorcerer, that by his cunning hath cheated me of the island.",
+     "ko": "아까도 말했지만, 나는 폭군한테 매여 있어. 마법사 놈인데, 꾀를 부려서 나한테서 이 섬을 빼앗았지."
+    },
+    {
+     "s": "ARIEL",
+     "en": "Thou liest.",
+     "ko": "거짓말 마라."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "Thou liest, thou jesting monkey, thou;\nI would my valiant master would destroy thee;\nI do not lie.\nI say, by sorcery he got this isle;\nFrom me he got it.",
+     "ko": "(트린큘로에게) 거짓말은 너나 하지, 이 까부는 원숭이야.\n용감한 우리 주인님이 널 없애 버렸으면 좋겠다.\n난 거짓말 안 해.\n글쎄, 그놈이 마법으로 이 섬을 차지했다니까.\n나한테서 빼앗았어."
+    },
+    {
+     "s": "ARIEL",
+     "en": "Thou liest.",
+     "ko": "거짓말 마라."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "Didst thou not say he lied?",
+     "ko": "(트린큘로에게) 너, 방금 이 녀석이 거짓말한다고 했지?"
+    },
+    {
+     "s": "ARIEL",
+     "en": "Thou liest.",
+     "ko": "거짓말 마라."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "Do I so? Take thou that.",
+     "ko": "내가 거짓말을 해? 이거나 받아라."
+    },
+    {
+     "dir": "Strikes Trinculo.",
+     "ko": "트린큘로를 때린다."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "As you like this, give me the lie another time.",
+     "ko": "맛이 괜찮으면 다음에 또 거짓말쟁이라고 해 봐."
+    },
+    {
+     "s": "TRINCULO",
+     "en": "I did not give the lie. Out o' your wits and hearing too? A pox o' your bottle!",
+     "ko": "난 거짓말쟁이라고 안 했어. 정신도 귀도 다 나갔냐? 그놈의 술병, 염병이나 걸려라!"
+    },
+    {
+     "s": "CALIBAN",
+     "en": "Ha, ha, ha!",
+     "ko": "하, 하, 하!"
+    },
+    {
+     "s": "STEPHANO",
+     "en": "Now, forward with your tale.",
+     "ko": "자, 하던 이야기나 계속해라."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "Why, as I told thee, 'tis a custom with him\nI' th' afternoon to sleep: there thou mayst brain him,\nHaving first seiz'd his books;\nRemember\nFirst to possess his books; for without them\nHe's but a sot, as I am, nor hath not\nOne spirit to command: they all do hate him\nAs rootedly as I. Burn but his books.\nAnd that most deeply to consider is\nThe beauty of his daughter;",
+     "ko": "말했다시피 그놈은 오후마다\n낮잠을 자는 버릇이 있어. 그때 머리통을 박살 내면 돼.\n먼저 그놈 책부터 빼앗고.\n잊지 마,\n책부터 손에 넣어야 해. 책이 없으면\n그놈도 나처럼 바보일 뿐이고,\n부릴 정령도 하나 없어. 정령들도 다\n나만큼이나 뼛속 깊이 그놈을 미워하거든. 책만 태워 버려.\n그리고 무엇보다 깊이 생각해 볼 건\n그놈 딸의 아름다움이야."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "Is it so brave a lass?",
+     "ko": "그렇게 멋진 처녀냐?"
+    },
+    {
+     "s": "CALIBAN",
+     "en": "Ay, lord, she will become thy bed, I warrant,\nAnd bring thee forth brave brood.",
+     "ko": "그럼요, 나리. 나리 짝으로 딱 어울릴 거예요, 장담해요.\n튼튼한 자식도 낳아 드릴 거고요."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "Monster, I will kill this man. His daughter and I will be king and queen,—save our graces!—and Trinculo and thyself shall be viceroys.",
+     "ko": "괴물아, 내가 그자를 죽이겠다. 그 딸과 나는 왕과 왕비가 되고—우리 두 분 만세!—트린큘로와 너는 총독이 될 거다."
+    },
+    {
+     "s": "ARIEL",
+     "en": "This will I tell my master.",
+     "ko": "이 일을 주인님께 알려 드려야지."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "Flout 'em and cout 'em,\nand scout 'em and flout 'em:\nThought is free.",
+     "ko": "(노래한다) 놀려 주고 비웃어 주고,\n깔보고 놀려 주자.\n생각은 자유라네."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "That's not the tune.",
+     "ko": "그 가락이 아닌데."
+    },
+    {
+     "dir": "Ariel plays the tune on a tabor and pipe.",
+     "ko": "에어리얼이 작은 북과 피리로 그 노래 가락을 연주한다."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "What is this same?",
+     "ko": "이건 또 뭐야?"
+    },
+    {
+     "s": "TRINCULO",
+     "en": "This is the tune of our catch, played by the picture of Nobody.",
+     "ko": "우리 돌림노래 가락이야. ‘아무도 아닌 사람’이 연주하고 있어."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "He that dies pays all debts: I defy thee. Mercy upon us!",
+     "ko": "죽으면 빚도 다 갚는 거지. 덤벼 봐라! —아이고, 살려 줘!"
+    },
+    {
+     "s": "CALIBAN",
+     "en": "Art thou afeard?",
+     "ko": "무서워?"
+    },
+    {
+     "s": "STEPHANO",
+     "en": "No, monster, not I.",
+     "ko": "아니, 괴물아, 난 안 무서워."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "Be not afeard. The isle is full of noises,\nSounds, and sweet airs, that give delight, and hurt not.\nSometimes a thousand twangling instruments\nWill hum about mine ears; and sometimes voices,\nThat, if I then had wak'd after long sleep,\nWill make me sleep again: and then, in dreaming,\nThe clouds methought would open and show riches\nReady to drop upon me; that, when I wak'd,\nI cried to dream again.",
+     "ko": "무서워하지 마. 이 섬은 소리로 가득해.\n즐겁기만 하고 해치지 않는 소리와 고운 노래들.\n어떤 때는 수천 개의 악기가 퉁기는 소리가\n내 귓가에서 웅웅거리고, 어떤 때는 노랫소리가\n오래 자고 막 깨어났을 때라도\n나를 다시 잠들게 해. 그러면 꿈속에서\n구름이 열리고 보물이 보이는 것 같아.\n금방이라도 내 위로 쏟아질 것처럼. 그래서 깨어나면\n다시 꿈꾸고 싶어서 울었어."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "This will prove a brave kingdom to me, where I shall have my music for nothing.",
+     "ko": "이거 나한테 멋진 왕국이 되겠는걸. 음악을 공짜로 들을 수 있으니."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "When Prospero is destroyed.",
+     "ko": "프로스페로를 없애고 나면요."
+    },
+    {
+     "s": "TRINCULO",
+     "en": "The sound is going away. Let's follow it, and after do our work.",
+     "ko": "소리가 멀어진다. 따라가 보자. 일은 그다음에 하고."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "Lead, monster: we'll follow.",
+     "ko": "앞장서라, 괴물아. 따라가마."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Thou liest.",
+     "ko": "거짓말 마라",
+     "note": "give someone the lie는 '상대를 거짓말쟁이라고 몰아붙이다'라는 뜻으로, 당시엔 결투를 부를 만큼 심한 모욕이었다. 에어리얼이 보이지 않게 이 말을 던져 세 사람 사이를 이간질한다."
+    },
+    {
+     "en": "Burn but his books.",
+     "ko": "책만 태워 버려",
+     "note": "but은 여기서 '단지(only)'라는 뜻이다. 프로스페로의 힘이 책(지식)에서 나온다는 것을 캘리번이 꿰뚫어 보는 대사로, 5막에서 프로스페로가 스스로 책을 물에 가라앉히겠다고 하는 장면과 맞물린다."
+    },
+    {
+     "en": "the picture of Nobody",
+     "ko": "'아무도 아닌 사람'의 그림",
+     "note": "당시 몸 없이 머리와 팔다리만 그린 'Nobody' 그림이 간판이나 책 표지에 쓰였다. 연주자가 보이지 않는다는 것을 빗댄 트린큘로의 농담이다."
+    },
+    {
+     "en": "Be not afeard. The isle is full of noises",
+     "ko": "무서워하지 마. 이 섬은 소리로 가득해",
+     "note": "거칠고 짐승 같다고 여겨지던 캘리번이 이 극에서 가장 아름다운 시 한 편을 읊는다. 2012년 런던 올림픽 개막식에서도 낭독된 유명한 대사다."
+    },
+    {
+     "en": "I cried to dream again",
+     "ko": "다시 꿈꾸고 싶어서 울었다",
+     "note": "cry는 '울다'와 '소리쳐 청하다'의 두 뜻이 있다. 꿈에서 깨어난 아쉬움을 담은 이 구절은 캘리번의 외로움과 아름다움을 향한 갈망을 보여 준다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 3,
+   "place": "Another part of the island.",
+   "place_ko": "섬의 또 다른 곳",
+   "summary": "지친 왕 일행 앞에 기이한 정령들이 잔칫상을 차려 놓는다. 먹으려는 순간 괴조 하피로 변한 에어리얼이 나타나 상을 없애고, 알론소·안토니오·세바스찬이 프로스페로에게 저지른 죄를 꾸짖는다. 죄책감에 사로잡힌 세 사람은 넋이 나간다.",
+   "lines": [
+    {
+     "dir": "Enter Alonso, Sebastian, Antonio, Gonzalo and others.",
+     "ko": "알론소, 세바스찬, 안토니오, 곤살로와 일행 등장."
+    },
+    {
+     "s": "GONZALO",
+     "en": "By 'r lakin, I can go no further, sir;\nMy old bones ache:\nI needs must rest me.",
+     "ko": "성모님께 맹세코, 더는 못 걷겠습니다, 전하.\n늙은 뼈가 쑤십니다.\n좀 쉬어야겠습니다."
+    },
+    {
+     "s": "ALONSO",
+     "en": "Old lord, I cannot blame thee,\nEven here I will put off my hope, and keep it\nNo longer for my flatterer: he is drown'd\nWhom thus we stray to find; and the sea mocks\nOur frustrate search on land. Well, let him go.",
+     "ko": "노인장, 자네를 탓할 수 없네.\n나도 여기서 희망을 내려놓겠네. 더는 희망에게\n아첨받지 않겠어. 우리가 이렇게 헤매며 찾는 그 애는\n물에 빠져 죽었어. 바다는 뭍에서 헛되이 찾아다니는\n우리를 비웃고 있지. 그래, 이제 그 애를 놓아주자."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "I am right glad that he's so out of hope.\nDo not, for one repulse, forgo the purpose\nThat you resolv'd to effect.",
+     "ko": "(세바스찬에게 방백) 왕이 저렇게 희망을 버렸다니 정말 반갑군요.\n한 번 실패했다고 해서\n해내기로 한 일을 포기하지 마세요."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "The next advantage\nWill we take throughly.",
+     "ko": "(안토니오에게 방백) 다음 기회가 오면\n확실히 해치우세."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Let it be tonight;",
+     "ko": "(세바스찬에게 방백) 오늘 밤에 하지요."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "I say, tonight: no more.",
+     "ko": "(안토니오에게 방백) 그래, 오늘 밤. 더 말하지 말게."
+    },
+    {
+     "dir": "Solemn and strange music; Prospero above, invisible. Strange Shapes bring in a banquet, dance about it, invite the King and his company to eat, and depart.",
+     "ko": "장엄하고 기이한 음악. 프로스페로가 위쪽에 보이지 않게 서 있다. 기이한 형상들이 잔칫상을 들고 들어와 그 둘레에서 춤추고, 왕 일행에게 먹으라고 권한 뒤 사라진다."
+    },
+    {
+     "s": "ALONSO",
+     "en": "What harmony is this? My good friends, hark!",
+     "ko": "이게 무슨 음악인가? 여보게들, 들어 보게!"
+    },
+    {
+     "s": "GONZALO",
+     "en": "Marvellous sweet music!",
+     "ko": "참으로 아름다운 음악입니다!"
+    },
+    {
+     "s": "ALONSO",
+     "en": "I will stand to, and feed,\nAlthough my last, no matter, since I feel\nThe best is past.",
+     "ko": "다가가서 먹겠네.\n이게 마지막 식사가 된다 해도 상관없어.\n좋은 시절은 다 지나갔으니."
+    },
+    {
+     "dir": "Thunder and lightning. Enter Ariel like a Harpy; claps his wings upon the table; and, with a quaint device, the banquet vanishes.",
+     "ko": "천둥과 번개. 에어리얼이 괴조 하피의 모습으로 나타나 날개로 상을 내리치자, 기묘한 장치로 잔칫상이 사라진다."
+    },
+    {
+     "s": "ARIEL",
+     "en": "You are three men of sin, whom Destiny,\nThat hath to instrument this lower world\nAnd what is in't,—the never-surfeited sea\nHath caused to belch up you; and on this island\nWhere man doth not inhabit; you 'mongst men\nBeing most unfit to live.",
+     "ko": "너희는 죄 많은 세 사내다. 이 아래 세상과\n그 안의 모든 것을 도구로 부리는\n운명이, 아무리 삼켜도 배부르지 않은 바다를 시켜\n너희를 토해 내게 했다. 사람이 살지 않는\n이 섬에 말이다. 너희는 사람들 사이에서\n살 자격이 가장 없는 자들이니까."
+    },
+    {
+     "dir": "Alonso, Sebastian and Antonio draw their swords.",
+     "ko": "알론소, 세바스찬, 안토니오가 칼을 뽑는다."
+    },
+    {
+     "s": "ARIEL",
+     "en": "You fools! I and my fellows\nAre ministers of Fate:\nBut, remember—\nFor that's my business to you,—that you three\nFrom Milan did supplant good Prospero;\nExpos'd unto the sea, which hath requit it,\nHim and his innocent child: for which foul deed\nThe powers, delaying, not forgetting, have\nIncens'd the seas and shores, yea, all the creatures,\nAgainst your peace. Thee of thy son, Alonso,\nThey have bereft;\nwhose wraths to guard you from—\nWhich here, in this most desolate isle, else falls\nUpon your heads,—is nothing but heart-sorrow,\nAnd a clear life ensuing.",
+     "ko": "어리석은 것들! 나와 내 동료들은\n운명의 일꾼이다.\n그러나 기억하라—\n내가 너희에게 온 것은 이 때문이니—너희 셋은\n밀라노에서 착한 프로스페로를 몰아내고\n그와 죄 없는 어린 딸을 바다에 내던졌다.\n바다는 이제 그 앙갚음을 했다. 그 더러운 죄 때문에\n하늘의 힘들은 미루었을지언정 잊지 않고\n바다와 해안과 모든 생명을 분노케 하여\n너희의 평안을 치게 했다. 알론소, 그대에게서는\n아들을 빼앗아 갔다.\n이 황량한 섬에서 너희 머리 위에 떨어질\n그 분노를 피할 길은\n오직 진심으로 뉘우치고\n앞으로 깨끗하게 사는 것뿐이다."
+    },
+    {
+     "dir": "He vanishes in thunder; then, to soft music, the Shapes dance again and carry out the table.",
+     "ko": "에어리얼이 천둥 속에 사라진다. 부드러운 음악에 맞춰 형상들이 다시 춤추며 상을 들고 나간다."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Bravely the figure of this Harpy hast thou\nPerform'd, my Ariel;\nMy high charms work,\nAnd these mine enemies are all knit up\nIn their distractions; they now are in my power;",
+     "ko": "(방백) 하피 노릇을 참 훌륭하게\n해냈구나, 나의 에어리얼.\n내 높은 마법이 효험을 보이는구나.\n내 원수들은 모두 넋이 나간 채\n꽁꽁 묶였다. 이제 그들은 내 손안에 있다."
+    },
+    {
+     "dir": "Exit Prospero above.",
+     "ko": "프로스페로, 위에서 사라진다."
+    },
+    {
+     "s": "ALONSO",
+     "en": "O, it is monstrous! monstrous!\nMethought the billows spoke, and told me of it;\nThe winds did sing it to me; and the thunder,\nThat deep and dreadful organ-pipe, pronounc'd\nThe name of Prosper: it did bass my trespass.\nTherefore my son i' th' ooze is bedded; and\nI'll seek him deeper than e'er plummet sounded,\nAnd with him there lie mudded.",
+     "ko": "오, 끔찍하다! 끔찍해!\n파도가 말을 하며 내 죄를 일러 주는 것 같았다.\n바람이 그것을 노래했고, 천둥은\n그 깊고 무서운 오르간 소리로\n프로스페로의 이름을 외쳤다. 낮은 소리로 내 죄를 울려 댔지.\n그래서 내 아들이 바다 밑 진흙에 누워 있는 것이다.\n추를 내려 잰 어떤 깊이보다 더 깊이 내려가 그 애를 찾아,\n그 애와 함께 진흙 속에 눕겠다."
+    },
+    {
+     "dir": "Exit Alonso; Sebastian and Antonio follow, swords drawn.",
+     "ko": "알론소 퇴장. 세바스찬과 안토니오도 칼을 뽑아 든 채 뒤따라 나간다."
+    },
+    {
+     "s": "GONZALO",
+     "en": "All three of them are desperate: their great guilt,\nLike poison given to work a great time after,\nNow 'gins to bite the spirits.",
+     "ko": "세 분 모두 제정신이 아니시다. 그 큰 죄가\n오랜 뒤에야 효력이 나는 독약처럼\n이제야 마음을 물어뜯기 시작한 거야."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "By 'r lakin",
+     "ko": "성모님께 맹세코",
+     "note": "By our Ladykin(우리 작은 성모님을 걸고)을 줄인 옛 맹세 말이다. 'Lady'는 성모 마리아를 가리킨다."
+    },
+    {
+     "en": "Harpy",
+     "ko": "하피",
+     "note": "그리스 신화에서 여자 얼굴에 새의 몸을 한 괴물로, 신의 벌을 대신 집행한다. 『아이네이스』에서 하피가 잔칫상을 더럽히는 장면을 셰익스피어가 가져왔다."
+    },
+    {
+     "en": "The powers, delaying, not forgetting",
+     "ko": "하늘의 힘은 미룰지언정 잊지 않는다",
+     "note": "벌이 늦게 올 수는 있어도 반드시 온다는 뜻. 그래서 구원의 길은 'heart-sorrow(진심 어린 뉘우침)'와 'a clear life(깨끗한 삶)'뿐이라고 말한다."
+    },
+    {
+     "en": "it did bass my trespass",
+     "ko": "낮은 소리로 내 죄를 울려 댔다",
+     "note": "bass는 '낮은 음으로 연주하다'라는 동사로 쓰였다. 천둥을 오르간의 낮은 파이프에 빗대어, 자연이 왕의 죄를 노래하는 듯한 장면을 만든다."
+    },
+    {
+     "en": "deeper than e'er plummet sounded",
+     "ko": "추로 재어 본 어떤 깊이보다 더 깊이",
+     "note": "plummet은 물 깊이를 재는 납추, sound는 '(깊이를) 재다'라는 뜻이다. 5막에서 프로스페로가 같은 표현으로 '책을 가라앉히겠다'고 말해 두 장면이 메아리친다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 1,
+   "place": "Before Prospero's cell.",
+   "place_ko": "프로스페로의 동굴 앞",
+   "summary": "프로스페로는 시련을 견딘 퍼디난드에게 미란다를 아내로 주고, 정령들을 불러 두 사람을 축복하는 가면극을 펼친다. 그러다 캘리번 일당의 음모를 떠올리고 갑자기 공연을 끝내며 “우리는 꿈과 같은 재료로 만들어졌다”고 말한다. 화려한 옷가지에 정신이 팔린 캘리번 일당은 사냥개 정령들에게 쫓겨난다.",
+   "lines": [
+    {
+     "dir": "Enter Prospero, Ferdinand and Miranda.",
+     "ko": "프로스페로, 퍼디난드, 미란다 등장."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "If I have too austerely punish'd you,\nYour compensation makes amends: for I\nHave given you here a third of mine own life,\nOr that for which I live; who once again\nI tender to thy hand: all thy vexations\nWere but my trials of thy love, and thou\nHast strangely stood the test:\nSit, then, and talk with her, she is thine own.\nWhat, Ariel! my industrious servant, Ariel!",
+     "ko": "내가 자네를 너무 엄하게 벌했다면\n이 보상으로 그 빚을 갚겠네. 나는 지금\n내 목숨의 삼분의 일을, 아니\n내가 살아가는 이유를 자네에게 주었으니까. 다시 한번\n이 아이를 자네 손에 맡기네. 자네가 겪은 고생은\n모두 자네 사랑을 시험하려던 것이었고,\n자네는 그 시험을 놀랍도록 잘 견뎌 냈네.\n그럼 앉아서 이야기를 나누게. 이제 자네 사람일세.\n여봐라, 에어리얼! 부지런한 내 종, 에어리얼!"
+    },
+    {
+     "dir": "Enter Ariel.",
+     "ko": "에어리얼 등장."
+    },
+    {
+     "s": "ARIEL",
+     "en": "What would my potent master? here I am.",
+     "ko": "힘센 주인님, 무얼 원하세요? 여기 왔어요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Go bring the rabble,\nO'er whom I give thee power, here to this place.\nfor I must\nBestow upon the eyes of this young couple\nSome vanity of mine art:",
+     "ko": "가서 네게 맡긴 졸개 정령들을\n이리로 데려오너라.\n이 젊은 한 쌍의 눈에\n내 마법으로 잠깐의 볼거리를\n보여 주어야겠다."
+    },
+    {
+     "s": "ARIEL",
+     "en": "Before you can say “Come” and “Go,”\nAnd breathe twice, and cry “so, so,”\nEach one, tripping on his toe,\nWill be here with mop and mow.\nDo you love me, master? no?",
+     "ko": "주인님이 “오너라”, “가거라” 말하기도 전에,\n숨 두 번 쉬고 “됐다, 됐다” 하기도 전에,\n모두가 발끝으로 사뿐사뿐\n얼굴을 찡긋대며 여기 올 거예요.\n주인님, 저를 사랑하세요? 아니에요?"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Dearly, my delicate Ariel.",
+     "ko": "몹시 사랑한다, 나의 날렵한 에어리얼."
+    },
+    {
+     "dir": "Exit Ariel. Soft music. A Masque: spirits enter as Iris, Ceres and Juno.",
+     "ko": "에어리얼 퇴장. 부드러운 음악. 가면극: 정령들이 무지개 여신 이리스, 곡식의 여신 케레스, 신들의 여왕 주노로 분장하고 등장한다."
+    },
+    {
+     "s": "JUNO",
+     "en": "How does my bounteous sister? Go with me\nTo bless this twain, that they may prosperous be,\nAnd honour'd in their issue.",
+     "ko": "너그러운 내 누이여, 잘 지내셨소? 나와 함께\n이 한 쌍을 축복하러 갑시다. 그들이 번성하고\n자손 대대로 영예롭도록."
+    },
+    {
+     "dir": "They sing.",
+     "ko": "둘이 노래한다."
+    },
+    {
+     "s": "JUNO",
+     "en": "Honour, riches, marriage-blessing,\nLong continuance, and increasing,\nHourly joys be still upon you!\nJuno sings her blessings on you.",
+     "ko": "명예와 재물, 혼인의 축복,\n오래도록 이어지고 늘어나기를.\n언제나 시간마다 기쁨이 함께하기를!\n주노가 노래로 그대들을 축복하노라."
+    },
+    {
+     "s": "CERES",
+     "en": "Earth's increase, foison plenty,\nBarns and garners never empty;\nVines with clust'ring bunches growing;\nPlants with goodly burden bowing;\nScarcity and want shall shun you;\nCeres' blessing so is on you.",
+     "ko": "땅의 소출은 넘치고 넘쳐,\n곳간과 광은 빌 날이 없고,\n포도 덩굴엔 송이송이 주렁주렁,\n곡식은 무거운 이삭에 고개 숙이리.\n가난과 모자람은 그대들을 피해 가리니\n케레스의 축복이 이렇게 그대들에게 내리노라."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "Let me live here ever.\nSo rare a wonder'd father and a wise,\nMakes this place Paradise.",
+     "ko": "여기서 영원히 살고 싶습니다.\n이토록 놀랍고 지혜로운 아버님이 계시니\n이곳이 바로 낙원입니다."
+    },
+    {
+     "dir": "Nymphs and Reapers enter and join in a graceful dance; towards the end Prospero starts suddenly, and the spirits heavily vanish.",
+     "ko": "요정들과 추수꾼들이 들어와 우아하게 춤춘다. 춤이 끝나갈 무렵 프로스페로가 갑자기 놀라 일어서고, 정령들은 무겁게 사라진다."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "I had forgot that foul conspiracy\nOf the beast Caliban and his confederates\nAgainst my life: the minute of their plot\nIs almost come.\nWell done! avoid; no more!",
+     "ko": "(방백) 깜빡 잊고 있었구나. 짐승 같은 캘리번과\n그 패거리가 내 목숨을 노리고 꾸민\n더러운 음모를. 그들이 일을 벌일 시각이\n거의 다 되었다.\n(정령들에게) 잘했다! 물러가라, 이제 그만!"
+    },
+    {
+     "s": "FERDINAND",
+     "en": "This is strange: your father's in some passion\nThat works him strongly.",
+     "ko": "이상하군요. 아버님께서 무슨 격한 감정에\n크게 흔들리고 계세요."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "Never till this day\nSaw I him touch'd with anger so distemper'd.",
+     "ko": "오늘까지 아버지가\n저렇게 화가 나서 흔들리시는 건 처음 봐요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "You do look, my son, in a mov'd sort,\nAs if you were dismay'd: be cheerful, sir:\nOur revels now are ended. These our actors,\nAs I foretold you, were all spirits and\nAre melted into air, into thin air:\nAnd, like the baseless fabric of this vision,\nThe cloud-capp'd towers, the gorgeous palaces,\nThe solemn temples, the great globe itself,\nYea, all which it inherit, shall dissolve,\nAnd, like this insubstantial pageant faded,\nLeave not a rack behind. We are such stuff\nAs dreams are made on, and our little life\nIs rounded with a sleep. Sir, I am vex'd:\nBear with my weakness; my old brain is troubled.\nBe not disturb'd with my infirmity.\nIf you be pleas'd, retire into my cell\nAnd there repose: a turn or two I'll walk,\nTo still my beating mind.",
+     "ko": "여보게, 자네 얼굴이 몹시 흔들리는구먼.\n겁에 질린 사람 같아. 기운을 내게.\n이제 우리 잔치는 끝났네. 우리 배우들은\n내가 미리 말했듯 모두 정령이었고\n공기 속으로, 엷은 공기 속으로 녹아 버렸네.\n바탕 없는 이 환상처럼,\n구름에 닿은 탑들도, 화려한 궁전들도,\n장엄한 신전들도, 이 거대한 지구 자체도,\n그래, 그 위에 깃든 모든 것이 녹아 없어져,\n방금 사라진 이 실체 없는 연극처럼\n구름 한 조각 남기지 않으리라. 우리는\n꿈과 같은 재료로 만들어졌고, 우리의 짧은 삶은\n잠으로 둘러싸여 있다네. 여보게, 내가 좀 언짢구먼.\n이 약한 마음을 너그러이 봐 주게. 늙은 머리가 어지러워서 그러네.\n내 허약함에 마음 쓰지 말게.\n괜찮다면 내 동굴에 들어가\n쉬고 있게. 나는 한두 바퀴 걸으며\n뛰는 마음을 가라앉히겠네."
+    },
+    {
+     "s": "BOTH",
+     "en": "We wish your peace.",
+     "ko": "(퍼디난드와 미란다) 마음이 평안해지시기를 빕니다."
+    },
+    {
+     "dir": "Exeunt Ferdinand and Miranda.",
+     "ko": "퍼디난드와 미란다 퇴장."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Come, with a thought. I thank thee, Ariel. Come!",
+     "ko": "생각만큼 빨리 오너라. 고맙다, 에어리얼. 오너라!"
+    },
+    {
+     "dir": "Enter Ariel.",
+     "ko": "에어리얼 등장."
+    },
+    {
+     "s": "ARIEL",
+     "en": "Thy thoughts I cleave to. What's thy pleasure?",
+     "ko": "주인님 생각에 꼭 붙어 있었어요. 무얼 원하세요?"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Spirit,\nWe must prepare to meet with Caliban.\nThe trumpery in my house, go bring it hither\nFor stale to catch these thieves.",
+     "ko": "정령아,\n캘리번을 맞을 채비를 해야겠다.\n내 집에 있는 번쩍이는 잡동사니를 이리 가져오너라.\n이 도둑놈들을 잡을 미끼로 쓰게."
+    },
+    {
+     "s": "ARIEL",
+     "en": "I go, I go.",
+     "ko": "가요, 가요."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "A devil, a born devil, on whose nature\nNurture can never stick; on whom my pains,\nHumanely taken, all, all lost, quite lost;",
+     "ko": "악마야, 타고난 악마. 그 본성에는\n아무리 길러도 가르침이 붙지 않는구나. 사람의 정으로\n애써 들인 내 수고가 모두, 모두 헛되었다, 완전히."
+    },
+    {
+     "dir": "Re-enter Ariel, loaden with glistering apparel, which they hang on a line. Prospero and Ariel remain, invisible. Enter Caliban, Stephano and Trinculo, all wet.",
+     "ko": "에어리얼이 번쩍이는 옷가지를 잔뜩 들고 다시 등장하고, 둘이 그것을 줄에 건다. 프로스페로와 에어리얼은 보이지 않게 남는다. 캘리번, 스테파노, 트린큘로가 흠뻑 젖은 채 등장."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "Pray you, tread softly, that the blind mole may not\nHear a foot fall: we now are near his cell.",
+     "ko": "제발 살금살금 걸어요. 눈먼 두더지도\n발소리를 못 듣게. 이제 그놈 동굴 가까이 왔어요."
+    },
+    {
+     "s": "TRINCULO",
+     "en": "O King Stephano! O peer! O worthy Stephano!\nLook what a wardrobe here is for thee!",
+     "ko": "오, 스테파노 왕이시여! 오, 귀족 나리! 오, 훌륭하신 스테파노!\n여기 당신을 위한 옷장이 있어요, 보세요!"
+    },
+    {
+     "s": "CALIBAN",
+     "en": "Let it alone, thou fool; it is but trash.\nThe dropsy drown this fool! What do you mean\nTo dote thus on such luggage? Let't alone,\nAnd do the murder first.",
+     "ko": "내버려 둬, 이 바보야. 그건 쓰레기일 뿐이야.\n이 바보, 부종에나 걸려 죽어라! 왜 이런\n잡동사니에 넋을 잃는 거예요? 내버려 두고\n살인부터 해치워요."
+    },
+    {
+     "dir": "A noise of hunters heard. Enter divers Spirits, in shape of dogs and hounds, and hunt them about; Prospero and Ariel setting them on.",
+     "ko": "사냥꾼들의 소리. 개와 사냥개 모습을 한 정령들이 들어와 세 사람을 쫓아다니고, 프로스페로와 에어리얼이 개들을 부추긴다."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Hey, Mountain, hey!",
+     "ko": "자, 마운틴, 덤벼라!"
+    },
+    {
+     "s": "ARIEL",
+     "en": "Silver! there it goes, Silver!",
+     "ko": "실버! 저기 간다, 실버!"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Fury, Fury! There, Tyrant, there! hark, hark!",
+     "ko": "퓨리, 퓨리! 저기다, 타이런트, 저기! 쫓아라, 쫓아!"
+    },
+    {
+     "dir": "Caliban, Stephano and Trinculo are driven out.",
+     "ko": "캘리번, 스테파노, 트린큘로가 쫓겨 나간다."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "At this hour\nLies at my mercy all mine enemies.\nShortly shall all my labours end, and thou\nShalt have the air at freedom.",
+     "ko": "지금 이 시각\n내 원수들은 모두 내 손에 달려 있다.\n머지않아 내 모든 수고가 끝나면, 너는\n하늘을 마음껏 누리며 자유로워질 것이다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Our revels now are ended.",
+     "ko": "이제 우리 잔치는 끝났다",
+     "note": "revels는 궁정에서 벌이던 축하 공연이나 여흥이다. 연극이 끝나듯 인생도 끝난다는 뜻으로 읽히며, 셰익스피어가 무대에 건네는 작별 인사로도 자주 해석된다."
+    },
+    {
+     "en": "We are such stuff / As dreams are made on",
+     "ko": "우리는 꿈과 같은 재료로 만들어졌다",
+     "note": "stuff는 '재료', made on은 오늘날의 made of다. 영어에서 가장 많이 인용되는 셰익스피어 구절 가운데 하나다. 영화 「몰타의 매」 마지막 대사 'the stuff that dreams are made of'도 여기서 나왔다."
+    },
+    {
+     "en": "our little life / Is rounded with a sleep",
+     "ko": "우리의 짧은 삶은 잠으로 둘러싸여 있다",
+     "note": "rounded는 '둘러싸인'과 '완성된'의 뜻을 함께 품는다. 태어나기 전과 죽은 뒤가 모두 잠이라는 생각이다."
+    },
+    {
+     "en": "A devil, a born devil, on whose nature / Nurture can never stick",
+     "ko": "본성에 가르침이 붙지 않는 타고난 악마",
+     "note": "nature(타고난 본성)와 nurture(양육, 교육)를 맞세운 표현으로, 오늘날 'nature versus nurture(본성 대 양육)' 논쟁의 원조처럼 인용된다."
+    },
+    {
+     "en": "with a twink / mop and mow",
+     "ko": "눈 깜짝할 새 / 얼굴을 찡긋거리며",
+     "note": "twink는 twinkling(깜박임)과 같은 말로, in the twinkling of an eye(눈 깜짝할 사이)라는 관용구로 남아 있다. mop and mow는 장난스럽게 찡그리는 얼굴."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 1,
+   "place": "Before the cell of Prospero.",
+   "place_ko": "프로스페로의 동굴 앞",
+   "summary": "에어리얼의 말에 마음이 움직인 프로스페로는 복수 대신 용서를 택하고 마법을 버리겠다고 다짐한다. 공작의 옷차림으로 나타난 그는 알론소와 화해하고 동생 안토니오를 용서하며, 체스를 두는 퍼디난드와 미란다를 보여 준다. 캘리번 일당도 돌아오고, 프로스페로는 에어리얼을 자유롭게 놓아준다. 마지막으로 홀로 남은 프로스페로가 관객에게 박수로 자신을 풀어 달라고 청한다.",
+   "lines": [
+    {
+     "dir": "Enter Prospero in his magic robes, and Ariel.",
+     "ko": "프로스페로가 마법 옷을 입고 에어리얼과 함께 등장."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Say, my spirit,\nHow fares the King and 's followers?",
+     "ko": "말해 보거라, 정령아,\n왕과 그 일행은 어떻게 지내느냐?"
+    },
+    {
+     "s": "ARIEL",
+     "en": "Confin'd together\nThe King,\nHis brother, and yours, abide all three distracted,\nbut chiefly\nHim you term'd, sir, “the good old lord, Gonzalo”.\nHis tears run down his beard, like winter's drops\nFrom eaves of reeds; your charm so strongly works 'em,\nThat if you now beheld them, your affections\nWould become tender.",
+     "ko": "모두 한데 갇혀 있어요.\n왕과\n그 동생과 주인님의 동생, 세 사람은 넋이 나가 있고요.\n그중에서도\n주인님이 “착한 노인 곤살로”라고 부르신 그분은\n갈대 처마에서 떨어지는 겨울 빗방울처럼\n수염을 타고 눈물이 흘러내려요. 주인님 마법이 워낙 세게 듣고 있어서,\n지금 그들을 보시면\n주인님 마음도 누그러지실 거예요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Dost thou think so, spirit?",
+     "ko": "그렇게 생각하느냐, 정령아?"
+    },
+    {
+     "s": "ARIEL",
+     "en": "Mine would, sir, were I human.",
+     "ko": "제가 사람이라면 제 마음은 그럴 거예요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "And mine shall.\nHast thou, which art but air, a touch, a feeling\nOf their afflictions, and shall not myself,\nOne of their kind, that relish all as sharply\nPassion as they, be kindlier mov'd than thou art?\nThough with their high wrongs I am struck to th' quick,\nYet with my nobler reason 'gainst my fury\nDo I take part: the rarer action is\nIn virtue than in vengeance: they being penitent,\nThe sole drift of my purpose doth extend\nNot a frown further. Go release them, Ariel.",
+     "ko": "내 마음도 그럴 것이다.\n공기에 지나지 않는 너도 그들의 괴로움을\n느끼고 마음이 움직이는데, 그들과 같은 사람이고\n그들만큼 날카롭게 고통을 맛보는 내가\n너보다 더 따뜻하게 움직이지 않겠느냐?\n그들이 저지른 큰 잘못에 뼛속까지 아팠지만,\n나는 분노를 누르고\n더 고귀한 이성의 편에 서겠다. 복수보다\n덕을 행하는 것이 더 귀한 일이다. 그들이 뉘우치고 있으니\n내 뜻은 거기서 그친다.\n눈살 한 번 더 찌푸리지 않겠다. 가서 그들을 풀어 주어라, 에어리얼."
+    },
+    {
+     "s": "ARIEL",
+     "en": "I'll fetch them, sir.",
+     "ko": "데려올게요, 주인님."
+    },
+    {
+     "dir": "Exit Ariel.",
+     "ko": "에어리얼 퇴장."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Ye elves of hills, brooks, standing lakes, and groves;\nAnd ye that on the sands with printless foot\nDo chase the ebbing Neptune, and do fly him\nWhen he comes back;\nby whose aid,\nWeak masters though ye be, I have bedimm'd\nThe noontide sun, call'd forth the mutinous winds,\nAnd 'twixt the green sea and the azur'd vault\nSet roaring war: to the dread rattling thunder\nHave I given fire, and rifted Jove's stout oak\nWith his own bolt;\nBut this rough magic\nI here abjure;\nI'll break my staff,\nBury it certain fathoms in the earth,\nAnd deeper than did ever plummet sound\nI'll drown my book.",
+     "ko": "언덕과 시내와 고인 호수와 숲의 요정들아,\n발자국 하나 남기지 않고 모래 위를 달리며\n밀려 나가는 바다의 신 넵튠을 쫓다가\n그가 돌아오면 달아나는 너희들아,\n너희의 도움으로,\n비록 힘 약한 일꾼들이지만, 나는\n한낮의 해를 흐리게 하고 반역하는 바람을 불러내어\n푸른 바다와 하늘빛 궁창 사이에\n우렁찬 전쟁을 일으켰다. 무섭게 울리는 천둥에\n불을 붙였고, 제우스의 단단한 참나무를\n그 자신의 벼락으로 쪼갰다.\n그러나 이 거친 마법을\n이제 나는 버리겠다.\n지팡이를 꺾어\n땅속 몇 길 아래 묻고,\n추로 재어 본 어떤 깊이보다 더 깊이\n내 책을 바다에 가라앉히겠다."
+    },
+    {
+     "dir": "Solemn music. Re-enter Ariel; after him Alonso, Sebastian and Antonio with frantic gestures, attended by Gonzalo. They enter the circle Prospero has made, and stand charmed.",
+     "ko": "장엄한 음악. 에어리얼이 다시 등장하고, 그 뒤로 알론소, 세바스찬, 안토니오가 미친 듯한 몸짓으로, 곤살로가 그들을 돌보며 들어온다. 모두 프로스페로가 그려 놓은 원 안에 들어가 마법에 걸린 채 멈춰 선다."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Holy Gonzalo, honourable man,\nMine eyes, e'en sociable to the show of thine,\nFall fellowly drops.\nMost cruelly\nDidst thou, Alonso, use me and my daughter:\nYou, brother mine, that entertain'd ambition,\nExpell'd remorse and nature, who, with Sebastian,—\nWhose inward pinches therefore are most strong,\nWould here have kill'd your King; I do forgive thee,\nUnnatural though thou art.\nAriel,\nFetch me the hat and rapier in my cell.\nI will discase me, and myself present\nAs I was sometime Milan.",
+     "ko": "거룩한 곤살로, 명예로운 사람이여,\n그대의 눈물을 보니 내 눈도 함께\n벗처럼 눈물을 흘리는구려.\n알론소, 그대는 나와 내 딸을\n참으로 잔인하게 대했지.\n내 동생이라는 너, 야심을 품고\n양심도 핏줄의 정도 내쫓은 너는 세바스찬과 함께—\n그래서 세바스찬의 속은 더욱 쓰라리겠지만—\n여기서 너의 왕을 죽이려 했다. 그래도 나는 너를 용서한다,\n사람의 도리를 저버린 너이지만.\n에어리얼,\n내 동굴에서 모자와 칼을 가져오너라.\n이 옷을 벗고, 예전의 밀라노 공작\n모습으로 나서겠다."
+    },
+    {
+     "dir": "Ariel goes and re-enters, singing, and helps to attire Prospero.",
+     "ko": "에어리얼이 나갔다가 노래하며 돌아와 프로스페로의 옷차림을 돕는다."
+    },
+    {
+     "s": "ARIEL",
+     "en": "Where the bee sucks, there suck I:\nIn a cowslip's bell I lie;\nThere I couch when owls do cry.\nOn the bat's back I do fly\nAfter summer merrily.\nMerrily, merrily shall I live now\nUnder the blossom that hangs on the bough.",
+     "ko": "(노래) 꿀벌이 꿀을 빠는 곳에서 나도 꿀을 빨고,\n앵초꽃 종 안에 누워 쉬네.\n올빼미 울 때면 거기 웅크려 자고,\n박쥐 등에 올라타\n여름을 따라 즐겁게 날아가네.\n즐겁게, 즐겁게 이제 나는 살리라,\n가지에 매달린 꽃송이 아래서."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Why, that's my dainty Ariel! I shall miss thee;\nBut yet thou shalt have freedom; so, so, so.",
+     "ko": "옳지, 그래야 귀여운 내 에어리얼이지! 네가 그리울 거다.\n그래도 너는 자유를 얻을 것이다. 그래, 그래, 됐다."
+    },
+    {
+     "dir": "Prospero, now attired as Duke of Milan, turns to Alonso.",
+     "ko": "밀라노 공작의 옷차림을 갖춘 프로스페로가 알론소에게 돌아선다."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Behold, sir King,\nThe wronged Duke of Milan, Prospero.\nFor more assurance that a living prince\nDoes now speak to thee, I embrace thy body;",
+     "ko": "보시오, 왕이여,\n억울하게 쫓겨난 밀라노 공작 프로스페로를.\n살아 있는 군주가 지금 그대에게 말하고 있다는 것을\n확실히 보여 주려고 그대를 끌어안겠소."
+    },
+    {
+     "s": "ALONSO",
+     "en": "Whe'er thou be'st he or no,\nthy pulse\nBeats, as of flesh and blood;\nThy dukedom I resign, and do entreat\nThou pardon me my wrongs. But how should Prospero\nBe living and be here?",
+     "ko": "그대가 그 사람이든 아니든,\n그대의 맥박은\n살과 피를 지닌 사람처럼 뛰는구려.\n그대의 공국을 돌려드리겠소. 그리고 부탁하건대\n내 잘못을 용서해 주시오. 그런데 어떻게 프로스페로가\n살아서 여기 있단 말이오?"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "For you, most wicked sir, whom to call brother\nWould even infect my mouth, I do forgive\nThy rankest fault, all of them; and require\nMy dukedom of thee, which perforce I know\nThou must restore.\nMy dukedom since you have given me again,\nI will requite you with as good a thing;\nAt least bring forth a wonder, to content ye\nAs much as me my dukedom.",
+     "ko": "(안토니오에게) 그리고 너, 동생이라 부르기만 해도\n내 입이 더러워질 만큼 사악한 자여, 나는 너의\n지독한 죄를, 그 모든 죄를 용서한다. 그리고\n내 공국을 돌려 달라고 요구한다.\n너는 어쩔 수 없이 돌려주어야 할 것이다.\n(알론소에게) 그대가 내 공국을 돌려주었으니\n나도 그만큼 좋은 것으로 갚아 드리겠소.\n적어도 놀라운 것 하나를 보여 드리겠소.\n내 공국이 나를 기쁘게 한 만큼 그대를 기쁘게 할 것을."
+    },
+    {
+     "dir": "Here Prospero discovers Ferdinand and Miranda playing at chess.",
+     "ko": "프로스페로가 장막을 걷자, 체스를 두는 퍼디난드와 미란다가 보인다."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "Sweet lord, you play me false.",
+     "ko": "다정한 왕자님, 속임수를 쓰시는군요."
+    },
+    {
+     "s": "FERDINAND",
+     "en": "No, my dearest love,\nI would not for the world.",
+     "ko": "아니오, 사랑하는 이여,\n온 세상을 준대도 그러지 않을 거예요."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "Yes, for a score of kingdoms you should wrangle,\nAnd I would call it fair play.",
+     "ko": "아니요, 왕국 스무 개를 걸고 다투신대도\n저는 공정한 경기라고 할 거예요."
+    },
+    {
+     "s": "ALONSO",
+     "en": "If this prove\nA vision of the island, one dear son\nShall I twice lose.",
+     "ko": "이것이 이 섬이 보여 주는\n환영이라면, 나는 사랑하는 아들을\n두 번 잃는 셈이구나."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "A most high miracle!",
+     "ko": "참으로 놀라운 기적이다!"
+    },
+    {
+     "s": "FERDINAND",
+     "en": "Though the seas threaten, they are merciful.\nI have curs'd them without cause.",
+     "ko": "바다는 사납게 위협해도 자비로웠구나.\n괜히 바다를 저주했어."
+    },
+    {
+     "dir": "Kneels to Alonso.",
+     "ko": "알론소 앞에 무릎 꿇는다."
+    },
+    {
+     "s": "ALONSO",
+     "en": "Now all the blessings\nOf a glad father compass thee about!\nArise, and say how thou cam'st here.",
+     "ko": "기뻐하는 아비의\n모든 축복이 너를 감싸기를!\n일어나서 어떻게 여기 왔는지 말해 보아라."
+    },
+    {
+     "s": "MIRANDA",
+     "en": "O, wonder!\nHow many goodly creatures are there here!\nHow beauteous mankind is! O brave new world\nThat has such people in 't!",
+     "ko": "오, 놀라워라!\n여기 멋진 사람들이 얼마나 많은지!\n사람은 얼마나 아름다운지! 오, 멋진 신세계,\n이런 사람들이 사는 세상이라니!"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "'Tis new to thee.",
+     "ko": "네게는 새롭겠지."
+    },
+    {
+     "s": "ALONSO",
+     "en": "What is this maid, with whom thou wast at play?",
+     "ko": "너와 체스를 두던 이 처녀는 누구냐?"
+    },
+    {
+     "s": "FERDINAND",
+     "en": "Sir, she is mortal;\nBut by immortal Providence she's mine.",
+     "ko": "아버님, 이 사람은 인간입니다.\n하지만 영원한 하늘의 섭리로 제 사람이 되었습니다."
+    },
+    {
+     "s": "ALONSO",
+     "en": "I am hers:\nBut, O, how oddly will it sound that I\nMust ask my child forgiveness!",
+     "ko": "나도 이 아이의 아비가 되겠다.\n그런데, 아, 내가 내 자식에게\n용서를 빌어야 하다니, 얼마나 이상하게 들리겠느냐!"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "There, sir, stop:\nLet us not burden our remembrances with\nA heaviness that's gone.",
+     "ko": "거기까지만 하시오.\n이미 지나간 무거운 일로\n우리 기억에 짐을 지우지 맙시다."
+    },
+    {
+     "s": "GONZALO",
+     "en": "O, rejoice\nBeyond a common joy,\nin one voyage\nDid Claribel her husband find at Tunis,\nAnd Ferdinand, her brother, found a wife\nWhere he himself was lost; Prospero his dukedom\nIn a poor isle; and all of us ourselves,\nWhen no man was his own.",
+     "ko": "오, 기뻐하라,\n여느 기쁨보다 더 크게!\n단 한 번의 항해에서\n클라리벨 공주는 튀니스에서 남편을 찾았고,\n그 오라버니 퍼디난드 왕자는 자신을 잃은 곳에서\n아내를 찾았으며, 프로스페로 공은 초라한 섬에서\n공국을 되찾았고, 우리 모두는\n제정신이 아니던 때에 우리 자신을 되찾았도다."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Set Caliban and his companions free;\nUntie the spell.",
+     "ko": "(에어리얼에게 방백) 캘리번과 그 패거리를 풀어 주어라.\n마법을 풀어라."
+    },
+    {
+     "dir": "Exit Ariel. Re-enter Ariel, driving in Caliban, Stephano and Trinculo in their stolen apparel.",
+     "ko": "에어리얼 퇴장. 에어리얼이 훔친 옷을 입은 캘리번, 스테파노, 트린큘로를 몰고 다시 등장."
+    },
+    {
+     "s": "STEPHANO",
+     "en": "Coragio! bully-monster, coragio!",
+     "ko": "힘내라! 씩씩한 괴물아, 힘내!"
+    },
+    {
+     "s": "CALIBAN",
+     "en": "O Setebos, these be brave spirits indeed.\nHow fine my master is! I am afraid\nHe will chastise me.",
+     "ko": "오, 세테보스여, 정말 멋진 정령들이구나.\n우리 주인님 차림 좀 봐, 얼마나 멋진지! 무서워,\n날 혼낼 거야."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "These three have robb'd me; and this demi-devil,\nFor he's a bastard one, had plotted with them\nTo take my life. Two of these fellows you\nMust know and own; this thing of darkness I\nAcknowledge mine.",
+     "ko": "이 셋은 내 물건을 훔쳤소. 그리고 이 반쪽 악마는—\n악마의 사생아니까—이놈들과 짜고\n내 목숨을 노렸소. 이 둘은 당신들이\n알아보고 거두어야 할 자들이고, 이 어둠의 존재는\n내 것이라고 인정하겠소."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "I shall be pinch'd to death.",
+     "ko": "꼬집혀 죽게 생겼네."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Go, sirrah, to my cell;\nTake with you your companions. As you look\nTo have my pardon, trim it handsomely.",
+     "ko": "(캘리번에게) 이놈아, 내 동굴로 가거라.\n네 패거리도 데려가고. 내 용서를 받고 싶거든\n동굴을 말끔히 치워 놓아라."
+    },
+    {
+     "s": "CALIBAN",
+     "en": "Ay, that I will; and I'll be wise hereafter,\nAnd seek for grace. What a thrice-double ass\nWas I, to take this drunkard for a god,\nAnd worship this dull fool!",
+     "ko": "네, 그럴게요. 이제부터는 슬기롭게 굴고\n은혜를 구하겠어요. 이 술주정뱅이를 신으로 알고\n이 멍청한 바보를 섬기다니,\n난 세 배로 곱절 바보였어!"
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Go to; away!",
+     "ko": "어서, 가거라!"
+    },
+    {
+     "dir": "Exeunt Caliban, Stephano and Trinculo.",
+     "ko": "캘리번, 스테파노, 트린큘로 퇴장."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Sir, I invite your Highness and your train\nTo my poor cell, where you shall take your rest\nFor this one night;\nand in the morn\nI'll bring you to your ship, and so to Naples,\nWhere I have hope to see the nuptial\nOf these our dear-belov'd solemnized;\nAnd thence retire me to my Milan, where\nEvery third thought shall be my grave.",
+     "ko": "전하와 일행을\n내 초라한 동굴로 모시겠소. 오늘 하룻밤\n거기서 쉬시오.\n그리고 아침이 되면\n배로, 그리고 나폴리로 모셔 드리겠소.\n거기서 사랑하는 이 두 사람의 혼례가\n엄숙히 치러지는 것을 보고 싶소.\n그다음엔 내 밀라노로 물러가\n세 번 생각할 때마다 한 번은 내 무덤을 생각하며 살겠소."
+    },
+    {
+     "s": "ALONSO",
+     "en": "I long\nTo hear the story of your life, which must\nTake the ear strangely.",
+     "ko": "그대가 살아온 이야기를\n어서 듣고 싶소. 분명\n귀를 신기하게 사로잡을 이야기겠지요."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "I'll deliver all;\nAnd promise you calm seas, auspicious gales,\nAnd sail so expeditious that shall catch\nYour royal fleet far off.\nMy Ariel, chick,\nThat is thy charge: then to the elements\nBe free, and fare thou well! Please you, draw near.",
+     "ko": "모두 들려드리겠소.\n그리고 잔잔한 바다와 순풍을 약속하겠소.\n배가 하도 빨라서 멀리 떠난\n전하의 함대를 따라잡을 거요.\n(에어리얼에게 방백) 나의 에어리얼, 귀여운 것,\n그게 네 마지막 일이다. 그런 다음엔 바람과 하늘로\n자유롭게 가거라. 잘 가거라! (모두에게) 자, 안으로 드시지요."
+    },
+    {
+     "dir": "Exeunt all but Prospero. EPILOGUE. Prospero comes forward alone.",
+     "ko": "프로스페로만 남고 모두 퇴장. 에필로그. 프로스페로가 홀로 앞으로 나온다."
+    },
+    {
+     "s": "PROSPERO",
+     "en": "Now my charms are all o'erthrown,\nAnd what strength I have's mine own,\nWhich is most faint. Now 'tis true,\nI must be here confin'd by you,\nOr sent to Naples. Let me not,\nSince I have my dukedom got,\nAnd pardon'd the deceiver, dwell\nIn this bare island by your spell,\nBut release me from my bands\nWith the help of your good hands.\nGentle breath of yours my sails\nMust fill, or else my project fails,\nWhich was to please. Now I want\nSpirits to enforce, art to enchant;\nAnd my ending is despair,\nUnless I be reliev'd by prayer,\nWhich pierces so that it assaults\nMercy itself, and frees all faults.\nAs you from crimes would pardon'd be,\nLet your indulgence set me free.",
+     "ko": "이제 내 마법은 모두 사라지고\n남은 힘은 오직 내 것뿐,\n그마저 아주 약하구나. 이제 정말로\n나는 여러분 손에 이곳에 갇히든지,\n나폴리로 보내지든지 하겠지요. 공국도 되찾았고\n나를 속인 자도 용서했으니,\n부디 여러분의 주문으로\n이 헐벗은 섬에 나를 묶어 두지 마시고,\n여러분의 고운 손길로\n이 굴레에서 나를 풀어 주세요.\n여러분의 따뜻한 숨결이 내 돛을\n채워 주지 않으면, 내 계획은 실패합니다.\n여러분을 기쁘게 하려던 계획이지요. 이제 내게는\n부릴 정령도, 홀릴 마법도 없으니,\n내 끝은 절망뿐입니다.\n기도가 나를 구해 주지 않는다면요.\n그 기도는 자비 자체에까지 사무쳐\n모든 허물을 풀어 줍니다.\n여러분이 죄를 용서받고 싶은 것처럼,\n너그러운 박수로 나를 자유롭게 해 주세요."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "the rarer action is / In virtue than in vengeance",
+     "ko": "복수보다 덕을 행하는 것이 더 귀한 일이다",
+     "note": "rare는 '드문'과 '값진'을 함께 뜻한다. 복수극처럼 시작한 이야기가 용서로 방향을 트는, 이 작품의 핵심 대사다."
+    },
+    {
+     "en": "Ye elves of hills, brooks, standing lakes, and groves",
+     "ko": "언덕과 시내와 고인 호수와 숲의 요정들아",
+     "note": "ye는 '너희'를 부르는 옛 복수 2인칭이다. 오비디우스 『변신 이야기』 속 마녀 메데이아의 주문을 본뜬 대사로, 마법을 버리기 직전 그 힘을 마지막으로 되새긴다."
+    },
+    {
+     "en": "I'll break my staff ... I'll drown my book.",
+     "ko": "지팡이를 꺾고 책을 바다에 가라앉히겠다",
+     "note": "프로스페로가 마법을 버리는 장면은 흔히 셰익스피어가 극작에서 은퇴하는 고별사로 읽힌다. 3막에서 알론소가 아들을 찾아 'deeper than e'er plummet sounded'라고 한 말과 짝을 이룬다."
+    },
+    {
+     "en": "O brave new world / That has such people in 't!",
+     "ko": "오, 멋진 신세계, 이런 사람들이 사는 세상이라니!",
+     "note": "brave는 여기서 '용감한'이 아니라 '멋진, 훌륭한'이다. 미란다는 악당까지 섞인 사람들을 보고 감탄하는데, 프로스페로는 ''Tis new to thee(네게는 새롭겠지)'라고 짧게 받는다. 올더스 헉슬리의 소설 제목 『멋진 신세계』가 여기서 나왔다."
+    },
+    {
+     "en": "this thing of darkness I / Acknowledge mine",
+     "ko": "이 어둠의 존재는 내 것이라 인정하겠다",
+     "note": "캘리번을 자기 책임으로 받아들이는 말이자, 자기 안의 어두운 면을 인정하는 말로도 읽힌다. 이어 캘리번도 'seek for grace(은혜를 구하겠다)'고 답한다."
+    },
+    {
+     "en": "As you from crimes would pardon'd be, / Let your indulgence set me free.",
+     "ko": "여러분이 죄를 용서받고 싶은 것처럼, 너그러운 박수로 나를 풀어 주세요",
+     "note": "에필로그는 무대 관습대로 관객에게 박수(your good hands)와 환호(gentle breath)를 청하는 인사다. 마법사가 관객의 '주문'에 묶였다는 재치 있는 뒤집기로 극을 끝낸다."
+    }
+   ]
+  }
+ ]
+}

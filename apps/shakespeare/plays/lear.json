@@ -1,0 +1,2322 @@
+{
+ "id": "lear",
+ "title": "King Lear",
+ "ko": "리어 왕",
+ "genre": "비극",
+ "year": "1606년 무렵",
+ "source": "pg1532",
+ "about": "늙은 왕 리어는 나라를 세 딸에게 나누어 주면서 누가 자신을 가장 사랑하는지 말로 겨루게 한다. 달콤한 말을 한 두 언니는 땅을 얻고, '아무것도 드릴 말이 없다'고 한 막내 코딜리아는 쫓겨난다. 같은 때 글로스터 백작도 서자 에드먼드의 꾀에 넘어가 착한 아들 에드거를 내쫓는다. 권력을 잃은 리어는 폭풍 치는 황야에서 미쳐 가며, 그 밑바닥에서야 비로소 가난한 이들과 인간의 참모습을 '보게' 된다. 이 각색본은 두 아버지와 자식들의 이야기를 함께 따라가며 '불어라, 바람아', '필요를 따지지 마라', '나는 죄를 지은 것보다 더 많이 죄를 당한 사람', '때가 무르익는 것이 전부' 같은 유명한 대사를 모두 살리고, 부수적인 인물과 장면은 짧은 해설로 이었다.",
+ "staging": "말하는 배역은 14명이며, 프랑스 왕과 리어의 하인(3막 7장)이나 오즈월드와 콘월처럼 겹치지 않는 배역을 한 사람이 맡으면 10~11명으로도 공연할 수 있다. 무대는 텅 빈 공간에 의자 하나와 천 몇 장이면 충분하고, 폭풍은 조명과 북·철판 소리로, 글로스터가 눈을 잃는 장면은 조명을 끄거나 등을 돌린 연기로 처리하면 좋다. 시간은 1막 약 24분, 2막 8분, 3막 12분, 4막 12분, 5막 9분 정도로 잡으면 된다.",
+ "cast": [
+  {
+   "name": "LEAR",
+   "ko": "리어",
+   "desc": "브리튼의 늙은 왕"
+  },
+  {
+   "name": "GONERIL",
+   "ko": "고너릴",
+   "desc": "리어의 맏딸, 올버니 공작의 아내"
+  },
+  {
+   "name": "REGAN",
+   "ko": "리건",
+   "desc": "리어의 둘째 딸, 콘월 공작의 아내"
+  },
+  {
+   "name": "CORDELIA",
+   "ko": "코딜리아",
+   "desc": "리어의 막내딸, 뒤에 프랑스 왕비"
+  },
+  {
+   "name": "ALBANY",
+   "ko": "올버니 공작",
+   "desc": "고너릴의 남편, 온화하고 바른 사람"
+  },
+  {
+   "name": "CORNWALL",
+   "ko": "콘월 공작",
+   "desc": "리건의 남편, 잔인한 사람"
+  },
+  {
+   "name": "FRANCE",
+   "ko": "프랑스 왕",
+   "desc": "코딜리아에게 구혼하는 왕"
+  },
+  {
+   "name": "GLOUCESTER",
+   "ko": "글로스터 백작",
+   "desc": "리어를 섬기는 늙은 귀족, 에드거와 에드먼드의 아버지"
+  },
+  {
+   "name": "EDGAR",
+   "ko": "에드거",
+   "desc": "글로스터의 적자, 뒤에 미친 거지 '불쌍한 톰'으로 변장"
+  },
+  {
+   "name": "EDMUND",
+   "ko": "에드먼드",
+   "desc": "글로스터의 서자, 야심 많은 악당"
+  },
+  {
+   "name": "KENT",
+   "ko": "켄트 백작",
+   "desc": "리어의 충신, 추방된 뒤 변장하고 왕을 섬김"
+  },
+  {
+   "name": "FOOL",
+   "ko": "광대",
+   "desc": "리어의 어릿광대, 우스갯소리로 진실을 말함"
+  },
+  {
+   "name": "OSWALD",
+   "ko": "오즈월드",
+   "desc": "고너릴의 집사"
+  },
+  {
+   "name": "SERVANT",
+   "ko": "하인",
+   "desc": "콘월의 하인, 글로스터를 지키려다 죽음"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "A Room of State in King Lear’s Palace.",
+   "place_ko": "리어 왕의 궁전, 어전",
+   "summary": "늙은 리어 왕이 나라를 세 딸에게 나누어 주며 사랑을 말로 다투게 한다. 꾸밈말을 거부한 막내 코딜리아는 몫을 잃고 쫓겨나며, 바른말을 한 켄트 백작도 추방된다.",
+   "lines": [
+    {
+     "nar": "Old King Lear has gathered his court. He means to give away his kingdom to his three daughters while he still lives.",
+     "ko": "늙은 리어 왕이 신하들을 불러 모았다. 살아 있는 동안 나라를 세 딸에게 넘겨주려는 것이다."
+    },
+    {
+     "dir": "Sennet. Enter Lear, Cornwall, Albany, Goneril, Regan, Cordelia, Kent, Gloucester and Attendants.",
+     "ko": "나팔 소리. 리어, 콘월, 올버니, 고너릴, 리건, 코딜리아, 켄트, 글로스터와 시종들 등장."
+    },
+    {
+     "s": "LEAR",
+     "en": "Meantime we shall express our darker purpose.\nGive me the map there. Know that we have divided\nIn three our kingdom: and ’tis our fast intent\nTo shake all cares and business from our age;\nConferring them on younger strengths, while we\nUnburden’d crawl toward death.\nTell me, my daughters,—\nSince now we will divest us both of rule,\nInterest of territory, cares of state,—\nWhich of you shall we say doth love us most?\nThat we our largest bounty may extend\nWhere nature doth with merit challenge.—Goneril,\nOur eldest born, speak first.",
+     "ko": "이제 짐의 숨은 뜻을 밝히겠다.\n거기 지도를 다오. 알아 두라, 짐은 이 나라를\n셋으로 나누었다. 굳게 마음먹은 바는\n늙은 몸에서 모든 근심과 나랏일을 털어 내어\n젊은 힘에 맡기고, 짐은\n홀가분히 죽음을 향해 기어가려는 것이다.\n말해 보아라, 딸들아—\n이제 짐은 통치권도,\n영토의 권리도, 나랏일의 근심도 모두 벗어 놓을 터이니—\n너희 가운데 누가 짐을 가장 사랑한다 하겠느냐?\n효심과 공덕이 함께 마땅한 자리에\n짐의 은혜를 가장 크게 베풀고자 한다.—고너릴,\n맏이인 네가 먼저 말하여라."
+    },
+    {
+     "s": "GONERIL",
+     "en": "Sir, I love you more than word can wield the matter;\nDearer than eyesight, space, and liberty;\nBeyond what can be valu’d, rich or rare;\nNo less than life, with grace, health, beauty, honour;\nAs much as child e’er lov’d, or father found;\nA love that makes breath poor and speech unable;\nBeyond all manner of so much I love you.",
+     "ko": "아버님, 저는 말로는 다 담을 수 없을 만큼 아버님을 사랑합니다.\n눈빛보다, 하늘과 땅보다, 자유보다 더 귀하게,\n값을 매길 수 있는 그 어떤 귀하고 드문 것보다 더,\n은총과 건강과 아름다움과 명예를 갖춘 목숨 못지않게,\n자식이 일찍이 사랑하고 아비가 받아 본 만큼 사랑합니다.\n숨결을 가난하게 하고 말을 무력하게 만드는 사랑,\n그 모든 비유를 넘어서 저는 아버님을 사랑합니다."
+    },
+    {
+     "dir": "Cordelia speaks aside.",
+     "ko": "코딜리아, 방백."
+    },
+    {
+     "s": "CORDELIA",
+     "en": "What shall Cordelia speak? Love, and be silent.",
+     "ko": "코딜리아는 뭐라고 하지? 사랑하되, 말없이 있자."
+    },
+    {
+     "s": "LEAR",
+     "en": "Of all these bounds, even from this line to this,\nWith shadowy forests and with champains rich’d,\nWith plenteous rivers and wide-skirted meads,\nWe make thee lady: to thine and Albany’s issue\nBe this perpetual.—What says our second daughter,\nOur dearest Regan, wife of Cornwall? Speak.",
+     "ko": "이 선에서 이 선까지 이 모든 경계 안의 땅,\n그늘진 숲과 기름진 들판,\n넉넉한 강과 넓게 펼쳐진 풀밭의\n주인으로 너를 삼는다. 너와 올버니의 자손에게\n영원히 물려주거라.—둘째 딸은 뭐라 하겠느냐?\n사랑하는 리건, 콘월의 아내여, 말해 보아라."
+    },
+    {
+     "s": "REGAN",
+     "en": "Sir, I am made of the self mettle as my sister,\nAnd prize me at her worth. In my true heart\nI find she names my very deed of love;\nOnly she comes too short, that I profess\nMyself an enemy to all other joys\nWhich the most precious square of sense possesses,\nAnd find I am alone felicitate\nIn your dear highness’ love.",
+     "ko": "아버님, 저도 언니와 같은 쇠붙이로 빚어졌으니\n제 값어치도 언니와 같다고 여겨 주십시오. 진실한 제 마음으로 보건대\n언니는 제 사랑을 그대로 말해 주었습니다.\n다만 언니의 말은 모자랍니다. 저는\n가장 귀한 감각이 누리는 다른 모든 기쁨을\n원수로 여기며,\n오직 아버님의 크신 사랑 안에서만\n행복을 찾는다고 고백합니다."
+    },
+    {
+     "s": "CORDELIA",
+     "en": "Then poor Cordelia,\nAnd yet not so; since, I am sure, my love’s\nMore ponderous than my tongue.",
+     "ko": "그러면 가엾은 코딜리아.\n하지만 그렇지 않아. 분명 내 사랑은\n내 혀보다 더 무거우니까."
+    },
+    {
+     "s": "LEAR",
+     "en": "Now, our joy,\nAlthough the last and least; to whose young love\nThe vines of France and milk of Burgundy\nStrive to be interess’d; what can you say to draw\nA third more opulent than your sisters? Speak.",
+     "ko": "자, 우리의 기쁨아,\n막내요 가장 어린 너, 네 젊은 사랑을 얻으려고\n프랑스의 포도밭과 버건디의 젖줄이\n다투고 있구나. 언니들보다 더 기름진 삼분의 일을\n얻으려면 무슨 말을 하겠느냐? 말해 보아라."
+    },
+    {
+     "s": "CORDELIA",
+     "en": "Nothing, my lord.",
+     "ko": "아무것도 없습니다, 아버님."
+    },
+    {
+     "s": "LEAR",
+     "en": "Nothing?",
+     "ko": "아무것도?"
+    },
+    {
+     "s": "CORDELIA",
+     "en": "Nothing.",
+     "ko": "아무것도요."
+    },
+    {
+     "s": "LEAR",
+     "en": "Nothing will come of nothing: speak again.",
+     "ko": "없는 데서는 아무것도 나오지 않는다. 다시 말해 보아라."
+    },
+    {
+     "s": "CORDELIA",
+     "en": "Unhappy that I am, I cannot heave\nMy heart into my mouth: I love your majesty\nAccording to my bond; no more nor less.",
+     "ko": "불행하게도 저는 제 마음을\n입까지 끌어올리지 못합니다. 저는 전하를\n자식 된 도리만큼 사랑합니다. 그보다 더하지도 덜하지도 않게."
+    },
+    {
+     "s": "LEAR",
+     "en": "How, how, Cordelia? Mend your speech a little,\nLest you may mar your fortunes.",
+     "ko": "뭐라고, 코딜리아? 말을 좀 고쳐라.\n네 앞날을 망치지 않으려거든."
+    },
+    {
+     "s": "CORDELIA",
+     "en": "Good my lord,\nYou have begot me, bred me, lov’d me: I\nReturn those duties back as are right fit,\nObey you, love you, and most honour you.\nWhy have my sisters husbands if they say\nThey love you all? Haply, when I shall wed,\nThat lord whose hand must take my plight shall carry\nHalf my love with him, half my care and duty:\nSure I shall never marry like my sisters,\nTo love my father all.",
+     "ko": "아버님,\n아버님은 저를 낳으시고, 기르시고, 사랑해 주셨습니다. 저는\n마땅히 그 은혜에 보답하여\n아버님께 순종하고, 아버님을 사랑하고, 무엇보다 공경합니다.\n언니들이 오직 아버님만 사랑한다면\n무엇 하러 남편을 두었겠습니까? 제가 혼인하게 되면\n제 맹세를 받아 줄 그분이\n제 사랑의 반과 제 보살핌과 도리의 반을 가져가겠지요.\n저는 결코 언니들처럼 혼인하여\n아버님만 사랑하지는 않겠습니다."
+    },
+    {
+     "s": "LEAR",
+     "en": "But goes thy heart with this?",
+     "ko": "그게 진정 네 마음이냐?"
+    },
+    {
+     "s": "CORDELIA",
+     "en": "Ay, my good lord.",
+     "ko": "네, 아버님."
+    },
+    {
+     "s": "LEAR",
+     "en": "So young, and so untender?",
+     "ko": "그토록 어린 것이 그토록 매정하단 말이냐?"
+    },
+    {
+     "s": "CORDELIA",
+     "en": "So young, my lord, and true.",
+     "ko": "어리지만, 아버님, 진실합니다."
+    },
+    {
+     "s": "LEAR",
+     "en": "Let it be so, thy truth then be thy dower:\nFor, by the sacred radiance of the sun,\nThe mysteries of Hecate and the night;\nBy all the operation of the orbs,\nFrom whom we do exist and cease to be;\nHere I disclaim all my paternal care,\nPropinquity and property of blood,\nAnd as a stranger to my heart and me\nHold thee from this for ever.",
+     "ko": "좋다, 그럼 그 진실을 네 지참금으로 삼아라.\n거룩히 빛나는 태양을 두고,\n헤카테의 비밀과 밤을 두고,\n우리를 살게도 하고 죽게도 하는\n모든 별들의 운행을 두고 맹세하노니,\n이제 짐은 아비로서의 모든 보살핌과\n핏줄의 인연과 권리를 끊어 버리고,\n내 마음과 나에게 너를 남남으로 여겨\n영원히 내치노라."
+    },
+    {
+     "s": "KENT",
+     "en": "Good my liege,—",
+     "ko": "전하, 부디—"
+    },
+    {
+     "s": "LEAR",
+     "en": "Peace, Kent!\nCome not between the dragon and his wrath.\nI lov’d her most, and thought to set my rest\nOn her kind nursery.\nHence and avoid my sight!\nSo be my grave my peace, as here I give\nHer father’s heart from her! Call France. Who stirs?\nCall Burgundy! Cornwall and Albany,\nWith my two daughters’ dowers digest this third:\nLet pride, which she calls plainness, marry her.",
+     "ko": "닥쳐라, 켄트!\n용과 그 분노 사이에 끼어들지 마라.\n짐은 저 아이를 가장 사랑했고, 남은 날을\n저 아이의 다정한 보살핌에 기대려 했다.\n썩 꺼져라, 내 눈앞에서!\n내 무덤이 내 평안이 되리라, 여기서 저 아이에게서\n아비의 마음을 거두어들이노니! 프랑스 왕을 불러라. 어서 움직이지 못할까?\n버건디 공도 불러라! 콘월과 올버니,\n두 딸의 몫에 이 삼분의 일까지 나누어 가져라.\n저 아이가 정직이라 부르는 그 교만이나 남편으로 삼으라지."
+    },
+    {
+     "s": "KENT",
+     "en": "Be Kent unmannerly\nWhen Lear is mad. What wouldst thou do, old man?\nThink’st thou that duty shall have dread to speak,\nWhen power to flattery bows? To plainness honour’s bound\nWhen majesty falls to folly. Reverse thy state;\nAnd in thy best consideration check\nThis hideous rashness: answer my life my judgement,\nThy youngest daughter does not love thee least;\nNor are those empty-hearted, whose low sounds\nReverb no hollowness.",
+     "ko": "리어가 미쳤으면\n켄트도 무례해지렵니다. 무얼 하시려는 겁니까, 노인장?\n권력이 아첨에 고개를 숙이는데 충성이\n말하기를 두려워할 줄 아십니까? 왕이 어리석음에 빠지면\n바른말을 하는 것이 명예의 도리입니다. 결정을 거두십시오.\n그리고 깊이 헤아리시어\n이 끔찍한 경솔함을 막으십시오. 제 목숨을 걸고 판단하건대\n막내 따님이 전하를 가장 덜 사랑하는 것이 아닙니다.\n낮은 소리를 내는 이가 마음이 비어 있는 것도 아닙니다.\n속이 빈 것들이나 요란하게 울리는 법이지요."
+    },
+    {
+     "s": "LEAR",
+     "en": "Kent, on thy life, no more.",
+     "ko": "켄트, 목숨이 아깝거든 그만해라."
+    },
+    {
+     "s": "KENT",
+     "en": "See better, Lear; and let me still remain\nThe true blank of thine eye.",
+     "ko": "더 잘 보십시오, 리어 왕이시여. 그리고 저를 늘\n전하의 눈이 겨누는 참된 과녁으로 남겨 두십시오."
+    },
+    {
+     "s": "LEAR",
+     "en": "Now, by Apollo,—",
+     "ko": "아폴로 신께 맹세코—"
+    },
+    {
+     "s": "KENT",
+     "en": "Now by Apollo, King,\nThou swear’st thy gods in vain.",
+     "ko": "아폴로 신께 맹세코, 왕이시여,\n당신은 헛되이 신들을 두고 맹세하는 겁니다."
+    },
+    {
+     "s": "LEAR",
+     "en": "O vassal! Miscreant!",
+     "ko": "이 종놈! 이 악당!"
+    },
+    {
+     "dir": "He lays his hand on his sword.",
+     "ko": "칼자루에 손을 댄다."
+    },
+    {
+     "s": "BOTH",
+     "en": "Dear sir, forbear!",
+     "ko": "전하, 참으소서!"
+    },
+    {
+     "s": "KENT",
+     "en": "Kill thy physician, and the fee bestow\nUpon the foul disease. Revoke thy gift,\nOr, whilst I can vent clamour from my throat,\nI’ll tell thee thou dost evil.",
+     "ko": "의사를 죽이시고, 그 사례금은\n더러운 병에게 주십시오. 그 하사를 거두십시오.\n그렇지 않으면 제 목에서 소리가 나오는 한\n전하께서 잘못하신다고 외치겠습니다."
+    },
+    {
+     "s": "LEAR",
+     "en": "Hear me, recreant! on thine allegiance, hear me!\nFive days we do allot thee for provision,\nTo shield thee from disasters of the world;\nAnd on the sixth to turn thy hated back\nUpon our kingdom: if, on the next day following,\nThy banish’d trunk be found in our dominions,\nThe moment is thy death. Away! By Jupiter,\nThis shall not be revok’d.",
+     "ko": "들어라, 배신자야! 신하의 충성을 걸고 들어라!\n닷새를 줄 터이니 채비를 하여\n세상의 험한 일을 피할 준비를 하라.\n그리고 엿새째 되는 날 그 미운 등을 돌려\n이 나라를 떠나라. 그다음 날에도\n네 추방된 몸뚱이가 짐의 영토에서 발견되면\n그 순간이 네 죽음이다. 물러가라! 주피터께 맹세코,\n이 명령은 거두지 않는다."
+    },
+    {
+     "s": "KENT",
+     "en": "Fare thee well, King: sith thus thou wilt appear,\nFreedom lives hence, and banishment is here.\nThe gods to their dear shelter take thee, maid,\nThat justly think’st and hast most rightly said!\nThus Kent, O princes, bids you all adieu;\nHe’ll shape his old course in a country new.",
+     "ko": "안녕히 계십시오, 왕이시여. 이렇게 하실 양이면\n자유는 다른 곳에 있고, 여기가 바로 유배지입니다.\n신들께서 그 따뜻한 품에 아가씨를 보호하시기를.\n바르게 생각하시고 옳게 말씀하신 분이여!\n이렇게 켄트는, 오 귀하신 분들이여, 모두에게 작별을 고합니다.\n새 나라에서 옛 방식대로 살아가겠습니다."
+    },
+    {
+     "dir": "Exit Kent. Flourish. Enter Gloucester, with France, Burgundy and Attendants.",
+     "ko": "켄트 퇴장. 나팔 소리. 글로스터가 프랑스 왕, 버건디 공작, 시종들과 함께 등장."
+    },
+    {
+     "nar": "Lear offers Cordelia, now without a dowry, to her two suitors. The Duke of Burgundy will not take her.",
+     "ko": "리어는 이제 지참금 한 푼 없는 코딜리아를 두 구혼자 앞에 내놓는다. 버건디 공작은 그녀를 받아들이지 않는다."
+    },
+    {
+     "s": "LEAR",
+     "en": "For you, great king,\nI would not from your love make such a stray\nTo match you where I hate; therefore beseech you\nT’avert your liking a more worthier way\nThan on a wretch whom nature is asham’d\nAlmost t’acknowledge hers.",
+     "ko": "그리고 프랑스 왕이여,\n그대의 사랑을 저버리고\n내가 미워하는 자와 짝지어 줄 수는 없소. 그러니 부탁하건대\n제 아비조차 자식이라 부르기 부끄러운\n이 못된 것보다 더 나은 데로\n그대의 마음을 돌리시오."
+    },
+    {
+     "s": "FRANCE",
+     "en": "Fairest Cordelia, that art most rich, being poor;\nMost choice forsaken; and most lov’d, despis’d!\nThee and thy virtues here I seize upon:\nBe it lawful, I take up what’s cast away.\nGods, gods! ’Tis strange that from their cold’st neglect\nMy love should kindle to inflam’d respect.\nThy dowerless daughter, King, thrown to my chance,\nIs queen of us, of ours, and our fair France:\nBid them farewell, Cordelia, though unkind:\nThou losest here, a better where to find.",
+     "ko": "아름다운 코딜리아, 가난하기에 가장 부유하고,\n버림받았기에 가장 귀하며, 멸시받았기에 가장 사랑받는 분이여!\n당신과 당신의 미덕을 내가 여기서 거두겠소.\n버려진 것을 내가 줍는 것이 법에 어긋나지 않는다면.\n신이여, 신이여! 이상하구나, 그들의 차디찬 냉대 속에서\n내 사랑이 이토록 뜨거운 존경으로 타오르다니.\n왕이시여, 지참금 없이 제 운명에 던져진 따님은\n우리의, 우리 백성의, 아름다운 프랑스의 왕비가 될 것입니다.\n코딜리아, 저들이 매정해도 작별 인사를 하시오.\n여기서 잃은 대신 더 좋은 곳을 얻을 것이오."
+    },
+    {
+     "s": "LEAR",
+     "en": "Thou hast her, France: let her be thine; for we\nHave no such daughter, nor shall ever see\nThat face of hers again. Therefore be gone\nWithout our grace, our love, our benison.",
+     "ko": "그 아이를 가지시오, 프랑스 왕. 그대의 것으로 삼으시오. 짐에게는\n그런 딸이 없고, 다시는\n그 얼굴을 보지 않을 것이오. 그러니 떠나시오,\n짐의 은총도, 사랑도, 축복도 없이."
+    },
+    {
+     "dir": "Flourish. Exeunt Lear, Burgundy, Cornwall, Albany, Gloucester, and Attendants.",
+     "ko": "나팔 소리. 리어, 버건디, 콘월, 올버니, 글로스터, 시종들 퇴장."
+    },
+    {
+     "s": "CORDELIA",
+     "en": "Time shall unfold what plighted cunning hides:\nWho covers faults, at last shame derides.",
+     "ko": "교묘하게 감춘 것은 때가 되면 드러나는 법.\n허물을 덮는 자는 끝내 부끄러움의 조롱을 받지요."
+    },
+    {
+     "s": "FRANCE",
+     "en": "Come, my fair Cordelia.",
+     "ko": "갑시다, 아름다운 코딜리아."
+    },
+    {
+     "dir": "Exeunt France and Cordelia.",
+     "ko": "프랑스 왕과 코딜리아 퇴장."
+    },
+    {
+     "s": "GONERIL",
+     "en": "You see how full of changes his age is; the observation we have made of it hath not been little: he always loved our sister most; and with what poor judgement he hath now cast her off appears too grossly.",
+     "ko": "나이가 드시니 얼마나 변덕스러우신지 너도 보았지. 우리가 지켜본 것만 해도 적지 않아. 아버님은 늘 막내를 제일 사랑하셨는데, 이번에 그 아이를 내치신 걸 보면 판단력이 얼마나 흐려지셨는지 너무 뻔히 드러나."
+    },
+    {
+     "s": "REGAN",
+     "en": "’Tis the infirmity of his age: yet he hath ever but slenderly known himself.",
+     "ko": "늙으신 탓이지. 하긴 아버님은 원래부터 당신 자신을 잘 모르는 분이셨어."
+    },
+    {
+     "s": "GONERIL",
+     "en": "We must do something, and i’ th’ heat.",
+     "ko": "무슨 수를 써야 해. 그것도 쇠가 달았을 때."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Nothing will come of nothing",
+     "ko": "없는 데서는 아무것도 나오지 않는다",
+     "note": "라틴어 격언 'ex nihilo nihil fit'을 옮긴 말이다. 'nothing'은 이 극 전체를 꿰뚫는 낱말로, 아무것도 말하지 않은 코딜리아가 결국 모든 것을 가진 사람임이 드러난다."
+    },
+    {
+     "en": "thee / thou / thy",
+     "ko": "너 / 네가 / 너의",
+     "note": "옛 영어에서 thou는 친한 사이나 아랫사람에게 쓰는 말이다. 리어가 딸에게 thou를 쓰다가, 켄트는 화가 나서 왕에게 'thou'를 써서('Thou swear’st thy gods in vain') 무례함을 드러낸다."
+    },
+    {
+     "en": "Come not between the dragon and his wrath",
+     "ko": "용과 그 분노 사이에 끼어들지 마라",
+     "note": "용은 브리튼 왕가의 문장이었다. 왕 자신을 성난 용에 빗대어 '내 분노를 막지 마라'는 뜻이다."
+    },
+    {
+     "en": "See better, Lear",
+     "ko": "더 잘 보십시오, 리어 왕이시여",
+     "note": "'보다'와 '눈멂'은 이 극의 중요한 주제다. 눈이 멀쩡한 리어는 진실을 보지 못하고, 나중에 눈을 잃은 글로스터는 비로소 '보게' 된다."
+    },
+    {
+     "en": "most rich, being poor",
+     "ko": "가난하기에 가장 부유한",
+     "note": "반대말을 짝지은 역설(oxymoron)이다. 프랑스 왕은 지참금 없는 코딜리아의 참된 값어치를 알아본다."
+    },
+    {
+     "en": "i’ th’ heat",
+     "ko": "쇠가 달았을 때",
+     "note": "'in the heat'의 줄임. '쇠는 달았을 때 두드려라(Strike while the iron is hot)'와 같은 뜻으로, 기회를 놓치지 말자는 말이다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "A Hall in the Earl of Gloucester’s Castle.",
+   "place_ko": "글로스터 백작의 성, 큰 방",
+   "summary": "글로스터의 서자 에드먼드는 적자인 형 에드거의 땅을 빼앗으려고 가짜 편지로 아버지를 속인다. 그리고 형에게는 아버지가 화났으니 피하라고 꾀어낸다.",
+   "lines": [
+    {
+     "dir": "Enter Edmund with a letter.",
+     "ko": "에드먼드, 편지를 들고 등장."
+    },
+    {
+     "s": "EDMUND",
+     "en": "Thou, Nature, art my goddess; to thy law\nMy services are bound. Wherefore should I\nStand in the plague of custom, and permit\nThe curiosity of nations to deprive me?\nFor that I am some twelve or fourteen moonshines\nLag of a brother? Why bastard? Wherefore base?\nWhen my dimensions are as well compact,\nMy mind as generous, and my shape as true\nAs honest madam’s issue? Why brand they us\nWith base? With baseness? bastardy? Base, base?\nWho, in the lusty stealth of nature, take\nMore composition and fierce quality\nThan doth within a dull stale tired bed\nGo to the creating a whole tribe of fops\nGot ’tween asleep and wake? Well then,\nLegitimate Edgar, I must have your land:\nOur father’s love is to the bastard Edmund\nAs to the legitimate: fine word: legitimate!\nWell, my legitimate, if this letter speed,\nAnd my invention thrive, Edmund the base\nShall top the legitimate. I grow, I prosper.\nNow, gods, stand up for bastards!",
+     "ko": "너, 자연이여, 너는 나의 여신이다. 너의 법에\n나는 몸 바쳐 따른다. 어째서 나는\n관습이라는 역병 속에 서서\n세상의 까다로운 법이 내 몫을 빼앗도록 내버려 두어야 하나?\n고작 열두 달인가 열네 달,\n형보다 늦게 태어났다는 이유로? 왜 서자라는 거냐? 왜 천하다는 거냐?\n내 몸도 그만큼 반듯하고,\n내 마음도 그만큼 너그럽고, 내 생김새도\n정숙한 부인의 자식만큼 참된데? 왜 우리에게 낙인을 찍지?\n천하다고? 천함이라고? 서자라고? 천해, 천해?\n자연의 뜨거운 몰래한 사랑에서 태어난 우리가\n따분하고 김빠진 지친 잠자리에서\n자다 깨다 하며 만들어진\n얼간이 족속 한 무리보다\n더 많은 기운과 사나운 기질을 받았는데? 좋다, 그렇다면\n적자 에드거, 나는 네 땅을 가져야겠다.\n아버지의 사랑은 서자 에드먼드에게도\n적자에게만큼 쏟아진다. 근사한 말이지, '적자'라!\n그래, 나의 적자님, 이 편지가 잘 먹혀들고\n내 꾀가 잘 풀리면, 천한 에드먼드가\n적자를 누르고 올라설 것이다. 나는 자라고, 나는 번성한다.\n자, 신들이여, 서자들 편에 서 주소서!"
+    },
+    {
+     "dir": "Enter Gloucester. Edmund hastily hides the letter.",
+     "ko": "글로스터 등장. 에드먼드가 급히 편지를 감춘다."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "What paper were you reading?",
+     "ko": "무슨 종이를 읽고 있었느냐?"
+    },
+    {
+     "s": "EDMUND",
+     "en": "Nothing, my lord.",
+     "ko": "아무것도 아닙니다, 아버님."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "No? What needed then that terrible dispatch of it into your pocket? The\nThe quality of nothing hath not such need to hide itself. Let’s see. Come, if it be nothing, I shall not need spectacles.",
+     "ko": "아니라고? 그럼 무엇 하러 그토록 황급히 주머니에 넣느냐? 아무것도 아닌 것이라면 그렇게 숨길 필요가 없지. 어디 보자. 자, 아무것도 아니라면 안경도 필요 없겠구나."
+    },
+    {
+     "s": "EDMUND",
+     "en": "I shall offend, either to detain or give it. The contents, as in part I understand them, are to blame.",
+     "ko": "드려도 안 드려도 잘못이 되겠군요. 제가 조금 알아본 바로는 내용이 고약합니다."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "Give me the letter, sir.",
+     "ko": "그 편지를 이리 내놓아라."
+    },
+    {
+     "dir": "He reads.",
+     "ko": "읽는다."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "‘This policy and reverence of age makes the world bitter to the best of our times; keeps our fortunes from us till our oldness cannot relish them. I begin to find an idle and fond bondage in the oppression of aged tyranny; who sways not as it hath power, but as it is suffered. Come to me, that of this I may speak more. If our father would sleep till I waked him, you should enjoy half his revenue for ever, and live the beloved of your brother EDGAR.’\nHum! Conspiracy?\nMy son Edgar!\nO villain, villain! His very opinion in the letter!\nGo, sirrah, seek him; I’ll apprehend him. Abominable villain, Where is he?",
+     "ko": "'노인을 공경하라는 이 세상의 법도는 우리 인생의 가장 좋은 때를 쓰라리게 만들고, 우리가 늙어 즐길 수도 없을 때까지 재산을 붙들어 둔다. 나는 늙은 폭군의 억압에 매인 이 어리석고 쓸데없는 굴레를 느끼기 시작했다. 그 폭군은 힘이 있어서가 아니라 우리가 참아 주기에 다스리는 것이다. 내게 오너라, 이 일을 더 이야기하자. 내가 깨울 때까지 아버지가 잠들어 계신다면, 너는 그 수입의 반을 영원히 누리고 이 형의 사랑을 받으며 살 것이다. 에드거.' 흠! 음모라고? 내 아들 에드거가! 오, 악당, 악당 같으니! 편지에 쓴 그대로의 생각이로구나! 가서 그놈을 찾아라. 내가 잡아들이겠다. 끔찍한 악당 놈, 어디 있느냐?"
+    },
+    {
+     "s": "EDMUND",
+     "en": "I do not well know, my lord.",
+     "ko": "잘 모르겠습니다, 아버님."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "These late eclipses in the sun and moon portend no good to us:\nLove cools, friendship falls off, brothers divide: in cities, mutinies; in countries, discord; in palaces, treason; and the bond cracked ’twixt son and father.",
+     "ko": "요즘 있었던 해와 달의 일식과 월식은 우리에게 좋은 일을 알리는 게 아니다. 사랑은 식고, 우정은 깨지고, 형제는 갈라선다. 도시에는 폭동, 시골에는 불화, 궁정에는 반역, 그리고 아들과 아비 사이의 끈이 끊어진다."
+    },
+    {
+     "dir": "Exit Gloucester.",
+     "ko": "글로스터 퇴장."
+    },
+    {
+     "s": "EDMUND",
+     "en": "This is the excellent foppery of the world, that, when we are sick in fortune, often the surfeits of our own behaviour, we make guilty of our disasters the sun, the moon, and the stars; as if we were villains on necessity; fools by heavenly compulsion; knaves, thieves, and treachers by spherical predominance; drunkards, liars, and adulterers by an enforced obedience of planetary influence; and all that we are evil in, by a divine thrusting on. An admirable evasion of whoremaster man, to lay his goatish disposition to the charge of a star. My father compounded with my mother under the dragon’s tail, and my nativity was under Ursa Major, so that it follows I am rough and lecherous. Fut! I should have been that I am, had the maidenliest star in the firmament twinkled on my bastardizing.",
+     "ko": "참으로 세상의 근사한 어리석음이로다. 운이 기울면, 그게 대개 우리 자신의 방탕 때문인데도, 우리는 그 재앙을 해와 달과 별 탓으로 돌린다. 마치 우리가 어쩔 수 없이 악당이 되고, 하늘이 시켜서 바보가 되고, 별자리의 힘 때문에 건달과 도둑과 배신자가 되고, 행성의 기운에 억지로 끌려 술꾼과 거짓말쟁이와 간통한 자가 되며, 우리가 저지르는 모든 악이 하늘이 떠민 탓이라는 듯이. 오입쟁이 인간의 기막힌 핑계로구나, 제 염소 같은 음탕함을 별 탓으로 돌리다니! 아버지는 용의 꼬리 별자리 아래서 어머니와 어울렸고, 나는 큰곰자리 아래서 태어났으니 거칠고 음탕할 수밖에 없다고? 흥! 내가 서자로 잉태될 때 하늘에서 가장 얌전한 별이 반짝였다 해도 나는 지금의 나였을 거다."
+    },
+    {
+     "dir": "Enter Edgar.",
+     "ko": "에드거 등장."
+    },
+    {
+     "s": "EDMUND",
+     "en": "Bethink yourself wherein you may have offended him",
+     "ko": "형님, 혹시 아버님 마음을 상하게 한 일이 없는지 잘 생각해 보세요. 지금 몹시 화가 나 계세요."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Some villain hath done me wrong.",
+     "ko": "어떤 악당이 나를 모함했구나."
+    },
+    {
+     "s": "EDMUND",
+     "en": "That’s my fear.\npray ye, go; there’s my key. If you do stir abroad, go armed.",
+     "ko": "저도 그게 걱정이에요. 제발 가 계세요. 여기 제 방 열쇠예요. 밖에 나가실 거면 무기를 들고 다니세요."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Armed, brother?",
+     "ko": "무기를, 에드먼드?"
+    },
+    {
+     "dir": "Exit Edgar.",
+     "ko": "에드거 퇴장."
+    },
+    {
+     "s": "EDMUND",
+     "en": "A credulous father! and a brother noble,\nWhose nature is so far from doing harms\nThat he suspects none; on whose foolish honesty\nMy practices ride easy! I see the business.\nLet me, if not by birth, have lands by wit;\nAll with me’s meet that I can fashion fit.",
+     "ko": "잘 믿는 아버지에다 고결한 형이라!\n본성이 남을 해치는 일과는 너무도 멀어서\n아무도 의심하지 않으니, 그 어리석은 정직 위로\n내 꾀가 쉽게 올라탄다! 이제 할 일이 보인다.\n타고난 핏줄로 안 된다면 꾀로 땅을 차지하자.\n내 손으로 맞춰 만들 수 있는 것이라면 무엇이든 내게 마땅하다."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Thou, Nature, art my goddess",
+     "ko": "너, 자연이여, 너는 나의 여신이다",
+     "note": "art는 be동사 are의 옛 형태(thou art). 에드먼드가 섬기는 '자연'은 힘센 자가 이기는 날것의 본능으로, 리어가 말하는 '천륜(nature)'과 정반대의 뜻이다."
+    },
+    {
+     "en": "Wherefore",
+     "ko": "어째서, 왜",
+     "note": "wherefore는 '어디'가 아니라 '왜(why)'라는 뜻의 옛말이다."
+    },
+    {
+     "en": "base / bastard / legitimate",
+     "ko": "천한 / 서자 / 적자",
+     "note": "에드먼드는 base(천한)와 bastard(서자)를 되풀이하며 말장난을 한다. legitimate는 '정식 혼인에서 난 자식'이라는 뜻이다."
+    },
+    {
+     "en": "Now, gods, stand up for bastards!",
+     "ko": "자, 신들이여, 서자들 편에 서 주소서!",
+     "note": "stand up for는 '편들다, 지지하다'라는 관용 표현으로 지금도 쓴다."
+    },
+    {
+     "en": "This is the excellent foppery of the world",
+     "ko": "참으로 세상의 근사한 어리석음이로다",
+     "note": "foppery는 '어리석음, 허튼짓'. 운명을 별 탓으로 돌리는 점성술을 비웃는 유명한 대사로, excellent는 비꼬는 말이다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 4,
+   "place": "A Hall in Albany’s Palace.",
+   "place_ko": "올버니 공작의 궁전, 큰 방",
+   "summary": "변장한 켄트가 리어의 하인이 되고, 광대가 리어의 어리석음을 꼬집는다. 고너릴이 아버지의 기사들을 줄이라고 요구하자, 리어는 딸에게 끔찍한 저주를 퍼붓고 둘째 딸에게로 떠난다.",
+   "lines": [
+    {
+     "nar": "Goneril now holds half the kingdom. She tells her servants to treat her father coldly. Kent, banished, returns in disguise to serve his king.",
+     "ko": "이제 나라의 반을 차지한 고너릴은 하인들에게 아버지를 쌀쌀맞게 대하라고 이른다. 추방된 켄트는 변장하고 돌아와 왕을 섬기려 한다."
+    },
+    {
+     "dir": "Enter Kent, disguised as a servant.",
+     "ko": "켄트, 하인으로 변장하고 등장."
+    },
+    {
+     "dir": "Horns within. Enter Lear and Attendants.",
+     "ko": "안에서 뿔나팔 소리. 리어와 시종들 등장."
+    },
+    {
+     "s": "LEAR",
+     "en": "How now! what art thou?",
+     "ko": "웬일이냐! 넌 누구냐?"
+    },
+    {
+     "s": "KENT",
+     "en": "A man, sir.",
+     "ko": "사람입니다, 나리."
+    },
+    {
+     "s": "LEAR",
+     "en": "Who wouldst thou serve?",
+     "ko": "누구를 섬기겠느냐?"
+    },
+    {
+     "s": "KENT",
+     "en": "You.",
+     "ko": "나리를요."
+    },
+    {
+     "s": "LEAR",
+     "en": "Dost thou know me, fellow?",
+     "ko": "너는 나를 아느냐?"
+    },
+    {
+     "s": "KENT",
+     "en": "No, sir; but you have that in your countenance which I would fain call master.",
+     "ko": "모릅니다, 나리. 하지만 나리 얼굴에는 제가 주인이라 부르고 싶은 무언가가 있습니다."
+    },
+    {
+     "s": "LEAR",
+     "en": "What’s that?",
+     "ko": "그게 무엇이냐?"
+    },
+    {
+     "s": "KENT",
+     "en": "Authority.",
+     "ko": "위엄입니다."
+    },
+    {
+     "s": "LEAR",
+     "en": "Follow me; thou shalt serve me.",
+     "ko": "따라오너라. 나를 섬기게 해 주마."
+    },
+    {
+     "dir": "Enter Oswald, insolently.",
+     "ko": "오즈월드가 건방지게 등장."
+    },
+    {
+     "s": "LEAR",
+     "en": "O, you, sir, you, come you hither, sir: who am I, sir?",
+     "ko": "오, 거기 너, 이리 오너라. 내가 누구냐?"
+    },
+    {
+     "s": "OSWALD",
+     "en": "My lady’s father.",
+     "ko": "마님의 아버님이시죠."
+    },
+    {
+     "s": "LEAR",
+     "en": "My lady’s father! my lord’s knave: you whoreson dog! you slave! you cur!",
+     "ko": "마님의 아버지라고! 주인의 종놈 같으니. 이 개새끼! 이 종놈! 이 똥개!"
+    },
+    {
+     "s": "OSWALD",
+     "en": "I am none of these, my lord; I beseech your pardon.",
+     "ko": "저는 그런 사람이 아닙니다, 나리. 송구합니다만."
+    },
+    {
+     "s": "LEAR",
+     "en": "Do you bandy looks with me, you rascal?",
+     "ko": "감히 나와 눈싸움을 하느냐, 이 악당아?"
+    },
+    {
+     "dir": "Lear strikes him.",
+     "ko": "리어가 오즈월드를 때린다."
+    },
+    {
+     "s": "OSWALD",
+     "en": "I’ll not be struck, my lord.",
+     "ko": "저는 맞지 않겠습니다, 나리."
+    },
+    {
+     "s": "KENT",
+     "en": "Nor tripp’d neither, you base football player.",
+     "ko": "발 걸려 넘어지지도 말아야지, 이 천한 공차기꾼아."
+    },
+    {
+     "dir": "Kent trips him up and pushes him out.",
+     "ko": "켄트가 발을 걸어 넘어뜨리고 밖으로 밀어낸다."
+    },
+    {
+     "s": "LEAR",
+     "en": "I thank thee, fellow. Thou serv’st me, and I’ll love thee.",
+     "ko": "고맙다, 이 친구. 네가 나를 섬기니 나도 너를 아끼마."
+    },
+    {
+     "dir": "Enter Fool.",
+     "ko": "광대 등장."
+    },
+    {
+     "s": "FOOL",
+     "en": "Let me hire him too; here’s my coxcomb.",
+     "ko": "나도 저 사람을 고용할래요. 자, 내 광대 모자."
+    },
+    {
+     "s": "LEAR",
+     "en": "How now, my pretty knave, how dost thou?",
+     "ko": "오, 귀여운 녀석, 잘 지냈느냐?"
+    },
+    {
+     "s": "FOOL",
+     "en": "Can you make no use of nothing, nuncle?",
+     "ko": "아저씨는 아무것도 아닌 것을 쓸 줄 몰라?"
+    },
+    {
+     "s": "LEAR",
+     "en": "Why, no, boy; nothing can be made out of nothing.",
+     "ko": "모르지, 얘야. 아무것도 아닌 데서는 아무것도 만들 수 없느니라."
+    },
+    {
+     "dir": "Enter Goneril.",
+     "ko": "고너릴 등장."
+    },
+    {
+     "s": "LEAR",
+     "en": "How now, daughter? What makes that frontlet on? Methinks you are too much of late i’ the frown.",
+     "ko": "웬일이냐, 얘야? 그 찌푸린 이마띠는 뭐냐? 요즘 너무 얼굴을 찡그리는 것 같구나."
+    },
+    {
+     "s": "FOOL",
+     "en": "Thou wast a pretty fellow when thou hadst no need to care for her frowning. Now thou art an O without a figure: I am better than thou art now. I am a fool, thou art nothing.",
+     "ko": "딸의 찡그림 따위 신경 쓸 필요 없었을 때는 아저씨도 꽤 괜찮은 사람이었지. 이제 아저씨는 앞에 숫자 없는 동그라미 0이야. 차라리 내가 아저씨보다 낫지. 나는 광대라도 되지만, 아저씨는 아무것도 아니야."
+    },
+    {
+     "s": "GONERIL",
+     "en": "Not only, sir, this your all-licens’d fool,\nBut other of your insolent retinue\nDo hourly carp and quarrel; breaking forth\nIn rank and not-to-be-endured riots.",
+     "ko": "아버님, 무엇이든 허락받은 이 광대만이 아니라\n무례한 다른 수행원들도\n시시각각 트집 잡고 싸움질하며\n도저히 참을 수 없는 난동을 부리고 있어요."
+    },
+    {
+     "s": "LEAR",
+     "en": "Are you our daughter?\nDoth any here know me? This is not Lear;\nDoth Lear walk thus? speak thus? Where are his eyes?\nEither his notion weakens, his discernings\nAre lethargied. Ha! waking? ’Tis not so!\nWho is it that can tell me who I am?",
+     "ko": "네가 내 딸이냐?\n여기 누구 나를 아는 자 있느냐? 이건 리어가 아니다.\n리어가 이렇게 걷더냐? 이렇게 말하더냐? 그의 눈은 어디 있지?\n그의 생각이 약해졌거나, 분별이\n잠들어 버렸구나. 아니! 깨어 있느냐? 그럴 리 없다!\n내가 누구인지 말해 줄 자가 누구냐?"
+    },
+    {
+     "s": "FOOL",
+     "en": "Lear’s shadow.",
+     "ko": "리어의 그림자."
+    },
+    {
+     "s": "GONERIL",
+     "en": "As you are old and reverend, you should be wise.\nHere do you keep a hundred knights and squires;\nMen so disorder’d, so debosh’d and bold\nThat this our court, infected with their manners,\nShows like a riotous inn. Epicurism and lust\nMakes it more like a tavern or a brothel\nThan a grac’d palace. The shame itself doth speak\nFor instant remedy. Be, then, desir’d\nBy her that else will take the thing she begs\nA little to disquantity your train;",
+     "ko": "연로하고 존경받는 분이시니 지혜로우셔야지요.\n여기 기사와 종자를 백 명이나 두고 계시는데,\n어찌나 무질서하고 방탕하고 뻔뻔한지\n이 궁정이 그들의 행실에 물들어\n난잡한 여관처럼 되었어요. 먹고 마시고 음탕하니\n점잖은 궁전이라기보다\n선술집이나 사창가 같아요. 이 수치가 스스로\n당장 바로잡으라고 외치고 있어요. 그러니 부탁드려요.\n제 부탁을 들어주지 않으시면 제가 직접 할 테니,\n수행원을 조금 줄이세요."
+    },
+    {
+     "s": "LEAR",
+     "en": "Darkness and devils!\nSaddle my horses; call my train together.\nDegenerate bastard! I’ll not trouble thee:\nYet have I left a daughter.",
+     "ko": "어둠이여, 악마여!\n내 말에 안장을 얹어라. 수행원을 모두 불러 모아라.\n타락한 사생아 같으니! 너를 귀찮게 하지 않으마.\n내게는 아직 딸이 하나 남아 있다."
+    },
+    {
+     "dir": "Enter Albany.",
+     "ko": "올버니 등장."
+    },
+    {
+     "s": "LEAR",
+     "en": "Ingratitude, thou marble-hearted fiend,\nMore hideous when thou show’st thee in a child\nThan the sea-monster!",
+     "ko": "배은망덕이여, 대리석 같은 심장을 가진 마귀여,\n자식에게서 모습을 드러낼 때 너는\n바다 괴물보다 더 흉측하구나!"
+    },
+    {
+     "s": "ALBANY",
+     "en": "Pray, sir, be patient.",
+     "ko": "전하, 진정하십시오."
+    },
+    {
+     "s": "LEAR",
+     "en": "O most small fault,\nHow ugly didst thou in Cordelia show!\nWhich, like an engine, wrench’d my frame of nature\nFrom the fix’d place; drew from my heart all love,\nAnd added to the gall. O Lear, Lear, Lear!\nBeat at this gate that let thy folly in\nAnd thy dear judgement out! Go, go, my people.",
+     "ko": "오, 그 작디작은 허물이\n코딜리아에게서는 어찌 그리 흉해 보였던가!\n그것이 지렛대처럼 내 본성의 뼈대를\n제자리에서 비틀어 놓고, 내 마음에서 모든 사랑을 끌어내어\n쓸개즙만 더했구나. 오, 리어, 리어, 리어!\n어리석음을 들여보내고 귀한 판단을 내쫓은\n이 문을 두들겨라! 가자, 가자, 내 사람들아."
+    },
+    {
+     "dir": "He strikes his head.",
+     "ko": "제 머리를 친다."
+    },
+    {
+     "s": "ALBANY",
+     "en": "My lord, I am guiltless, as I am ignorant\nOf what hath moved you.",
+     "ko": "전하, 저는 무엇이 전하를 노하게 했는지\n알지 못하니 죄가 없습니다."
+    },
+    {
+     "s": "LEAR",
+     "en": "Hear, nature, hear; dear goddess, hear!\nSuspend thy purpose, if thou didst intend\nTo make this creature fruitful!\nInto her womb convey sterility!\nDry up in her the organs of increase;\nAnd from her derogate body never spring\nA babe to honour her! If she must teem,\nCreate her child of spleen, that it may live\nAnd be a thwart disnatur’d torment to her!\nLet it stamp wrinkles in her brow of youth;\nWith cadent tears fret channels in her cheeks;\nTurn all her mother’s pains and benefits\nTo laughter and contempt; that she may feel\nHow sharper than a serpent’s tooth it is\nTo have a thankless child! Away, away!",
+     "ko": "들어라, 자연이여, 들어라! 사랑하는 여신이여, 들어라!\n이 계집에게 자식을 주려 했거든\n그 뜻을 거두어라!\n그 자궁에 불임을 보내라!\n아이를 낳는 기관을 말려 버려라.\n그 타락한 몸에서 결코\n그녀를 공경할 아기가 태어나지 않게 하라! 굳이 낳아야 한다면\n심술로 빚은 자식을 주어, 그 자식이 살아서\n그녀에게 비뚤어지고 패륜적인 고통이 되게 하라!\n젊은 이마에 주름을 새기고,\n흐르는 눈물로 뺨에 골을 파게 하라.\n어미의 모든 수고와 베풂을\n비웃음과 경멸로 돌려받게 하여, 그녀가 깨닫게 하라.\n배은망덕한 자식을 둔다는 것이\n뱀의 이빨보다 얼마나 더 날카로운지를! 가자, 가자!"
+    },
+    {
+     "dir": "Exit Lear. He returns in a fury: Goneril has dismissed fifty of his knights.",
+     "ko": "리어 퇴장했다가, 고너릴이 기사 쉰 명을 내보냈다는 것을 알고 격노하여 다시 등장."
+    },
+    {
+     "s": "LEAR",
+     "en": "I have another daughter,\nWho, I am sure, is kind and comfortable:\nWhen she shall hear this of thee, with her nails\nShe’ll flay thy wolvish visage. Thou shalt find\nThat I’ll resume the shape which thou dost think\nI have cast off for ever.",
+     "ko": "내게는 딸이 하나 더 있다.\n그 애는 분명 다정하고 위로가 될 것이다.\n네가 이런 짓을 한 걸 들으면 그 애가 손톱으로\n네 늑대 같은 낯가죽을 벗겨 버릴 거다. 두고 보아라.\n네가 내가 영원히 벗어 던졌다고 생각하는 그 모습을\n내가 다시 찾을 것이다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "nuncle",
+     "ko": "아저씨",
+     "note": "'mine uncle'이 줄어든 말. 광대가 리어를 부르는 친근하고도 버릇없는 호칭이다."
+    },
+    {
+     "en": "coxcomb",
+     "ko": "광대 모자",
+     "note": "닭 볏 모양의 광대 모자. 광대는 리어를 따르는 자는 바보라며 켄트에게 모자를 건넨다."
+    },
+    {
+     "en": "an O without a figure",
+     "ko": "앞에 숫자 없는 0",
+     "note": "숫자 앞에 붙어야 값이 생기는 0처럼, 왕관을 내준 리어는 이제 '아무것도 아닌 존재'라는 뜻이다."
+    },
+    {
+     "en": "Who is it that can tell me who I am?",
+     "ko": "내가 누구인지 말해 줄 자가 누구냐?",
+     "note": "왕의 자리를 잃은 리어가 자기 정체를 묻기 시작하는 순간. 광대는 '리어의 그림자(Lear’s shadow)'라고 답한다."
+    },
+    {
+     "en": "How sharper than a serpent’s tooth it is / To have a thankless child!",
+     "ko": "배은망덕한 자식을 둔다는 것이 뱀의 이빨보다 얼마나 더 날카로운지!",
+     "note": "지금도 자주 인용되는 유명한 구절. How sharper는 '얼마나 더 날카로운지'라는 감탄 구문이다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 5,
+   "place": "Court before Albany’s Palace.",
+   "place_ko": "올버니 공작의 궁전 앞뜰",
+   "summary": "리어는 켄트를 둘째 딸에게 먼저 보내고, 광대와 말을 주고받으며 코딜리아에게 잘못했음을 깨닫기 시작한다. 그리고 미치지 않게 해 달라고 하늘에 빈다.",
+   "lines": [
+    {
+     "dir": "Enter Lear, Kent and Fool. Kent goes ahead with letters to Regan.",
+     "ko": "리어, 켄트, 광대 등장. 켄트는 편지를 들고 리건에게 먼저 떠난다."
+    },
+    {
+     "s": "LEAR",
+     "en": "I did her wrong.",
+     "ko": "내가 그 애에게 잘못했다."
+    },
+    {
+     "s": "FOOL",
+     "en": "If thou wert my fool, nuncle, I’d have thee beaten for being old before thy time.",
+     "ko": "아저씨가 내 광대라면, 철들기도 전에 늙었다고 매를 맞게 할 텐데."
+    },
+    {
+     "s": "LEAR",
+     "en": "How’s that?",
+     "ko": "그게 무슨 말이냐?"
+    },
+    {
+     "s": "FOOL",
+     "en": "Thou shouldst not have been old till thou hadst been wise.",
+     "ko": "지혜로워지기 전에는 늙지 말았어야지."
+    },
+    {
+     "s": "LEAR",
+     "en": "O, let me not be mad, not mad, sweet heaven!\nKeep me in temper; I would not be mad!",
+     "ko": "오, 미치지 않게 해 주소서, 미치지 않게, 자비로운 하늘이여!\n제정신을 지켜 주소서. 미치고 싶지 않다!"
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "I did her wrong",
+     "ko": "내가 그 애에게 잘못했다",
+     "note": "짧지만 무거운 한 줄. her는 코딜리아로 읽는 것이 보통이다. 리어가 처음으로 자기 잘못을 인정한다."
+    },
+    {
+     "en": "Thou shouldst not have been old till thou hadst been wise",
+     "ko": "지혜로워지기 전에는 늙지 말았어야지",
+     "note": "shouldst, hadst는 thou와 함께 쓰는 옛 동사형(should, had). 광대의 말은 짧지만 극의 핵심을 찌른다."
+    },
+    {
+     "en": "Keep me in temper",
+     "ko": "제정신을 지켜 주소서",
+     "note": "temper는 여기서 '마음의 평정, 정상 상태'. 리어가 광기를 두려워하는 첫 고백이다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 3,
+   "place": "The open Country.",
+   "place_ko": "들판",
+   "summary": "에드먼드의 모함으로 아버지에게 쫓기게 된 에드거는 가장 비참한 거지, '불쌍한 톰'으로 변장해 몸을 숨기기로 한다.",
+   "lines": [
+    {
+     "nar": "Edmund’s plot has worked. Gloucester believes Edgar wants him dead, and Edgar is hunted as a traitor. Meanwhile Kent, carrying Lear’s letters, has quarrelled with Oswald, and Cornwall has put him in the stocks.",
+     "ko": "에드먼드의 꾀가 먹혀들었다. 글로스터는 에드거가 자신을 죽이려 한다고 믿고, 에드거는 반역자로 쫓기는 몸이 된다. 한편 리어의 편지를 전하러 간 켄트는 오즈월드와 다투다가 콘월에게 차꼬를 차는 벌을 받는다."
+    },
+    {
+     "dir": "Enter Edgar.",
+     "ko": "에드거 등장."
+    },
+    {
+     "s": "EDGAR",
+     "en": "I heard myself proclaim’d,\nAnd by the happy hollow of a tree\nEscap’d the hunt. No port is free, no place\nWhile I may scape\nI will preserve myself: and am bethought\nTo take the basest and most poorest shape\nThat ever penury in contempt of man,\nBrought near to beast: my face I’ll grime with filth,\nBlanket my loins; elf all my hair in knots,\nAnd with presented nakedness outface\nThe winds and persecutions of the sky.\nPoor Turlygod! poor Tom,\nThat’s something yet: Edgar I nothing am.",
+     "ko": "나를 잡으라는 포고가 내린 것을 들었다.\n다행히 속 빈 나무 덕분에\n추격을 피했다. 항구마다 막혀 있고,\n빠져나갈 수 있는 동안은\n몸을 지켜야 한다. 그래서 생각해 낸 것이\n가난이 사람을 업신여겨\n짐승 가까이 끌어내린 가장 천하고\n비참한 모습을 하는 것이다. 얼굴에는 오물을 바르고,\n허리엔 담요를 두르고, 머리는 마구 엉클어뜨려\n맨몸을 드러낸 채로\n바람과 하늘의 핍박에 맞서리라.\n불쌍한 털리갓! 불쌍한 톰!\n그거라도 무언가는 되지. 에드거인 나는 아무것도 아니다."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Edgar I nothing am",
+     "ko": "에드거인 나는 아무것도 아니다",
+     "note": "시의 운율을 위해 어순을 바꾼 문장(= I am nothing). 다시 'nothing'이라는 낱말이 나온다. 에드거는 이름과 신분을 모두 버린다."
+    },
+    {
+     "en": "Bedlam beggars / poor Tom",
+     "ko": "베들럼 거지 / 불쌍한 톰",
+     "note": "베들럼은 런던의 정신병원 이름. 거기서 풀려나 구걸하며 떠돌던 광인들을 흔히 'Tom o’ Bedlam(베들럼의 톰)'이라 불렀다."
+    },
+    {
+     "en": "elf all my hair in knots",
+     "ko": "머리를 마구 엉클어뜨리다",
+     "note": "elf를 동사로 썼다. 요정(elf)이 밤에 사람 머리카락을 엉키게 한다는 민간 믿음에서 나온 표현이다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 4,
+   "place": "Before Gloucester’s Castle.",
+   "place_ko": "글로스터의 성 앞",
+   "summary": "리어는 차꼬를 찬 켄트를 보고 분노한다. 리건마저 고너릴 편을 들며 두 딸이 수행원을 쉰, 스물다섯, 열, 다섯, 결국 한 명도 필요 없다고 깎아내리자, 리어는 폭풍이 몰아치는 밤 속으로 뛰쳐나간다.",
+   "lines": [
+    {
+     "dir": "Enter Lear and Fool. Kent is in the stocks.",
+     "ko": "리어와 광대 등장. 켄트는 차꼬를 차고 있다."
+    },
+    {
+     "s": "KENT",
+     "en": "Hail to thee, noble master!",
+     "ko": "안녕하십니까, 고귀하신 주인님!"
+    },
+    {
+     "s": "LEAR",
+     "en": "Ha! Mak’st thou this shame thy pastime?",
+     "ko": "하! 이런 망신을 놀이 삼아 하는 거냐?"
+    },
+    {
+     "s": "KENT",
+     "en": "No, my lord.",
+     "ko": "아닙니다, 전하."
+    },
+    {
+     "s": "LEAR",
+     "en": "What’s he that hath so much thy place mistook\nTo set thee here?",
+     "ko": "대체 누가 네 신분을 그토록 잘못 알고\n너를 여기 앉혔느냐?"
+    },
+    {
+     "s": "KENT",
+     "en": "It is both he and she,\nYour son and daughter.",
+     "ko": "두 사람입니다, 남자와 여자,\n전하의 사위와 따님이요."
+    },
+    {
+     "s": "LEAR",
+     "en": "No.",
+     "ko": "아니다."
+    },
+    {
+     "s": "KENT",
+     "en": "Yes.",
+     "ko": "그렇습니다."
+    },
+    {
+     "s": "LEAR",
+     "en": "By Jupiter, I swear no.",
+     "ko": "주피터께 맹세코, 아니다."
+    },
+    {
+     "s": "KENT",
+     "en": "By Juno, I swear ay.",
+     "ko": "주노께 맹세코, 그렇습니다."
+    },
+    {
+     "s": "LEAR",
+     "en": "They durst not do’t.\nThey could not, would not do’t; ’tis worse than murder,",
+     "ko": "그것들이 감히 그럴 리 없다.\n그럴 수도 없고, 그러려 하지도 않을 것이다. 그건 살인보다 더한 짓이다."
+    },
+    {
+     "nar": "At last Regan and Cornwall come out to greet the King, and Kent is set free.",
+     "ko": "마침내 리건과 콘월이 왕을 맞으러 나오고, 켄트는 풀려난다."
+    },
+    {
+     "dir": "Enter Cornwall, Regan, Gloucester and Servants.",
+     "ko": "콘월, 리건, 글로스터, 하인들 등장."
+    },
+    {
+     "s": "LEAR",
+     "en": "Good morrow to you both.",
+     "ko": "둘 다 잘 있었느냐."
+    },
+    {
+     "s": "REGAN",
+     "en": "I am glad to see your highness.",
+     "ko": "전하를 뵈니 기쁩니다."
+    },
+    {
+     "s": "LEAR",
+     "en": "Beloved Regan,\nThy sister’s naught: O Regan, she hath tied\nSharp-tooth’d unkindness, like a vulture, here.",
+     "ko": "사랑하는 리건,\n네 언니는 못된 것이다. 오, 리건, 그 애가\n날카로운 이빨의 매정함을 독수리처럼 여기에 묶어 놓았다."
+    },
+    {
+     "dir": "He points to his heart.",
+     "ko": "제 가슴을 가리킨다."
+    },
+    {
+     "s": "REGAN",
+     "en": "I pray you, sir, take patience. I have hope\nYou less know how to value her desert\nThan she to scant her duty.",
+     "ko": "부디 참으세요, 아버님. 제 생각에는\n언니가 도리를 소홀히 했다기보다\n아버님이 언니의 진가를 잘 모르시는 것 같아요."
+    },
+    {
+     "s": "LEAR",
+     "en": "My curses on her.",
+     "ko": "그 애에게 저주를."
+    },
+    {
+     "s": "REGAN",
+     "en": "O, sir, you are old;\nNature in you stands on the very verge\nOf her confine: you should be rul’d and led\nBy some discretion, that discerns your state\nBetter than you yourself. Therefore I pray you,\nThat to our sister you do make return;\nSay you have wrong’d her, sir.",
+     "ko": "아, 아버님은 늙으셨어요.\n아버님 안의 생명은 이제 그 한계의\n끝자락에 서 있어요. 아버님의 형편을\n아버님 자신보다 더 잘 아는 분별 있는 사람에게\n다스림을 받고 이끌림을 받으셔야 해요. 그러니 부탁드려요.\n언니에게 돌아가셔서\n잘못했다고 말씀하세요."
+    },
+    {
+     "s": "LEAR",
+     "en": "Ask her forgiveness?\nDo you but mark how this becomes the house?\n‘Dear daughter, I confess that I am old;\nAge is unnecessary: on my knees I beg\nThat you’ll vouchsafe me raiment, bed, and food.’",
+     "ko": "그 애에게 용서를 빌라고?\n이게 집안 꼴에 어울리는지 좀 보아라.\n'사랑하는 딸아, 내가 늙었음을 고백한다.\n늙은이는 쓸모가 없구나. 무릎 꿇고 비노니\n옷과 잠자리와 먹을 것을 베풀어 다오.'"
+    },
+    {
+     "dir": "He kneels.",
+     "ko": "무릎을 꿇는다."
+    },
+    {
+     "s": "REGAN",
+     "en": "Good sir, no more! These are unsightly tricks:\nReturn you to my sister.",
+     "ko": "아버님, 그만하세요! 보기 흉한 장난이에요.\n언니에게 돌아가세요."
+    },
+    {
+     "s": "LEAR",
+     "en": "Never, Regan:\nShe hath abated me of half my train;\nLook’d black upon me; struck me with her tongue,\nMost serpent-like, upon the very heart.",
+     "ko": "결코 안 된다, 리건.\n그 애는 내 수행원을 반으로 줄였다.\n나를 시커먼 눈으로 노려보고, 그 혀로\n뱀처럼 내 심장 한복판을 찔렀다."
+    },
+    {
+     "dir": "Enter Goneril.",
+     "ko": "고너릴 등장."
+    },
+    {
+     "s": "LEAR",
+     "en": "Art not asham’d to look upon this beard?\nO Regan, wilt thou take her by the hand?",
+     "ko": "이 흰 수염을 보고도 부끄럽지 않으냐?\n오, 리건, 네가 저 애의 손을 잡겠다는 거냐?"
+    },
+    {
+     "s": "GONERIL",
+     "en": "Why not by the hand, sir? How have I offended?\nAll’s not offence that indiscretion finds\nAnd dotage terms so.",
+     "ko": "손을 잡으면 왜 안 되나요? 제가 무슨 잘못을 했나요?\n분별없는 사람이 잘못이라 여기고\n노망이 그렇게 부른다고 다 잘못은 아니에요."
+    },
+    {
+     "s": "REGAN",
+     "en": "I pray you, father, being weak, seem so.\nIf, till the expiration of your month,\nYou will return and sojourn with my sister,\nDismissing half your train, come then to me:",
+     "ko": "부탁이에요, 아버님, 약하시니 약한 대로 처신하세요.\n이번 달이 다 갈 때까지\n언니에게 돌아가 머무르세요.\n수행원 반을 내보내고, 그다음에 제게 오세요."
+    },
+    {
+     "s": "LEAR",
+     "en": "I prythee, daughter, do not make me mad:\nI will not trouble thee, my child; farewell:\nWe’ll no more meet, no more see one another.\nBut yet thou art my flesh, my blood, my daughter;\nOr rather a disease that’s in my flesh,\nWhich I must needs call mine. Thou art a boil,\nA plague sore, or embossed carbuncle\nIn my corrupted blood. But I’ll not chide thee;\nMend when thou canst; be better at thy leisure:\nI can be patient; I can stay with Regan,\nI and my hundred knights.",
+     "ko": "부탁이다, 얘야, 나를 미치게 하지 마라.\n너를 귀찮게 하지 않으마, 내 자식아. 잘 있거라.\n우리 다시는 만나지 말자, 다시는 서로 보지 말자.\n하지만 그래도 너는 내 살이요, 내 피요, 내 딸이다.\n아니, 차라리 내 살 속의 병이로구나.\n내 것이라 부를 수밖에 없는. 너는 종기다,\n역병의 부스럼이요, 불거진 악창이다,\n썩은 내 피 속의. 하지만 꾸짖지는 않으마.\n고칠 수 있을 때 고쳐라. 천천히 나아지거라.\n나는 참을 수 있다. 리건과 함께 지내면 된다,\n나와 내 기사 백 명은."
+    },
+    {
+     "s": "REGAN",
+     "en": "I dare avouch it, sir: what, fifty followers?\nIs it not well? What should you need of more?",
+     "ko": "그렇다고 장담하지요. 뭐, 수행원 쉰 명이라고요?\n그거면 충분하지 않아요? 무엇 때문에 더 필요하세요?"
+    },
+    {
+     "s": "GONERIL",
+     "en": "Why might not you, my lord, receive attendance\nFrom those that she calls servants, or from mine?",
+     "ko": "아버님, 리건이 하인이라 부르는 사람들이나\n제 하인들의 시중을 받으시면 안 될 게 뭐예요?"
+    },
+    {
+     "s": "REGAN",
+     "en": "For now I spy a danger,—I entreat you\nTo bring but five-and-twenty: to no more\nWill I give place or notice.",
+     "ko": "지금 보니 위험이 보이네요. 부탁인데\n스물다섯 명만 데려오세요. 그 이상은\n자리도 내드리지 않고 상대도 하지 않겠어요."
+    },
+    {
+     "s": "LEAR",
+     "en": "I gave you all,—",
+     "ko": "나는 너희에게 모든 것을 주었다—"
+    },
+    {
+     "s": "REGAN",
+     "en": "And in good time you gave it.",
+     "ko": "마침 알맞은 때에 주셨지요."
+    },
+    {
+     "s": "LEAR",
+     "en": "What, must I come to you\nWith five-and-twenty, Regan, said you so?",
+     "ko": "뭐, 너에게 가려면\n스물다섯 명만 데려가야 한다고, 리건, 그렇게 말했느냐?"
+    },
+    {
+     "s": "REGAN",
+     "en": "And speak’t again my lord; no more with me.",
+     "ko": "다시 말씀드리지요. 제게는 그 이상은 안 돼요."
+    },
+    {
+     "s": "LEAR",
+     "en": "I’ll go with thee:\nThy fifty yet doth double five-and-twenty,\nAnd thou art twice her love.",
+     "ko": "너와 함께 가겠다.\n네 쉰 명은 그래도 스물다섯의 두 배이니\n네 사랑이 저 애의 두 배로구나."
+    },
+    {
+     "dir": "He turns to Goneril.",
+     "ko": "고너릴에게 돌아선다."
+    },
+    {
+     "s": "GONERIL",
+     "en": "Hear me, my lord:\nWhat need you five-and-twenty? Ten? Or five?\nTo follow in a house where twice so many\nHave a command to tend you?",
+     "ko": "제 말 들으세요, 아버님.\n스물다섯 명이 무슨 필요가 있어요? 열 명은? 다섯 명은?\n그 두 배나 되는 사람들이 아버님을 모시라는 명을 받은\n집에서 따로 거느릴 필요가 어디 있어요?"
+    },
+    {
+     "s": "REGAN",
+     "en": "What need one?",
+     "ko": "한 명인들 무슨 필요가 있어요?"
+    },
+    {
+     "s": "LEAR",
+     "en": "O, reason not the need: our basest beggars\nAre in the poorest thing superfluous:\nAllow not nature more than nature needs,\nMan’s life is cheap as beast’s. Thou art a lady;\nIf only to go warm were gorgeous,\nWhy, nature needs not what thou gorgeous wear’st\nWhich scarcely keeps thee warm. But, for true need,—\nYou heavens, give me that patience, patience I need!\nYou see me here, you gods, a poor old man,\nAs full of grief as age; wretched in both!\nIf it be you that stirs these daughters’ hearts\nAgainst their father, fool me not so much\nTo bear it tamely; touch me with noble anger,\nAnd let not women’s weapons, water-drops,\nStain my man’s cheeks! No, you unnatural hags,\nI will have such revenges on you both\nThat all the world shall,—I will do such things,—\nWhat they are yet, I know not; but they shall be\nThe terrors of the earth. You think I’ll weep;\nNo, I’ll not weep:—\nI have full cause of weeping; but this heart\nShall break into a hundred thousand flaws\nOr ere I’ll weep.—O fool, I shall go mad!",
+     "ko": "오, 필요를 따지지 마라. 가장 비천한 거지도\n가장 하찮은 것 하나쯤은 넘치게 가지고 있다.\n본성이 필요로 하는 것 이상을 허락하지 않는다면\n사람의 목숨은 짐승의 목숨만큼 값싸다. 너는 귀부인이다.\n따뜻하게 지내는 것만이 화려함이라면,\n네가 화려하게 걸친 그 옷은, 너를 겨우 따뜻하게 해 줄 뿐이니\n본성에는 필요 없는 것이지. 하지만 참된 필요로 말하자면—\n하늘이여, 내게 인내를 주소서, 내게 필요한 것은 인내입니다!\n신들이여, 여기 저를 보소서, 불쌍한 늙은이를.\n나이만큼이나 슬픔도 가득하니, 둘 다 비참하구나!\n이 딸들의 마음을 아비에게 맞서도록\n부추기는 것이 당신들이라면, 나를 바보로 만들어\n그것을 고분고분 견디게 하지 마소서. 고귀한 분노로 나를 일깨워\n여자의 무기인 눈물방울이\n이 사내의 뺨을 더럽히지 않게 하소서! 안 된다, 이 패륜의 마녀들아,\n너희 둘에게 꼭 복수하고 말겠다,\n온 세상이 그것을—나는 그런 일을 하리라—\n그게 무엇일지 아직 모르지만, 그것은\n이 땅의 공포가 되리라. 내가 울 줄 아느냐?\n아니, 울지 않겠다.\n울 까닭은 차고 넘치지만, 이 심장이\n십만 조각으로 부서지기 전에는\n울지 않으리라.—오, 광대야, 나는 미쳐 버리겠구나!"
+    },
+    {
+     "dir": "Storm and tempest. Exeunt Lear, Gloucester, Kent and Fool.",
+     "ko": "폭풍우 몰아친다. 리어, 글로스터, 켄트, 광대 퇴장."
+    },
+    {
+     "s": "CORNWALL",
+     "en": "Let us withdraw; ’twill be a storm.",
+     "ko": "안으로 들어갑시다. 폭풍이 오겠소."
+    },
+    {
+     "dir": "Gloucester returns: the King has gone out into the storm.",
+     "ko": "글로스터가 돌아와, 왕이 폭풍 속으로 나갔다고 알린다."
+    },
+    {
+     "s": "REGAN",
+     "en": "O, sir, to wilful men\nThe injuries that they themselves procure\nMust be their schoolmasters. Shut up your doors.",
+     "ko": "아, 백작, 고집 센 사람에게는\n제 손으로 불러들인 고생이\n선생이 되어야 하는 법이에요. 문을 닫으세요."
+    },
+    {
+     "s": "CORNWALL",
+     "en": "Shut up your doors, my lord; ’tis a wild night.\nMy Regan counsels well: come out o’ the storm.",
+     "ko": "문을 닫으시오, 백작. 사나운 밤이오.\n리건의 말이 옳소. 폭풍을 피해 안으로 듭시다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Mak’st thou this shame thy pastime?",
+     "ko": "이런 망신을 놀이 삼아 하는 거냐?",
+     "note": "mak’st는 thou와 함께 쓰는 makest의 줄임. 차꼬(stocks)는 두 발을 나무틀에 끼워 사람들 앞에 앉혀 두는 벌로, 왕의 사자를 차꼬에 채운 것은 왕을 모욕한 것이다."
+    },
+    {
+     "en": "O, sir, you are old",
+     "ko": "아, 아버님은 늙으셨어요",
+     "note": "리건은 공손한 말투로 아버지를 '판단력 없는 노인' 취급한다. 1막에서 리어가 바랐던 '사랑의 말'이 이렇게 뒤집힌다."
+    },
+    {
+     "en": "O, reason not the need",
+     "ko": "오, 필요를 따지지 마라",
+     "note": "reason을 동사로 써서 '따지다, 셈하다'라는 뜻. 사람은 꼭 필요한 것만으로 사는 존재가 아니라는, 이 극에서 가장 유명한 대사 가운데 하나다."
+    },
+    {
+     "en": "the terrors of the earth",
+     "ko": "이 땅의 공포",
+     "note": "무력해진 왕이 무엇인지도 모를 복수를 다짐하는 장면. 말이 끊기는 대목(I will do such things,—)은 분노에 말을 잇지 못하는 모습을 보여 준다."
+    },
+    {
+     "en": "a hundred thousand flaws",
+     "ko": "십만 조각",
+     "note": "flaw는 여기서 '흠'이 아니라 '조각, 파편'이라는 옛 뜻. 이때부터 무대 밖에서 폭풍이 시작된다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 2,
+   "place": "Another part of the heath.",
+   "place_ko": "황야의 다른 곳",
+   "summary": "폭풍이 몰아치는 황야에서 리어는 하늘을 향해 울부짖는다. 켄트가 찾아와 오두막으로 이끌고, 리어는 처음으로 광대의 추위를 걱정한다.",
+   "lines": [
+    {
+     "dir": "Storm continues. Enter Lear and Fool.",
+     "ko": "폭풍이 계속된다. 리어와 광대 등장."
+    },
+    {
+     "s": "LEAR",
+     "en": "Blow, winds, and crack your cheeks! Rage! blow!\nYou cataracts and hurricanoes, spout\nTill you have drench’d our steeples, drown’d the cocks!\nYou sulphurous and thought-executing fires,\nVaunt-couriers to oak-cleaving thunderbolts,\nSinge my white head! And thou, all-shaking thunder,\nStrike flat the thick rotundity o’ the world!\nCrack nature’s moulds, all germens spill at once,\nThat make ingrateful man!",
+     "ko": "불어라, 바람아, 네 뺨이 터지도록! 미쳐 날뛰어라! 불어라!\n너희 폭포와 회오리 물기둥아, 쏟아부어라,\n교회 첨탑이 잠기고 그 꼭대기 바람개비 닭까지 빠져 죽도록!\n너희 유황 냄새 나는, 생각만큼 빠른 번개불아,\n참나무를 쪼개는 벼락의 선봉대여,\n내 흰 머리를 그슬려라! 그리고 너, 만물을 뒤흔드는 천둥아,\n이 둥글고 두꺼운 세상을 납작하게 쳐부숴라!\n자연의 틀을 깨뜨리고, 배은망덕한 인간을 만드는\n모든 씨앗을 단번에 쏟아 버려라!"
+    },
+    {
+     "s": "FOOL",
+     "en": "O nuncle, court holy-water in a dry house is better than this rain-water out o’ door. Good nuncle, in; and ask thy daughters blessing: here’s a night pities neither wise men nor fools.",
+     "ko": "아이고 아저씨, 비 새지 않는 집에서 듣는 궁정의 아첨이 바깥에서 맞는 이 빗물보다 나아. 아저씨, 들어가자. 딸들한테 축복을 빌어 달라고 해. 이런 밤은 똑똑한 사람이고 바보고 가리지 않는다고."
+    },
+    {
+     "s": "LEAR",
+     "en": "Rumble thy bellyful! Spit, fire! spout, rain!\nNor rain, wind, thunder, fire are my daughters;\nI tax not you, you elements, with unkindness.\nI never gave you kingdom, call’d you children;\nYou owe me no subscription: then let fall\nYour horrible pleasure. Here I stand your slave,\nA poor, infirm, weak, and despis’d old man:\nBut yet I call you servile ministers,\nThat will with two pernicious daughters join\nYour high-engender’d battles ’gainst a head\nSo old and white as this! O! O! ’tis foul!\nNo, I will be the pattern of all patience;\nI will say nothing.",
+     "ko": "실컷 우르릉거려라! 불을 뱉어라! 비야, 쏟아져라!\n비도, 바람도, 천둥도, 번개도 내 딸이 아니다.\n너희 자연의 힘들아, 너희를 매정하다 탓하지 않으마.\n너희에게 나라를 준 적도, 자식이라 부른 적도 없으니\n너희는 내게 순종할 빚이 없다. 그러니 마음껏\n끔찍한 장난을 퍼부어라. 여기 나는 너희의 종으로 서 있다.\n가난하고 병들고 약하고 멸시받는 늙은이로.\n하지만 너희를 비굴한 앞잡이라 부르겠다.\n못된 두 딸과 한패가 되어\n하늘에서 낳은 군대로\n이토록 늙고 흰 머리를 치다니! 오! 오! 더럽구나!\n아니, 나는 모든 인내의 본보기가 되리라.\n아무 말도 하지 않으리라."
+    },
+    {
+     "dir": "Enter Kent.",
+     "ko": "켄트 등장."
+    },
+    {
+     "s": "KENT",
+     "en": "Alas, sir, are you here?",
+     "ko": "아, 전하, 여기 계셨습니까?"
+    },
+    {
+     "s": "LEAR",
+     "en": "Find out their enemies now.\nI am a man\nMore sinn’d against than sinning.",
+     "ko": "이제 신들이 그들의 원수를 찾아내리라.\n나는\n죄를 지은 것보다 더 많이 죄를 당한 사람이다."
+    },
+    {
+     "s": "KENT",
+     "en": "Alack, bareheaded!\nGracious my lord, hard by here is a hovel;\nSome friendship will it lend you ’gainst the tempest:",
+     "ko": "아, 맨머리로!\n전하, 이 근처에 오두막이 하나 있습니다.\n폭풍을 피하는 데는 조금이나마 도움이 될 것입니다."
+    },
+    {
+     "s": "LEAR",
+     "en": "My wits begin to turn.\nCome on, my boy. How dost, my boy? Art cold?\nI am cold myself. Where is this straw, my fellow?\nThe art of our necessities is strange,\nThat can make vile things precious. Come, your hovel.\nPoor fool and knave, I have one part in my heart\nThat’s sorry yet for thee.",
+     "ko": "정신이 돌기 시작하는구나.\n가자, 얘야. 괜찮으냐, 얘야? 춥지?\n나도 춥구나. 이 친구야, 그 짚더미는 어디 있느냐?\n궁하면 생기는 재주란 참 이상하구나.\n하찮은 것도 귀하게 만드니. 자, 그 오두막으로.\n불쌍한 광대 녀석, 내 마음 한구석이\n아직도 너를 안쓰러워하는구나."
+    },
+    {
+     "s": "FOOL",
+     "en": "He that has and a little tiny wit,\nWith heigh-ho, the wind and the rain,\nMust make content with his fortunes fit,\nThough the rain it raineth every day.",
+     "ko": "쥐꼬리만 한 지혜를 가진 사람은,\n헤이호, 바람 불고 비 오네,\n제 운수에 맞춰 만족해야지,\n비야 날마다 내리겠지만."
+    },
+    {
+     "s": "LEAR",
+     "en": "True, boy. Come, bring us to this hovel.",
+     "ko": "옳다, 얘야. 자, 그 오두막으로 데려가 다오."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Blow, winds, and crack your cheeks!",
+     "ko": "불어라, 바람아, 네 뺨이 터지도록!",
+     "note": "옛 지도의 네 귀퉁이에는 볼을 부풀려 바람을 부는 얼굴이 그려져 있었다. 리어는 그 바람에게 뺨이 터지도록 불라고 명령한다."
+    },
+    {
+     "en": "hurricanoes",
+     "ko": "회오리 물기둥",
+     "note": "hurricane(허리케인)의 옛 형태로, 여기서는 하늘에서 쏟아지는 물기둥을 가리킨다."
+    },
+    {
+     "en": "More sinn’d against than sinning",
+     "ko": "죄를 지은 것보다 더 많이 죄를 당한",
+     "note": "sin against는 '~에게 죄를 짓다'. 지금도 '억울한 피해자'를 말할 때 자주 인용되는 구절이다."
+    },
+    {
+     "en": "The art of our necessities is strange",
+     "ko": "궁하면 생기는 재주란 참 이상하구나",
+     "note": "짚더미 같은 하찮은 것도 절박하면 귀해진다는 깨달음. 리어가 처음으로 남의 처지를 생각하기 시작한다."
+    },
+    {
+     "en": "the rain it raineth every day",
+     "ko": "비야 날마다 내리겠지만",
+     "note": "『십이야』 끝의 노래에도 나오는 후렴. raineth는 rains의 옛 형태(-eth = 3인칭 단수 -s)."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 4,
+   "place": "A part of the Heath with a Hovel.",
+   "place_ko": "황야, 오두막 앞",
+   "summary": "리어는 헐벗은 가난한 이들을 처음으로 생각하며 기도한다. 오두막에서 미친 거지 '불쌍한 톰'으로 변장한 에드거가 뛰쳐나오고, 리어는 그를 보며 맨몸의 인간을 깨닫는다. 글로스터가 왕을 찾아온다.",
+   "lines": [
+    {
+     "dir": "Storm continues. Enter Lear, Kent and Fool.",
+     "ko": "폭풍이 계속된다. 리어, 켄트, 광대 등장."
+    },
+    {
+     "s": "KENT",
+     "en": "Here is the place, my lord; good my lord, enter:\nThe tyranny of the open night’s too rough\nFor nature to endure.",
+     "ko": "여기입니다, 전하. 부디 들어가십시오.\n한데의 밤이 휘두르는 폭정은\n사람이 견디기에는 너무 거칩니다."
+    },
+    {
+     "s": "LEAR",
+     "en": "Let me alone.",
+     "ko": "날 내버려 두어라."
+    },
+    {
+     "s": "KENT",
+     "en": "Good my lord, enter here.",
+     "ko": "전하, 여기 들어가십시오."
+    },
+    {
+     "s": "LEAR",
+     "en": "Wilt break my heart?",
+     "ko": "내 가슴을 찢어 놓을 셈이냐?"
+    },
+    {
+     "s": "KENT",
+     "en": "I had rather break mine own. Good my lord, enter.",
+     "ko": "차라리 제 가슴을 찢겠습니다. 전하, 들어가십시오."
+    },
+    {
+     "s": "LEAR",
+     "en": "Filial ingratitude!\nIs it not as this mouth should tear this hand\nFor lifting food to’t? But I will punish home;\nNo, I will weep no more. In such a night\nTo shut me out! Pour on; I will endure:\nIn such a night as this! O Regan, Goneril!\nYour old kind father, whose frank heart gave all,\nO, that way madness lies; let me shun that;\nNo more of that.",
+     "ko": "자식의 배은망덕!\n이 입이 먹을 것을 넣어 주는\n이 손을 물어뜯는 것과 같지 않으냐? 하지만 단단히 벌하리라.\n아니, 더는 울지 않겠다. 이런 밤에\n나를 내쫓다니! 쏟아져라, 견뎌 내마.\n이런 밤에! 오, 리건, 고너릴!\n너그러운 마음으로 모든 것을 내준 늙고 다정한 아비를—\n오, 그쪽에는 광기가 있다. 그 길은 피하자.\n그 이야기는 그만."
+    },
+    {
+     "dir": "The Fool goes into the hovel. Lear kneels to pray.",
+     "ko": "광대가 오두막으로 들어간다. 리어는 무릎 꿇고 기도한다."
+    },
+    {
+     "s": "LEAR",
+     "en": "Poor naked wretches, wheresoe’er you are,\nThat bide the pelting of this pitiless storm,\nHow shall your houseless heads and unfed sides,\nYour loop’d and window’d raggedness, defend you\nFrom seasons such as these? O, I have ta’en\nToo little care of this! Take physic, pomp;\nExpose thyself to feel what wretches feel,\nThat thou mayst shake the superflux to them\nAnd show the heavens more just.",
+     "ko": "헐벗은 가엾은 이들이여, 그대들이 어디 있든,\n이 무자비한 폭풍의 매질을 견디는 이들이여,\n지붕 없는 머리와 굶주린 옆구리로,\n구멍 숭숭 뚫린 누더기로, 어찌\n이런 날씨를 막아 내겠는가? 오, 나는 이런 일을\n너무도 돌보지 않았구나! 부귀영화여, 이 약을 먹어라.\n비참한 이들이 느끼는 것을 몸소 느껴 보아라.\n그래서 넘치는 것을 그들에게 털어 주어\n하늘이 더 공정함을 보여 주어라."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Fathom and half, fathom and half! Poor Tom!",
+     "ko": "한 길 반, 한 길 반! 불쌍한 톰!"
+    },
+    {
+     "dir": "Edgar speaks from within the hovel. The Fool runs out.",
+     "ko": "에드거가 오두막 안에서 소리친다. 광대가 뛰쳐나온다."
+    },
+    {
+     "s": "FOOL",
+     "en": "Come not in here, nuncle, here’s a spirit.\nHelp me, help me!",
+     "ko": "들어오지 마, 아저씨, 여기 귀신이 있어.\n살려 줘, 살려 줘!"
+    },
+    {
+     "dir": "Enter Edgar, disguised as a madman.",
+     "ko": "에드거, 미치광이로 변장하고 등장."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Away! the foul fiend follows me! Through the sharp hawthorn blows the cold wind. Humh! go to thy cold bed, and warm thee.",
+     "ko": "저리 가! 더러운 악귀가 날 따라온다! 날카로운 산사나무 사이로 찬 바람이 분다. 흠! 차가운 잠자리로 가서 몸이나 녹여라."
+    },
+    {
+     "s": "LEAR",
+     "en": "Didst thou give all to thy two daughters?\nAnd art thou come to this?",
+     "ko": "너도 두 딸에게 모든 것을 주었느냐?\n그래서 이 꼴이 되었느냐?"
+    },
+    {
+     "s": "EDGAR",
+     "en": "Who gives anything to poor Tom?\nTom’s a-cold.",
+     "ko": "누가 불쌍한 톰에게 뭘 주나? 톰은 추워."
+    },
+    {
+     "s": "LEAR",
+     "en": "What, have his daughters brought him to this pass?\nCouldst thou save nothing? Didst thou give ’em all?",
+     "ko": "뭐, 이자의 딸들이 이 지경으로 만들었느냐?\n아무것도 남기지 못했느냐? 다 주어 버렸느냐?"
+    },
+    {
+     "s": "FOOL",
+     "en": "Nay, he reserv’d a blanket, else we had been all shamed.",
+     "ko": "아니, 담요 한 장은 남겨 두었네. 안 그랬으면 우리 모두 낯 뜨거울 뻔했지."
+    },
+    {
+     "s": "KENT",
+     "en": "He hath no daughters, sir.",
+     "ko": "이자에게는 딸이 없습니다, 전하."
+    },
+    {
+     "s": "LEAR",
+     "en": "Death, traitor! nothing could have subdu’d nature\nTo such a lowness but his unkind daughters.\nIs it the fashion that discarded fathers\nShould have thus little mercy on their flesh?\nJudicious punishment! ’twas this flesh begot\nThose pelican daughters.",
+     "ko": "죽어라, 이 반역자! 매정한 딸들이 아니고서는\n어떤 것도 사람을 이토록 비참하게 꺾을 수는 없다.\n버림받은 아비들이 이렇게\n제 살을 가엾게 여기지 않는 게 유행이더냐?\n마땅한 벌이로다! 바로 이 살이\n저 펠리컨 같은 딸들을 낳았으니."
+    },
+    {
+     "s": "FOOL",
+     "en": "This cold night will turn us all to fools and madmen.",
+     "ko": "이 추운 밤이 우리를 모조리 바보와 미치광이로 만들겠구먼."
+    },
+    {
+     "s": "LEAR",
+     "en": "Why, thou wert better in thy grave than to answer with thy uncovered body this extremity of the skies. Is man no more than this? Consider him well. Thou owest the worm no silk, the beast no hide, the sheep no wool, the cat no perfume. Ha! here’s three on’s are sophisticated! Thou art the thing itself: unaccommodated man is no more but such a poor, bare, forked animal as thou art. Off, off, you lendings! Come, unbutton here.",
+     "ko": "이렇게 맨몸으로 이 사나운 하늘을 맞느니 차라리 무덤에 있는 게 낫겠다. 인간이란 이것밖에 안 되느냐? 이자를 잘 보아라. 너는 누에에게 비단을, 짐승에게 가죽을, 양에게 털을, 사향고양이에게 향수를 빌리지 않았다. 하! 여기 우리 셋은 가짜로 꾸며져 있구나! 너야말로 있는 그대로의 것이다. 아무것도 걸치지 않은 인간이란 너처럼 가엾고 헐벗은, 두 다리 갈라진 짐승일 뿐이다. 벗어라, 벗어, 이 빌린 것들아! 자, 여기 단추를 풀어라."
+    },
+    {
+     "dir": "He tears off his clothes. Enter Gloucester with a torch.",
+     "ko": "리어가 옷을 찢어 벗는다. 글로스터가 횃불을 들고 등장."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "Thou sayest the King grows mad; I’ll tell thee, friend,\nI am almost mad myself. I had a son,\nNow outlaw’d from my blood; he sought my life\nBut lately, very late: I lov’d him, friend,\nNo father his son dearer: true to tell thee,\nThe grief hath craz’d my wits. What a night’s this!",
+     "ko": "왕께서 미쳐 가신다고 했지. 친구여, 말하자면\n나도 거의 미칠 지경이라네. 내게 아들이 하나 있었지.\n지금은 내 핏줄에서 쫓겨난 놈. 그놈이 내 목숨을 노렸다네,\n바로 얼마 전에. 친구여, 나는 그 애를 사랑했지.\n어떤 아비도 그보다 더 아들을 아끼지 않았을 걸세. 사실을 말하자면\n그 슬픔으로 내 정신이 다 이상해졌네. 이 무슨 밤인가!"
+    },
+    {
+     "dir": "Gloucester begs the King to come in out of the storm. Kent leads them toward the shelter.",
+     "ko": "글로스터가 폭풍을 피해 안으로 드시라고 왕에게 간청한다. 켄트가 일행을 쉴 곳으로 이끈다."
+    },
+    {
+     "s": "LEAR",
+     "en": "With him;\nI will keep still with my philosopher.",
+     "ko": "이자와 함께 가겠다.\n나는 내 철학자와 계속 함께 있으리라."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Child Rowland to the dark tower came,\nHis word was still—Fie, foh, and fum,\nI smell the blood of a British man.",
+     "ko": "롤런드 도령이 어두운 탑에 왔더니,\n늘 하는 말이—피, 포, 펌,\n브리튼 사람의 피 냄새가 난다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Poor naked wretches",
+     "ko": "헐벗은 가엾은 이들이여",
+     "note": "왕이었던 리어가 처음으로 가난한 백성을 생각하는 기도. Take physic, pomp는 '부귀영화여, (쓴) 약을 먹어라'라는 뜻이다."
+    },
+    {
+     "en": "O, that way madness lies",
+     "ko": "오, 그쪽에는 광기가 있다",
+     "note": "lies는 '놓여 있다'. 생각이 그쪽으로 가면 미쳐 버린다는 뜻으로, 지금도 '그런 생각은 하지 말자'는 관용구로 쓰인다."
+    },
+    {
+     "en": "Tom’s a-cold",
+     "ko": "톰은 추워",
+     "note": "a-cold는 '추운(cold)'의 옛 형태. 에드거가 미친 거지 흉내를 내며 되풀이하는 말이다."
+    },
+    {
+     "en": "unaccommodated man",
+     "ko": "아무것도 걸치지 않은 인간",
+     "note": "accommodate는 '(옷 따위를) 갖춰 주다'. 문명과 옷을 모두 벗긴 인간 본연의 모습을 가리키는 유명한 표현이다."
+    },
+    {
+     "en": "pelican daughters",
+     "ko": "펠리컨 같은 딸들",
+     "note": "펠리컨 새끼는 어미의 가슴을 쪼아 피를 먹고 자란다고 믿었다. 부모를 뜯어먹는 자식을 빗댄 말이다."
+    },
+    {
+     "en": "Fie, foh, and fum",
+     "ko": "피, 포, 펌",
+     "note": "『잭과 콩나무』 거인의 주문 'Fee-fi-fo-fum'의 옛 형태. 에드거의 미친 노래는 옛 동요와 민담 조각을 이어 붙인 것이다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 7,
+   "place": "A Room in Gloucester’s Castle.",
+   "place_ko": "글로스터의 성, 방",
+   "summary": "왕을 도운 글로스터는 에드먼드의 고발로 붙잡혀, 콘월에게 두 눈을 잃는다. 하인 하나가 이를 막다 콘월에게 상처를 입히고 죽는다. 글로스터는 그제야 에드먼드에게 속았음을 안다.",
+   "lines": [
+    {
+     "nar": "Gloucester secretly sends the mad King to Dover, where Cordelia has landed with a French army. Edmund betrays his father to Cornwall.",
+     "ko": "글로스터는 미친 왕을 몰래 도버로 보낸다. 그곳에는 코딜리아가 프랑스 군대를 이끌고 상륙해 있다. 에드먼드는 아버지를 콘월에게 고발한다."
+    },
+    {
+     "dir": "Enter Cornwall, Regan, Goneril, Edmund and Servants. Cornwall sends men to seize the traitor Gloucester.",
+     "ko": "콘월, 리건, 고너릴, 에드먼드, 하인들 등장. 콘월이 반역자 글로스터를 잡아 오라고 사람들을 보낸다."
+    },
+    {
+     "s": "REGAN",
+     "en": "Hang him instantly.",
+     "ko": "당장 목매다세요."
+    },
+    {
+     "s": "GONERIL",
+     "en": "Pluck out his eyes.",
+     "ko": "눈알을 뽑아 버려요."
+    },
+    {
+     "dir": "Exeunt Goneril and Edmund. Servants bring in Gloucester.",
+     "ko": "고너릴과 에드먼드 퇴장. 하인들이 글로스터를 끌고 온다."
+    },
+    {
+     "s": "REGAN",
+     "en": "Ingrateful fox! ’tis he.",
+     "ko": "배은망덕한 여우! 저자예요."
+    },
+    {
+     "s": "CORNWALL",
+     "en": "Bind fast his corky arms.",
+     "ko": "그 말라빠진 팔을 단단히 묶어라."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "What mean your graces?\nGood my friends, consider you are my guests.\nDo me no foul play, friends.",
+     "ko": "무슨 짓들이십니까?\n여보시오, 그대들은 내 손님이라는 걸 생각하시오.\n내게 비열한 짓은 마시오."
+    },
+    {
+     "s": "CORNWALL",
+     "en": "To this chair bind him. Villain, thou shalt find—",
+     "ko": "이 의자에 묶어라. 악당 같으니, 곧 알게 될 거다—"
+    },
+    {
+     "dir": "Regan plucks his beard.",
+     "ko": "리건이 글로스터의 수염을 잡아 뽑는다."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "By the kind gods, ’tis most ignobly done\nTo pluck me by the beard.",
+     "ko": "자비로운 신들께 맹세코, 수염을 뽑다니\n참으로 비열한 짓이오."
+    },
+    {
+     "s": "REGAN",
+     "en": "So white, and such a traitor!",
+     "ko": "이렇게 허연 수염으로 이런 반역을!"
+    },
+    {
+     "s": "CORNWALL",
+     "en": "Where hast thou sent the King?",
+     "ko": "왕을 어디로 보냈느냐?"
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "To Dover.",
+     "ko": "도버로."
+    },
+    {
+     "s": "REGAN",
+     "en": "Wherefore to Dover, sir?",
+     "ko": "왜 도버로 보냈지요?"
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "Because I would not see thy cruel nails\nPluck out his poor old eyes; nor thy fierce sister\nIn his anointed flesh stick boarish fangs.\nIf wolves had at thy gate howl’d that stern time,\nThou shouldst have said, ‘Good porter, turn the key.’\nAll cruels else subscrib’d: but I shall see\nThe winged vengeance overtake such children.",
+     "ko": "그대의 잔인한 손톱이\n그분의 가엾은 늙은 눈을 뽑는 꼴을, 그대의 사나운 언니가\n기름 부어 세운 왕의 몸에 멧돼지 송곳니를 박는 꼴을 보고 싶지 않았기 때문이오.\n그 무서운 밤에 늑대가 그대 문 앞에서 울부짖었다 해도\n그대는 '문지기야, 열쇠를 돌려 열어 주어라' 했어야 하오.\n잔인한 것들도 다 그만큼은 양보했을 것이오. 하지만 나는 보리라,\n날개 달린 복수가 이런 자식들을 덮치는 것을."
+    },
+    {
+     "s": "CORNWALL",
+     "en": "See’t shalt thou never. Fellows, hold the chair.\nUpon these eyes of thine I’ll set my foot.",
+     "ko": "그걸 볼 일은 결코 없을 거다. 너희들, 의자를 붙들어라.\n네 이 눈을 내 발로 짓밟아 주마."
+    },
+    {
+     "dir": "Gloucester is held down in his chair, while Cornwall plucks out one of his eyes.",
+     "ko": "하인들이 글로스터를 의자에 누르고, 콘월이 그의 한쪽 눈을 뽑는다."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "He that will think to live till he be old,\nGive me some help!—O cruel! O you gods!",
+     "ko": "늙도록 살고 싶은 자는\n날 좀 도와다오!—오, 잔인하다! 오, 신들이여!"
+    },
+    {
+     "s": "REGAN",
+     "en": "One side will mock another; the other too!",
+     "ko": "한쪽이 다른 쪽을 비웃겠네요. 다른 쪽도!"
+    },
+    {
+     "s": "SERVANT",
+     "en": "Hold your hand, my lord:\nI have serv’d you ever since I was a child;\nBut better service have I never done you\nThan now to bid you hold.",
+     "ko": "손을 멈추십시오, 나리.\n어려서부터 나리를 섬겨 왔지만\n지금 멈추시라 말씀드리는 것보다\n더 좋은 섬김을 해 드린 적은 없습니다."
+    },
+    {
+     "s": "REGAN",
+     "en": "How now, you dog!",
+     "ko": "뭐라고, 이 개 같은 놈!"
+    },
+    {
+     "s": "SERVANT",
+     "en": "Nay, then, come on, and take the chance of anger.",
+     "ko": "그렇다면, 덤비시지요. 분노에 운을 맡겨 봅시다."
+    },
+    {
+     "dir": "They fight. Cornwall is wounded.",
+     "ko": "둘이 싸운다. 콘월이 상처를 입는다."
+    },
+    {
+     "s": "REGAN",
+     "en": "Give me thy sword. A peasant stand up thus?",
+     "ko": "그 칼을 이리 다오. 천한 놈이 감히 이렇게 대들어?"
+    },
+    {
+     "dir": "She stabs the servant from behind.",
+     "ko": "리건이 뒤에서 하인을 찌른다."
+    },
+    {
+     "s": "SERVANT",
+     "en": "O, I am slain! My lord, you have one eye left\nTo see some mischief on him. O!",
+     "ko": "오, 나는 죽는다! 나리, 아직 한쪽 눈이 남았으니\n저자가 벌받는 것을 보십시오. 오!"
+    },
+    {
+     "s": "CORNWALL",
+     "en": "Lest it see more, prevent it. Out, vile jelly!\nWhere is thy lustre now?",
+     "ko": "더 보지 못하게 막아야지. 나와라, 이 더러운 젤리야!\n이제 네 빛은 어디 있느냐?"
+    },
+    {
+     "dir": "He tears out Gloucester’s other eye.",
+     "ko": "글로스터의 다른 쪽 눈마저 뽑는다."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "All dark and comfortless. Where’s my son Edmund?\nEdmund, enkindle all the sparks of nature\nTo quit this horrid act.",
+     "ko": "온통 어둡고 위안이 없구나. 내 아들 에드먼드는 어디 있느냐?\n에드먼드, 네 안의 천륜의 불씨를 모두 지펴\n이 끔찍한 짓을 갚아 다오."
+    },
+    {
+     "s": "REGAN",
+     "en": "Out, treacherous villain!\nThou call’st on him that hates thee: it was he\nThat made the overture of thy treasons to us;\nWho is too good to pity thee.",
+     "ko": "꺼져, 이 배신자!\n당신은 당신을 미워하는 자를 부르고 있어. 바로 그 사람이\n당신의 반역을 우리에게 알려 주었지.\n당신을 동정하기엔 너무 착한 사람이니까."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "O my follies! Then Edgar was abus’d.\nKind gods, forgive me that, and prosper him!",
+     "ko": "오, 나의 어리석음이여! 그렇다면 에드거는 모함을 당했구나.\n자비로운 신들이여, 나를 용서하시고 그 애를 보살펴 주소서!"
+    },
+    {
+     "s": "REGAN",
+     "en": "Go thrust him out at gates, and let him smell\nHis way to Dover. How is’t, my lord? How look you?",
+     "ko": "문밖으로 내쫓아요. 냄새를 맡아 가며\n도버까지 가라지. 어떠세요, 여보? 괜찮으세요?"
+    },
+    {
+     "s": "CORNWALL",
+     "en": "I have receiv’d a hurt: follow me, lady.\nRegan, I bleed apace:",
+     "ko": "상처를 입었소. 따라오시오, 부인.\n리건, 피가 많이 나오."
+    },
+    {
+     "dir": "Exeunt. Servants lead Gloucester out.",
+     "ko": "모두 퇴장. 하인들이 글로스터를 데리고 나간다."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Pluck out his eyes",
+     "ko": "눈알을 뽑아 버려요",
+     "note": "pluck out은 '잡아 뽑다'. 고너릴의 이 한마디가 곧 실제로 벌어진다. 눈과 '보는 것'의 주제가 가장 끔찍한 모습으로 나타나는 장면이다."
+    },
+    {
+     "en": "Wherefore to Dover?",
+     "ko": "왜 도버로?",
+     "note": "wherefore는 '왜(why)'. 같은 질문이 세 번 되풀이되며 긴장이 높아진다."
+    },
+    {
+     "en": "Out, vile jelly!",
+     "ko": "나와라, 이 더러운 젤리야!",
+     "note": "셰익스피어 무대에서 가장 잔혹한 대사로 꼽힌다. 무대에서는 보통 조명이나 등 돌린 연기로 처리한다."
+    },
+    {
+     "en": "All dark and comfortless",
+     "ko": "온통 어둡고 위안이 없구나",
+     "note": "눈을 잃는 순간 글로스터는 진실을 '보게' 된다. 그는 에드먼드에게 속았고 에드거가 무고했음을 안다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 1,
+   "place": "The heath.",
+   "place_ko": "황야",
+   "summary": "두 눈을 잃고 쫓겨난 글로스터가 '불쌍한 톰'으로 변장한 아들 에드거를 만난다. 에드거는 정체를 숨긴 채 아버지를 도버의 절벽으로 이끌기로 한다.",
+   "lines": [
+    {
+     "dir": "Enter Edgar. Then enter Gloucester, led by an Old Man.",
+     "ko": "에드거 등장. 이어서 한 노인의 손에 이끌려 글로스터 등장."
+    },
+    {
+     "s": "EDGAR",
+     "en": "But who comes here? My father, poorly led?",
+     "ko": "그런데 누가 오는 걸까? 아버지가, 저렇게 비참하게 이끌려서?"
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "I have no way, and therefore want no eyes;\nI stumbled when I saw. Full oft ’tis seen\nOur means secure us, and our mere defects\nProve our commodities. O dear son Edgar,\nThe food of thy abused father’s wrath!\nMight I but live to see thee in my touch,\nI’d say I had eyes again!",
+     "ko": "나는 갈 길이 없으니 눈도 필요 없네.\n눈이 보일 때 나는 넘어졌지. 흔히 보듯이\n가진 것은 우리를 방심하게 하고, 아무것도 없는 것이\n오히려 득이 되는 법이지. 오, 사랑하는 아들 에드거,\n속아 넘어간 아비의 분노의 먹이가 된 아이야!\n살아서 너를 이 손으로 만져 볼 수만 있다면\n다시 눈을 얻었다고 말하련만!"
+    },
+    {
+     "s": "EDGAR",
+     "en": "O gods! Who is’t can say ‘I am at the\nworst’?\nI am worse than e’er I was.\nAnd worse I may be yet. The worst is not\nSo long as we can say ‘This is the worst.’",
+     "ko": "오, 신들이여! 누가 '지금이 가장\n밑바닥이다'라고 말할 수 있으랴?\n나는 그 어느 때보다 더 비참하다.\n그리고 앞으로 더 비참해질지도 모른다. '지금이 가장 밑바닥이다'라고\n말할 수 있는 동안은 아직 밑바닥이 아니다."
+    },
+    {
+     "dir": "Edgar speaks aside. The Old Man tells Gloucester that it is mad Tom.",
+     "ko": "에드거의 방백. 노인이 글로스터에게 미친 톰이라고 알려 준다."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "I’ the last night’s storm I such a fellow saw;\nWhich made me think a man a worm. My son\nCame then into my mind, and yet my mind\nWas then scarce friends with him.\nI have heard more since.\nAs flies to wanton boys are we to the gods,\nThey kill us for their sport.",
+     "ko": "어젯밤 폭풍 속에서 그런 자를 보았지.\n그를 보니 사람이 벌레 같다는 생각이 들더군. 그때 내 아들이\n떠올랐지. 그때만 해도 내 마음은\n그 애를 좋게 여기지 않았는데.\n그 뒤로 더 많은 것을 들었다네.\n장난꾸러기 아이들에게 파리가 그렇듯 우리는 신들에게 그런 존재라네.\n신들은 장난 삼아 우리를 죽이지."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Bless thee, master!",
+     "ko": "복 받으세요, 나리!"
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "Know’st thou the way to Dover?",
+     "ko": "도버로 가는 길을 아느냐?"
+    },
+    {
+     "s": "EDGAR",
+     "en": "Both stile and gate, horseway and footpath.",
+     "ko": "울타리 디딤판이고 문이고, 말길이고 오솔길이고 다 알지요."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "There is a cliff, whose high and bending head\nLooks fearfully in the confined deep:\nBring me but to the very brim of it,\nAnd I’ll repair the misery thou dost bear\nWith something rich about me: from that place\nI shall no leading need.",
+     "ko": "거기 절벽이 하나 있지. 높이 굽은 그 머리가\n갇힌 바다를 무섭게 내려다보고 있다네.\n나를 그 벼랑 끝까지만 데려다 다오.\n그러면 네가 짊어진 가난을\n내가 지닌 값진 것으로 갚아 주마. 그곳에서부터는\n나를 이끌 사람이 필요 없을 테니."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Give me thy arm:\nPoor Tom shall lead thee.",
+     "ko": "팔을 주세요.\n불쌍한 톰이 모시고 가지요."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "As flies to wanton boys are we to the gods",
+     "ko": "장난꾸러기 아이들에게 파리가 그렇듯 우리는 신들에게 그런 존재",
+     "note": "wanton은 '제멋대로 노는, 장난꾸러기의'. 인간의 고통을 신들의 장난에 빗댄, 이 극에서 가장 어두운 구절이다."
+    },
+    {
+     "en": "I stumbled when I saw",
+     "ko": "눈이 보일 때 나는 넘어졌다",
+     "note": "눈이 멀쩡할 때 오히려 진실을 보지 못했다는 고백. '보는 것'과 '아는 것'의 역설이 담겨 있다."
+    },
+    {
+     "en": "The worst is not / So long as we can say ‘This is the worst.’",
+     "ko": "'지금이 가장 밑바닥이다'라고 말할 수 있는 동안은 아직 밑바닥이 아니다",
+     "note": "말할 힘이 남아 있다면 아직 더 나빠질 수 있다는 뜻. 고통의 끝이 어디인지 묻는 이 극의 질문을 짧게 담았다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 6,
+   "place": "The country near Dover.",
+   "place_ko": "도버 근처의 들판",
+   "summary": "에드거는 절벽에서 뛰어내리려는 아버지를 속여 평지에서 넘어지게 하고, 살아난 것이 기적이라며 절망에서 건져 낸다. 이어 들꽃을 꽂은 미친 리어가 나타나 눈먼 글로스터와 만나고, 광기 속에서 세상의 진실을 말한다.",
+   "lines": [
+    {
+     "dir": "Enter Gloucester, and Edgar dressed like a peasant.",
+     "ko": "글로스터와 농부 차림의 에드거 등장."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "When shall I come to the top of that same hill?",
+     "ko": "그 언덕 꼭대기에는 언제쯤 닿겠느냐?"
+    },
+    {
+     "s": "EDGAR",
+     "en": "You do climb up it now. Look how we labour.",
+     "ko": "지금 오르고 계십니다. 보세요, 얼마나 힘들게 오르는지."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "Methinks the ground is even.",
+     "ko": "땅이 평평한 것 같은데."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Horrible steep.\nHark, do you hear the sea?",
+     "ko": "무섭게 가파릅니다.\n들어 보세요, 바닷소리가 들리지요?"
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "No, truly.",
+     "ko": "아니, 정말 안 들리네."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Come on, sir; here’s the place. Stand still. How fearful\nAnd dizzy ’tis to cast one’s eyes so low!\nThe crows and choughs that wing the midway air\nShow scarce so gross as beetles. Half way down\nHangs one that gathers samphire—dreadful trade!\nMethinks he seems no bigger than his head.\nCannot be heard so high. I’ll look no more;\nLest my brain turn, and the deficient sight\nTopple down headlong.",
+     "ko": "자, 나리, 여기가 그곳입니다. 가만히 서 계세요. 이렇게 낮은 데로\n눈길을 던지니 얼마나 무섭고 아찔한지!\n허공 중간을 나는 까마귀와 갈까마귀가\n딱정벌레만큼도 커 보이지 않습니다. 중간쯤에\n해초 캐는 사람이 매달려 있네요. 끔찍한 일이지!\n그 사람이 제 머리통보다 크지 않아 보입니다.\n이렇게 높으니 들리지 않습니다. 더는 보지 않겠습니다.\n머리가 어지러워져서 흐린 눈이\n거꾸로 곤두박질칠까 봐."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "Set me where you stand.",
+     "ko": "네가 선 자리에 나를 세워 다오."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Give me your hand.\nYou are now within a foot of th’extreme verge.",
+     "ko": "손을 주세요.\n이제 벼랑 끝에서 한 발짝 안에 계십니다."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "Let go my hand.\nGo thou further off;\nBid me farewell, and let me hear thee going.",
+     "ko": "손을 놓아라.\n너는 저만치 물러가거라.\n작별 인사를 하고, 네가 가는 소리를 들려다오."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Why I do trifle thus with his despair\nIs done to cure it.",
+     "ko": "내가 이렇게 아버지의 절망을 놀리는 것은\n그것을 고치기 위해서다."
+    },
+    {
+     "dir": "Edgar speaks aside. Gloucester kneels.",
+     "ko": "에드거의 방백. 글로스터가 무릎을 꿇는다."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "O you mighty gods!\nThis world I do renounce, and in your sights,\nShake patiently my great affliction off:\nIf I could bear it longer, and not fall\nTo quarrel with your great opposeless wills,\nMy snuff and loathed part of nature should\nBurn itself out. If Edgar live, O, bless him!",
+     "ko": "오, 전능하신 신들이여!\n저는 이 세상을 버리고, 당신들 앞에서\n이 큰 고통을 조용히 떨쳐 버리렵니다.\n제가 이것을 더 견디면서 당신들의 거스를 수 없는\n큰 뜻에 맞서 다투지 않을 수 있다면,\n타다 남은 심지 같은 이 가증스러운 목숨은\n저절로 다 타 버리겠지요. 에드거가 살아 있다면, 오, 그 애에게 복을 주소서!"
+    },
+    {
+     "dir": "Gloucester leaps, and falls flat on the ground.",
+     "ko": "글로스터가 몸을 던지고, 그 자리에 쓰러진다."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Ho you, sir! friend! Hear you, sir? speak!\nWhat are you, sir?",
+     "ko": "여보세요, 나리! 이보세요! 들리십니까, 나리? 말씀해 보세요!\n당신은 누구십니까?"
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "Away, and let me die.",
+     "ko": "저리 가게, 날 죽게 내버려 두게."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Thou’dst shiver’d like an egg: but thou dost breathe;\nThy life is a miracle. Speak yet again.",
+     "ko": "달걀처럼 박살 났을 텐데, 숨을 쉬고 계시는군요.\n나리 목숨은 기적입니다. 다시 말씀해 보세요."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "I do remember now: henceforth I’ll bear\nAffliction till it do cry out itself\n‘Enough, enough,’ and die.",
+     "ko": "이제 알겠네. 앞으로는 견디겠네,\n고통이 스스로\n'이제 됐다, 됐다' 외치고 죽을 때까지."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Bear free and patient thoughts. But who comes here?",
+     "ko": "너그럽고 참을성 있는 마음을 가지세요. 그런데 누가 오는 걸까?"
+    },
+    {
+     "dir": "Enter Lear, fantastically dressed with wild flowers.",
+     "ko": "리어가 들꽃으로 기괴하게 치장하고 등장."
+    },
+    {
+     "s": "LEAR",
+     "en": "No, they cannot touch me for coining. I am the King himself.",
+     "ko": "아니, 돈을 찍었다고 나를 잡아갈 수는 없지. 나는 왕 그 자신이니까."
+    },
+    {
+     "s": "EDGAR",
+     "en": "O thou side-piercing sight!",
+     "ko": "오, 가슴이 찢어지는 광경이로다!"
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "The trick of that voice I do well remember:\nIs’t not the King?",
+     "ko": "그 목소리의 가락은 잘 기억하지.\n왕이 아니십니까?"
+    },
+    {
+     "s": "LEAR",
+     "en": "Ay, every inch a king.\nWhen I do stare, see how the subject quakes.",
+     "ko": "그래, 어디로 보나 왕이다.\n내가 노려보면, 봐라, 신하가 벌벌 떤다."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "O, let me kiss that hand!",
+     "ko": "오, 그 손에 입 맞추게 해 주십시오!"
+    },
+    {
+     "s": "LEAR",
+     "en": "Let me wipe it first; it smells of mortality.",
+     "ko": "먼저 닦아야겠다. 죽음의 냄새가 나니까."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "O ruin’d piece of nature, this great world\nShall so wear out to naught. Dost thou know me?",
+     "ko": "오, 무너진 자연의 걸작이여, 이 큰 세상도\n이렇게 닳아 없어지겠지. 저를 아시겠습니까?"
+    },
+    {
+     "s": "LEAR",
+     "en": "O, ho, are you there with me? No eyes in your head, nor no money in your purse? Your eyes are in a heavy case, your purse in a light, yet you see how this world goes.",
+     "ko": "오, 호, 그런 거였나? 머리엔 눈도 없고, 지갑엔 돈도 없다고? 눈은 무거운 처지에 있고, 지갑은 가벼운 처지에 있구나. 그래도 세상이 어떻게 돌아가는지는 보이지."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "I see it feelingly.",
+     "ko": "느낌으로 봅니다."
+    },
+    {
+     "s": "LEAR",
+     "en": "What, art mad? A man may see how the world goes with no eyes. Look with thine ears. See how yon justice rails upon yon simple thief. Hark, in thine ear: change places; and, handy-dandy, which is the justice, which is the thief? Thou hast seen a farmer’s dog bark at a beggar?",
+     "ko": "뭐, 미쳤느냐? 눈이 없어도 세상 돌아가는 꼴은 볼 수 있다. 귀로 보아라. 저기 저 재판관이 저 하찮은 도둑을 꾸짖는 꼴을 보아라. 귀를 대 보아라. 자리를 바꿔 놓고, 자, 어느 손에 있게, 누가 재판관이고 누가 도둑이냐? 농부네 개가 거지를 보고 짖는 걸 본 적 있지?"
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "Ay, sir.",
+     "ko": "예, 전하."
+    },
+    {
+     "s": "LEAR",
+     "en": "And the creature run from the cur? There thou mightst behold\nthe great image of authority: a dog’s obeyed in office.\nThrough tatter’d clothes great vices do appear;\nRobes and furr’d gowns hide all. Plate sin with gold,\nAnd the strong lance of justice hurtless breaks;\nArm it in rags, a pygmy’s straw does pierce it.",
+     "ko": "그러면 그 사람이 똥개를 피해 달아나지? 거기서 너는\n권위의 위대한 모습을 볼 수 있다. 자리에 앉은 개에게는 다들 복종하지.\n해진 누더기 사이로는 큰 악덕도 드러나 보이지만\n비단옷과 모피 두른 옷은 모든 걸 감춘다. 죄에 금을 입혀 보아라,\n정의의 억센 창도 다치게 하지 못하고 부러진다.\n누더기를 입혀 보아라, 난쟁이의 지푸라기에도 꿰뚫린다."
+    },
+    {
+     "s": "EDGAR",
+     "en": "O, matter and impertinency mix’d!\nReason in madness!",
+     "ko": "오, 말이 되는 말과 엉뚱한 말이 뒤섞였구나!\n광기 속의 이성이로다!"
+    },
+    {
+     "s": "LEAR",
+     "en": "If thou wilt weep my fortunes, take my eyes.\nI know thee well enough, thy name is Gloucester.\nThou must be patient; we came crying hither:\nThou know’st the first time that we smell the air\nWe wawl and cry. I will preach to thee: mark.\nWhen we are born, we cry that we are come\nTo this great stage of fools.",
+     "ko": "내 운명을 위해 울어 주겠다면 내 눈을 가져가거라.\n나는 너를 잘 안다. 네 이름은 글로스터지.\n참아야 한다. 우리는 울면서 이 세상에 왔다.\n너도 알다시피 처음 공기 냄새를 맡을 때\n우리는 응애응애 울지. 내가 설교를 해 주마. 잘 들어라.\n우리는 태어날 때 운다, 이\n바보들의 거대한 무대에 나왔다고."
+    },
+    {
+     "nar": "Cordelia’s men come to take the King to her, but he runs from them. Then Oswald, Goneril’s steward, finds Gloucester and tries to kill him; Edgar kills Oswald instead. On the body Edgar finds a letter in which Goneril asks Edmund to murder her husband, Albany.",
+     "ko": "코딜리아의 사람들이 왕을 모시러 오지만 왕은 달아나 버린다. 그때 고너릴의 집사 오즈월드가 글로스터를 발견하고 죽이려 하지만, 도리어 에드거의 손에 죽는다. 에드거는 그의 몸에서 고너릴이 에드먼드에게 남편 올버니를 죽여 달라고 부탁한 편지를 찾아낸다."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Thy life is a miracle",
+     "ko": "나리 목숨은 기적입니다",
+     "note": "에드거는 아버지를 평지에서 넘어지게 하고 높은 절벽에서 떨어졌다고 믿게 하여, 살아난 것을 '기적'으로 받아들이게 한다. 절망을 이기게 하려는 아들의 연극이다."
+    },
+    {
+     "en": "every inch a king",
+     "ko": "어디로 보나 왕",
+     "note": "직역하면 '1인치 1인치가 다 왕'. 지금도 '어느 모로 보나 ~다'라는 뜻으로 쓰는 관용 표현이다(every inch a gentleman 등)."
+    },
+    {
+     "en": "it smells of mortality",
+     "ko": "죽음의 냄새가 나니까",
+     "note": "mortality는 '죽어야 할 운명'. 왕의 손도 결국 죽을 인간의 손일 뿐이라는 뜻이다."
+    },
+    {
+     "en": "I see it feelingly",
+     "ko": "느낌으로 봅니다",
+     "note": "feelingly는 '느낌으로, 뼈저리게'라는 두 뜻을 함께 지닌다. 눈먼 글로스터는 이제 세상을 몸으로 느끼며 '본다'."
+    },
+    {
+     "en": "handy-dandy",
+     "ko": "어느 손에 있게",
+     "note": "한 손에 물건을 쥐고 어느 손인지 맞히는 아이들 놀이. 재판관과 도둑을 바꿔 놓아도 구별할 수 없다는 날카로운 풍자다."
+    },
+    {
+     "en": "this great stage of fools",
+     "ko": "바보들의 거대한 무대",
+     "note": "세상을 무대에 빗댄 셰익스피어다운 표현. 『뜻대로 하세요』의 'All the world’s a stage'와 견주어 볼 만하다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 7,
+   "place": "A Tent in the French Camp.",
+   "place_ko": "프랑스 진영의 막사",
+   "summary": "코딜리아의 보살핌 속에 잠든 리어가 깨어난다. 리어는 딸 앞에 무릎을 꿇고 용서를 빌며, 두 사람은 눈물로 화해한다.",
+   "lines": [
+    {
+     "dir": "Lear asleep on a bed. Soft music. Enter Cordelia, Kent and Doctor.",
+     "ko": "리어가 침상에 잠들어 있다. 잔잔한 음악. 코딜리아, 켄트, 의사 등장."
+    },
+    {
+     "s": "CORDELIA",
+     "en": "O you kind gods,\nCure this great breach in his abused nature!\nThe untun’d and jarring senses, O, wind up\nOf this child-changed father.",
+     "ko": "오, 자비로운 신들이여,\n학대받은 아버님의 본성에 난 이 큰 상처를 고쳐 주소서!\n자식들 때문에 변해 버린 이 아버지의\n어긋나고 삐걱대는 정신을, 오, 다시 조율해 주소서."
+    },
+    {
+     "dir": "The Doctor bids the music play louder, and the King stirs.",
+     "ko": "의사가 음악을 더 크게 하라고 하자 왕이 몸을 뒤척인다."
+    },
+    {
+     "s": "CORDELIA",
+     "en": "O my dear father! Restoration hang\nThy medicine on my lips; and let this kiss\nRepair those violent harms that my two sisters\nHave in thy reverence made!",
+     "ko": "오, 사랑하는 아버님! 회복의 여신이여,\n제 입술에 약을 걸어 주소서. 그리고 이 입맞춤이\n두 언니가 아버님의 존엄에 입힌\n무자비한 상처를 낫게 하소서!"
+    },
+    {
+     "s": "KENT",
+     "en": "Kind and dear princess!",
+     "ko": "다정하고 귀하신 공주님!"
+    },
+    {
+     "s": "CORDELIA",
+     "en": "Had you not been their father, these white flakes\nDid challenge pity of them. Was this a face\nTo be oppos’d against the warring winds?\nMine enemy’s dog,\nThough he had bit me, should have stood that night\nAgainst my fire; and wast thou fain, poor father,\nTo hovel thee with swine and rogues forlorn\nIn short and musty straw? Alack, alack!\n’Tis wonder that thy life and wits at once\nHad not concluded all. He wakes; speak to him.",
+     "ko": "언니들의 아버지가 아니었다 해도, 이 흰 머리카락은\n그들의 동정을 받아 마땅했을 거예요. 이 얼굴이\n사나운 바람 앞에 내맡겨질 얼굴이었나요?\n제 원수의 개라도,\n저를 물었던 개라도, 그날 밤엔\n제 불가에 있게 했을 거예요. 그런데 가엾은 아버님은\n돼지와 버림받은 부랑자들과 함께\n짧고 곰팡내 나는 짚더미에서 지내셔야 했다니요? 아, 아!\n목숨과 정신이 한꺼번에 끝나 버리지 않은 게\n놀라울 따름이에요. 깨어나셨어요. 말씀을 드려 보세요."
+    },
+    {
+     "dir": "Lear wakes.",
+     "ko": "리어가 깨어난다."
+    },
+    {
+     "s": "CORDELIA",
+     "en": "How does my royal lord? How fares your majesty?",
+     "ko": "전하, 좀 어떠세요? 기분이 어떠세요?"
+    },
+    {
+     "s": "LEAR",
+     "en": "You do me wrong to take me out o’ the grave.\nThou art a soul in bliss; but I am bound\nUpon a wheel of fire, that mine own tears\nDo scald like molten lead.",
+     "ko": "나를 무덤에서 끌어내다니 너무하는구나.\n그대는 천국의 축복받은 영혼이지만, 나는\n불바퀴에 묶여 있어 내 눈물마저\n녹은 납처럼 나를 데우는구나."
+    },
+    {
+     "s": "CORDELIA",
+     "en": "Sir, do you know me?",
+     "ko": "아버님, 저를 아시겠어요?"
+    },
+    {
+     "s": "LEAR",
+     "en": "You are a spirit, I know: when did you die?",
+     "ko": "그대는 영혼이지, 나는 안다. 언제 죽었느냐?"
+    },
+    {
+     "s": "CORDELIA",
+     "en": "Still, still, far wide!",
+     "ko": "아직, 아직도 정신이 멀리 가 계시네!"
+    },
+    {
+     "s": "LEAR",
+     "en": "Where have I been? Where am I? Fair daylight?",
+     "ko": "내가 어디 있었지? 여기는 어디냐? 환한 대낮이냐?"
+    },
+    {
+     "s": "CORDELIA",
+     "en": "O, look upon me, sir,\nAnd hold your hands in benediction o’er me.\nNo, sir, you must not kneel.",
+     "ko": "오, 저를 보세요, 아버님.\n제 위에 손을 얹고 축복해 주세요.\n아니에요, 아버님, 무릎을 꿇으시면 안 돼요."
+    },
+    {
+     "s": "LEAR",
+     "en": "Pray, do not mock me:\nI am a very foolish fond old man,\nFourscore and upward, not an hour more nor less;\nAnd to deal plainly,\nI fear I am not in my perfect mind.\nMethinks I should know you, and know this man;\nYet I am doubtful: for I am mainly ignorant\nWhat place this is; and all the skill I have\nRemembers not these garments; nor I know not\nWhere I did lodge last night. Do not laugh at me;\nFor, as I am a man, I think this lady\nTo be my child Cordelia.",
+     "ko": "제발, 나를 놀리지 마라.\n나는 아주 어리석고 정신 흐린 늙은이다.\n여든을 넘었지, 한 시간도 더하거나 덜하지 않고.\n솔직히 말하면\n내 정신이 온전하지 않은 것 같구나.\n그대를 알 것 같고, 이 사람도 알 것 같은데\n확실하지가 않다. 여기가 어딘지\n도무지 모르겠고, 아무리 애써도\n이 옷도 기억나지 않고, 어젯밤\n어디서 잤는지도 모르겠다. 나를 비웃지 마라.\n내가 사람인 이상, 이 부인은\n내 딸 코딜리아인 것 같구나."
+    },
+    {
+     "s": "CORDELIA",
+     "en": "And so I am. I am.",
+     "ko": "네, 그래요. 저예요."
+    },
+    {
+     "s": "LEAR",
+     "en": "Be your tears wet? Yes, faith. I pray weep not:\nIf you have poison for me, I will drink it.\nI know you do not love me; for your sisters\nHave, as I do remember, done me wrong.\nYou have some cause, they have not.",
+     "ko": "네 눈물이 젖었느냐? 그래, 정말이구나. 제발 울지 마라.\n나를 위해 독을 마련했다면 마시마.\n네가 나를 사랑하지 않는 것을 안다. 네 언니들은,\n내 기억으로는, 내게 못된 짓을 했지.\n너는 그럴 까닭이 있지만, 그 애들은 없었다."
+    },
+    {
+     "s": "CORDELIA",
+     "en": "No cause, no cause.",
+     "ko": "까닭이 없어요, 까닭이 없어요."
+    },
+    {
+     "s": "LEAR",
+     "en": "Am I in France?",
+     "ko": "여기가 프랑스냐?"
+    },
+    {
+     "s": "KENT",
+     "en": "In your own kingdom, sir.",
+     "ko": "전하의 나라입니다."
+    },
+    {
+     "s": "LEAR",
+     "en": "Do not abuse me.",
+     "ko": "나를 속이지 마라."
+    },
+    {
+     "s": "CORDELIA",
+     "en": "Will’t please your highness walk?",
+     "ko": "이리 걸어가시겠어요?"
+    },
+    {
+     "s": "LEAR",
+     "en": "You must bear with me:\nPray you now, forget and forgive: I am old and foolish.",
+     "ko": "나를 너그러이 봐 다오.\n부디 이제 잊고 용서해 다오. 나는 늙고 어리석다."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "a wheel of fire",
+     "ko": "불바퀴",
+     "note": "죄인을 불타는 바퀴에 묶어 벌한다는 중세 지옥의 이미지. 리어는 자신이 지옥에 있고 코딜리아는 천국의 영혼이라고 여긴다."
+    },
+    {
+     "en": "a very foolish fond old man",
+     "ko": "아주 어리석고 정신 흐린 늙은이",
+     "note": "fond는 여기서 '좋아하는'이 아니라 '어리석은, 노망든'이라는 옛 뜻이다. 1막의 오만한 왕과 대비되는 겸손한 고백."
+    },
+    {
+     "en": "No cause, no cause",
+     "ko": "까닭이 없어요, 까닭이 없어요",
+     "note": "원망할 이유가 충분한데도 코딜리아는 '없다'고 답한다. 1막의 'Nothing'처럼 짧은 말에 큰 사랑이 담겼다."
+    },
+    {
+     "en": "forget and forgive",
+     "ko": "잊고 용서하다",
+     "note": "지금은 보통 'forgive and forget'라는 순서로 쓰는 관용구. 리어의 마지막 부탁이자 이 장면의 핵심이다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 2,
+   "place": "A field between the two camps.",
+   "place_ko": "두 진영 사이의 들판",
+   "summary": "코딜리아의 프랑스군이 에드먼드가 이끄는 브리튼군에게 진다. 에드거는 다시 절망하는 아버지에게 '때가 무르익는 것이 전부'라고 말한다.",
+   "lines": [
+    {
+     "nar": "Albany, Cornwall’s death now behind them, joins Edmund to fight the French. Edgar leaves Gloucester under a tree and goes to the battle.",
+     "ko": "콘월은 그 상처로 죽었다. 올버니는 에드먼드와 함께 프랑스군과 싸우러 나선다. 에드거는 아버지를 나무 그늘에 앉혀 두고 싸움터로 간다."
+    },
+    {
+     "dir": "Alarum and retreat within. Enter Edgar.",
+     "ko": "안에서 진격과 퇴각의 나팔 소리. 에드거 등장."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Away, old man, give me thy hand, away!\nKing Lear hath lost, he and his daughter ta’en:\nGive me thy hand; come on!",
+     "ko": "가요, 어르신, 손을 주세요, 어서!\n리어 왕이 졌습니다. 왕과 따님이 사로잡혔어요.\n손을 주세요. 자, 갑시다!"
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "No further, sir; a man may rot even here.",
+     "ko": "더는 못 가네. 사람은 여기서 썩어도 되네."
+    },
+    {
+     "s": "EDGAR",
+     "en": "What, in ill thoughts again? Men must endure\nTheir going hence, even as their coming hither;\nRipeness is all. Come on.",
+     "ko": "뭐요, 또 나쁜 생각을 하세요? 사람은 견뎌야 합니다.\n이 세상에 올 때처럼 떠나는 것도 견뎌야지요.\n때가 무르익는 것이 전부입니다. 자, 갑시다."
+    },
+    {
+     "s": "GLOUCESTER",
+     "en": "And that’s true too.",
+     "ko": "그 말도 옳구먼."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Ripeness is all",
+     "ko": "때가 무르익는 것이 전부",
+     "note": "과일이 익으면 저절로 떨어지듯, 죽음도 스스로 정할 것이 아니라 때가 오기를 기다려야 한다는 뜻. 『햄릿』의 'the readiness is all(준비가 전부다)'과 짝을 이루는 유명한 구절이다."
+    },
+    {
+     "en": "Men must endure / Their going hence, even as their coming hither",
+     "ko": "이 세상에 올 때처럼 떠나는 것도 견뎌야 한다",
+     "note": "hence는 '여기서부터(이 세상에서)', hither는 '여기로'. 태어남과 죽음을 나란히 놓은 표현이다."
+    },
+    {
+     "en": "ta’en",
+     "ko": "사로잡힌",
+     "note": "taken의 줄임말. 옛 시에서는 운율을 맞추려고 자주 줄여 썼다(e’er = ever, o’er = over)."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 3,
+   "place": "The British Camp near Dover.",
+   "place_ko": "도버 근처의 브리튼 진영",
+   "summary": "감옥에 갇히게 된 리어는 코딜리아와 함께라면 새장 속의 새처럼 노래하겠다고 기뻐한다. 그러나 에드먼드는 몰래 둘을 죽이라 명한다. 결투에서 에드거가 에드먼드를 쓰러뜨리고, 두 언니도 죽는다. 사형 명령을 거두기엔 이미 늦어, 리어는 죽은 코딜리아를 안고 나와 슬픔 속에 숨을 거둔다.",
+   "lines": [
+    {
+     "dir": "Enter, in conquest, Edmund; Lear and Cordelia as prisoners; Officers and Soldiers.",
+     "ko": "에드먼드가 승리하여 등장. 리어와 코딜리아는 포로로 끌려 나온다. 장교들과 병사들."
+    },
+    {
+     "s": "CORDELIA",
+     "en": "We are not the first\nWho with best meaning have incurr’d the worst.\nFor thee, oppressed King, I am cast down;\nMyself could else out-frown false fortune’s frown.\nShall we not see these daughters and these sisters?",
+     "ko": "좋은 뜻을 품고도 가장 나쁜 일을 당한 것은\n우리가 처음이 아니에요.\n억눌린 왕이시여, 저는 아버님 때문에 마음이 무너져요.\n그렇지 않다면 거짓된 운명의 찌푸림쯤은 저도 맞받아 노려볼 텐데요.\n이 딸들, 이 언니들을 만나 보지 않으시겠어요?"
+    },
+    {
+     "s": "LEAR",
+     "en": "No, no, no, no. Come, let’s away to prison:\nWe two alone will sing like birds i’ the cage:\nWhen thou dost ask me blessing I’ll kneel down\nAnd ask of thee forgiveness. So we’ll live,\nAnd pray, and sing, and tell old tales, and laugh\nAt gilded butterflies, and hear poor rogues\nTalk of court news; and we’ll talk with them too,\nWho loses and who wins; who’s in, who’s out;\nAnd take upon’s the mystery of things,\nAs if we were God’s spies. And we’ll wear out,\nIn a wall’d prison, packs and sects of great ones\nThat ebb and flow by the moon.",
+     "ko": "아니, 아니, 아니, 아니. 자, 감옥으로 가자.\n우리 둘이서만 새장 속의 새처럼 노래하자.\n네가 내게 축복을 청하면 나는 무릎을 꿇고\n네게 용서를 빌겠다. 그렇게 살자꾸나.\n기도하고, 노래하고, 옛이야기를 하며,\n금빛 나비들을 보고 웃고, 불쌍한 녀석들이\n궁정 소식을 떠드는 것을 듣자꾸나. 우리도 그들과 이야기하자.\n누가 지고 누가 이기는지, 누가 들고 누가 나는지.\n그리고 우리가 하느님의 첩자라도 되는 양\n세상만사의 신비를 떠맡자꾸나. 그렇게 우리는\n담장 두른 감옥 안에서, 달을 따라 밀려왔다 밀려가는\n권세가의 무리와 패거리보다 오래 살아남으리라."
+    },
+    {
+     "s": "EDMUND",
+     "en": "Take them away.",
+     "ko": "끌고 가라."
+    },
+    {
+     "dir": "Exeunt Lear and Cordelia, guarded.",
+     "ko": "리어와 코딜리아, 호송되어 퇴장."
+    },
+    {
+     "s": "EDMUND",
+     "en": "Come hither, captain, hark.\nTake thou this note\ngo follow them to prison.",
+     "ko": "이리 오게, 대장, 잘 듣게.\n이 쪽지를 받게.\n가서 그들을 따라 감옥으로 가게."
+    },
+    {
+     "dir": "He gives the Captain a secret order, and the Captain goes.",
+     "ko": "에드먼드가 대장에게 비밀 명령을 건네고, 대장은 떠난다."
+    },
+    {
+     "nar": "Albany now holds Goneril’s letter. He arrests Edmund for treason and calls for a champion to fight him. Regan, poisoned by her jealous sister, is taken away sick. At the third trumpet, an armed knight with his face hidden appears.",
+     "ko": "이제 고너릴의 편지를 손에 넣은 올버니는 에드먼드를 반역죄로 체포하고, 그와 싸울 기사를 부른다. 질투에 눈먼 언니에게 독을 먹은 리건은 병들어 실려 나간다. 세 번째 나팔이 울리자 얼굴을 가린 무장한 기사가 나타난다."
+    },
+    {
+     "dir": "Enter Albany, Goneril, Officers. A trumpet sounds three times. Enter Edgar, armed, his face hidden.",
+     "ko": "올버니, 고너릴, 장교들 등장. 나팔이 세 번 울린다. 에드거가 얼굴을 가린 채 무장하고 등장."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Draw thy sword,\nMaugre thy strength, youth, place, and eminence,\nDespite thy victor sword and fire-new fortune,\nThy valour and thy heart, thou art a traitor;\nFalse to thy gods, thy brother, and thy father;",
+     "ko": "칼을 뽑아라.\n네 힘과 젊음과 지위와 높은 신분에도 불구하고,\n승리한 칼과 갓 얻은 행운에도 불구하고,\n네 용맹과 네 담력에도 불구하고, 너는 반역자다.\n너의 신들과 네 형과 네 아버지를 배신한 자다."
+    },
+    {
+     "s": "EDMUND",
+     "en": "Back do I toss those treasons to thy head,\nTrumpets, speak!",
+     "ko": "그 반역의 말을 네 머리로 도로 던져 주마.\n나팔을 울려라!"
+    },
+    {
+     "dir": "Alarums. They fight. Edmund falls.",
+     "ko": "진격의 나팔. 두 사람이 싸우고 에드먼드가 쓰러진다."
+    },
+    {
+     "dir": "Albany shows Goneril her own letter. She rushes out.",
+     "ko": "올버니가 고너릴에게 그녀가 쓴 편지를 내보인다. 고너릴은 뛰쳐나간다."
+    },
+    {
+     "s": "EDMUND",
+     "en": "What you have charg’d me with, that have I done;\nAnd more, much more; the time will bring it out.\n’Tis past, and so am I. But what art thou\nThat hast this fortune on me? If thou’rt noble,\nI do forgive thee.",
+     "ko": "당신이 내게 씌운 죄, 그건 내가 저지른 게 맞소.\n그보다 더, 훨씬 더 많이. 때가 되면 다 드러나겠지.\n다 지나갔고, 나도 끝났소. 그런데 내게 이런 운명을 안긴\n당신은 누구요? 당신이 귀족이라면\n당신을 용서하겠소."
+    },
+    {
+     "s": "EDGAR",
+     "en": "Let’s exchange charity.\nI am no less in blood than thou art, Edmund;\nIf more, the more thou hast wrong’d me.\nMy name is Edgar and thy father’s son.\nThe gods are just, and of our pleasant vices\nMake instruments to plague us:\nThe dark and vicious place where thee he got\nCost him his eyes.",
+     "ko": "서로 자비를 주고받자.\n내 핏줄은 너 못지않다, 에드먼드.\n더 낫다면, 그만큼 너는 내게 더 큰 잘못을 한 것이다.\n내 이름은 에드거, 네 아버지의 아들이다.\n신들은 공정하시어, 우리가 즐기던 악덕을\n우리를 벌하는 도구로 삼으신다.\n아버지가 너를 얻은 그 어둡고 부정한 자리가\n아버지의 두 눈을 앗아 갔다."
+    },
+    {
+     "s": "EDMUND",
+     "en": "Thou hast spoken right, ’tis true;\nThe wheel is come full circle; I am here.",
+     "ko": "옳은 말이오, 그건 사실이오.\n운명의 수레바퀴가 한 바퀴 돌았구나. 나는 여기 이렇게 있소."
+    },
+    {
+     "s": "ALBANY",
+     "en": "How have you known the miseries of your father?",
+     "ko": "아버님의 불행은 어떻게 알게 되었소?"
+    },
+    {
+     "s": "EDGAR",
+     "en": "By nursing them, my lord.\nUntil some half hour past, when I was arm’d;\nI ask’d his blessing, and from first to last\nTold him my pilgrimage. But his flaw’d heart,\nAlack, too weak the conflict to support!\n’Twixt two extremes of passion, joy and grief,\nBurst smilingly.",
+     "ko": "그 불행을 보살피면서요.\n반 시간 전, 무장을 하고 나서야\n아버지께 축복을 청하고, 처음부터 끝까지\n제가 걸어온 길을 말씀드렸습니다. 하지만 상처 입은 그 심장은\n아, 그 충돌을 견디기엔 너무 약했습니다!\n기쁨과 슬픔, 두 극단의 감정 사이에서\n웃으며 터져 버렸습니다."
+    },
+    {
+     "nar": "News comes that Goneril has poisoned Regan and then stabbed herself. Kent arrives.",
+     "ko": "고너릴이 리건을 독살하고 스스로 목숨을 끊었다는 소식이 들려온다. 켄트가 도착한다."
+    },
+    {
+     "s": "KENT",
+     "en": "I am come\nTo bid my King and master aye good night:\nIs he not here?",
+     "ko": "저는 왔습니다,\n저의 왕이시자 주인께 영원한 작별 인사를 드리러.\n여기 계시지 않습니까?"
+    },
+    {
+     "s": "ALBANY",
+     "en": "Great thing of us forgot!\nSpeak, Edmund, where’s the King? and where’s Cordelia?",
+     "ko": "우리가 큰일을 잊고 있었구나!\n말해라, 에드먼드, 왕은 어디 계시냐? 코딜리아는 어디 있느냐?"
+    },
+    {
+     "s": "EDMUND",
+     "en": "I pant for life. Some good I mean to do,\nDespite of mine own nature. Quickly send,\nBe brief in it, to the castle; for my writ\nIs on the life of Lear and on Cordelia;\nNay, send in time.",
+     "ko": "숨이 차오. 내 본성을 거슬러서라도\n좋은 일 하나는 하고 싶소. 어서 사람을 보내시오,\n서둘러 성으로. 내 명령서가\n리어와 코딜리아의 목숨을 노리고 있소.\n아니, 늦지 않게 보내시오."
+    },
+    {
+     "s": "ALBANY",
+     "en": "Run, run, O, run!",
+     "ko": "달려라, 달려, 오, 달려라!"
+    },
+    {
+     "dir": "Edgar runs out. Edmund is borne off.",
+     "ko": "에드거가 뛰어나간다. 에드먼드는 실려 나간다."
+    },
+    {
+     "dir": "Enter Lear with Cordelia dead in his arms; Edgar and others following.",
+     "ko": "리어가 죽은 코딜리아를 품에 안고 등장. 에드거와 사람들이 뒤따른다."
+    },
+    {
+     "s": "LEAR",
+     "en": "Howl, howl, howl, howl! O, you are men of stone.\nHad I your tongues and eyes, I’ld use them so\nThat heaven’s vault should crack. She’s gone for ever!\nI know when one is dead, and when one lives;\nShe’s dead as earth. Lend me a looking glass;\nIf that her breath will mist or stain the stone,\nWhy, then she lives.",
+     "ko": "울부짖어라, 울부짖어라, 울부짖어라, 울부짖어라! 오, 너희는 돌로 된 사람들이냐.\n내게 너희의 혀와 눈이 있다면, 하늘의 둥근 지붕이\n갈라지도록 울부짖을 텐데. 이 애는 영영 가 버렸다!\n나는 죽은 사람과 산 사람을 구별할 줄 안다.\n이 애는 흙처럼 죽었다. 거울을 다오.\n이 애의 숨결이 거울을 흐리거나 얼룩지게 한다면\n그렇다면 살아 있는 거다."
+    },
+    {
+     "s": "KENT",
+     "en": "Is this the promis’d end?",
+     "ko": "이것이 예언된 세상의 종말인가?"
+    },
+    {
+     "s": "EDGAR",
+     "en": "Or image of that horror?",
+     "ko": "아니면 그 끔찍한 날의 모습인가?"
+    },
+    {
+     "s": "LEAR",
+     "en": "This feather stirs; she lives! If it be so,\nIt is a chance which does redeem all sorrows\nThat ever I have felt.",
+     "ko": "이 깃털이 움직인다. 살아 있다! 정말 그렇다면\n이제껏 내가 겪은 모든 슬픔을\n갚아 줄 행운이로다."
+    },
+    {
+     "s": "KENT",
+     "en": "O, my good master!",
+     "ko": "오, 나의 주인님!"
+    },
+    {
+     "dir": "Kent kneels.",
+     "ko": "켄트가 무릎을 꿇는다."
+    },
+    {
+     "s": "LEAR",
+     "en": "A plague upon you, murderers, traitors all!\nI might have sav’d her; now she’s gone for ever!\nCordelia, Cordelia! stay a little. Ha!\nWhat is’t thou say’st? Her voice was ever soft,\nGentle, and low, an excellent thing in woman.\nI kill’d the slave that was a-hanging thee.",
+     "ko": "염병할 놈들, 살인자들, 모두 반역자다!\n내가 구할 수도 있었는데, 이제 이 애는 영영 가 버렸다!\n코딜리아, 코딜리아! 잠깐만 머물러 다오. 응?\n무어라 말하느냐? 이 애의 목소리는 언제나 부드럽고\n상냥하고 나직했지. 여자에게는 더없이 훌륭한 것이다.\n너를 목매달던 그 종놈은 내가 죽였다."
+    },
+    {
+     "dir": "Kent tries to tell the King who he is, but Lear hardly knows him. Word comes that Edmund is dead.",
+     "ko": "켄트가 자신이 누구인지 왕에게 알리려 하지만 리어는 거의 알아보지 못한다. 에드먼드가 죽었다는 소식이 전해진다."
+    },
+    {
+     "s": "LEAR",
+     "en": "And my poor fool is hang’d! No, no, no life!\nWhy should a dog, a horse, a rat have life,\nAnd thou no breath at all? Thou’lt come no more,\nNever, never, never, never, never!\nPray you undo this button. Thank you, sir.\nDo you see this? Look on her: look, her lips,\nLook there, look there!",
+     "ko": "그리고 내 불쌍한 바보가 목매달려 죽었구나! 아니, 아니, 숨이 없다!\n개도, 말도, 쥐도 목숨이 있는데\n어째서 너는 숨 한 번 쉬지 않느냐? 너는 다시 오지 않겠지.\n결코, 결코, 결코, 결코, 결코!\n제발 이 단추를 풀어 다오. 고맙소.\n이게 보이느냐? 이 애를 보아라, 보아라, 이 입술을.\n저기를 보아라, 저기를!"
+    },
+    {
+     "dir": "He dies.",
+     "ko": "리어 숨을 거둔다."
+    },
+    {
+     "s": "EDGAR",
+     "en": "He faints! My lord, my lord!",
+     "ko": "기절하셨다! 전하, 전하!"
+    },
+    {
+     "s": "KENT",
+     "en": "Break, heart; I prythee break!",
+     "ko": "터져라, 심장아. 제발 터져 다오!"
+    },
+    {
+     "s": "EDGAR",
+     "en": "Look up, my lord.",
+     "ko": "눈을 뜨십시오, 전하."
+    },
+    {
+     "s": "KENT",
+     "en": "Vex not his ghost: O, let him pass! He hates him\nThat would upon the rack of this rough world\nStretch him out longer.",
+     "ko": "그 영혼을 괴롭히지 마시오. 오, 가시게 두시오! 이 험한 세상의\n고문대 위에 그분을 더 오래 매달아 두려는 자를\n그분은 미워하실 것이오."
+    },
+    {
+     "s": "EDGAR",
+     "en": "He is gone indeed.",
+     "ko": "정말 가셨구나."
+    },
+    {
+     "s": "ALBANY",
+     "en": "Bear them from hence. Our present business\nIs general woe.\nFriends of my soul, you twain,\nRule in this realm and the gor’d state sustain.",
+     "ko": "이분들을 모셔 가라. 지금 우리가 할 일은\n온 나라가 함께 슬퍼하는 것이다. 내 영혼의 벗들이여, 두 분이\n이 나라를 다스리고 상처 입은 나라를 일으켜 주시오."
+    },
+    {
+     "s": "KENT",
+     "en": "I have a journey, sir, shortly to go;\nMy master calls me, I must not say no.",
+     "ko": "나는 곧 떠나야 할 길이 있습니다.\n주인께서 부르시니 마다할 수 없지요."
+    },
+    {
+     "s": "EDGAR",
+     "en": "The weight of this sad time we must obey;\nSpeak what we feel, not what we ought to say.\nThe oldest hath borne most; we that are young\nShall never see so much, nor live so long.",
+     "ko": "이 슬픈 때의 무게를 우리는 따라야 하리라.\n해야 할 말이 아니라 느끼는 대로 말하자.\n가장 늙은 분이 가장 많이 짊어지셨다. 젊은 우리는\n결코 그만큼 많이 보지도, 그토록 오래 살지도 못하리라."
+    },
+    {
+     "dir": "Exeunt, with a dead march.",
+     "ko": "장송 행진곡과 함께 모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "let’s away to prison",
+     "ko": "감옥으로 가자",
+     "note": "away 앞에 go가 빠진 꼴(let’s go away). 옛 영어에서는 이동 동사를 자주 생략했다(I must away = 나는 떠나야 한다)."
+    },
+    {
+     "en": "God’s spies",
+     "ko": "하느님의 첩자",
+     "note": "세상일을 높은 곳에서 내려다보며 그 비밀을 아는 사람이라는 뜻. 감옥조차 코딜리아와 함께라면 낙원이 된다는 리어의 꿈이 담겨 있다."
+    },
+    {
+     "en": "The wheel is come full circle",
+     "ko": "운명의 수레바퀴가 한 바퀴 돌았구나",
+     "note": "운명의 여신이 돌리는 바퀴의 이미지. come full circle은 지금도 '처음 자리로 되돌아오다'라는 관용구로 쓴다. is come은 has come의 옛 형태."
+    },
+    {
+     "en": "Howl, howl, howl, howl!",
+     "ko": "울부짖어라, 울부짖어라!",
+     "note": "같은 말을 되풀이하는 것만으로 말을 잃은 슬픔을 보여 준다. 끝 장면의 'Never, never, never, never, never!'도 같은 방식이다."
+    },
+    {
+     "en": "my poor fool is hang’d",
+     "ko": "내 불쌍한 바보가 목매달려 죽었구나",
+     "note": "fool은 여기서 사랑스러운 사람을 부르는 말로, 코딜리아를 가리킨다. 3막 이후 사라진 광대를 함께 떠올리게 하는 이중의 뜻으로도 읽힌다."
+    },
+    {
+     "en": "Speak what we feel, not what we ought to say",
+     "ko": "해야 할 말이 아니라 느끼는 대로 말하자",
+     "note": "1막에서 언니들은 '해야 할 말'을 했고 코딜리아는 '느끼는 대로' 말했다. 극의 처음과 끝을 잇는 마지막 교훈이다."
+    }
+   ]
+  }
+ ]
+}

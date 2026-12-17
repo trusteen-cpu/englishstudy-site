@@ -1,0 +1,2795 @@
+{
+ "id": "twelfth",
+ "title": "Twelfth Night",
+ "ko": "십이야",
+ "genre": "희극",
+ "year": "1601년 무렵",
+ "source": "pg1526",
+ "about": "난파한 배에서 홀로 살아남은 바이올라는 남장을 하고 ‘세자리오’라는 이름으로 일리리아의 오시노 공작을 섬긴다. 공작은 상중인 백작 아가씨 올리비아를 짝사랑하고, 바이올라는 공작을 남몰래 사랑하며, 올리비아는 심부름 온 세자리오에게 반해 버리는 엇갈린 사랑의 삼각관계가 펼쳐진다. 한편 올리비아 집안에서는 술꾼 토비 경과 하녀 마리아가 잘난 체하는 집사 말볼리오를 가짜 연애편지로 골탕 먹이고, 죽은 줄 알았던 쌍둥이 오빠 세바스찬이 나타나면서 오해는 걷잡을 수 없이 커진다. 이 각색본은 원작의 대사를 그대로 살리되 장면과 줄을 덜어 약 60분 분량으로 줄였고, ‘음악이 사랑의 양식이라면’, ‘버드나무 오두막’, ‘인내의 석상’, ‘위대함을 두려워 말라’, 광대 페스테의 노래들처럼 이름난 대목은 모두 남겼다. 이야기를 잇는 짧은 해설은 꼭 필요한 곳에만 넣었다.",
+ "staging": "대사가 있는 배역은 15명으로, 발렌타인·선장·관리·신부를 한 배우가 겹쳐 맡으면 12명으로도 공연할 수 있다. 무대는 공작의 궁정(음악), 올리비아의 집과 정원(회양목 덤불 하나), 바닷가·거리의 세 공간이면 충분하며, 천이나 조명만 바꿔 빠르게 넘긴다. 시간은 1막 15분, 2막 18분, 3막 15분, 4~5막 15분 안팎으로 잡으면 알맞다. 바이올라와 세바스찬은 비슷한 키의 배우에게 똑같은 옷을 입히면 마지막 장면의 놀라움이 살아나고, 페스테의 노래는 낭송으로 해도 좋다.",
+ "cast": [
+  {
+   "name": "ORSINO",
+   "ko": "오시노",
+   "desc": "일리리아의 공작, 올리비아를 짝사랑한다"
+  },
+  {
+   "name": "VIOLA",
+   "ko": "바이올라",
+   "desc": "난파당한 귀족 아가씨, 남장하고 ‘세자리오’로 공작을 섬긴다"
+  },
+  {
+   "name": "SEBASTIAN",
+   "ko": "세바스찬",
+   "desc": "바이올라의 쌍둥이 오빠"
+  },
+  {
+   "name": "ANTONIO",
+   "ko": "안토니오",
+   "desc": "세바스찬을 구해 준 선장, 공작과 적대 관계"
+  },
+  {
+   "name": "CAPTAIN",
+   "ko": "선장",
+   "desc": "바이올라를 구해 준 배의 선장"
+  },
+  {
+   "name": "VALENTINE",
+   "ko": "발렌타인",
+   "desc": "공작의 시종"
+  },
+  {
+   "name": "OLIVIA",
+   "ko": "올리비아",
+   "desc": "부유한 백작 아가씨, 오빠를 잃고 상중이다"
+  },
+  {
+   "name": "MALVOLIO",
+   "ko": "말볼리오",
+   "desc": "올리비아의 집사, 근엄하고 자만심이 강하다"
+  },
+  {
+   "name": "MARIA",
+   "ko": "마리아",
+   "desc": "올리비아의 시녀, 꾀가 많다"
+  },
+  {
+   "name": "SIR TOBY",
+   "ko": "토비 벨치 경",
+   "desc": "올리비아의 삼촌뻘 친척, 술꾼"
+  },
+  {
+   "name": "SIR ANDREW",
+   "ko": "앤드루 에이규칙 경",
+   "desc": "올리비아에게 구혼하는 어수룩한 기사"
+  },
+  {
+   "name": "FESTE",
+   "ko": "페스테",
+   "desc": "올리비아 집안의 광대"
+  },
+  {
+   "name": "FABIAN",
+   "ko": "페이비언",
+   "desc": "올리비아 집안의 하인"
+  },
+  {
+   "name": "OFFICER",
+   "ko": "관리",
+   "desc": "공작의 관리"
+  },
+  {
+   "name": "PRIEST",
+   "ko": "신부",
+   "desc": "올리비아의 혼인을 맡은 신부"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "An Apartment in the Duke’s Palace.",
+   "place_ko": "공작의 궁정",
+   "summary": "오시노 공작은 음악에 빠져 올리비아를 향한 사랑을 한탄한다. 올리비아는 죽은 오빠를 애도하며 칠 년 동안 얼굴을 가리고 살겠다는 대답을 보낸다.",
+   "lines": [
+    {
+     "dir": "Enter Orsino, Duke of Illyria, and Lords; Musicians attending.",
+     "ko": "일리리아의 공작 오시노와 신하들 등장. 악사들이 곁에서 연주한다."
+    },
+    {
+     "s": "ORSINO",
+     "en": "If music be the food of love, play on,\nGive me excess of it; that, surfeiting,\nThe appetite may sicken and so die.\nThat strain again, it had a dying fall;\nO, it came o’er my ear like the sweet sound\nThat breathes upon a bank of violets,\nStealing and giving odour. Enough; no more;\n’Tis not so sweet now as it was before.\nO, when mine eyes did see Olivia first,\nMethought she purg’d the air of pestilence;\nThat instant was I turn’d into a hart,\nAnd my desires, like fell and cruel hounds,\nE’er since pursue me.",
+     "ko": "음악이 사랑의 양식이라면 계속 연주하라.\n넘치도록 들려 다오. 실컷 배불러\n입맛이 물리고 시들어 죽어 버리도록.\n그 가락 한 번 더. 스러지듯 잦아드는 끝맺음이었지.\n아, 그 소리가 내 귀에 스며드는 것이\n제비꽃 언덕 위로 부는 산들바람 같았다.\n향기를 훔치고 또 나누어 주는 바람.\n됐다, 그만. 아까만큼 달콤하지 않구나.\n아, 내 눈이 처음 올리비아를 보았을 때\n그녀가 공기 속 역병까지 씻어 내는 것 같았지.\n그 순간 나는 사슴이 되어 버렸고,\n내 욕망은 사납고 잔인한 사냥개처럼\n그때부터 줄곧 나를 쫓고 있다."
+    },
+    {
+     "dir": "Enter Valentine.",
+     "ko": "발렌타인 등장."
+    },
+    {
+     "s": "ORSINO",
+     "en": "How now? what news from her?",
+     "ko": "어떠냐? 그녀에게서 무슨 소식이라도?"
+    },
+    {
+     "s": "VALENTINE",
+     "en": "So please my lord, I might not be admitted,\nBut from her handmaid do return this answer:\nThe element itself, till seven years’ heat,\nShall not behold her face at ample view;\nBut like a cloistress she will veiled walk,\nAnd water once a day her chamber round\nWith eye-offending brine: all this to season\nA brother’s dead love, which she would keep fresh\nAnd lasting in her sad remembrance.",
+     "ko": "황송하오나 공작님, 안에 들지도 못하고\n시녀에게서 이런 대답만 받아 왔습니다.\n앞으로 일곱 해 여름이 지나기까지는\n하늘조차 아가씨 얼굴을 온전히 보지 못할 것이며,\n아가씨는 수녀처럼 너울을 쓰고 다니시며\n하루 한 번씩 방 안을 두루\n눈이 쓰라린 눈물로 적시겠답니다. 이 모두가\n돌아가신 오라버니의 사랑을 절여 두어\n슬픈 기억 속에 싱싱하고 오래 간직하려는 것이랍니다."
+    },
+    {
+     "s": "ORSINO",
+     "en": "O, she that hath a heart of that fine frame\nTo pay this debt of love but to a brother,\nHow will she love\nAway before me to sweet beds of flowers,\nLove-thoughts lie rich when canopied with bowers.",
+     "ko": "아, 오라비에게조차 이토록 사랑의 빚을 갚는\n고운 마음을 지닌 여인이라면,\n(진짜 사랑에 빠지면) 얼마나 깊이 사랑할까!\n앞장서라, 향긋한 꽃밭으로.\n사랑의 생각은 나무 그늘 아래서 더욱 무르익는 법."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "If music be the food of love, play on",
+     "ko": "음악이 사랑의 양식이라면 계속 연주하라",
+     "note": "작품의 첫 줄이자 가장 유명한 구절. be는 가정을 나타내는 옛 가정법으로, 지금의 is에 해당한다."
+    },
+    {
+     "en": "surfeiting",
+     "ko": "물리도록 먹어",
+     "note": "surfeit는 ‘과식하다, 질리다’. 음악을 실컷 들어 사랑의 식욕마저 사라지게 하고 싶다는 역설이다."
+    },
+    {
+     "en": "’Tis",
+     "ko": "그것은 ~이다",
+     "note": "’Tis는 It is의 줄임말. ’twas(it was), ’twill(it will)도 자주 나온다."
+    },
+    {
+     "en": "hart",
+     "ko": "수사슴",
+     "note": "hart(사슴)와 heart(마음)의 발음이 비슷한 말장난. 사냥꾼이 오히려 사냥감이 되었다는 그리스 신화 악타이온 이야기를 떠올리게 한다."
+    },
+    {
+     "en": "Methought",
+     "ko": "내 생각에는 ~인 것 같았다",
+     "note": "methinks(내 생각에)의 과거형. 셰익스피어 대사에 자주 나오는 옛 표현."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "The sea-coast.",
+   "place_ko": "바닷가",
+   "summary": "난파에서 살아남은 바이올라는 오빠가 살아 있기를 바라며, 남장을 하고 오시노 공작을 섬기기로 결심한다.",
+   "lines": [
+    {
+     "dir": "Enter Viola, a Captain and Sailors.",
+     "ko": "바이올라, 선장, 선원들 등장."
+    },
+    {
+     "s": "VIOLA",
+     "en": "What country, friends, is this?",
+     "ko": "여러분, 여기가 어느 나라인가요?"
+    },
+    {
+     "s": "CAPTAIN",
+     "en": "This is Illyria, lady.",
+     "ko": "일리리아입니다, 아가씨."
+    },
+    {
+     "s": "VIOLA",
+     "en": "And what should I do in Illyria?\nMy brother he is in Elysium.\nPerchance he is not drown’d. What think you, sailors?",
+     "ko": "일리리아에서 내가 무얼 해야 하나요?\n오라버니는 저 낙원에 가 있는데.\n어쩌면 빠져 죽지 않았을지도 몰라. 여러분 생각은 어때요?"
+    },
+    {
+     "s": "CAPTAIN",
+     "en": "I saw your brother,\nMost provident in peril, bind himself,\nTo a strong mast that liv’d upon the sea;\nWhere, like Arion on the dolphin’s back,\nI saw him hold acquaintance with the waves\nSo long as I could see.",
+     "ko": "아가씨, 저는 오라버님을 보았습니다.\n위험 속에서도 침착하게 몸을\n바다 위에 떠 있는 튼튼한 돛대에 묶는 걸요.\n돌고래 등에 올라탄 아리온처럼\n오라버님이 파도와 사귀며 떠가는 모습을\n제 눈이 닿는 데까지 보았지요."
+    },
+    {
+     "s": "VIOLA",
+     "en": "For saying so, there’s gold!\nWho governs here?",
+     "ko": "그 말을 해 준 값이에요, 이 금화!\n여긴 누가 다스리죠?"
+    },
+    {
+     "s": "CAPTAIN",
+     "en": "A noble duke, in nature as in name.",
+     "ko": "이름만큼이나 성품도 고귀한 공작님이십니다."
+    },
+    {
+     "s": "VIOLA",
+     "en": "What is his name?",
+     "ko": "그분 이름은요?"
+    },
+    {
+     "s": "CAPTAIN",
+     "en": "Orsino.",
+     "ko": "오시노."
+    },
+    {
+     "s": "VIOLA",
+     "en": "I pray thee, and I’ll pay thee bounteously,\nConceal me what I am, and be my aid\nFor such disguise as haply shall become\nThe form of my intent. I’ll serve this duke;\nThou shalt present me as an eunuch to him.\nWhat else may hap, to time I will commit;\nOnly shape thou thy silence to my wit.",
+     "ko": "부탁이에요, 넉넉히 사례할게요.\n내가 누군지 숨겨 주시고, 내 뜻에\n어울리는 변장을 하도록\n도와주세요. 나는 이 공작을 섬기겠어요.\n나를 내시라고 공작께 소개해 주세요.\n그다음 일은 시간에 맡기겠어요.\n당신은 그저 내 꾀에 맞춰 입만 다물어 주세요."
+    },
+    {
+     "s": "CAPTAIN",
+     "en": "Be you his eunuch and your mute I’ll be;\nWhen my tongue blabs, then let mine eyes not see.",
+     "ko": "아가씨는 내시가 되십시오, 저는 벙어리가 되겠습니다.\n제 혀가 지껄이는 날엔 제 눈이 멀어도 좋습니다."
+    },
+    {
+     "s": "VIOLA",
+     "en": "I thank thee. Lead me on.",
+     "ko": "고마워요. 앞장서 주세요."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Elysium",
+     "ko": "엘리시움, 낙원",
+     "note": "그리스 신화에서 축복받은 영혼이 가는 낙원. ‘오빠는 죽었다’는 말을 시적으로 돌려 한 것이다. Illyria와 Elysium의 소리도 겹친다."
+    },
+    {
+     "en": "Perchance he is not drown’d.",
+     "ko": "어쩌면 오라버니는 빠져 죽지 않았을지 몰라",
+     "note": "perchance는 perhaps의 옛말. drown’d처럼 -ed를 ’d로 줄여 쓰는 것은 운문의 음절 수를 맞추기 위한 것이다."
+    },
+    {
+     "en": "like Arion on the dolphin’s back",
+     "ko": "돌고래 등에 탄 아리온처럼",
+     "note": "아리온은 바다에 던져졌다가 노래에 반한 돌고래 등에 업혀 살아난 그리스의 시인. 세바스찬이 살아 있을 희망을 암시한다."
+    },
+    {
+     "en": "Know’st thou",
+     "ko": "너는 아느냐",
+     "note": "thou 뒤의 동사에는 -st, -est가 붙는다. know’st = do you know."
+    },
+    {
+     "en": "I’ll pay thee bounteously",
+     "ko": "넉넉히 사례하겠다",
+     "note": "bounteously는 ‘아낌없이, 후하게’. thee는 thou의 목적격(you)."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 3,
+   "place": "A Room in Olivia’s House.",
+   "place_ko": "올리비아의 집, 한 방",
+   "summary": "올리비아의 친척 토비 경은 밤마다 술을 마시며, 돈 많은 얼간이 앤드루 경을 올리비아의 구혼자로 붙잡아 두고 있다.",
+   "lines": [
+    {
+     "dir": "Enter Sir Toby and Maria.",
+     "ko": "토비 경과 마리아 등장."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "What a plague means my niece to take the death of her brother thus? I am sure care’s an enemy to life.",
+     "ko": "우리 조카딸은 대체 왜 오라비 죽음을 이렇게까지 슬퍼한담? 근심은 분명 목숨의 원수라니까."
+    },
+    {
+     "s": "MARIA",
+     "en": "By my troth, Sir Toby, you must come in earlier o’ nights; your cousin, my lady, takes great exceptions to your ill hours.",
+     "ko": "정말이지 토비 경, 밤에 좀 일찍 들어오셔야겠어요. 친척이신 우리 아가씨께서 나리의 늦은 귀가를 몹시 언짢아하세요."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "Why, let her except, before excepted.",
+     "ko": "흥, 언짢으라지. 미리 언짢아해 둔 셈 치고."
+    },
+    {
+     "s": "MARIA",
+     "en": "That quaffing and drinking will undo you: I heard my lady talk of it yesterday; and of a foolish knight that you brought in one night here to be her wooer.",
+     "ko": "그렇게 들이켜시다간 신세 망치세요. 어제 아가씨께서 그 얘기를 하시더라고요. 나리가 어느 밤 구혼자라고 데려온 그 멍청한 기사 얘기도요."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "Who? Sir Andrew Aguecheek?",
+     "ko": "누구? 앤드루 에이규칙 경?"
+    },
+    {
+     "s": "MARIA",
+     "en": "Ay, he.",
+     "ko": "네, 그분이요."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "Why, he has three thousand ducats a year.",
+     "ko": "아니, 그 친구 한 해 수입이 삼천 더컷이라고."
+    },
+    {
+     "s": "MARIA",
+     "en": "Ay, but he’ll have but a year in all these ducats. He’s a very fool, and a prodigal.",
+     "ko": "그래 봤자 그 돈 다 한 해면 날릴걸요. 순 바보에 낭비꾼이니까요."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "What, wench! Castiliano vulgo: for here comes Sir Andrew Agueface.",
+     "ko": "쉿, 아가씨! 얌전히! 저기 앤드루 학질얼굴 경이 오신다."
+    },
+    {
+     "dir": "Enter Sir Andrew.",
+     "ko": "앤드루 경 등장."
+    },
+    {
+     "s": "SIR ANDREW",
+     "en": "Sir Toby Belch! How now, Sir Toby Belch?",
+     "ko": "토비 벨치 경! 안녕하신가, 토비 벨치 경?"
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "Sweet Sir Andrew!\nAccost, Sir Andrew, accost.",
+     "ko": "반갑네, 앤드루 경!\n들이대게, 앤드루 경, 들이대."
+    },
+    {
+     "s": "SIR ANDREW",
+     "en": "What’s that?",
+     "ko": "그게 누군데?"
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "My niece’s chamber-maid.",
+     "ko": "우리 조카딸의 시녀일세."
+    },
+    {
+     "s": "SIR ANDREW",
+     "en": "Good Mistress Accost, I desire better acquaintance.",
+     "ko": "들이대 양, 더 가까이 사귀고 싶소."
+    },
+    {
+     "s": "MARIA",
+     "en": "My name is Mary, sir.",
+     "ko": "제 이름은 메리예요, 나리."
+    },
+    {
+     "s": "SIR ANDREW",
+     "en": "Good Mistress Mary Accost,—",
+     "ko": "메리 들이대 양,—"
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "You mistake, knight: accost is front her, board her, woo her, assail her.",
+     "ko": "잘못 알았네, 기사 양반. ‘들이대’란 앞으로 나서서, 올라타고, 구애하고, 공략하라는 말일세."
+    },
+    {
+     "s": "MARIA",
+     "en": "Fare you well, gentlemen.",
+     "ko": "안녕히 계세요, 나리들."
+    },
+    {
+     "dir": "Exit Maria. Sir Toby leads Sir Andrew off.",
+     "ko": "마리아 퇴장. 토비 경이 앤드루 경을 데리고 나간다."
+    }
+   ],
+   "notes": [
+    {
+     "en": "By my troth",
+     "ko": "맹세코, 정말이지",
+     "note": "troth는 truth(진실, 신의)의 옛 형태. ‘내 신의를 걸고’라는 가벼운 맹세."
+    },
+    {
+     "en": "let her except, before excepted",
+     "ko": "언짢으라지, 미리 빼 둔 셈 치고",
+     "note": "법률 문서의 관용구 exceptis excipiendis(제외할 것은 제외하고)를 비튼 말장난. take exceptions(못마땅해하다)의 except를 받아친다."
+    },
+    {
+     "en": "Accost",
+     "ko": "다가가 말을 걸다",
+     "note": "토비는 ‘들이대라’는 뜻으로 말했는데 앤드루는 시녀의 이름으로 착각한다. 그의 어수룩함을 보여 주는 대표적인 장면."
+    },
+    {
+     "en": "Aguecheek / Agueface",
+     "ko": "학질 뺨 / 학질 얼굴",
+     "note": "ague는 열병(학질). 창백하고 비실비실한 얼굴을 놀리는 이름이고, 토비는 이를 Agueface로 한 번 더 비튼다."
+    },
+    {
+     "en": "three thousand ducats a year",
+     "ko": "한 해 삼천 더컷",
+     "note": "ducat은 유럽에서 쓰이던 금화. 토비는 앤드루의 돈을 우려먹으려고 그를 조카딸의 구혼자로 붙잡아 두고 있다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 4,
+   "place": "A Room in the Duke’s Palace.",
+   "place_ko": "공작의 궁정",
+   "summary": "‘세자리오’라는 시동이 된 바이올라는 사흘 만에 공작의 총애를 얻고, 올리비아에게 공작의 사랑을 전하러 가라는 명을 받는다. 그러나 바이올라 자신은 공작을 사랑하게 되었다.",
+   "lines": [
+    {
+     "dir": "Enter Orsino and Attendants; Viola in man’s attire.",
+     "ko": "오시노와 시종들 등장. 남장한 바이올라가 함께 있다."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Who saw Cesario, ho?",
+     "ko": "세자리오 못 보았느냐?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "On your attendance, my lord, here.",
+     "ko": "여기 대령해 있습니다, 공작님."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Cesario,\nThou know’st no less but all; I have unclasp’d\nTo thee the book even of my secret soul.\nTherefore, good youth, address thy gait unto her,\nBe not denied access, stand at her doors,\nAnd tell them, there thy fixed foot shall grow\nTill thou have audience.",
+     "ko": "세자리오,\n너는 모든 것을 알고 있다. 내 은밀한 영혼의 책까지\n너에게는 걸쇠를 풀어 펼쳐 보였지.\n그러니 착한 젊은이여, 그녀에게 발걸음을 옮겨라.\n문전박대 당하지 말고 그 문 앞에 버티고 서서\n만나 줄 때까지 네 발이 거기\n뿌리를 내릴 거라고 말해라."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Sure, my noble lord,\nIf she be so abandon’d to her sorrow\nAs it is spoke, she never will admit me.",
+     "ko": "하지만 공작님,\n소문대로 그분이 슬픔에 그토록 빠져 있다면\n결코 저를 들이지 않으실 겁니다."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Be clamorous and leap all civil bounds,\nRather than make unprofited return.",
+     "ko": "소란을 피우고 예의의 울타리를 다 뛰어넘더라도\n빈손으로 돌아오지는 마라."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Say I do speak with her, my lord, what then?",
+     "ko": "제가 그분과 이야기하게 된다면, 그다음엔요?"
+    },
+    {
+     "s": "ORSINO",
+     "en": "O then unfold the passion of my love,\nSurprise her with discourse of my dear faith;\nIt shall become thee well to act my woes;\nShe will attend it better in thy youth,\nThan in a nuncio’s of more grave aspect.",
+     "ko": "아, 그때는 내 사랑의 열정을 펼쳐 보여라.\n내 지극한 진심을 이야기해 그녀를 놀라게 해라.\n내 괴로움을 연기하기엔 네가 제격이다.\n엄숙한 얼굴의 사절보다\n젊은 네 입으로 들으면 더 귀 기울일 테니."
+    },
+    {
+     "s": "VIOLA",
+     "en": "I think not so, my lord.",
+     "ko": "그렇지 않을 것 같습니다, 공작님."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Dear lad, believe it;\nFor they shall yet belie thy happy years,\nThat say thou art a man: Diana’s lip\nIs not more smooth and rubious; thy small pipe\nIs as the maiden’s organ, shrill and sound,\nAnd all is semblative a woman’s part.",
+     "ko": "얘야, 내 말을 믿어라.\n너를 어른 남자라고 하는 자는\n네 꽃다운 나이를 모르는 거다. 달의 여신 다이애나의 입술도\n네 입술보다 매끄럽고 붉지는 않다. 네 가녀린 목소리는\n처녀의 목소리처럼 맑고 낭랑해서\n모든 것이 여자 역할에 꼭 어울린다."
+    },
+    {
+     "s": "VIOLA",
+     "en": "I’ll do my best\nTo woo your lady.",
+     "ko": "최선을 다해\n공작님의 아가씨께 구애하겠습니다."
+    },
+    {
+     "dir": "Aside.",
+     "ko": "방백."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Yet, a barful strife!\nWhoe’er I woo, myself would be his wife.",
+     "ko": "아, 이 무슨 얄궂은 싸움인지!\n누구에게 구애하든, 그분의 아내가 되고 싶은 건 나인데."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "unclasp’d the book of my secret soul",
+     "ko": "내 비밀스러운 영혼의 책을 펼쳤다",
+     "note": "옛 책은 걸쇠(clasp)로 잠가 두었다. ‘속마음을 모두 털어놓았다’는 비유."
+    },
+    {
+     "en": "address thy gait unto her",
+     "ko": "그녀에게 발걸음을 향하라",
+     "note": "gait는 걸음걸이. ‘그녀에게 가라’를 격식 있게 말한 것."
+    },
+    {
+     "en": "Diana’s lip",
+     "ko": "다이애나의 입술",
+     "note": "다이애나는 순결한 달의 여신. 공작은 세자리오가 여자 같다고 칭찬하는데, 관객은 그가 진짜 여자임을 알고 있어 극적 아이러니가 생긴다."
+    },
+    {
+     "en": "a barful strife",
+     "ko": "장애물투성이 싸움",
+     "note": "barful은 ‘장애(bar)로 가득한’. 사랑하는 남자를 위해 다른 여자에게 구애해야 하는 바이올라의 처지."
+    },
+    {
+     "en": "Whoe’er I woo, myself would be his wife.",
+     "ko": "누구에게 구애하든 그의 아내가 되고 싶은 건 나",
+     "note": "1막을 매듭짓는 유명한 2행 압운(woo–wife는 아니지만 strife–wife가 운을 맞춘다). 엇갈린 사랑의 삼각관계가 여기서 완성된다."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 5,
+   "place": "A Room in Olivia’s House.",
+   "place_ko": "올리비아의 집",
+   "summary": "광대 페스테는 재치로 올리비아를 웃기고, 집사 말볼리오는 광대를 깎아내리다 올리비아에게 핀잔을 듣는다. 공작의 심부름으로 온 세자리오를 만난 올리비아는 그 젊은이에게 첫눈에 반해, 반지를 핑계로 다시 불러들이려 한다.",
+   "lines": [
+    {
+     "dir": "Enter Olivia with Malvolio and Feste.",
+     "ko": "올리비아가 말볼리오, 광대 페스테와 함께 등장."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Take the fool away.",
+     "ko": "저 바보를 데리고 나가."
+    },
+    {
+     "s": "FESTE",
+     "en": "Do you not hear, fellows? Take away the lady.",
+     "ko": "다들 못 들었어? 아가씨를 데리고 나가래."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "What think you of this fool, Malvolio? doth he not mend?",
+     "ko": "말볼리오, 이 바보를 어떻게 생각해? 좀 나아지지 않았어?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "I marvel your ladyship takes delight in such a barren rascal; I saw him put down the other day with an ordinary fool, that has no more brain than a stone. Look you now, he’s out of his guard already; unless you laugh and minister occasion to him, he is gagged.",
+     "ko": "아가씨께서 이런 메마른 녀석을 재미있어하시다니 놀랍습니다. 며칠 전에도 돌멩이만도 못한 머리를 가진 평범한 바보한테 꼼짝 못 하고 당하더군요. 보십시오, 벌써 말문이 막혔잖습니까. 아가씨께서 웃어 주시고 기회를 만들어 주지 않으면 이놈은 재갈 물린 신세입니다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "O, you are sick of self-love, Malvolio, and taste with a distempered appetite. To be generous, guiltless, and of free disposition, is to take those things for bird-bolts that you deem cannon bullets. There is no slander in an allowed fool, though he do nothing but rail; nor no railing in a known discreet man, though he do nothing but reprove.",
+     "ko": "아, 말볼리오, 당신은 자기애라는 병에 걸려서 입맛이 뒤틀린 거야. 너그럽고 떳떳하고 마음이 넓은 사람이라면, 당신이 대포알로 여기는 걸 장난감 화살쯤으로 받아넘기지. 허락받은 광대는 아무리 험담을 늘어놓아도 비방이 아니고, 분별 있다고 알려진 사람은 아무리 꾸짖어도 욕이 아니야."
+    },
+    {
+     "dir": "Enter Maria.",
+     "ko": "마리아 등장."
+    },
+    {
+     "s": "MARIA",
+     "en": "Madam, there is at the gate a young gentleman much desires to speak with you.",
+     "ko": "아가씨, 문간에 젊은 신사가 와서 꼭 아가씨를 뵙고 싶다고 합니다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "From the Count Orsino, is it?\nGo you, Malvolio. If it be a suit from the Count, I am sick, or not at home. What you will, to dismiss it.",
+     "ko": "오시노 공작이 보낸 사람이지?\n말볼리오, 가 봐. 공작의 청혼이면 내가 아프다거나 집에 없다고 해. 무슨 말을 하든 좋으니 돌려보내."
+    },
+    {
+     "dir": "Exeunt Malvolio, Maria and Feste.",
+     "ko": "말볼리오, 마리아, 페스테 퇴장."
+    },
+    {
+     "dir": "Enter Malvolio.",
+     "ko": "말볼리오 다시 등장."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Madam, yond young fellow swears he will speak with you.\nHe’s fortified against any denial.",
+     "ko": "아가씨, 저 젊은 녀석이 기어이 아가씨를 뵙겠답니다.\n어떤 거절에도 끄떡없습니다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Of what personage and years is he?",
+     "ko": "생김새와 나이는?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Not yet old enough for a man, nor young enough for a boy;\n’Tis with him in standing water, between boy and man. He is very well-favoured, and he speaks very shrewishly.",
+     "ko": "어른이라기엔 아직 어리고 소년이라기엔 조금 큽니다.\n밀물도 썰물도 아닌 물때처럼 소년과 어른 사이에 걸려 있지요. 아주 잘생겼고 말투는 몹시 앙칼집니다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Let him approach. Call in my gentlewoman.",
+     "ko": "들어오게 해. 내 시녀를 불러 줘."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Gentlewoman, my lady calls.",
+     "ko": "시녀, 아가씨께서 부르시오."
+    },
+    {
+     "dir": "Exit Malvolio. Enter Maria.",
+     "ko": "말볼리오 퇴장. 마리아 등장."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Give me my veil; come, throw it o’er my face.\nWe’ll once more hear Orsino’s embassy.",
+     "ko": "너울을 다오. 자, 얼굴에 씌워.\n오시노의 사절 이야기나 한 번 더 들어 보자."
+    },
+    {
+     "dir": "Enter Viola.",
+     "ko": "바이올라 등장."
+    },
+    {
+     "s": "VIOLA",
+     "en": "The honourable lady of the house, which is she?",
+     "ko": "이 댁의 귀하신 아가씨는 어느 분이십니까?"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Speak to me; I shall answer for her. Your will?",
+     "ko": "나에게 말하시오. 내가 대신 답하겠소. 용건은?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "Most radiant, exquisite, and unmatchable beauty,—I pray you, tell me if this be the lady of the house, for I never saw her.",
+     "ko": "더없이 눈부시고 빼어나며 견줄 데 없는 아름다움이여,—실례지만 이분이 이 댁 아가씨가 맞는지 말씀해 주십시오. 저는 뵌 적이 없어서요."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Are you a comedian?",
+     "ko": "당신, 배우요?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "No, my profound heart: and yet, by the very fangs of malice I swear, I am not that I play. Are you the lady of the house?",
+     "ko": "아닙니다, 지혜로우신 분. 하지만 악의의 송곳니를 걸고 맹세컨대, 저는 제가 연기하는 그 사람이 아닙니다. 아가씨가 이 댁의 주인이십니까?"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "If I do not usurp myself, I am.",
+     "ko": "내가 나를 사칭하는 게 아니라면, 그렇소."
+    },
+    {
+     "dir": "Olivia signs to Maria to leave. Exit Maria.",
+     "ko": "올리비아가 손짓하자 마리아가 나간다."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Good madam, let me see your face.",
+     "ko": "아가씨, 얼굴을 보여 주십시오."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "we will draw the curtain and show you the picture.",
+     "ko": "좋소, 커튼을 걷고 그림을 보여 드리지."
+    },
+    {
+     "dir": "Unveiling.",
+     "ko": "너울을 걷는다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Look you, sir, such a one I was this present. Is’t not well done?",
+     "ko": "보시오. 지금 이 순간의 내 모습이오. 잘 그려지지 않았소?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "Excellently done, if God did all.\n’Tis beauty truly blent, whose red and white\nNature’s own sweet and cunning hand laid on.\nLady, you are the cruel’st she alive\nIf you will lead these graces to the grave,\nAnd leave the world no copy.\nI see you what you are, you are too proud;\nBut, if you were the devil, you are fair.\nMy lord and master loves you.",
+     "ko": "훌륭합니다. 하느님이 다 그리신 거라면요.\n참으로 고르게 어우러진 아름다움입니다. 그 붉고 흰 빛은\n자연이 몸소 다정하고 솜씨 좋은 손으로 칠한 것이지요.\n아가씨, 이 아름다움을 무덤까지 데려가\n세상에 사본 하나 남기지 않으신다면\n아가씨는 이 세상에서 가장 잔인한 여인입니다.\n아가씨가 어떤 분인지 알겠습니다. 너무 오만하십니다.\n하지만 설령 악마라 해도 아름다우시군요.\n제 주인께서 아가씨를 사랑하십니다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "How does he love me?",
+     "ko": "어떻게 나를 사랑한다는 거요?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "With adorations, fertile tears,\nWith groans that thunder love, with sighs of fire.",
+     "ko": "흠모와 넘쳐흐르는 눈물로,\n사랑을 천둥처럼 울리는 신음과 불길 같은 한숨으로요."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Your lord does know my mind, I cannot love him:\nYet I suppose him virtuous, know him noble,\nOf great estate, of fresh and stainless youth;\nA gracious person. But yet I cannot love him.\nHe might have took his answer long ago.",
+     "ko": "당신 주인은 내 마음을 알고 있소. 나는 그를 사랑할 수 없소.\n그가 덕 있고 고귀한 사람인 줄은 알지.\n재산도 많고 젊음은 싱싱하고 흠이 없는\n훌륭한 분이오. 그래도 나는 그를 사랑할 수 없소.\n그 대답은 진작에 받아 갔어야 했소."
+    },
+    {
+     "s": "VIOLA",
+     "en": "If I did love you in my master’s flame,\nWith such a suff’ring, such a deadly life,\nIn your denial I would find no sense,\nI would not understand it.",
+     "ko": "제가 만약 제 주인처럼 불타는 마음으로,\n그런 고통, 그런 죽을 것 같은 삶으로 아가씨를 사랑한다면\n아가씨의 거절에서 아무 뜻도 찾지 못할 겁니다.\n도무지 납득하지 못하겠지요."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Why, what would you?",
+     "ko": "그럼, 당신이라면 어떻게 하겠소?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "Make me a willow cabin at your gate,\nAnd call upon my soul within the house;\nWrite loyal cantons of contemned love,\nAnd sing them loud even in the dead of night;\nHallow your name to the reverberate hills,\nAnd make the babbling gossip of the air\nCry out Olivia! O, you should not rest\nBetween the elements of air and earth,\nBut you should pity me.",
+     "ko": "아가씨 문 앞에 버드나무 오두막을 짓고\n집 안에 있는 내 영혼을 부르겠습니다.\n멸시당한 사랑의 충실한 노래를 지어\n한밤중에도 소리 높여 부르겠습니다.\n메아리치는 언덕마다 아가씨 이름을 외쳐\n수다스러운 공기의 메아리가\n‘올리비아!’ 하고 울리게 하겠습니다. 아, 아가씨는\n하늘과 땅 사이 어디에서도 쉬지 못하실 겁니다.\n저를 가엾게 여기실 때까지는."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "You might do much.\nWhat is your parentage?",
+     "ko": "당신이라면 많은 걸 해낼지도 모르겠군.\n당신 집안은 어떻게 되오?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "Above my fortunes, yet my state is well:\nI am a gentleman.",
+     "ko": "지금 처지보다는 높지만, 지금 형편도 나쁘지 않습니다.\n저는 신사입니다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Get you to your lord;\nI cannot love him: let him send no more,\nUnless, perchance, you come to me again,\nTo tell me how he takes it. Fare you well:\nI thank you for your pains: spend this for me.",
+     "ko": "주인에게 돌아가시오.\n나는 그를 사랑할 수 없소. 더는 사람을 보내지 말라 하시오.\n혹시 당신이 다시 와서\n그가 이 말을 어떻게 받아들였는지 전해 준다면 몰라도. 잘 가시오.\n수고했소. 이걸로 나를 위해 한잔하시오."
+    },
+    {
+     "s": "VIOLA",
+     "en": "I am no fee’d post, lady; keep your purse;\nMy master, not myself, lacks recompense.\nFarewell, fair cruelty.",
+     "ko": "저는 삯을 받는 심부름꾼이 아닙니다. 지갑은 넣어 두십시오.\n보답이 모자란 건 제가 아니라 제 주인입니다.\n안녕히 계십시오, 아름다운 잔인함이여."
+    },
+    {
+     "dir": "Exit Viola.",
+     "ko": "바이올라 퇴장."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "What is your parentage?\n‘Above my fortunes, yet my state is well:\nI am a gentleman.’ I’ll be sworn thou art;\nUnless the master were the man. How now?\nEven so quickly may one catch the plague?\nMethinks I feel this youth’s perfections\nWith an invisible and subtle stealth\nTo creep in at mine eyes. Well, let it be.\nWhat ho, Malvolio!",
+     "ko": "‘당신 집안은 어떻게 되오?’\n‘지금 처지보다는 높지만, 지금 형편도 나쁘지 않습니다.\n저는 신사입니다.’ 그래, 맹세코 그렇겠지.\n주인이 저 사람이라면 좋을 텐데. 어머, 이게 뭐지?\n이렇게 빨리 역병에 걸릴 수도 있는 걸까?\n저 젊은이의 완벽함이\n보이지 않게 살금살금\n내 눈으로 기어드는 것 같아. 그래, 될 대로 되라지.\n여봐라, 말볼리오!"
+    },
+    {
+     "dir": "Enter Malvolio.",
+     "ko": "말볼리오 등장."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Here, madam, at your service.",
+     "ko": "여기 대령했습니다, 아가씨."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Run after that same peevish messenger\nThe County’s man: he left this ring behind him,\nWould I or not; tell him, I’ll none of it.\nIf that the youth will come this way tomorrow,\nI’ll give him reasons for’t. Hie thee, Malvolio.",
+     "ko": "그 고집 센 심부름꾼, 공작의 하인을\n쫓아가. 내가 싫다는데도 이 반지를 두고 갔어.\n이런 건 받지 않겠다고 전해.\n그 젊은이가 내일 이리로 온다면\n그 이유를 말해 주겠다고 해. 어서 가, 말볼리오."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Madam, I will.",
+     "ko": "네, 아가씨."
+    },
+    {
+     "dir": "Exit Malvolio.",
+     "ko": "말볼리오 퇴장."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "I do I know not what, and fear to find\nMine eye too great a flatterer for my mind.\nFate, show thy force, ourselves we do not owe.\nWhat is decreed must be; and be this so!",
+     "ko": "내가 무얼 하는지 나도 모르겠어. 두려운 건\n내 눈이 내 마음을 너무 꾀어 버린 게 아닐까 하는 것.\n운명이여, 네 힘을 보여 다오. 우리는 우리 자신의 주인이 아니니.\n정해진 일은 이루어지는 법, 그러니 그렇게 되기를!"
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Take the fool away. / Take away the lady.",
+     "ko": "바보를 데려가라 / 아가씨를 데려가라",
+     "note": "광대 페스테는 주인의 명령을 거꾸로 뒤집어 웃음을 만든다. 이 극에서 가장 지혜로운 말은 늘 광대의 입에서 나온다."
+    },
+    {
+     "en": "barren rascal / he is gagged",
+     "ko": "메마른 녀석 / 재갈 물린 신세",
+     "note": "말볼리오가 광대를 깎아내린 이 말을 페스테는 잊지 않았다가 5막 마지막에 그대로 되돌려 준다."
+    },
+    {
+     "en": "What you will",
+     "ko": "무엇이든 좋으니",
+     "note": "이 극의 원래 부제가 ‘Twelfth Night, or What You Will(십이야, 또는 원하시는 대로)’이다. 올리비아의 이 말 속에 부제가 숨어 있다."
+    },
+    {
+     "en": "I am not that I play",
+     "ko": "나는 내가 연기하는 그 사람이 아니다",
+     "note": "남장한 바이올라의 처지를 드러내는 핵심 대사. 엘리자베스 시대엔 소년 배우가 여자 역을 했으니 ‘여자를 연기하는 소년이 소년을 연기하는 여자’를 연기하는 겹겹의 장난이기도 하다."
+    },
+    {
+     "en": "Make me a willow cabin at your gate",
+     "ko": "아가씨 문 앞에 버드나무 오두막을 짓고",
+     "note": "버드나무는 실연의 상징. ‘willow cabin’ 대사는 이 극에서 가장 아름다운 사랑의 연설로 꼽히며, 바이올라가 공작에 대한 자기 마음을 빗대어 말하는 것이기도 하다."
+    },
+    {
+     "en": "Even so quickly may one catch the plague?",
+     "ko": "이렇게 빨리 역병에 걸릴 수도 있을까?",
+     "note": "첫눈에 반하는 사랑을 전염병에 빗댔다. 1막 1장에서 공작이 ‘그녀가 공기 속 역병을 씻어 냈다’고 한 말과 짝을 이룬다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 1,
+   "place": "The sea-coast.",
+   "place_ko": "바닷가",
+   "summary": "바이올라의 쌍둥이 오빠 세바스찬도 살아 있었다. 그를 구해 준 선장 안토니오는 위험을 무릅쓰고 공작의 도시까지 그를 따라가기로 한다.",
+   "lines": [
+    {
+     "dir": "Enter Antonio and Sebastian.",
+     "ko": "안토니오와 세바스찬 등장."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Will you stay no longer? Nor will you not that I go with you?",
+     "ko": "더 머물지 않겠다는 거요? 내가 함께 가는 것도 싫고?"
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "By your patience, no; my stars shine darkly over me; the malignancy of my fate might perhaps distemper yours;\nYou must know of me then, Antonio, my name is Sebastian,\nmy father was that Sebastian of Messaline whom I know you have heard of. He left behind him myself and a sister, both born in an hour.\nfor some hour before you took me from the breach of the sea was my sister drowned.",
+     "ko": "미안하지만 그렇소. 내 별은 어둡게 빛나고 있소. 내 운명의 악한 기운이 당신 운명까지 어지럽힐지 모르오.\n그러니 말해 두리다, 안토니오. 내 이름은 세바스찬이오.\n아버지는 당신도 들어 보았을 메살린의 세바스찬이오. 아버지는 나와 누이 하나를 남기셨는데, 우리는 같은 시각에 태어난 쌍둥이였소.\n당신이 나를 파도 속에서 건져 내기 한 시간쯤 전에 누이는 물에 빠져 죽었소."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Alas the day!",
+     "ko": "아, 이런 슬픈 일이!"
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "She is drowned already, sir, with salt water, though I seem to drown her remembrance again with more.\nFare ye well at once;\nI am bound to the Count Orsino’s court: farewell.",
+     "ko": "누이는 이미 짠 바닷물에 빠져 죽었는데, 나는 또 짠 눈물로 그 기억을 다시 적시고 있구려.\n이만 작별합시다.\n나는 오시노 공작의 궁정으로 가오. 잘 있으시오."
+    },
+    {
+     "dir": "Exit Sebastian.",
+     "ko": "세바스찬 퇴장."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "The gentleness of all the gods go with thee!\nI have many enemies in Orsino’s court,\nElse would I very shortly see thee there:\nBut come what may, I do adore thee so,\nThat danger shall seem sport, and I will go.",
+     "ko": "모든 신의 자비가 그대와 함께하기를!\n오시노의 궁정엔 내 적이 많아.\n그렇지 않다면 곧 그곳에서 그대를 만날 텐데.\n하지만 무슨 일이 닥치든, 나는 그대를 이토록 아끼니\n위험도 놀이처럼 여기고 따라가리라."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "my stars shine darkly over me",
+     "ko": "내 별이 어둡게 빛난다",
+     "note": "운명을 별이 정한다는 옛 믿음에서 나온 표현. ‘나는 운이 나쁘다’는 뜻."
+    },
+    {
+     "en": "both born in an hour",
+     "ko": "같은 시각에 태어났다",
+     "note": "세바스찬과 바이올라가 쌍둥이라는 사실이 처음 밝혀진다. 뒤에 벌어질 혼동의 열쇠."
+    },
+    {
+     "en": "drown her remembrance again with more",
+     "ko": "그 기억을 또 (짠물로) 적시다",
+     "note": "바닷물(salt water)과 눈물을 겹친 말장난. 짠 바닷물에 빠진 누이를 짠 눈물로 다시 ‘익사’시킨다는 뜻."
+    },
+    {
+     "en": "danger shall seem sport",
+     "ko": "위험도 놀이처럼 여기리라",
+     "note": "sport는 ‘놀이, 재미’. 2행 압운(so–go)으로 장면을 맺는 셰익스피어식 마무리."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 2,
+   "place": "A street.",
+   "place_ko": "거리",
+   "summary": "말볼리오가 반지를 돌려주자, 바이올라는 올리비아가 남장한 자신을 사랑하게 되었음을 깨닫고 꼬여 버린 상황을 한탄한다.",
+   "lines": [
+    {
+     "dir": "Enter Viola; Malvolio following.",
+     "ko": "바이올라 등장, 말볼리오가 뒤따라온다."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Were you not even now with the Countess Olivia?",
+     "ko": "방금 올리비아 백작 아가씨 댁에 있던 분 아니시오?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "Even now, sir; on a moderate pace I have since arrived but hither.",
+     "ko": "그렇습니다. 천천히 걸어 겨우 여기까지 왔지요."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "She returns this ring to you, sir; you might have saved me my pains, to have taken it away yourself. She adds, moreover, that you should put your lord into a desperate assurance she will none of him.",
+     "ko": "아가씨께서 이 반지를 돌려드리랍니다. 당신이 직접 가져갔더라면 내가 이런 수고를 안 해도 됐을 텐데. 그리고 당신 주인에게, 아가씨는 그분을 절대 받아들이지 않는다는 걸 똑똑히 알려 드리라고 하셨소."
+    },
+    {
+     "s": "VIOLA",
+     "en": "She took the ring of me: I’ll none of it.",
+     "ko": "아가씨는 제게서 반지를 받으셨습니다. 저는 받지 않겠습니다."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Come sir, you peevishly threw it to her; and her will is it should be so returned. If it be worth stooping for, there it lies in your eye; if not, be it his that finds it.",
+     "ko": "이봐요, 당신이 퉁명스럽게 아가씨께 던져 놓고 갔잖소. 아가씨는 그렇게 돌려주길 원하시오. 허리 굽혀 주울 가치가 있다면 저기 눈앞에 있소. 아니면 줍는 사람이 임자지."
+    },
+    {
+     "dir": "He throws down the ring and exits.",
+     "ko": "반지를 바닥에 던지고 퇴장."
+    },
+    {
+     "s": "VIOLA",
+     "en": "I left no ring with her; what means this lady?\nFortune forbid my outside have not charm’d her!\nShe made good view of me, indeed, so much,\nThat methought her eyes had lost her tongue,\nFor she did speak in starts distractedly.\nShe loves me, sure, the cunning of her passion\nInvites me in this churlish messenger.\nNone of my lord’s ring? Why, he sent her none.\nI am the man; if it be so, as ’tis,\nPoor lady, she were better love a dream.\nHow will this fadge? My master loves her dearly,\nAnd I, poor monster, fond as much on him,\nAnd she, mistaken, seems to dote on me.\nWhat will become of this? As I am man,\nMy state is desperate for my master’s love;\nAs I am woman (now alas the day!)\nWhat thriftless sighs shall poor Olivia breathe!\nO time, thou must untangle this, not I,\nIt is too hard a knot for me t’untie!",
+     "ko": "나는 반지를 두고 오지 않았는데. 이 아가씨, 무슨 뜻이지?\n설마 내 겉모습에 반해 버린 건 아니겠지!\n나를 그렇게 뚫어지게 보더라니.\n눈이 혀를 잃어버린 것처럼\n말을 더듬고 넋 나간 듯 띄엄띄엄 하더라니.\n분명 날 사랑하는 거야. 사랑의 꾀를 부려\n이 무뚝뚝한 심부름꾼을 시켜 날 부르는 거야.\n주인님의 반지를 안 받겠다고? 주인님은 반지를 보낸 적도 없는데.\n그 남자가 바로 나야. 정말 그렇다면, 아니 그게 맞아,\n가엾은 아가씨, 차라리 꿈을 사랑하는 게 낫지.\n이 일이 어떻게 풀리려나? 주인님은 그녀를 사랑하고,\n괴물 같은 신세인 나는 그만큼 주인님을 좋아하고,\n그녀는 착각해서 나한테 푹 빠진 것 같으니.\n이 일이 어찌 될까? 내가 남자라면\n주인님의 사랑을 얻을 가망이 없고,\n내가 여자라면 (아, 슬프구나!)\n가엾은 올리비아는 얼마나 부질없는 한숨을 쉬게 될까!\n아, 시간이여, 이건 네가 풀어야 해, 내가 아니라.\n나 혼자 풀기엔 너무 단단한 매듭이야!"
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "I’ll none of it",
+     "ko": "그건 받지 않겠다",
+     "note": "will have none of ~의 줄임으로 ‘거절하다’. 바이올라는 올리비아의 체면을 지켜 주려고 반지가 자기 것이 아니라고 말하지 않는다."
+    },
+    {
+     "en": "she were better love a dream",
+     "ko": "차라리 꿈을 사랑하는 게 낫다",
+     "note": "were better는 ‘~하는 편이 낫다’(had better)의 옛 형태. 존재하지 않는 남자를 사랑한다는 뜻."
+    },
+    {
+     "en": "How will this fadge?",
+     "ko": "이 일이 어떻게 풀릴까?",
+     "note": "fadge는 ‘잘 들어맞다, 되어 가다’는 옛말. 지금은 쓰지 않는다."
+    },
+    {
+     "en": "poor monster",
+     "ko": "가엾은 괴물",
+     "note": "남자이면서 여자인 자신을 반인반수의 괴물에 빗댄 자조적인 표현."
+    },
+    {
+     "en": "O time, thou must untangle this, not I",
+     "ko": "시간이여, 이건 네가 풀어야 한다",
+     "note": "극 전체의 주제를 담은 유명한 2행. 엉킨 매듭(knot)은 결국 시간이 풀어 준다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 3,
+   "place": "A Room in Olivia’s House.",
+   "place_ko": "올리비아의 집, 한밤중",
+   "summary": "토비 경과 앤드루 경, 광대가 한밤중에 술판을 벌이다 말볼리오에게 꾸중을 듣는다. 화가 난 마리아는 올리비아의 글씨를 흉내 낸 가짜 연애편지로 말볼리오를 골탕 먹이자고 제안한다.",
+   "lines": [
+    {
+     "dir": "Enter Sir Toby and Sir Andrew.",
+     "ko": "토비 경과 앤드루 경 등장."
+    },
+    {
+     "dir": "Enter Feste.",
+     "ko": "페스테 등장."
+    },
+    {
+     "s": "FESTE",
+     "en": "How now, my hearts? Did you never see the picture of “we three”?",
+     "ko": "안녕들 하신가, 친구들? ‘우리 셋’이라는 그림 본 적 없어?"
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "Welcome, ass. Now let’s have a catch.\nCome on, there is sixpence for you. Let’s have a song.",
+     "ko": "어서 와, 당나귀. 자, 돌림노래나 하자.\n옜다, 6펜스다. 노래 한 곡 뽑아 봐."
+    },
+    {
+     "s": "FESTE",
+     "en": "Would you have a love-song, or a song of good life?",
+     "ko": "사랑 노래를 할까요, 아니면 착하게 살자는 노래를 할까요?"
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "A love-song, a love-song.",
+     "ko": "사랑 노래, 사랑 노래."
+    },
+    {
+     "s": "SIR ANDREW",
+     "en": "Ay, ay. I care not for good life.",
+     "ko": "그래, 그래. 착하게 사는 건 관심 없어."
+    },
+    {
+     "s": "FESTE",
+     "en": "O mistress mine, where are you roaming?\nO stay and hear, your true love’s coming,\nThat can sing both high and low.\nTrip no further, pretty sweeting.\nJourneys end in lovers meeting,\nEvery wise man’s son doth know.\nWhat is love? ’Tis not hereafter,\nPresent mirth hath present laughter.\nWhat’s to come is still unsure.\nIn delay there lies no plenty,\nThen come kiss me, sweet and twenty.\nYouth’s a stuff will not endure.",
+     "ko": "(노래) 내 사랑 아가씨, 어디를 헤매나요?\n멈춰서 들어요, 그대의 진짜 연인이 와요.\n높게도 낮게도 노래하는 이가.\n더는 가지 마요, 어여쁜 내 사랑.\n여행은 연인들의 만남으로 끝나는 법,\n현자의 아들이면 누구나 알지요.\n사랑이란 뭘까? 내일의 것이 아니에요.\n지금의 기쁨엔 지금의 웃음이 있지요.\n앞날은 언제나 알 수 없는 것.\n미루다 보면 남는 게 없어요.\n그러니 와서 입 맞춰요, 스무 살 내 사랑.\n젊음은 오래가지 않는 것이니."
+    },
+    {
+     "dir": "They sing a catch loudly. Enter Maria.",
+     "ko": "셋이 시끄럽게 돌림노래를 부른다. 마리아 등장."
+    },
+    {
+     "s": "MARIA",
+     "en": "What a caterwauling do you keep here! If my lady have not called up her steward Malvolio, and bid him turn you out of doors, never trust me.",
+     "ko": "무슨 고양이 울음소리예요! 아가씨가 집사 말볼리오를 깨워서 나리들을 쫓아내라고 하지 않으시면 내 말을 믿지 마세요."
+    },
+    {
+     "dir": "Enter Malvolio.",
+     "ko": "말볼리오 등장."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "My masters, are you mad? Or what are you? Have you no wit, manners, nor honesty, but to gabble like tinkers at this time of night? Do ye make an ale-house of my lady’s house",
+     "ko": "나리들, 미치셨습니까? 대체 뭐 하시는 겁니까? 이 한밤중에 땜장이들처럼 떠들어 대다니, 분별도 예의도 체면도 없으십니까? 아가씨 댁을 술집으로 만들 작정입니까?"
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "We did keep time, sir, in our catches. Sneck up!",
+     "ko": "박자는 잘 맞췄다네, 우리 돌림노래. 꺼져!"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Sir Toby, I must be round with you. My lady bade me tell you that, though she harbours you as her kinsman she’s nothing allied to your disorders.",
+     "ko": "토비 경, 솔직하게 말씀드리지요. 아가씨께서 전하라 하셨습니다. 친척이라 집에 머물게 하시지만 나리의 무질서와는 아무 관계도 없으시답니다."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "Art any more than a steward? Dost thou think, because thou art virtuous, there shall be no more cakes and ale?\nGo, sir, rub your chain with crumbs. A stoup of wine, Maria!",
+     "ko": "네가 집사 나부랭이 말고 뭐라도 되냐? 너 혼자 점잖다고 세상에 케이크와 맥주가 사라질 줄 아느냐?\n가서 빵 부스러기로 그 집사 목걸이나 닦으시지. 마리아, 술 한 동이!"
+    },
+    {
+     "dir": "Exit Malvolio.",
+     "ko": "말볼리오 퇴장."
+    },
+    {
+     "s": "MARIA",
+     "en": "Go shake your ears.\nFor Monsieur Malvolio, let me alone with him. If I do not gull him into a nayword, and make him a common recreation, do not think I have wit enough to lie straight in my bed. I know I can do it.",
+     "ko": "가서 당나귀 귀나 흔드세요.\n말볼리오 나리는 제게 맡기세요. 그 사람을 속여서 웃음거리로 만들고 온 집안의 놀잇감으로 만들지 못하면, 제가 침대에 똑바로 누울 만한 꾀도 없다고 생각하셔도 좋아요. 저는 할 수 있어요."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "Possess us, possess us, tell us something of him.",
+     "ko": "알려 다오, 알려 다오. 그 녀석에 대해 뭘 아는지."
+    },
+    {
+     "s": "MARIA",
+     "en": "The best persuaded of himself, so crammed (as he thinks) with excellencies, that it is his grounds of faith that all that look on him love him. And on that vice in him will my revenge find notable cause to work.",
+     "ko": "그 사람은 자기가 잘난 것들로 꽉 차 있다고 굳게 믿어서, 자기를 보는 사람은 누구나 자기를 사랑한다는 게 그 사람 신앙이라니까요. 바로 그 약점에 제 복수가 파고들 거예요."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "What wilt thou do?",
+     "ko": "어떻게 할 건데?"
+    },
+    {
+     "s": "MARIA",
+     "en": "I will drop in his way some obscure epistles of love, wherein by the colour of his beard, the shape of his leg, the manner of his gait, the expressure of his eye, forehead, and complexion, he shall find himself most feelingly personated. I can write very like my lady your niece; on a forgotten matter we can hardly make distinction of our hands.",
+     "ko": "그 사람 지나가는 길에 알쏭달쏭한 연애편지를 떨어뜨려 놓을 거예요. 수염 색깔, 다리 모양, 걸음걸이, 눈매와 이마와 얼굴빛까지 꼭 자기 이야기라고 느끼게 써서요. 저는 나리 조카딸인 우리 아가씨 글씨를 아주 똑같이 쓸 수 있어요. 오래된 글이면 누구 글씨인지 우리도 구별을 못 할 정도라니까요."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "He shall think, by the letters that thou wilt drop, that they come from my niece, and that she is in love with him.",
+     "ko": "네가 떨어뜨린 편지를 보고 그 녀석은 내 조카딸이 보낸 거라고, 그 애가 자기를 사랑한다고 믿겠지."
+    },
+    {
+     "s": "MARIA",
+     "en": "My purpose is indeed a horse of that colour.\nSport royal, I warrant you. I know my physic will work with him.",
+     "ko": "제 계획이 바로 그런 빛깔의 말이에요.\n장담하는데 왕실 놀이 못지않을 거예요. 제 약이 그 사람한테 듣는 건 확실해요."
+    },
+    {
+     "dir": "Exit Maria.",
+     "ko": "마리아 퇴장."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "She’s a beagle true bred, and one that adores me. What o’ that?",
+     "ko": "혈통 좋은 사냥개 같은 아가씨야. 게다가 날 흠모한다네. 어떤가?"
+    },
+    {
+     "s": "SIR ANDREW",
+     "en": "I was adored once too.",
+     "ko": "나도 한때는 흠모를 받았지."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "the picture of “we three”",
+     "ko": "‘우리 셋’ 그림",
+     "note": "바보 두 명이 그려진 그림에 ‘우리 셋’이라고 적어, 그림을 보는 사람이 세 번째 바보가 되게 만든 옛 농담 그림. 페스테는 토비와 앤드루를 바보로 놀린다."
+    },
+    {
+     "en": "Journeys end in lovers meeting",
+     "ko": "여행은 연인의 만남으로 끝난다",
+     "note": "‘O mistress mine’은 셰익스피어 노래 가운데 가장 사랑받는 곡. ‘Youth’s a stuff will not endure(젊음은 오래가지 않는다)’와 함께 ‘지금을 즐겨라(carpe diem)’라는 주제를 담았다."
+    },
+    {
+     "en": "Dost thou think, because thou art virtuous, there shall be no more cakes and ale?",
+     "ko": "네가 점잖다고 케이크와 맥주가 사라질 줄 아느냐?",
+     "note": "가장 유명한 대사 가운데 하나. ‘cakes and ale’은 지금도 ‘인생의 즐거움’을 뜻하는 관용구로 쓰인다."
+    },
+    {
+     "en": "Sneck up!",
+     "ko": "꺼져!",
+     "note": "‘목이나 매라, 꺼져라’ 정도의 거친 옛 욕설."
+    },
+    {
+     "en": "a horse of that colour",
+     "ko": "그런 빛깔의 말",
+     "note": "‘바로 그런 종류의 것’이라는 관용구. 지금의 a horse of a different colour(전혀 다른 문제)와 같은 뿌리다."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 4,
+   "place": "A Room in the Duke’s Palace.",
+   "place_ko": "공작의 궁정",
+   "summary": "공작은 사랑의 노래를 들으며 남자의 사랑이 여자의 사랑보다 깊다고 말한다. 바이올라는 ‘사랑을 말하지 못한 누이’ 이야기에 기대어 자기 마음을 슬며시 내비친다.",
+   "lines": [
+    {
+     "dir": "Enter Orsino, Viola and Attendants.",
+     "ko": "오시노, 바이올라, 시종들 등장."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Give me some music.\nCome hither, boy. If ever thou shalt love,\nIn the sweet pangs of it remember me:\nHow dost thou like this tune?",
+     "ko": "음악을 들려 다오.\n이리 오너라, 얘야. 네가 언젠가 사랑을 하게 되면\n그 달콤한 아픔 속에서 나를 기억해라.\n이 가락이 어떠냐?"
+    },
+    {
+     "dir": "Music plays.",
+     "ko": "음악이 흐른다."
+    },
+    {
+     "s": "VIOLA",
+     "en": "It gives a very echo to the seat\nWhere love is throned.",
+     "ko": "사랑이 왕좌에 앉아 있는 그 자리에\n그대로 메아리치는 것 같습니다."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Thou dost speak masterly.\nMy life upon’t, young though thou art, thine eye\nHath stayed upon some favour that it loves.\nHath it not, boy?",
+     "ko": "제법 어른스럽게 말하는구나.\n내 목숨을 걸지만, 어리긴 해도 네 눈은\n사랑하는 어떤 얼굴에 머문 적이 있다.\n그렇지 않으냐, 얘야?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "A little, by your favour.",
+     "ko": "조금은요, 송구하오나."
+    },
+    {
+     "s": "ORSINO",
+     "en": "What kind of woman is’t?",
+     "ko": "어떤 여자냐?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "Of your complexion.",
+     "ko": "공작님과 얼굴빛이 비슷합니다."
+    },
+    {
+     "s": "ORSINO",
+     "en": "She is not worth thee, then. What years, i’ faith?",
+     "ko": "그렇다면 너한테 과분하지 않구나. 나이는 몇이냐?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "About your years, my lord.",
+     "ko": "공작님 나이쯤 됩니다."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Too old, by heaven!\nFor women are as roses, whose fair flower\nBeing once display’d, doth fall that very hour.",
+     "ko": "세상에, 너무 많구나!\n여자는 장미와 같아서, 그 고운 꽃은\n활짝 피어나는 바로 그 시각에 지고 마느니라."
+    },
+    {
+     "s": "VIOLA",
+     "en": "And so they are: alas, that they are so;\nTo die, even when they to perfection grow!",
+     "ko": "정말 그렇습니다. 아, 그렇다니 슬픕니다.\n가장 아름답게 피어나는 순간에 죽어야 하다니!"
+    },
+    {
+     "dir": "Enter Feste.",
+     "ko": "페스테 등장."
+    },
+    {
+     "s": "ORSINO",
+     "en": "O, fellow, come, the song we had last night.",
+     "ko": "오, 왔구나. 자, 어젯밤에 부른 그 노래를."
+    },
+    {
+     "s": "FESTE",
+     "en": "Come away, come away, death.\nAnd in sad cypress let me be laid.\nFly away, fly away, breath;\nI am slain by a fair cruel maid.\nMy shroud of white, stuck all with yew,\nO, prepare it!\nMy part of death no one so true\nDid share it.",
+     "ko": "(노래) 오너라, 오너라, 죽음이여,\n슬픈 삼나무 관 속에 나를 눕혀 다오.\n날아가라, 날아가라, 숨결이여,\n나는 아름답고 잔인한 아가씨에게 죽었노라.\n주목 가지 꽂은 하얀 수의를\n아, 마련해 다오!\n나만큼 진실하게 죽음을\n나눈 이는 아무도 없으니."
+    },
+    {
+     "dir": "Exit Feste.",
+     "ko": "페스테 퇴장."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Once more, Cesario,\nGet thee to yond same sovereign cruelty.",
+     "ko": "한 번 더 가 다오, 세자리오.\n저 지고한 잔인함에게로."
+    },
+    {
+     "s": "VIOLA",
+     "en": "But if she cannot love you, sir?",
+     "ko": "하지만 그분이 공작님을 사랑할 수 없다면요?"
+    },
+    {
+     "s": "ORSINO",
+     "en": "I cannot be so answer’d.",
+     "ko": "그런 대답은 받아들일 수 없다."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Sooth, but you must.\nSay that some lady, as perhaps there is,\nHath for your love as great a pang of heart\nAs you have for Olivia: you cannot love her;\nYou tell her so. Must she not then be answer’d?",
+     "ko": "하지만 받아들이셔야 합니다.\n어떤 여인이, 실제로 있을지도 모르지만,\n공작님이 올리비아 아가씨를 사랑하시는 만큼\n공작님 때문에 가슴앓이를 한다고 해 보세요. 공작님은 그녀를 사랑할 수 없어\n그렇게 말씀하시겠지요. 그러면 그 여인도 그 대답을 받아들여야 하지 않겠습니까?"
+    },
+    {
+     "s": "ORSINO",
+     "en": "There is no woman’s sides\nCan bide the beating of so strong a passion\nAs love doth give my heart: no woman’s heart\nSo big, to hold so much; they lack retention.",
+     "ko": "여자의 가슴은\n사랑이 내 심장에 주는 그토록 강한 열정의 고동을\n견뎌 내지 못한다. 그만큼 담을 만큼\n큰 여자의 심장은 없어. 붙들어 두질 못하지."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Ay, but I know—",
+     "ko": "그렇지만 저는 압니다—"
+    },
+    {
+     "s": "ORSINO",
+     "en": "What dost thou know?",
+     "ko": "무엇을 안다는 거냐?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "Too well what love women to men may owe.\nIn faith, they are as true of heart as we.\nMy father had a daughter loved a man,\nAs it might be perhaps, were I a woman,\nI should your lordship.",
+     "ko": "여자가 남자에게 얼마나 깊은 사랑을 품을 수 있는지 너무 잘 압니다.\n정말이지 여자들도 우리 남자만큼 마음이 진실합니다.\n제 아버지에게 딸이 하나 있었는데, 한 남자를 사랑했지요.\n제가 만약 여자라면\n공작님을 사랑했을 것처럼요."
+    },
+    {
+     "s": "ORSINO",
+     "en": "And what’s her history?",
+     "ko": "그래, 그녀는 어찌 되었느냐?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "A blank, my lord. She never told her love,\nBut let concealment, like a worm i’ th’ bud,\nFeed on her damask cheek: she pined in thought,\nAnd with a green and yellow melancholy\nShe sat like patience on a monument,\nSmiling at grief. Was not this love, indeed?\nWe men may say more, swear more, but indeed,\nOur shows are more than will; for still we prove\nMuch in our vows, but little in our love.",
+     "ko": "아무것도 없는 빈 종이입니다, 공작님. 그녀는 끝내 사랑을 말하지 않고\n꽃봉오리 속 벌레처럼 숨긴 마음이\n장밋빛 뺨을 갉아먹게 두었지요. 그녀는 생각 속에서 야위어 갔고,\n창백하게 시든 우울 속에서\n묘비 위의 ‘인내’ 석상처럼 앉아\n슬픔을 향해 미소 지었습니다. 이것이야말로 사랑 아니겠습니까?\n우리 남자들은 더 많이 말하고 더 많이 맹세하지만\n겉으로 보이는 것이 속마음보다 크지요. 늘 그렇듯\n맹세는 많고 사랑은 적은 법입니다."
+    },
+    {
+     "s": "ORSINO",
+     "en": "But died thy sister of her love, my boy?",
+     "ko": "그래서 네 누이는 그 사랑 때문에 죽었느냐?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "I am all the daughters of my father’s house,\nAnd all the brothers too: and yet I know not.\nSir, shall I to this lady?",
+     "ko": "제가 제 아버지 집안의 딸 전부이고\n아들 전부이기도 합니다. 하지만 그건 저도 모르겠습니다.\n공작님, 그 아가씨께 갈까요?"
+    },
+    {
+     "s": "ORSINO",
+     "en": "Ay, that’s the theme.\nTo her in haste. Give her this jewel; say\nMy love can give no place, bide no denay.",
+     "ko": "그래, 그게 본론이지.\n서둘러 가거라. 이 보석을 주고 전해라.\n내 사랑은 물러설 수도, 거절을 견딜 수도 없다고."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Of your complexion",
+     "ko": "공작님 같은 얼굴빛",
+     "note": "바이올라가 사랑하는 사람이 바로 공작이라는 것을 관객만 알아듣는 극적 아이러니. complexion은 ‘얼굴빛’이자 ‘기질’."
+    },
+    {
+     "en": "Come away, come away, death",
+     "ko": "오너라, 오너라, 죽음이여",
+     "note": "사랑에 죽는 연인을 노래한 우울한 노래. cypress(삼나무)와 yew(주목)는 모두 무덤가에 심는 나무다. come away는 ‘이리 오라’."
+    },
+    {
+     "en": "Come hither, boy. If ever thou shalt love,",
+     "ko": "얘야, 네가 언젠가 사랑을 하게 되면",
+     "note": "shalt는 shall의 2인칭(thou) 형태. 공작은 사랑에 빠진 자신을 ‘참된 연인’의 본보기로 여긴다."
+    },
+    {
+     "en": "She sat like patience on a monument, / Smiling at grief.",
+     "ko": "묘비 위 ‘인내’ 석상처럼 앉아 슬픔에 미소 지었다",
+     "note": "이 극에서 가장 유명한 구절 가운데 하나. 지금도 ‘묵묵히 참고 견디는 모습’을 비유할 때 인용된다."
+    },
+    {
+     "en": "I am all the daughters of my father’s house, / And all the brothers too",
+     "ko": "나는 아버지 집안의 딸 전부이자 아들 전부",
+     "note": "오빠가 죽었다고 믿는 바이올라의 슬픈 고백이자, 남자이면서 여자인 처지를 담은 이중의 뜻을 지닌 대사."
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "scene": 5,
+   "place": "Olivia’s garden.",
+   "place_ko": "올리비아의 정원",
+   "summary": "회양목 덤불에 숨은 토비 일행 앞에서, 말볼리오는 올리비아와 결혼하는 공상을 늘어놓다가 가짜 편지를 줍는다. 편지를 자기에게 온 사랑 고백으로 믿은 그는 노란 양말에 십자 대님을 매고 늘 웃기로 결심한다.",
+   "lines": [
+    {
+     "dir": "Enter Sir Toby, Sir Andrew and Fabian.",
+     "ko": "토비 경, 앤드루 경, 페이비언 등장."
+    },
+    {
+     "dir": "Enter Maria.",
+     "ko": "마리아 등장."
+    },
+    {
+     "s": "MARIA",
+     "en": "Get ye all three into the box-tree. Malvolio’s coming down this walk;\nfor I know this letter will make a contemplative idiot of him. Close, in the name of jesting!",
+     "ko": "셋 다 회양목 덤불 속에 숨으세요. 말볼리오가 이 길로 내려와요.\n이 편지 하나면 그 사람은 공상에 빠진 바보가 될 거예요. 숨어요, 장난의 이름으로!"
+    },
+    {
+     "dir": "The men hide. Maria drops the letter.",
+     "ko": "남자들이 숨는다. 마리아가 편지를 떨어뜨린다."
+    },
+    {
+     "s": "MARIA",
+     "en": "for here comes the trout that must be caught with tickling.",
+     "ko": "간지럼으로 잡아야 할 송어가 저기 오네."
+    },
+    {
+     "dir": "Exit Maria. Enter Malvolio.",
+     "ko": "마리아 퇴장. 말볼리오 등장."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "’Tis but fortune, all is fortune. Maria once told me she did affect me, and I have heard herself come thus near, that should she fancy, it should be one of my complexion. Besides, she uses me with a more exalted respect than anyone else that follows her. What should I think on’t?",
+     "ko": "다 운이야, 모든 게 운이지. 마리아가 언젠가 아가씨가 나를 좋아한다고 했었지. 아가씨도 누군가를 좋아하게 된다면 나 같은 사람일 거라고 거의 그렇게 말씀하시는 걸 들었고. 게다가 아가씨는 다른 어떤 하인보다 나를 높이 대해 주시잖아. 이걸 어떻게 생각해야 하지?"
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "Here’s an overweening rogue!",
+     "ko": "이런 건방진 놈을 봤나!"
+    },
+    {
+     "s": "FABIAN",
+     "en": "O, peace! Contemplation makes a rare turkey-cock of him; how he jets under his advanced plumes!",
+     "ko": "쉿, 조용히! 공상에 빠져서 칠면조가 다 됐네요. 깃털을 쫙 펴고 으스대며 걷는 꼴 좀 보세요!"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "To be Count Malvolio.",
+     "ko": "말볼리오 백작이 되는 거야."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "Ah, rogue!",
+     "ko": "아이고, 저 녀석!"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Having been three months married to her, sitting in my state—",
+     "ko": "아가씨와 결혼한 지 석 달쯤 되어, 위엄 있게 내 자리에 앉아서—"
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "O for a stone-bow to hit him in the eye!",
+     "ko": "돌 쏘는 활만 있으면 저 눈알을 맞혀 줄 텐데!"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Saying ‘Cousin Toby, my fortunes having cast me on your niece, give me this prerogative of speech—’",
+     "ko": "그리고 말하는 거지. ‘토비 아저씨, 운명이 나를 당신 조카딸과 맺어 주었으니 이렇게 말할 특권을 허락하시오—’"
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "What, what?",
+     "ko": "뭐, 뭐라고?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "‘You must amend your drunkenness.’",
+     "ko": "‘술버릇을 고치셔야겠소.’"
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "Out, scab!",
+     "ko": "꺼져라, 이 부스럼 같은 놈!"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "‘Besides, you waste the treasure of your time with a foolish knight—’",
+     "ko": "‘게다가 바보 같은 기사와 어울리며 귀한 시간을 낭비하고 있소—’"
+    },
+    {
+     "s": "SIR ANDREW",
+     "en": "That’s me, I warrant you.",
+     "ko": "그거 나다, 틀림없어."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "‘One Sir Andrew.’",
+     "ko": "‘앤드루 경인가 하는 자 말이오.’"
+    },
+    {
+     "s": "SIR ANDREW",
+     "en": "I knew ’twas I, for many do call me fool.",
+     "ko": "나인 줄 알았어. 날 바보라고 부르는 사람이 많거든."
+    },
+    {
+     "dir": "Malvolio picks up the letter.",
+     "ko": "말볼리오가 편지를 줍는다."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "What employment have we here?",
+     "ko": "이게 무슨 볼일이지?"
+    },
+    {
+     "s": "FABIAN",
+     "en": "Now is the woodcock near the gin.",
+     "ko": "이제 멧도요가 덫 가까이 왔네."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "By my life, this is my lady’s hand\nTo the unknown beloved, this, and my good wishes. Her very phrases!\nTo whom should this be?",
+     "ko": "맹세코, 이건 아가씨 글씨야.\n‘이름 모를 사랑하는 이에게, 이 편지와 나의 축복을.’ 아가씨가 꼭 쓰시는 말투야!\n누구에게 보낸 걸까?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Jove knows I love,\nBut who?\nLips, do not move,\nNo man must know.\nIf this should be thee, Malvolio?",
+     "ko": "(읽는다) ‘주피터는 아시네, 내가 사랑하는 걸.\n하지만 누구를?\n입술아, 움직이지 마라.\n아무도 알아선 안 되니.’\n이게 혹시 너라면, 말볼리오?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "If this fall into thy hand, revolve. In my stars I am above thee, but be not afraid of greatness. Some are born great, some achieve greatness, and some have greatness thrust upon ’em.\nBe opposite with a kinsman, surly with servants.\nRemember who commended thy yellow stockings, and wished to see thee ever cross-gartered. I say, remember. Go to, thou art made, if thou desir’st to be so. If not, let me see thee a steward still, the fellow of servants, and not worthy to touch Fortune’s fingers. Farewell. She that would alter services with thee, The Fortunate Unhappy.",
+     "ko": "(읽는다) ‘이 편지가 그대 손에 들어가거든 곰곰이 생각해 보세요. 타고난 운으로는 내가 그대보다 높지만, 위대함을 두려워하지 마세요. 어떤 이는 위대하게 태어나고, 어떤 이는 위대함을 이루고, 어떤 이는 위대함을 떠맡게 됩니다.\n친척에게는 맞서고, 하인들에게는 퉁명스럽게 대하세요.\n그대의 노란 양말을 칭찬하고, 늘 십자 대님을 맨 모습을 보고 싶어 하던 이를 기억하세요. 기억하세요. 자, 그대가 원하기만 하면 출세는 따 놓은 당상이에요. 그렇지 않다면 계속 집사로, 하인들의 동료로 남아 행운의 여신 손끝에도 닿지 못하는 사람으로 보겠어요. 안녕히. 그대와 주종의 자리를 바꾸고 싶은 이, 행복하지만 불행한 여인이.’"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "I will be proud, I will read politic authors, I will baffle Sir Toby, I will wash off gross acquaintance, I will be point-device, the very man.\nI will be strange, stout, in yellow stockings, and cross-gartered, even with the swiftness of putting on. Jove and my stars be praised!—Here is yet a postscript.",
+     "ko": "나는 당당해지겠다. 정치 책을 읽고, 토비 경을 망신 주고, 천한 친구들과는 인연을 끊고, 빈틈없이 말쑥한 바로 그 사람이 되겠다.\n쌀쌀맞고 거만하게, 노란 양말을 신고 십자 대님을 매겠다. 지금 당장! 주피터와 내 별에 찬양을!—아니, 추신이 또 있네."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Thou canst not choose but know who I am. If thou entertain’st my love, let it appear in thy smiling; thy smiles become thee well. Therefore in my presence still smile, dear my sweet, I prithee. Jove, I thank thee. I will smile, I will do everything that thou wilt have me.",
+     "ko": "(읽는다) ‘내가 누군지 그대는 모를 리 없겠지요. 내 사랑을 받아 준다면 미소로 보여 주세요. 그대에게는 미소가 참 잘 어울려요. 그러니 내 앞에서는 늘 웃어 주세요, 사랑하는 이여, 부탁이에요.’ 주피터여, 감사합니다. 웃겠습니다. 당신이 원하는 건 무엇이든 하겠습니다."
+    },
+    {
+     "dir": "Exit Malvolio.",
+     "ko": "말볼리오 퇴장."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "I could marry this wench for this device.",
+     "ko": "이 계략 하나로 그 아가씨와 결혼할 수도 있겠어."
+    },
+    {
+     "dir": "Enter Maria.",
+     "ko": "마리아 등장."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "Why, thou hast put him in such a dream, that when the image of it leaves him he must run mad.",
+     "ko": "아니, 네가 그 녀석을 그런 꿈속에 빠뜨려 놨으니, 꿈에서 깨면 미쳐 버리겠구나."
+    },
+    {
+     "s": "MARIA",
+     "en": "If you will then see the fruits of the sport, mark his first approach before my lady: he will come to her in yellow stockings, and ’tis a colour she abhors, and cross-gartered, a fashion she detests; and he will smile upon her,\nIf you will see it, follow me.",
+     "ko": "이 장난의 열매를 보고 싶으면 그 사람이 아가씨 앞에 처음 나타나는 걸 잘 보세요. 아가씨가 질색하는 빛깔인 노란 양말을 신고, 아가씨가 몹시 싫어하는 십자 대님을 매고 나타나서 아가씨한테 웃어 보이겠죠.\n보고 싶으면 따라오세요."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "To the gates of Tartar, thou most excellent devil of wit!",
+     "ko": "지옥문까지라도 따라가마, 이 재치 넘치는 최고의 악마야!"
+    },
+    {
+     "s": "SIR ANDREW",
+     "en": "I’ll make one too.",
+     "ko": "나도 끼워 줘."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "the trout that must be caught with tickling",
+     "ko": "간지럼으로 잡아야 할 송어",
+     "note": "물속에서 송어 배를 살살 간질여 정신을 놓게 한 뒤 손으로 잡는 옛 낚시법. 아첨으로 말볼리오를 낚겠다는 뜻."
+    },
+    {
+     "en": "Some are born great, some achieve greatness, and some have greatness thrust upon ’em.",
+     "ko": "어떤 이는 위대하게 태어나고, 어떤 이는 위대함을 이루며, 어떤 이는 위대함을 떠맡는다",
+     "note": "이 극에서 가장 널리 인용되는 문장. 원래는 말볼리오를 속이려는 가짜 편지의 한 줄이었다는 점이 재미있다."
+    },
+    {
+     "en": "yellow stockings / cross-gartered",
+     "ko": "노란 양말 / 십자 대님",
+     "note": "십자 대님은 무릎 아래위로 끈을 엇갈려 맨 차림으로, 당시에도 이미 촌스러운 유행이었다. 올리비아가 싫어하는 차림을 일부러 권한 것."
+    },
+    {
+     "en": "Now is the woodcock near the gin.",
+     "ko": "멧도요가 덫 가까이 왔다",
+     "note": "멧도요(woodcock)는 어리석은 새의 대명사. gin은 술이 아니라 ‘덫(engine)’의 줄임말."
+    },
+    {
+     "en": "By my life, this is my lady’s hand",
+     "ko": "맹세코, 이건 아가씨 글씨야",
+     "note": "마리아가 올리비아의 글씨를 흉내 냈기 때문에 말볼리오는 꼼짝없이 속는다. hand는 ‘손’이자 ‘필체’."
+    },
+    {
+     "en": "point-device",
+     "ko": "빈틈없이 말쑥한",
+     "note": "‘아주 꼼꼼한, 흠잡을 데 없는’이라는 옛 표현. 프랑스어 à point devis(정확하게)에서 왔다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 1,
+   "place": "Olivia’s garden.",
+   "place_ko": "올리비아의 정원",
+   "summary": "바이올라는 광대 페스테와 말재간을 겨룬 뒤 그의 지혜에 감탄한다. 다시 만난 올리비아는 체면도 잊고 세자리오에게 사랑을 고백하지만, 바이올라는 어떤 여자도 자기 마음의 주인이 될 수 없다고 답한다.",
+   "lines": [
+    {
+     "dir": "Enter Viola, and Feste with a tabor.",
+     "ko": "바이올라, 그리고 작은 북을 든 페스테 등장."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Save thee, friend, and thy music. Dost thou live by thy tabor?",
+     "ko": "안녕, 친구. 자네 음악도 안녕하고. 자네는 그 북으로 먹고사나?"
+    },
+    {
+     "s": "FESTE",
+     "en": "No, sir, I live by the church.",
+     "ko": "아뇨, 나리. 저는 교회 곁에서 살지요."
+    },
+    {
+     "dir": "Exit Feste.",
+     "ko": "페스테 퇴장."
+    },
+    {
+     "s": "VIOLA",
+     "en": "This fellow is wise enough to play the fool,\nAnd to do that well, craves a kind of wit:\nHe must observe their mood on whom he jests,\nThe quality of persons, and the time,\nAnd like the haggard, check at every feather\nThat comes before his eye. This is a practice\nAs full of labour as a wise man’s art:\nFor folly, that he wisely shows, is fit;\nBut wise men, folly-fall’n, quite taint their wit.",
+     "ko": "저 친구는 바보 노릇을 할 만큼 지혜롭구나.\n바보짓을 잘하려면 일종의 재치가 필요하지.\n놀려 먹을 상대의 기분과\n사람의 됨됨이와 때를 잘 살펴야 하고,\n길들지 않은 매처럼 눈앞에 나타나는\n깃털 하나하나에 덤벼들어야 하니까. 이건\n현자의 기술만큼이나 힘든 일이야.\n지혜롭게 보이는 어리석음은 어울리지만\n어리석음에 빠진 현자는 지혜를 아주 망쳐 버리니까."
+    },
+    {
+     "dir": "Enter Olivia and Maria.",
+     "ko": "올리비아와 마리아 등장."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Most excellent accomplished lady, the heavens rain odours on you!",
+     "ko": "더없이 빼어나고 완벽하신 아가씨, 하늘이 아가씨께 향기를 비처럼 내리시기를!"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Let the garden door be shut, and leave me to my hearing.",
+     "ko": "정원 문을 닫고, 나 혼자 이야기를 듣게 해 다오."
+    },
+    {
+     "dir": "Exit Maria.",
+     "ko": "마리아 퇴장."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Give me your hand, sir.\nWhat is your name?",
+     "ko": "손을 주시오.\n이름이 무엇이오?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "Cesario is your servant’s name, fair princess.",
+     "ko": "아가씨의 종의 이름은 세자리오입니다, 아름다운 공주님."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Y’are servant to the Count Orsino, youth.",
+     "ko": "젊은이, 당신은 오시노 공작의 종이오."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Madam, I come to whet your gentle thoughts\nOn his behalf.",
+     "ko": "아가씨, 저는 그분을 위해\n아가씨의 고운 마음을 일깨우러 왔습니다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "O, by your leave, I pray you.\nI bade you never speak again of him.\nBut would you undertake another suit,\nI had rather hear you to solicit that\nThan music from the spheres.",
+     "ko": "아, 제발 그만두시오.\n다시는 그 사람 이야기를 하지 말라고 했잖소.\n하지만 당신이 다른 청을 맡아 온다면\n나는 하늘의 천체들이 울리는 음악보다\n당신이 그 청을 하는 소리를 듣고 싶소."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Dear lady—",
+     "ko": "아가씨—"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Give me leave, beseech you. I did send,\nAfter the last enchantment you did here,\nA ring in chase of you.\nWhat might you think?",
+     "ko": "제발 내 말을 들어 주시오. 당신이 지난번\n여기서 나를 홀리고 간 뒤에\n반지를 보내 당신을 뒤쫓게 했지.\n당신은 나를 어떻게 생각했을까?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "I pity you.",
+     "ko": "아가씨가 가엾습니다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "That’s a degree to love.",
+     "ko": "그건 사랑으로 가는 한 계단이오."
+    },
+    {
+     "s": "VIOLA",
+     "en": "No, not a grize; for ’tis a vulgar proof\nThat very oft we pity enemies.",
+     "ko": "아니요, 한 칸도 못 됩니다. 우리가 원수도\n가엾게 여길 때가 많다는 건 누구나 아는 일이니까요."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Why then methinks ’tis time to smile again.",
+     "ko": "그렇다면 이제 다시 웃을 때가 된 것 같군."
+    },
+    {
+     "dir": "Clock strikes.",
+     "ko": "시계가 울린다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "The clock upbraids me with the waste of time.\nBe not afraid, good youth, I will not have you.\nThere lies your way, due west.",
+     "ko": "시계가 시간을 허비한다고 나를 꾸짖는구나.\n겁내지 마시오, 젊은이. 당신을 붙잡지 않을 테니.\n저기가 당신 길이오. 곧장 서쪽으로."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Then westward ho!\nYou’ll nothing, madam, to my lord by me?",
+     "ko": "그럼 서쪽으로 갑니다!\n제 주인께 전할 말씀은 없으십니까, 아가씨?"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Stay:\nI prithee tell me what thou think’st of me.",
+     "ko": "기다려요.\n제발 말해 줘요, 나를 어떻게 생각하는지."
+    },
+    {
+     "s": "VIOLA",
+     "en": "That you do think you are not what you are.",
+     "ko": "아가씨는 자신을 지금의 자신이 아니라고 생각하고 계십니다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "If I think so, I think the same of you.",
+     "ko": "내가 그렇다면, 당신도 마찬가지라고 생각해요."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Then think you right; I am not what I am.",
+     "ko": "그렇다면 옳게 생각하신 겁니다. 저는 지금의 제가 아니니까요."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "I would you were as I would have you be.",
+     "ko": "당신이 내가 바라는 사람이라면 좋을 텐데."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Would it be better, madam, than I am?\nI wish it might, for now I am your fool.",
+     "ko": "그게 지금의 저보다 나을까요, 아가씨?\n그렇다면 좋겠습니다. 지금 저는 아가씨의 놀림감이니까요."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Cesario, by the roses of the spring,\nBy maidhood, honour, truth, and everything,\nI love thee so, that maugre all thy pride,\nNor wit nor reason can my passion hide.\nLove sought is good, but given unsought is better.",
+     "ko": "세자리오, 봄날의 장미에 걸고,\n처녀의 순결과 명예와 진실과 모든 것에 걸고 맹세해요.\n나는 당신을 사랑해요. 당신이 아무리 오만해도\n재치로도 이성으로도 이 열정을 감출 수가 없어요.\n구해서 얻은 사랑도 좋지만, 구하지 않았는데 받은 사랑은 더 좋은 법이에요."
+    },
+    {
+     "s": "VIOLA",
+     "en": "By innocence I swear, and by my youth,\nI have one heart, one bosom, and one truth,\nAnd that no woman has; nor never none\nShall mistress be of it, save I alone.\nAnd so adieu, good madam; never more\nWill I my master’s tears to you deplore.",
+     "ko": "저의 순결과 젊음에 걸고 맹세합니다.\n제게는 하나의 심장, 하나의 가슴, 하나의 진실이 있는데\n그것을 가진 여자는 없으며, 앞으로도\n저 말고는 어느 누구도 그 주인이 되지 못할 것입니다.\n그럼 안녕히 계십시오, 아가씨. 다시는\n제 주인의 눈물을 아가씨께 하소연하지 않겠습니다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Yet come again: for thou perhaps mayst move\nThat heart, which now abhors, to like his love.",
+     "ko": "그래도 다시 와요. 지금은 그 사람의 사랑을 싫어하는 이 마음을\n어쩌면 당신이 움직여 좋아하게 만들지도 모르니까."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "I live by the church",
+     "ko": "교회 곁에서 / 교회 덕에 산다",
+     "note": "live by는 ‘~로 먹고살다’와 ‘~ 곁에 살다’ 두 뜻이 있다. 페스테는 이 두 뜻을 비틀어 말장난을 한다."
+    },
+    {
+     "en": "Dost thou live by thy tabor?",
+     "ko": "북으로 먹고사나?",
+     "note": "thou에 맞춰 do가 dost로 바뀌었다. tabor는 광대가 치던 작은 북."
+    },
+    {
+     "en": "This fellow is wise enough to play the fool",
+     "ko": "바보 노릇을 할 만큼 지혜롭다",
+     "note": "광대의 지혜를 칭송하는 유명한 독백. haggard는 길들지 않은 야생 매."
+    },
+    {
+     "en": "westward ho!",
+     "ko": "서쪽으로!",
+     "note": "템스 강의 뱃사공들이 서쪽으로 가는 손님을 부르던 외침. 지금도 모험을 떠날 때 쓰는 표현이다."
+    },
+    {
+     "en": "I am not what I am",
+     "ko": "나는 지금의 내가 아니다",
+     "note": "남장한 처지를 은근히 고백하는 대사. 1막 5장의 ‘I am not that I play’와 짝을 이룬다."
+    },
+    {
+     "en": "Love sought is good, but given unsought is better.",
+     "ko": "구해서 얻은 사랑도 좋지만, 구하지 않았는데 받은 사랑이 더 좋다",
+     "note": "올리비아의 고백은 2행씩 운을 맞춘 대구(couplet)로 이어져, 감정이 고조된 순간을 노래처럼 들리게 한다."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 3,
+   "place": "A street.",
+   "place_ko": "거리",
+   "summary": "세바스찬을 따라온 안토니오는 자신이 공작의 적이라 거리를 함부로 다닐 수 없다며, 돈지갑을 세바스찬에게 맡기고 ‘코끼리’ 여관에서 만나자고 한다.",
+   "lines": [
+    {
+     "dir": "Enter Sebastian and Antonio.",
+     "ko": "세바스찬과 안토니오 등장."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "I would not by my will have troubled you,\nBut since you make your pleasure of your pains,\nI will no further chide you.",
+     "ko": "내 뜻대로라면 당신을 번거롭게 하지 않았을 거요.\n하지만 당신이 수고를 기쁨으로 여기니\n더는 나무라지 않겠소."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "I could not stay behind you: my desire,\nMore sharp than filed steel, did spur me forth;",
+     "ko": "당신을 두고 머물 수가 없었소. 갈아 놓은 쇠보다\n더 날카로운 내 마음이 나를 박차고 내보냈다오."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "My kind Antonio,\nI can no other answer make but thanks,\nAnd thanks, and ever thanks;",
+     "ko": "친절한 안토니오,\n고맙다는 말밖에 할 수가 없구려.\n고맙고, 또 고맙고, 언제까지나 고맙소."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "I do not without danger walk these streets.\nOnce in a sea-fight, ’gainst the Count his galleys,\nI did some service, of such note indeed,\nThat were I ta’en here, it would scarce be answer’d.",
+     "ko": "나는 이 거리를 다니는 게 위험하오.\n언젠가 해전에서 공작의 함대와 싸워\n꽤 이름난 공을 세운 적이 있어서\n여기서 붙잡히면 변명할 길이 없을 거요."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "Do not then walk too open.",
+     "ko": "그럼 너무 드러내 놓고 다니지 마시오."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "It doth not fit me. Hold, sir, here’s my purse.\nIn the south suburbs, at the Elephant,\nIs best to lodge.\nThere shall you have me.",
+     "ko": "그건 나한테 맞지 않소. 자, 내 돈지갑을 받으시오.\n남쪽 변두리의 ‘코끼리’ 여관이\n묵기에 가장 좋소.\n거기서 기다리겠소."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "I’ll be your purse-bearer, and leave you for an hour.",
+     "ko": "당신 지갑을 맡아 두겠소. 한 시간쯤 뒤에 봅시다."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "To th’ Elephant.",
+     "ko": "‘코끼리’ 여관이오."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "I do remember.",
+     "ko": "기억하겠소."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "you make your pleasure of your pains",
+     "ko": "수고를 기쁨으로 삼다",
+     "note": "pleasure와 pains를 맞세운 대구. 남을 위해 애쓰는 것을 즐거움으로 여긴다는 뜻."
+    },
+    {
+     "en": "the Count his galleys",
+     "ko": "공작의 함대",
+     "note": "the Count his는 the Count’s의 옛 소유격 표현. galley는 노를 젓는 군함."
+    },
+    {
+     "en": "here’s my purse",
+     "ko": "내 돈지갑을 받으시오",
+     "note": "이 지갑이 뒤에서 큰 오해를 낳는다. 안토니오는 세바스찬과 똑같이 생긴 바이올라에게 지갑을 돌려 달라고 하게 된다."
+    },
+    {
+     "en": "the Elephant",
+     "ko": "코끼리 여관",
+     "note": "실제로 셰익스피어의 글로브 극장 근처에 ‘코끼리’라는 여관이 있었다. 관객에게 익숙한 이름을 일리리아에 옮겨 놓은 장난."
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "scene": 4,
+   "place": "Olivia’s garden.",
+   "place_ko": "올리비아의 정원",
+   "summary": "노란 양말에 십자 대님을 매고 실실 웃는 말볼리오를 보고 올리비아는 그가 미쳤다고 여긴다. 토비 일행은 그를 어두운 방에 가두기로 하고, 겁쟁이 앤드루와 세자리오에게 억지 결투를 붙인다. 그때 나타난 안토니오가 세자리오를 세바스찬으로 알고 편들다 체포되고, 바이올라는 오빠가 살아 있을지 모른다는 희망을 품는다.",
+   "lines": [
+    {
+     "nar": "Jealous Sir Andrew, egged on by Sir Toby, has written a challenge to Cesario; and Malvolio has put on yellow stockings, just as the letter told him.",
+     "ko": "질투에 눈이 먼 앤드루 경은 토비 경의 부추김에 세자리오에게 결투장을 썼고, 말볼리오는 편지에 적힌 대로 노란 양말을 신었다."
+    },
+    {
+     "dir": "Enter Olivia and Maria.",
+     "ko": "올리비아와 마리아 등장."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "I have sent after him. He says he’ll come;\nHow shall I feast him? What bestow of him?\nWhere’s Malvolio?",
+     "ko": "그 사람을 데리러 보냈어. 온다고 했지.\n어떻게 대접할까? 무얼 선물할까?\n말볼리오는 어디 있지?"
+    },
+    {
+     "s": "MARIA",
+     "en": "He’s coming, madam:\nBut in very strange manner. He is sure possessed, madam.",
+     "ko": "오고 있어요, 아가씨.\n그런데 모양새가 아주 이상해요. 틀림없이 귀신이 들렸나 봐요."
+    },
+    {
+     "dir": "Enter Malvolio, in yellow stockings and cross-gartered, smiling.",
+     "ko": "노란 양말에 십자 대님을 맨 말볼리오가 웃으며 등장."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "How now, Malvolio?",
+     "ko": "웬일이야, 말볼리오?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Sweet lady, ho, ho!",
+     "ko": "사랑스러운 아가씨, 호호!"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Smil’st thou? I sent for thee upon a sad occasion.",
+     "ko": "웃는 거야? 진지한 일로 불렀는데."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Sad, lady? I could be sad: this does make some obstruction in the blood, this cross-gartering.",
+     "ko": "진지하라고요, 아가씨? 진지할 수도 있지요. 이 십자 대님 때문에 피가 좀 막히긴 하거든요."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "God comfort thee! Why dost thou smile so, and kiss thy hand so oft?",
+     "ko": "하느님, 이 사람을 도와주소서! 왜 그렇게 웃고 손에 자꾸 입을 맞추는 거야?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "‘Be not afraid of greatness.’ ’Twas well writ.",
+     "ko": "‘위대함을 두려워하지 마세요.’ 참 잘 쓰셨더군요."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "What mean’st thou by that, Malvolio?",
+     "ko": "그게 무슨 뜻이야, 말볼리오?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "‘Some are born great’—",
+     "ko": "‘어떤 이는 위대하게 태어나고’—"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Ha?",
+     "ko": "뭐?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "‘Some achieve greatness’—",
+     "ko": "‘어떤 이는 위대함을 이루고’—"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "What say’st thou?",
+     "ko": "무슨 소리야?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "‘And some have greatness thrust upon them.’",
+     "ko": "‘어떤 이는 위대함을 떠맡게 됩니다.’"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Heaven restore thee!",
+     "ko": "하늘이시여, 이 사람 정신 좀 돌려주소서!"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "‘Remember who commended thy yellow stockings’—",
+     "ko": "‘그대의 노란 양말을 칭찬한 이를 기억하세요’—"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Thy yellow stockings?",
+     "ko": "노란 양말?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "‘And wished to see thee cross-gartered.’",
+     "ko": "‘그리고 십자 대님 맨 모습을 보고 싶어 했던 이를.’"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Cross-gartered?",
+     "ko": "십자 대님?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "‘Go to: thou art made, if thou desir’st to be so:’—",
+     "ko": "‘자, 그대가 원하기만 하면 출세는 따 놓은 당상이에요.’—"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Am I made?",
+     "ko": "내가 출세를 한다고?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "‘If not, let me see thee a servant still.’",
+     "ko": "‘그렇지 않다면 계속 하인으로 남은 그대를 보겠어요.’"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Why, this is very midsummer madness.",
+     "ko": "어머, 이건 그야말로 한여름의 광기로구나."
+    },
+    {
+     "dir": "A Servant announces that the Count’s young gentleman has returned.",
+     "ko": "하인이 들어와 공작의 젊은 시종이 다시 왔다고 알린다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "I’ll come to him.\nGood Maria, let this fellow be looked to. Where’s my cousin Toby?",
+     "ko": "곧 가마.\n마리아, 이 사람 좀 잘 보살펴 줘. 토비 아저씨는 어디 계시지?"
+    },
+    {
+     "dir": "Exeunt Olivia and Maria.",
+     "ko": "올리비아와 마리아 퇴장."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "O ho, do you come near me now? No worse man than Sir Toby to look to me. This concurs directly with the letter:\nWell, Jove, not I, is the doer of this, and he is to be thanked.",
+     "ko": "오호, 이제야 알아들으시나? 다른 사람도 아닌 토비 경더러 날 돌보라니. 편지 내용과 딱 맞아떨어지는군.\n그래, 이건 내가 아니라 주피터께서 하신 일이니 주피터께 감사드려야지."
+    },
+    {
+     "dir": "Enter Sir Toby, Fabian and Maria.",
+     "ko": "토비 경, 페이비언, 마리아 등장."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Go off, I discard you. Let me enjoy my private. Go off.",
+     "ko": "저리 가. 너희와는 끝이다. 혼자 있게 해 다오. 저리 가라고."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "How do you, Malvolio? How is’t with you? What, man! defy the devil! Consider, he’s an enemy to mankind.",
+     "ko": "좀 어떤가, 말볼리오? 괜찮나? 이 사람아! 악마와 맞서 싸우게! 명심하게, 악마는 인류의 원수야."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Do you know what you say?\nGo, hang yourselves all! You are idle, shallow things. I am not of your element. You shall know more hereafter.",
+     "ko": "지금 무슨 말을 하는지 알고나 하십니까?\n다들 가서 목이나 매라! 너희는 할 일 없는 얄팍한 것들이야. 나는 너희와 격이 달라. 두고 보면 알게 될 거다."
+    },
+    {
+     "dir": "Exit Malvolio.",
+     "ko": "말볼리오 퇴장."
+    },
+    {
+     "s": "FABIAN",
+     "en": "If this were played upon a stage now, I could condemn it as an improbable fiction.",
+     "ko": "지금 이게 무대에서 공연되는 연극이라면 말도 안 되는 꾸며 낸 이야기라고 욕했을 겁니다."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "Come, we’ll have him in a dark room and bound.",
+     "ko": "자, 저 녀석을 어두운 방에 묶어 두자고."
+    },
+    {
+     "dir": "Exeunt Sir Toby and Maria. Enter Viola; Sir Toby returns with Fabian.",
+     "ko": "토비 경과 마리아 퇴장. 바이올라 등장. 토비 경이 페이비언과 함께 다시 나온다."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "Gentleman, God save thee.",
+     "ko": "젊은 양반, 안녕하신가."
+    },
+    {
+     "s": "VIOLA",
+     "en": "And you, sir.",
+     "ko": "안녕하십니까."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "Thy intercepter, full of despite, bloody as the hunter, attends thee at the orchard end.",
+     "ko": "앙심을 품은 자네 적이 사냥꾼처럼 피에 굶주려 과수원 끝에서 자넬 기다리고 있네."
+    },
+    {
+     "s": "VIOLA",
+     "en": "You mistake, sir; I am sure no man hath any quarrel to me.\nI will return again into the house and desire some conduct of the lady. I am no fighter.",
+     "ko": "잘못 아셨습니다. 저와 다툴 일이 있는 사람은 아무도 없습니다.\n집 안으로 돌아가 아가씨께 호위를 부탁하겠습니다. 저는 싸움꾼이 아닙니다."
+    },
+    {
+     "dir": "Enter Sir Andrew, trembling, with his sword.",
+     "ko": "앤드루 경이 칼을 들고 벌벌 떨며 등장."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "There’s no remedy, sir, he will fight with you for’s oath sake.\nhe protests he will not hurt you.",
+     "ko": "(바이올라에게) 어쩔 수 없네. 그자는 맹세를 지키려고 자네와 싸워야겠다는군.\n그래도 다치게는 안 하겠다고 맹세했네."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Pray God defend me! A little thing would make me tell them how much I lack of a man.",
+     "ko": "(방백) 하느님, 지켜 주소서! 조금만 더 몰리면 내가 남자로서 얼마나 모자란지 털어놓게 생겼어."
+    },
+    {
+     "s": "SIR ANDREW",
+     "en": "Pray God he keep his oath!",
+     "ko": "(칼을 뽑으며) 제발 저놈이 맹세를 지키기를!"
+    },
+    {
+     "s": "VIOLA",
+     "en": "I do assure you ’tis against my will.",
+     "ko": "(칼을 뽑으며) 분명히 말하지만 이건 제 뜻이 아닙니다."
+    },
+    {
+     "dir": "Enter Antonio.",
+     "ko": "안토니오 등장."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Put up your sword. If this young gentleman\nHave done offence, I take the fault on me.\nIf you offend him, I for him defy you.",
+     "ko": "칼을 거두시오. 이 젊은 신사가\n잘못을 했다면 그 죄는 내가 지겠소.\n당신이 이 사람을 해친다면 내가 대신 상대하겠소."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "You, sir? Why, what are you?",
+     "ko": "당신이? 아니, 당신은 누군데?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "One, sir, that for his love dares yet do more\nThan you have heard him brag to you he will.",
+     "ko": "이 사람을 위해서라면 이 사람이 당신에게\n큰소리친 것보다 더한 일도 감히 해낼 사람이오."
+    },
+    {
+     "dir": "Enter Officers.",
+     "ko": "관리들 등장."
+    },
+    {
+     "s": "OFFICER",
+     "en": "This is the man; do thy office.",
+     "ko": "이자다. 직무를 수행하라."
+    },
+    {
+     "dir": "The Officers seize Antonio.",
+     "ko": "관리들이 안토니오를 붙잡는다."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "You do mistake me, sir.",
+     "ko": "사람을 잘못 보셨소."
+    },
+    {
+     "s": "OFFICER",
+     "en": "No, sir, no jot. I know your favour well,\nTake him away, he knows I know him well.",
+     "ko": "아니, 조금도 틀리지 않았소. 당신 얼굴을 잘 알지.\n끌고 가라. 내가 자길 잘 안다는 걸 저자도 알고 있다."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "I must obey. This comes with seeking you;\nBut there’s no remedy, I shall answer it.\nWhat will you do? Now my necessity\nMakes me to ask you for my purse.",
+     "ko": "따를 수밖에. 당신을 찾아다니다 이렇게 됐구려.\n하지만 어쩔 수 없지, 죗값을 치르겠소.\n당신은 어쩌겠소? 이제 형편이 이렇게 되었으니\n내 지갑을 돌려 달라고 해야겠소."
+    },
+    {
+     "s": "VIOLA",
+     "en": "What money, sir?\nI’ll lend you something.\nHold, there’s half my coffer.",
+     "ko": "무슨 돈 말씀이신지요?\n조금 빌려 드리겠습니다.\n자, 제가 가진 것의 절반입니다."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Will you deny me now?\nIs’t possible that my deserts to you\nCan lack persuasion?",
+     "ko": "이제 와서 나를 모른 척하는 거요?\n내가 당신에게 베푼 것들이\n아무 소용도 없단 말이오?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "I know of none,\nNor know I you by voice or any feature.",
+     "ko": "저는 그런 일을 모릅니다.\n목소리로도 생김새로도 당신을 알지 못합니다."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "O heavens themselves!\nThis youth that you see here\nI snatch’d one half out of the jaws of death,",
+     "ko": "오, 하늘이여!\n여기 보이는 이 젊은이를\n내가 죽음의 아가리에서 반쯤 끌어냈단 말이오."
+    },
+    {
+     "s": "OFFICER",
+     "en": "What’s that to us? The time goes by. Away!",
+     "ko": "그게 우리와 무슨 상관이냐? 시간 없다. 가자!"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "But O how vile an idol proves this god!\nThou hast, Sebastian, done good feature shame.\nIn nature there’s no blemish but the mind;\nNone can be call’d deform’d but the unkind.",
+     "ko": "아, 신처럼 섬기던 우상이 이토록 천박하다니!\n세바스찬, 너는 그 고운 얼굴에 먹칠을 했다.\n자연에 흠이 있다면 오직 마음의 흠뿐,\n은혜를 모르는 자 말고는 누구도 추하다 할 수 없다."
+    },
+    {
+     "dir": "Exeunt Officers with Antonio.",
+     "ko": "관리들이 안토니오를 끌고 퇴장."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Prove true, imagination, O prove true,\nThat I, dear brother, be now ta’en for you!\nHe nam’d Sebastian. I my brother know\nYet living in my glass; even such and so\nIn favour was my brother, and he went\nStill in this fashion, colour, ornament,\nFor him I imitate. O if it prove,\nTempests are kind, and salt waves fresh in love!",
+     "ko": "상상이여, 아, 참이 되어 다오.\n사랑하는 오라버니, 지금 내가 오라버니로 오인받은 것이기를!\n저 사람이 세바스찬이라고 불렀어. 거울을 보면\n오라버니가 아직 살아 있는 것 같아. 오라버니 얼굴이\n꼭 이랬고, 늘 이런 차림,\n이런 빛깔, 이런 장식을 하고 다녔지.\n나는 오라버니를 흉내 낸 거니까. 아, 그게 사실이라면\n폭풍은 다정하고 짠 바다 물결은 사랑으로 달콤하구나!"
+    },
+    {
+     "dir": "Exit Viola.",
+     "ko": "바이올라 퇴장."
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "this is very midsummer madness",
+     "ko": "이건 한여름의 광기",
+     "note": "한여름(하지)에는 더위와 달 때문에 사람이 미친다는 믿음이 있었다. 지금도 ‘터무니없는 정신 나간 짓’을 뜻하는 관용구로 쓰인다."
+    },
+    {
+     "en": "I am not of your element",
+     "ko": "나는 너희와 격이 다르다",
+     "note": "element는 ‘사는 세계, 영역’. 지금도 be out of one’s element(물 만난 고기가 아니다, 낯선 처지다)라는 표현이 쓰인다."
+    },
+    {
+     "en": "If this were played upon a stage now, I could condemn it as an improbable fiction.",
+     "ko": "이게 무대 위 연극이라면 말도 안 되는 이야기라고 하겠다",
+     "note": "무대 위 인물이 ‘이게 연극이라면’이라고 말하는 재치 있는 대사. 관객에게 윙크하는 셰익스피어식 유머다."
+    },
+    {
+     "en": "Put up your sword.",
+     "ko": "칼을 거두시오",
+     "note": "put up은 ‘칼을 칼집에 도로 넣다’. 안토니오는 세자리오를 세바스찬으로 착각하고 목숨을 걸고 나선다."
+    },
+    {
+     "en": "how much I lack of a man",
+     "ko": "내가 남자로서 얼마나 모자란지",
+     "note": "겁이 난다는 뜻이자, 실제로 남자가 아니라는 비밀을 관객에게만 들려주는 이중 의미의 방백."
+    },
+    {
+     "en": "Tempests are kind, and salt waves fresh in love!",
+     "ko": "폭풍은 다정하고 짠 물결은 사랑으로 달콤하다!",
+     "note": "fresh는 ‘민물(짜지 않은)’이라는 뜻도 있어 salt waves와 대비된다. 오빠가 살아 있다면 모든 불행이 축복이 된다는 기쁨의 외침."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 1,
+   "place": "The Street before Olivia’s House.",
+   "place_ko": "올리비아의 집 앞 거리",
+   "summary": "페스테와 앤드루 경, 토비 경은 세바스찬을 세자리오로 착각하고, 세바스찬은 덤벼드는 그들을 혼내 준다. 달려 나온 올리비아도 그를 세자리오로 알고 집으로 이끌고, 어리둥절한 세바스찬은 꿈이라면 깨지 않기를 바란다.",
+   "lines": [
+    {
+     "dir": "Enter Sebastian and Feste.",
+     "ko": "세바스찬과 페스테 등장."
+    },
+    {
+     "s": "FESTE",
+     "en": "Will you make me believe that I am not sent for you?",
+     "ko": "제가 나리를 모시러 온 게 아니라고 우기실 참이에요?"
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "Go to, go to, thou art a foolish fellow.\nLet me be clear of thee.",
+     "ko": "그만해, 그만. 자넨 어리석은 친구로군.\n나를 좀 내버려 두게."
+    },
+    {
+     "s": "FESTE",
+     "en": "Well held out, i’ faith! No, I do not know you, nor I am not sent to you by my lady, to bid you come speak with her; nor your name is not Master Cesario; nor this is not my nose neither. Nothing that is so, is so.",
+     "ko": "참 잘도 버티시네! 그래요, 저는 나리를 모르고, 아가씨가 나리더러 와서 이야기하자고 저를 보낸 것도 아니고, 나리 이름은 세자리오가 아니고, 이건 제 코도 아니네요. 그런 건 하나도 그런 게 아니죠."
+    },
+    {
+     "dir": "Enter Sir Andrew, Sir Toby and Fabian.",
+     "ko": "앤드루 경, 토비 경, 페이비언 등장."
+    },
+    {
+     "s": "SIR ANDREW",
+     "en": "Now sir, have I met you again? There’s for you.",
+     "ko": "이봐, 또 만났구나? 이거나 받아라."
+    },
+    {
+     "dir": "He strikes Sebastian.",
+     "ko": "세바스찬을 때린다."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "Why, there’s for thee, and there, and there.\nAre all the people mad?",
+     "ko": "그래, 너도 받아라, 이것도, 이것도.\n여기 사람들은 모두 미쳤나?"
+    },
+    {
+     "dir": "He beats Sir Andrew.",
+     "ko": "앤드루 경을 두들겨 팬다."
+    },
+    {
+     "s": "FESTE",
+     "en": "This will I tell my lady straight.",
+     "ko": "당장 아가씨께 일러야지."
+    },
+    {
+     "dir": "Exit Feste.",
+     "ko": "페스테 퇴장."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "I will be free from thee. What wouldst thou now?\nIf thou dar’st tempt me further, draw thy sword.",
+     "ko": "이거 놔라. 이제 어쩌겠다는 거냐?\n감히 더 덤빌 생각이면 칼을 뽑아라."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "What, what? Nay, then, I must have an ounce or two of this malapert blood from you.",
+     "ko": "뭐, 뭐라고? 그렇다면 그 건방진 피를 한두 온스쯤 뽑아 줘야겠군."
+    },
+    {
+     "dir": "They draw. Enter Olivia.",
+     "ko": "둘이 칼을 뽑는다. 올리비아 등장."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Hold, Toby! On thy life I charge thee hold!\nWill it be ever thus? Ungracious wretch,\nBe not offended, dear Cesario.\nRudesby, be gone!",
+     "ko": "멈춰요, 토비 아저씨! 목숨이 아깝거든 당장 멈춰요!\n언제까지 이럴 거예요? 이 못된 사람!\n노여워하지 말아요, 사랑하는 세자리오.\n이 무례한 사람아, 썩 가요!"
+    },
+    {
+     "dir": "Exeunt Sir Toby, Sir Andrew and Fabian.",
+     "ko": "토비 경, 앤드루 경, 페이비언 퇴장."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "I prithee, gentle friend,\nLet thy fair wisdom, not thy passion, sway\nIn this uncivil and unjust extent\nAgainst thy peace. Go with me to my house,\nDo not deny. Beshrew his soul for me,\nHe started one poor heart of mine, in thee.",
+     "ko": "부탁이에요, 다정한 이여.\n당신의 평화를 깨뜨린 이 무례하고 부당한 짓에\n노여움이 아니라 너그러운 지혜로 대해 줘요. 나와 함께 집으로 가요.\n거절하지 말고요. 저 사람 영혼에 벌이나 내리라지.\n당신 안에 있는 내 가엾은 마음을 놀라게 했으니."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "What relish is in this? How runs the stream?\nOr I am mad, or else this is a dream.\nLet fancy still my sense in Lethe steep;\nIf it be thus to dream, still let me sleep!",
+     "ko": "이게 대체 무슨 맛이지? 물줄기가 어디로 흐르는 걸까?\n내가 미쳤거나, 아니면 이건 꿈이야.\n공상이여, 내 정신을 망각의 강에 계속 담가 다오.\n꿈이 이런 거라면 영원히 잠들게 해 다오!"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Nay, come, I prithee. Would thou’dst be ruled by me!",
+     "ko": "자, 가요, 제발. 내 말을 따라 준다면 좋겠어요!"
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "Madam, I will.",
+     "ko": "아가씨, 따르겠습니다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "O, say so, and so be!",
+     "ko": "아, 그렇게 말해 줘요, 그리고 꼭 그렇게 돼요!"
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Nothing that is so, is so.",
+     "ko": "그런 건 하나도 그런 게 아니다",
+     "note": "페스테가 세바스찬의 말을 비꼬며 한 말이지만, 겉모습과 실제가 뒤엉킨 이 극 전체를 요약하는 한 줄이기도 하다."
+    },
+    {
+     "en": "Are all the people mad?",
+     "ko": "여기 사람들은 모두 미쳤나?",
+     "note": "남장한 누이와 쌍둥이라는 사실을 모르는 세바스찬에게는 모두가 미친 것처럼 보인다. ‘광기’는 이 극을 꿰뚫는 낱말이다."
+    },
+    {
+     "en": "Rudesby",
+     "ko": "무례한 놈",
+     "note": "rude(무례한)에 사람 이름처럼 -by를 붙여 만든 옛 욕설."
+    },
+    {
+     "en": "Or I am mad, or else this is a dream.",
+     "ko": "내가 미쳤거나, 아니면 이건 꿈이다",
+     "note": "Or ~, or else ~는 ‘~이거나 아니면 ~이다(either ~ or)’의 옛 형태. Lethe는 그리스 신화에서 마시면 모든 것을 잊는 망각의 강."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 2,
+   "place": "A Room in Olivia’s House.",
+   "place_ko": "올리비아의 집, 어두운 방",
+   "summary": "페스테는 ‘토파스 신부’로 변장하고 어두운 방에 갇힌 말볼리오를 놀린다. 말볼리오는 자기가 미치지 않았다고 애원하며, 아가씨에게 편지를 쓸 수 있게 촛불과 종이를 가져다 달라고 부탁한다.",
+   "lines": [
+    {
+     "dir": "Enter Maria and Feste.",
+     "ko": "마리아와 페스테 등장."
+    },
+    {
+     "s": "MARIA",
+     "en": "Nay, I prithee, put on this gown and this beard; make him believe thou art Sir Topas the curate. Do it quickly. I’ll call Sir Toby the whilst.",
+     "ko": "자, 이 법복을 입고 이 수염을 달아. 네가 토파스 신부라고 그 사람이 믿게 만들어. 얼른. 그동안 나는 토비 경을 불러올게."
+    },
+    {
+     "dir": "Feste disguises himself. Enter Sir Toby and Maria. Malvolio is heard from within a dark room.",
+     "ko": "페스테가 변장한다. 토비 경과 마리아가 들어온다. 어두운 방 안에서 말볼리오의 목소리가 들린다."
+    },
+    {
+     "s": "FESTE",
+     "en": "What ho, I say! Peace in this prison!",
+     "ko": "여봐라! 이 감옥에 평화가 있을지어다!"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Who calls there?",
+     "ko": "거기 누구요?"
+    },
+    {
+     "s": "FESTE",
+     "en": "Sir Topas the curate, who comes to visit Malvolio the lunatic.",
+     "ko": "미치광이 말볼리오를 찾아온 토파스 신부요."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Sir Topas, never was man thus wronged. Good Sir Topas, do not think I am mad. They have laid me here in hideous darkness.",
+     "ko": "토파스 신부님, 이렇게 억울한 사람은 없었습니다. 신부님, 제가 미쳤다고 생각하지 마십시오. 저들이 저를 이 끔찍한 어둠 속에 처넣었습니다."
+    },
+    {
+     "s": "FESTE",
+     "en": "Say’st thou that house is dark?",
+     "ko": "그 방이 어둡다고 하는 게냐?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "As hell, Sir Topas.",
+     "ko": "지옥처럼요, 신부님."
+    },
+    {
+     "s": "FESTE",
+     "en": "Madman, thou errest. I say there is no darkness but ignorance, in which thou art more puzzled than the Egyptians in their fog.",
+     "ko": "미치광이여, 그대가 틀렸다. 무지 말고 다른 어둠은 없느니라. 그대는 그 무지 속에서 안개에 갇힌 이집트 사람들보다 더 헤매고 있도다."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "I say this house is as dark as ignorance, though ignorance were as dark as hell; and I say there was never man thus abused. I am no more mad than you are.",
+     "ko": "무지가 지옥처럼 어둡다 해도, 이 방은 그 무지만큼 어둡습니다. 이렇게 학대받은 사람은 없었습니다. 저는 신부님만큼도 미치지 않았습니다."
+    },
+    {
+     "s": "FESTE",
+     "en": "Fare thee well. Remain thou still in darkness.",
+     "ko": "잘 있거라. 계속 어둠 속에 머물러 있거라."
+    },
+    {
+     "s": "SIR TOBY",
+     "en": "My most exquisite Sir Topas!",
+     "ko": "최고로 훌륭하신 토파스 신부님!"
+    },
+    {
+     "dir": "Exeunt Sir Toby and Maria.",
+     "ko": "토비 경과 마리아 퇴장."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Good fool, as ever thou wilt deserve well at my hand, help me to a candle, and pen, ink, and paper. As I am a gentleman, I will live to be thankful to thee for’t.",
+     "ko": "착한 광대야, 내 은혜를 입고 싶거든 촛불 하나와 펜과 잉크와 종이를 가져다 다오. 신사의 명예를 걸고 평생 고맙게 여기마."
+    },
+    {
+     "s": "FESTE",
+     "en": "I will help you to’t.\nI will fetch you light, and paper, and ink.",
+     "ko": "가져다 드리지요.\n불이랑 종이랑 잉크를 가져오겠습니다."
+    },
+    {
+     "dir": "Exit Feste.",
+     "ko": "페스테 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Sir Topas",
+     "ko": "토파스 신부",
+     "note": "당시 성직자를 높여 Sir를 붙여 불렀다. 토파스(황옥)는 광기를 고친다고 믿어진 보석이라, 미치광이를 찾아온 가짜 신부 이름으로 딱 맞는다."
+    },
+    {
+     "en": "Sir Topas the curate, who comes to visit Malvolio the lunatic.",
+     "ko": "미치광이 말볼리오를 찾아온 토파스 신부",
+     "note": "curate는 교구 보좌 신부. lunatic은 달(luna) 때문에 미쳤다는 옛 믿음에서 나온 말이다."
+    },
+    {
+     "en": "there is no darkness but ignorance",
+     "ko": "무지 말고 다른 어둠은 없다",
+     "note": "광대의 농담 속에 담긴 진실. 진짜 어둠 속에 있는 것은 자기를 모르는 말볼리오의 자만이라는 뜻으로 읽을 수 있다."
+    },
+    {
+     "en": "My most exquisite Sir Topas!",
+     "ko": "최고로 훌륭하신 토파스 신부님!",
+     "note": "exquisite는 ‘더없이 훌륭한, 정교한’. 토비는 페스테의 변장 연기에 감탄한다."
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "scene": 3,
+   "place": "Olivia’s Garden.",
+   "place_ko": "올리비아의 정원",
+   "summary": "세바스찬은 이 모든 일이 꿈인지 미친 것인지 혼란스러워하지만, 올리비아의 청을 받아들여 신부 앞에서 혼인 서약을 하러 간다.",
+   "lines": [
+    {
+     "dir": "Enter Sebastian.",
+     "ko": "세바스찬 등장."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "This is the air; that is the glorious sun,\nThis pearl she gave me, I do feel’t and see’t,\nAnd though ’tis wonder that enwraps me thus,\nYet ’tis not madness. Where’s Antonio, then?\nI could not find him at the Elephant,\nBut here the lady comes.",
+     "ko": "이건 공기고, 저건 찬란한 태양이야.\n그녀가 준 이 진주도 만져지고 보이고.\n놀라운 일이 나를 이렇게 휘감고 있지만\n미친 건 아니야. 그런데 안토니오는 어디 있지?\n‘코끼리’ 여관에서도 찾지 못했는데.\n아, 저기 그 아가씨가 오는구나."
+    },
+    {
+     "dir": "Enter Olivia and a Priest.",
+     "ko": "올리비아와 신부 등장."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Blame not this haste of mine. If you mean well,\nNow go with me and with this holy man\nInto the chantry by: there, before him\nAnd underneath that consecrated roof,\nPlight me the full assurance of your faith,\nThat my most jealous and too doubtful soul\nMay live at peace.",
+     "ko": "내가 서두른다고 탓하지 말아요. 진심이라면\n지금 나와 이 거룩한 신부님과 함께\n가까운 예배당으로 가요. 거기 신부님 앞에서\n그 축성된 지붕 아래서\n당신의 진실한 사랑을 맹세해 줘요.\n그래야 질투 많고 의심 많은 내 영혼이\n평화롭게 살 수 있어요."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "I’ll follow this good man, and go with you,\nAnd having sworn truth, ever will be true.",
+     "ko": "이 좋은 신부님을 따라 당신과 함께 가겠소.\n진실을 맹세했으니 언제까지나 진실하겠소."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Then lead the way, good father, and heavens so shine,\nThat they may fairly note this act of mine!",
+     "ko": "그럼 앞장서 주세요, 신부님. 하늘이여, 환히 빛나\n저의 이 일을 아름답게 지켜봐 주소서!"
+    },
+    {
+     "dir": "Exeunt.",
+     "ko": "모두 퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "This is the air; that is the glorious sun",
+     "ko": "이건 공기고, 저건 찬란한 태양이다",
+     "note": "꿈이 아닌지 하나하나 확인하는 세바스찬의 독백. 앞 장면 어둠 속 말볼리오와 빛 속의 세바스찬이 대비된다."
+    },
+    {
+     "en": "chantry",
+     "ko": "작은 예배당",
+     "note": "기부자의 영혼을 위해 미사를 드리던 작은 부속 예배당."
+    },
+    {
+     "en": "Plight me the full assurance of your faith",
+     "ko": "당신의 진실한 사랑을 맹세해 줘요",
+     "note": "plight는 ‘(맹세를) 굳게 하다’. plight one’s troth(백년가약을 맺다)라는 표현으로 남아 있다."
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "scene": 1,
+   "place": "The Street before Olivia’s House.",
+   "place_ko": "올리비아의 집 앞",
+   "summary": "공작이 올리비아를 찾아오자 모든 오해가 한꺼번에 터져 나온다. 안토니오는 배신당했다고 하고, 올리비아는 세자리오를 남편이라 부르며, 앤드루와 토비는 세자리오에게 맞았다고 소리친다. 마침내 세바스찬이 나타나 쌍둥이 남매가 다시 만나고, 공작은 바이올라를 아내로 맞는다. 속은 사실을 안 말볼리오는 복수를 다짐하며 떠나고, 페스테의 노래로 막이 내린다.",
+   "lines": [
+    {
+     "dir": "Enter Orsino, Viola and Lords. Then Antonio, guarded by Officers.",
+     "ko": "오시노, 바이올라, 귀족들 등장. 이어서 관리들에게 끌려 안토니오 등장."
+    },
+    {
+     "s": "VIOLA",
+     "en": "Here comes the man, sir, that did rescue me.",
+     "ko": "공작님, 저 사람이 저를 구해 준 사람입니다."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Notable pirate, thou salt-water thief,\nWhat foolish boldness brought thee to their mercies,\nWhom thou, in terms so bloody and so dear,\nHast made thine enemies?",
+     "ko": "이름난 해적아, 바다의 도둑아,\n무슨 어리석은 배짱으로 피비린내 나는 싸움 끝에\n원수가 된 자들의 손아귀에\n제 발로 걸어 들어왔느냐?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "A witchcraft drew me hither:\nThat most ingrateful boy there by your side\nFrom the rude sea’s enraged and foamy mouth\nDid I redeem; a wreck past hope he was.\nWhere being apprehended, his false cunning\nTaught him to face me out of his acquaintance,",
+     "ko": "마법에 끌려 저는 여기 왔습니다.\n공작님 곁에 있는 저 배은망덕한 소년을\n사납게 날뛰며 거품을 무는 바다의 아가리에서\n제가 건져 냈습니다. 살 가망이 없는 난파자였지요.\n그런데 제가 붙잡히자 저 녀석은 교활하게도\n저를 모르는 척했습니다."
+    },
+    {
+     "s": "VIOLA",
+     "en": "How can this be?",
+     "ko": "어떻게 그럴 수가?"
+    },
+    {
+     "dir": "Enter Olivia and Attendants.",
+     "ko": "올리비아와 시종들 등장."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Here comes the Countess, now heaven walks on earth.\nBut more of that anon. Take him aside.",
+     "ko": "백작 아가씨가 오는구나. 하늘이 땅 위를 걷는다.\n그 이야기는 나중에 하자. 저자를 한쪽으로 데려가라."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "What would my lord, but that he may not have,\nWherein Olivia may seem serviceable?\nCesario, you do not keep promise with me.",
+     "ko": "공작님께서 원하시는 게 무엇이지요? 가지실 수 없는 것 말고\n이 올리비아가 해 드릴 수 있는 일이라면요.\n세자리오, 당신은 나와 한 약속을 지키지 않는군요."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Come, boy, with me; my thoughts are ripe in mischief:\nI’ll sacrifice the lamb that I do love,\nTo spite a raven’s heart within a dove.",
+     "ko": "가자, 얘야. 내 마음은 지금 해코지할 생각으로 가득하다.\n비둘기 속에 까마귀의 심장을 품은 저 여인에게 앙갚음하려고\n내가 사랑하는 어린 양을 제물로 바치겠다."
+    },
+    {
+     "s": "VIOLA",
+     "en": "And I, most jocund, apt, and willingly,\nTo do you rest, a thousand deaths would die.",
+     "ko": "그러면 저는 공작님 마음이 편해지신다면\n기꺼이, 즐거이 천 번이라도 죽겠습니다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Where goes Cesario?",
+     "ko": "세자리오, 어디 가요?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "After him I love\nMore than I love these eyes, more than my life,\nMore, by all mores, than e’er I shall love wife.",
+     "ko": "제가 사랑하는 분을 따라갑니다.\n제 두 눈보다, 제 목숨보다,\n앞으로 아내를 사랑할 그 어떤 사랑보다 더 사랑하는 분을요."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Ah me, detested! how am I beguil’d!",
+     "ko": "아, 버림받았구나! 내가 속았어!"
+    },
+    {
+     "s": "VIOLA",
+     "en": "Who does beguile you? Who does do you wrong?",
+     "ko": "누가 아가씨를 속였단 말입니까? 누가 아가씨께 잘못했나요?"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Hast thou forgot thyself? Is it so long?\nCall forth the holy father.",
+     "ko": "벌써 잊었어요? 그게 그렇게 오래전 일인가요?\n신부님을 모셔 와라."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Come, away!",
+     "ko": "(바이올라에게) 가자!"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Whither, my lord? Cesario, husband, stay.",
+     "ko": "어디로요, 공작님? 세자리오, 여보, 가지 마요."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Husband?",
+     "ko": "여보라고?"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Ay, husband. Can he that deny?",
+     "ko": "그래요, 남편이에요. 그걸 부정할 수 있겠어요?"
+    },
+    {
+     "s": "ORSINO",
+     "en": "Her husband, sirrah?",
+     "ko": "네가 이 여인의 남편이냐, 이 녀석?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "No, my lord, not I.",
+     "ko": "아닙니다, 공작님. 제가 아닙니다."
+    },
+    {
+     "dir": "Enter Priest.",
+     "ko": "신부 등장."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "O, welcome, father!\nFather, I charge thee, by thy reverence\nHere to unfold\nwhat thou dost know\nHath newly passed between this youth and me.",
+     "ko": "아, 어서 오세요, 신부님!\n신부님, 신부님의 거룩한 직분을 걸고 부탁드려요.\n여기서 밝혀 주세요.\n이 젊은이와 제가 방금 무엇을 했는지\n신부님이 아시는 대로요."
+    },
+    {
+     "s": "PRIEST",
+     "en": "A contract of eternal bond of love,\nConfirmed by mutual joinder of your hands,\nSince when, my watch hath told me, toward my grave,\nI have travelled but two hours.",
+     "ko": "영원한 사랑의 굳은 언약이지요.\n두 분이 서로 손을 맞잡아 확인하고,\n그 뒤로 제 시계에 따르면 저는 무덤을 향해\n겨우 두 시간을 걸어왔을 뿐입니다."
+    },
+    {
+     "s": "ORSINO",
+     "en": "O thou dissembling cub! What wilt thou be\nWhen time hath sowed a grizzle on thy case?\nFarewell, and take her; but direct thy feet\nWhere thou and I henceforth may never meet.",
+     "ko": "이 위선적인 새끼 여우 같으니! 세월이 흘러\n네 털가죽에 희끗희끗 서리가 내리면 넌 어떤 놈이 되겠느냐?\n잘 가라, 이 여자를 데려가라. 다만 앞으로는\n너와 내가 다시는 마주치지 않을 곳으로 발길을 돌려라."
+    },
+    {
+     "s": "VIOLA",
+     "en": "My lord, I do protest—",
+     "ko": "공작님, 맹세코 저는—"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "O, do not swear.\nHold little faith, though thou has too much fear.",
+     "ko": "아, 맹세하지 마요.\n두려움이 크더라도 신의는 조금이나마 지켜요."
+    },
+    {
+     "nar": "Meanwhile Sebastian, taken once more for Cesario, has fought and wounded both Sir Toby and Sir Andrew.",
+     "ko": "그사이 세바스찬은 또다시 세자리오로 오인받아 토비 경, 앤드루 경과 싸움이 붙었고, 두 사람 모두 그에게 다쳤다."
+    },
+    {
+     "dir": "Enter Sebastian.",
+     "ko": "세바스찬 등장."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "I am sorry, madam, I have hurt your kinsman;\nPardon me, sweet one, even for the vows\nWe made each other but so late ago.",
+     "ko": "아가씨, 친척 분을 다치게 해서 미안하오.\n사랑하는 이여, 용서해 주오.\n우리가 방금 나눈 그 맹세를 봐서라도."
+    },
+    {
+     "s": "ORSINO",
+     "en": "One face, one voice, one habit, and two persons!\nA natural perspective, that is, and is not!",
+     "ko": "하나의 얼굴, 하나의 목소리, 하나의 옷차림에 두 사람이라니!\n있으면서 없는, 자연이 만든 요술 거울이로구나!"
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "Antonio, O my dear Antonio!\nHow have the hours rack’d and tortur’d me\nSince I have lost thee.",
+     "ko": "안토니오, 아, 나의 소중한 안토니오!\n당신을 잃은 뒤로 시간이 얼마나\n나를 괴롭히고 고문했는지 모르오."
+    },
+    {
+     "s": "ANTONIO",
+     "en": "Sebastian are you?",
+     "ko": "당신이 세바스찬이오?"
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "Fear’st thou that, Antonio?",
+     "ko": "그걸 의심하오, 안토니오?"
+    },
+    {
+     "s": "ANTONIO",
+     "en": "How have you made division of yourself?\nAn apple cleft in two is not more twin\nThan these two creatures. Which is Sebastian?",
+     "ko": "어떻게 당신이 둘로 나뉘었단 말이오?\n반으로 쪼갠 사과도\n이 두 사람보다 더 닮진 않았겠소. 누가 세바스찬이오?"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Most wonderful!",
+     "ko": "정말 놀라워라!"
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "Do I stand there? I never had a brother:\nNor can there be that deity in my nature\nOf here and everywhere. I had a sister,\nWhom the blind waves and surges have devoured.\nOf charity, what kin are you to me?\nWhat countryman? What name? What parentage?",
+     "ko": "내가 저기 서 있다고? 나는 형제가 없었소.\n내게 여기에도 저기에도 동시에 있는\n신 같은 능력이 있을 리도 없고. 누이가 하나 있었지만\n눈먼 파도와 물결이 삼켜 버렸소.\n제발 말해 주시오, 당신은 나와 무슨 사이요?\n어느 나라 사람이오? 이름은? 부모는?"
+    },
+    {
+     "s": "VIOLA",
+     "en": "Of Messaline: Sebastian was my father;\nSuch a Sebastian was my brother too:\nSo went he suited to his watery tomb.\nIf spirits can assume both form and suit,\nYou come to fright us.",
+     "ko": "메살린 사람입니다. 제 아버지 이름은 세바스찬이었고\n제 오라버니도 그런 세바스찬이었지요.\n오라버니는 바로 그런 차림으로 바다의 무덤에 들어갔습니다.\n혼령이 생김새와 옷차림을 다 갖출 수 있다면\n당신은 우리를 놀래 주러 온 것이겠지요."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "A spirit I am indeed,\nWere you a woman, as the rest goes even,\nI should my tears let fall upon your cheek,\nAnd say, ‘Thrice welcome, drowned Viola.’",
+     "ko": "나는 정말 영혼이오.\n당신이 여자라면, 다른 모든 것이 다 맞아떨어지니,\n당신 뺨 위에 눈물을 떨구며\n‘물에 빠졌던 바이올라, 정말 잘 왔다’고 말할 텐데."
+    },
+    {
+     "s": "VIOLA",
+     "en": "My father had a mole upon his brow.",
+     "ko": "제 아버지 이마에는 점이 하나 있었습니다."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "And so had mine.",
+     "ko": "내 아버지도 그랬소."
+    },
+    {
+     "s": "VIOLA",
+     "en": "And died that day when Viola from her birth\nHad numbered thirteen years.",
+     "ko": "그리고 바이올라가 태어나\n열세 살이 되던 날 돌아가셨지요."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "O, that record is lively in my soul!\nHe finished indeed his mortal act\nThat day that made my sister thirteen years.",
+     "ko": "아, 그 기억은 내 영혼 속에 생생하오!\n아버지는 정말로 누이가 열세 살이 되던 날\n이 세상의 삶을 마치셨소."
+    },
+    {
+     "s": "VIOLA",
+     "en": "If nothing lets to make us happy both\nBut this my masculine usurp’d attire,\nDo not embrace me till each circumstance\nOf place, time, fortune, do cohere and jump\nThat I am Viola.",
+     "ko": "우리 둘의 행복을 가로막는 것이\n제가 빌려 입은 이 남자 옷뿐이라면,\n안아 주지 마세요. 장소와 때와 운명의 모든 사정이\n맞아떨어져\n제가 바이올라라는 게 확인될 때까지는요."
+    },
+    {
+     "s": "SEBASTIAN",
+     "en": "So comes it, lady, you have been mistook.\nBut nature to her bias drew in that.\nYou would have been contracted to a maid;\nNor are you therein, by my life, deceived:\nYou are betroth’d both to a maid and man.",
+     "ko": "(올리비아에게) 그래서 아가씨가 잘못 보신 거로군요.\n하지만 자연은 제 갈 길로 이끌었소.\n아가씨는 처녀와 혼약할 뻔했지만,\n맹세코 아가씨는 속은 게 아니오.\n처녀이자 남자인 사람과 약혼하셨으니까요."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Be not amazed; right noble is his blood.\nBoy, thou hast said to me a thousand times\nThou never shouldst love woman like to me.",
+     "ko": "놀라지 마시오. 이 사람은 고귀한 혈통이오.\n(바이올라에게) 얘야, 너는 내게 천 번이나 말했지.\n나만큼 여자를 사랑하는 일은 결코 없을 거라고."
+    },
+    {
+     "s": "VIOLA",
+     "en": "And all those sayings will I over-swear,\nAnd all those swearings keep as true in soul\nAs doth that orbed continent the fire\nThat severs day from night.",
+     "ko": "그 모든 말을 다시 맹세하겠습니다.\n그리고 그 맹세를 영혼 속에 진실하게 지키겠습니다.\n둥근 하늘이 낮과 밤을 가르는\n태양의 불을 지키듯이요."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Give me thy hand,\nAnd let me see thee in thy woman’s weeds.",
+     "ko": "손을 다오.\n여자 옷을 입은 네 모습을 보고 싶구나."
+    },
+    {
+     "s": "VIOLA",
+     "en": "The captain that did bring me first on shore\nHath my maid’s garments. He, upon some action,\nIs now in durance, at Malvolio’s suit,\nA gentleman and follower of my lady’s.",
+     "ko": "저를 처음 뭍으로 데려온 선장에게\n제 처녀 옷이 있습니다. 그런데 그 선장은 어떤 소송 때문에\n지금 갇혀 있어요. 아가씨를 섬기는 신사\n말볼리오가 고소했다고 합니다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "He shall enlarge him. Fetch Malvolio hither.\nAnd yet, alas, now I remember me,\nThey say, poor gentleman, he’s much distract.",
+     "ko": "말볼리오더러 풀어 주라고 하지요. 말볼리오를 데려와라.\n그런데, 아, 이제야 생각나는구나.\n그 가엾은 사람이 정신이 많이 나갔다고 했지."
+    },
+    {
+     "dir": "Enter Feste and Fabian, with Malvolio.",
+     "ko": "페스테와 페이비언이 말볼리오를 데리고 등장."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "How now, Malvolio?",
+     "ko": "어때, 말볼리오?"
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Madam, you have done me wrong,\nNotorious wrong.",
+     "ko": "아가씨, 저에게 잘못하셨습니다.\n세상이 다 알 만큼 큰 잘못을요."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Have I, Malvolio? No.",
+     "ko": "내가, 말볼리오? 아니야."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "Lady, you have. Pray you peruse that letter.\nWhy you have given me such clear lights of favour,\nBade me come smiling and cross-garter’d to you,\nTo put on yellow stockings, and to frown\nUpon Sir Toby, and the lighter people;\nWhy have you suffer’d me to be imprison’d,\nKept in a dark house, visited by the priest,\nAnd made the most notorious geck and gull\nThat e’er invention played on? Tell me why?",
+     "ko": "아가씨는 잘못하셨습니다. 이 편지를 읽어 보십시오.\n왜 제게 그토록 분명한 호의의 빛을 보이셨습니까?\n왜 웃으면서 십자 대님을 매고 오라 하시고,\n노란 양말을 신고, 토비 경과 아랫사람들에게\n얼굴을 찌푸리라 하셨습니까?\n그리고 왜 저를 가두고,\n어두운 방에 처넣고, 신부를 보내고,\n이제껏 꾸며 낸 어떤 장난보다도 심하게\n저를 천하의 바보 멍청이로 만드셨습니까? 왜인지 말씀해 보십시오!"
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Alas, Malvolio, this is not my writing,\nThough I confess, much like the character:\nBut out of question, ’tis Maria’s hand.\nThis practice hath most shrewdly pass’d upon thee.",
+     "ko": "아, 말볼리오, 이건 내 글씨가 아니야.\n글씨체가 아주 비슷하긴 하지만,\n틀림없이 마리아의 글씨야.\n이 못된 장난이 당신을 아주 고약하게 속였구나."
+    },
+    {
+     "s": "FABIAN",
+     "en": "Good madam, hear me speak,\nMost freely I confess, myself and Toby\nSet this device against Malvolio here,\nUpon some stubborn and uncourteous parts\nWe had conceiv’d against him. Maria writ\nThe letter, at Sir Toby’s great importance,\nIn recompense whereof he hath married her.",
+     "ko": "아가씨, 제 말씀을 들어 주십시오.\n솔직히 털어놓겠습니다. 저와 토비 경이\n여기 말볼리오 씨에게 이 계략을 꾸몄습니다.\n이분의 완고하고 무례한 행실 때문에\n앙심을 품었거든요. 편지는 마리아가\n토비 경의 간청으로 썼고,\n그 보답으로 토비 경은 마리아와 결혼했습니다."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "Alas, poor fool, how have they baffled thee!",
+     "ko": "아, 가엾은 사람, 저들이 당신을 얼마나 우롱했는지!"
+    },
+    {
+     "s": "FESTE",
+     "en": "Why, ‘some are born great, some achieve greatness, and some have greatness thrown upon them.’ I was one, sir, in this interlude, one Sir Topas, sir, but that’s all one. ‘By the Lord, fool, I am not mad.’ But do you remember? ‘Madam, why laugh you at such a barren rascal? And you smile not, he’s gagged’? And thus the whirligig of time brings in his revenges.",
+     "ko": "그러게요, ‘어떤 이는 위대하게 태어나고, 어떤 이는 위대함을 이루고, 어떤 이는 위대함을 떠맡게 된다’지요. 이 막간극에서 저도 한 역을 맡았답니다. 토파스 신부라는 역이요. 뭐, 아무래도 좋습니다만. ‘맹세코, 광대야, 나는 미치지 않았다.’ 그런데 기억나세요? ‘아가씨, 어째서 저런 메마른 녀석을 보고 웃으십니까? 웃어 주지 않으면 저놈은 재갈 물린 신세인데요.’ 이렇게 시간의 팽이는 돌고 돌아 앙갚음을 가져온답니다."
+    },
+    {
+     "s": "MALVOLIO",
+     "en": "I’ll be revenged on the whole pack of you.",
+     "ko": "너희 무리 모두에게 복수하고 말 테다."
+    },
+    {
+     "dir": "Exit Malvolio.",
+     "ko": "말볼리오 퇴장."
+    },
+    {
+     "s": "OLIVIA",
+     "en": "He hath been most notoriously abus’d.",
+     "ko": "저 사람은 너무나 지독하게 우롱당했어."
+    },
+    {
+     "s": "ORSINO",
+     "en": "Pursue him, and entreat him to a peace:\nHe hath not told us of the captain yet.\nWhen that is known, and golden time convents,\nA solemn combination shall be made\nOf our dear souls.—Meantime, sweet sister,\nWe will not part from hence.—Cesario, come:\nFor so you shall be while you are a man;\nBut when in other habits you are seen,\nOrsino’s mistress, and his fancy’s queen.",
+     "ko": "뒤쫓아 가서 화해하자고 달래라.\n아직 그 선장 이야기를 듣지 못했다.\n그 일이 밝혀지고 좋은 때가 오면\n우리 소중한 영혼들의 엄숙한 결합을\n올리리라.—그동안, 사랑하는 누이여,\n우리는 여기를 떠나지 않겠소.—세자리오, 가자.\n네가 남자로 있는 동안은 그렇게 부르마.\n하지만 다른 옷을 입은 모습을 보게 되면\n너는 오시노의 아내, 그의 사랑의 여왕이 되리라."
+    },
+    {
+     "dir": "Exeunt all but Feste. Feste sings.",
+     "ko": "페스테만 남고 모두 퇴장. 페스테가 노래한다."
+    },
+    {
+     "s": "FESTE",
+     "en": "When that I was and a little tiny boy,\nWith hey, ho, the wind and the rain,\nA foolish thing was but a toy,\nFor the rain it raineth every day.\nA great while ago the world begun,\nWith hey, ho, the wind and the rain,\nBut that’s all one, our play is done,\nAnd we’ll strive to please you every day.",
+     "ko": "내가 아주 조그만 꼬마였을 적엔\n헤이, 호, 바람 불고 비 오네,\n바보짓도 그저 장난일 뿐이었지,\n비는 날마다 내리니까.\n아주 오래전에 세상이 시작되었네,\n헤이, 호, 바람 불고 비 오네,\n하지만 아무래도 좋아요, 우리 연극은 끝났으니,\n날마다 여러분을 즐겁게 해 드리려 애쓰겠어요."
+    },
+    {
+     "dir": "Exit.",
+     "ko": "퇴장."
+    }
+   ],
+   "notes": [
+    {
+     "en": "One face, one voice, one habit, and two persons!",
+     "ko": "하나의 얼굴, 하나의 목소리, 하나의 옷차림에 두 사람!",
+     "note": "쌍둥이가 처음 한 무대에 서는 순간의 대사. perspective는 보는 각도에 따라 다른 그림이 보이는 요술 그림이나 거울을 말한다."
+    },
+    {
+     "en": "An apple cleft in two is not more twin",
+     "ko": "반으로 쪼갠 사과도 이보다 더 닮진 않았다",
+     "note": "쌍둥이의 닮음을 표현한 유명한 비유. 지금도 꼭 닮은 두 사람을 두고 like two halves of an apple이라고 한다."
+    },
+    {
+     "en": "thy woman’s weeds",
+     "ko": "여자 옷",
+     "note": "weeds는 ‘잡초’가 아니라 ‘옷’이라는 옛말. 지금은 widow’s weeds(미망인의 상복)라는 표현에만 남아 있다."
+    },
+    {
+     "en": "the whirligig of time brings in his revenges",
+     "ko": "시간의 팽이는 돌고 돌아 앙갚음을 가져온다",
+     "note": "whirligig는 빙빙 도는 팽이나 회전목마. 1막에서 광대를 깔보던 말볼리오가 결국 광대에게 당했다는, 인과응보를 뜻하는 유명한 구절."
+    },
+    {
+     "en": "I’ll be revenged on the whole pack of you.",
+     "ko": "너희 무리 모두에게 복수하겠다",
+     "note": "희극의 행복한 결말 속에 남은 씁쓸한 한 줄. 말볼리오를 우스꽝스러운 악역으로 볼지 가엾은 희생자로 볼지는 공연마다 해석이 갈린다."
+    },
+    {
+     "en": "the rain it raineth every day",
+     "ko": "비는 날마다 내린다",
+     "note": "인생의 어느 시기에나 비바람은 있다는 쓸쓸한 후렴. 축제 같은 사랑 이야기 끝에 현실로 돌아가는 관객을 배웅하는 노래다."
+    }
+   ]
+  }
+ ]
+}
