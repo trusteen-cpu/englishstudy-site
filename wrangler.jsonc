@@ -5,9 +5,11 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": ["/apps/*", "/api/*"]
+    "run_worker_first": ["/apps/*", "/api/*", "/my", "/my/*"]
   },
   // 판매를 열 때 여기에 KV를 붙인다: "kv_namespaces": [{ "binding": "KV", "id": "<ID>" }],
+  // 나만 쓰는 화면(/my/)의 가사 그림 — 공개 주소 없는 버킷
+  "r2_buckets": [{ "binding": "PRIV", "bucket_name": "englishstudy-private" }],
   "routes": [
     { "pattern": "englishstudy.kr", "custom_domain": true },
     { "pattern": "www.englishstudy.kr", "custom_domain": true }

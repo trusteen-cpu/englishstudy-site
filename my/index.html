@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Listening and Speaking Practice</title>
+<style>
+:root{--bg:#14202B;--side:#1A2935;--card:#22343F;--line:#2F4552;--ink:#EAF1F6;--soft:#9FB3C1;--acc:#F2C14E;--b:#5CC8B0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:15px}
+header{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#0F1922;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;flex-wrap:wrap}
+header h1{margin:0;font-size:18px;letter-spacing:.01em}
+header .sp{flex:1}
+.mode{display:flex;gap:6px}
+.mode button{font:inherit;font-weight:700;border:2px solid var(--line);background:var(--card);color:var(--soft);border-radius:999px;padding:7px 14px;cursor:pointer}
+.mode button.on[data-m=A]{background:var(--acc);border-color:var(--acc);color:#14202B}
+.mode button.on[data-m=B]{background:var(--b);border-color:var(--b);color:#14202B}
+.ctl button{font:inherit;border:0;background:var(--card);color:var(--ink);border-radius:8px;padding:7px 10px;cursor:pointer}
+.wrap{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 56px)}
+aside{background:var(--side);border-right:1px solid var(--line);padding:10px;overflow:auto;max-height:calc(100vh - 56px);position:sticky;top:56px}
+aside .h{font-size:12px;color:var(--soft);margin:6px 6px 8px}
+.pl{display:block;width:100%;text-align:left;font:inherit;border:0;background:none;color:var(--ink);border-radius:10px;padding:9px 10px;cursor:pointer;margin-bottom:2px}
+.pl:hover{background:var(--card)}
+.pl.on{background:var(--card);box-shadow:inset 3px 0 0 var(--acc)}
+.pl .c{font-weight:700;font-size:14px}
+.pl .t{color:var(--soft);font-size:12.5px;margin-top:2px;line-height:1.35}
+.pl .now{display:inline-block;margin-left:6px;font-size:11px;background:var(--b);color:#14202B;border-radius:6px;padding:0 6px;font-weight:700;vertical-align:1px}
+.pl.pop{border-top:1px solid var(--line);margin-top:8px;padding-top:12px;border-radius:0 0 10px 10px}
+main{padding:16px;min-width:0}
+.stage{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.stage.pop{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.player{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.player>div,.player iframe{position:absolute;inset:0;width:100%;height:100%}
+.np{margin:10px 2px 0}
+.np .k{font-size:12px;color:var(--soft)}
+.np .v{font-size:17px;font-weight:700;margin-top:2px;line-height:1.4}
+.lyr{background:#fff;border-radius:12px;overflow:auto;max-height:calc(100vh - 90px);position:sticky;top:72px}
+.lyr img{display:block;width:100%}
+.lyr .none{color:#333;padding:30px;text-align:center}
+.listh{display:flex;align-items:center;gap:8px;margin:18px 2px 8px}
+.listh h2{margin:0;font-size:16px}
+.listh .n{color:var(--soft);font-size:13px}
+.listh .sp{flex:1}
+.listh input{font:inherit;background:var(--card);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:6px 10px;width:200px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.v{background:var(--card);border-radius:10px;overflow:hidden;cursor:pointer;border:2px solid transparent}
+.v:hover{border-color:var(--line)}
+.v.on{border-color:var(--acc)}
+.v img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.v .x{padding:7px 9px 9px;font-size:13px;line-height:1.35}
+.v .a{color:var(--soft);font-size:11.5px;margin-top:4px}
+.v .new{background:var(--b);color:#14202B;font-weight:700;border-radius:5px;padding:0 5px;margin-right:4px;font-size:11px}
+.songs .v{display:flex;gap:8px;align-items:center;padding:6px 8px}
+.songs{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.songs .no{color:var(--acc);font-weight:700;width:34px;flex:none;text-align:right}
+.songs .x{padding:0}
+.msg{color:var(--soft);padding:20px 4px}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}aside{position:static;max-height:none}.stage.pop{grid-template-columns:1fr}.lyr{position:static;max-height:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>🎧 Listening and Speaking Practice</h1>
+  <div class="mode">
+    <button data-m="A" title="고른 재생목록 안에서 끝없이 이어서 봅니다">A · 이 목록 반복</button>
+    <button data-m="B" title="재생목록마다 가장 최신 영상 하나씩 돌아가며 봅니다">B · 최신 영상 돌기</button>
+  </div>
+  <div class="ctl"><button id="prev" title="이전">⏮</button> <button id="next" title="다음">⏭</button></div>
+  <div class="sp"></div>
+</header>
+<div class="wrap">
+  <aside><div class="h">유튜버 · 재생목록</div><div id="side"></div></aside>
+  <main>
+    <div class="stage" id="stage">
+      <div>
+        <div class="player"><div id="yt"></div></div>
+        <div class="np"><div class="k" id="npk"></div><div class="v" id="npv">왼쪽에서 재생목록을 고르거나 위의 A·B 단추를 누르세요.</div></div>
+      </div>
+      <div class="lyr" id="lyr" hidden></div>
+    </div>
+    <div class="listh"><h2 id="lt"></h2><span class="n" id="ln"></span><span class="sp"></span><input id="q" placeholder="찾기" hidden></div>
+    <div id="list"></div>
+  </main>
+</div>
+<script>
+// 재생목록 — [유튜버 이름, 재생목록 ID]. 새 영상은 재생목록에 올라오면 저절로 반영됩니다(30분마다 새로 읽음).
+const PLAYLISTS = [
+  ["English by Jay - Sprout", "PLN10fSyMzgEwh5GDzH2IkBJ0rUHfcqiTH"],
+  ["English with Evie", "PLvkcc9hwVIjjlcfKogp7NdFPB7_ETArDO"],
+  ["English In Minutes 2.0", "PLGOGU3JarPUg"],
+  ["SpeakUp Sessions English Podcast", "PLGd9iba51NLo"],
+  ["English in Mastery", "PLr-mHitw51fe0QOOKtLoSkDvaGhMrXaqc"],
+  ["English at Ease", "PLVyI-uE0qLHmkTdt_bV9czneKgZhf3mn9"],
+  ["English Easy Practice", "PLpODSd__yLPU5CiM0b37-r1MH1gJkAlBy"],
+  ["Parrot Shadowing", "PLVhmSjw4wVyYqOW5BTL6yuJi3NJH5LTvt"],
+  ["English Coach Chad", "PL7D-yPomwvWYugk2-JE8WrGcPh3t72RbP"],
+  // 더한 것 — 말하기 연습에 좋은 재생목록
+  ["BBC Learning English", "PLcetZ6gSk96-FECmH9l7Vlx5VDigvgZpt"],
+  ["Speak English With Vanessa", "PLKWcPfZiScgC_6_u5kdcH6qg_YCyQoZ2e"],
+  ["Accent's Way English with Hadar", "PLZn8I1YOpwVuIpZTj-yongclWBM3bujr3"],
+  ["English Shadowing", "PLz-R9dJCp1RLGT9qtJDxyswAyAoemW86b"],
+];
+const POP = "pop";
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const store = { get: (k, d) => { try { return JSON.parse(localStorage.getItem("lsp." + k)) ?? d; } catch { return d; } }, set: (k, v) => localStorage.setItem("lsp." + k, JSON.stringify(v)) };
+
+const data = {};          // id → {title, channel, latest, items}
+let songs = [], lyrics = {};
+let mode = store.get("mode", "B");
+let cur = store.get("cur", { pl: PLAYLISTS[0][1], idx: 0 });   // 지금 재생 중인 것
+let view = cur.pl;        // 오른쪽에 보이는 목록
+let player, ready = false, pendingId = null;
+
+async function loadPl(id, fresh) {
+  if (id === POP) return null;
+  if (data[id] && !fresh) return data[id];
+  try {
+    const r = await fetch("/my/api/pl?id=" + encodeURIComponent(id) + (fresh ? "&fresh=1" : ""));
+    if (r.status === 401) { location.reload(); return null; }
+    const d = await r.json();
+    if (!d.items) throw new Error(d.error || "fail");
+    data[id] = d; store.set("pl." + id, { title: d.title, latest: d.latest, lt: (d.items.find(x => x.id === d.latest) || {}).t });
+    drawSide();
+    return d;
+  } catch (e) { return null; }
+}
+async function loadPop() {
+  if (songs.length) return;
+  const [s, l] = await Promise.all([fetch("/apps/pop-songs/songs.json").then(r => r.json()), fetch("/my/lyrics.json").then(r => r.json())]);
+  songs = s.filter(x => x.vid); lyrics = l;
+}
+
+function drawSide() {
+  const h = PLAYLISTS.map(([ch, id]) => {
+    const d = data[id] || store.get("pl." + id, {});
+    return `<button class="pl ${view === id ? "on" : ""}" data-id="${id}"><div class="c">${esc(ch)}${cur.pl === id ? '<span class="now">재생 중</span>' : ""}</div><div class="t">${esc(d.title || "…")}</div></button>`;
+  }).join("") + `<button class="pl pop ${view === POP ? "on" : ""}" data-id="${POP}"><div class="c">🎵 팝송 듣기${cur.pl === POP ? '<span class="now">재생 중</span>' : ""}</div><div class="t">팝송 279곡 · 전체 가사와 해석</div></button>`;
+  $("side").innerHTML = h;
+}
+$("side").onclick = e => { const b = e.target.closest(".pl"); if (b) showList(b.dataset.id); };
+
+async function showList(id) {
+  view = id; drawSide();
+  const isPop = id === POP;
+  $("q").hidden = !isPop; $("q").value = "";
+  $("list").innerHTML = '<div class="msg">불러오는 중…</div>';
+  if (isPop) {
+    await loadPop();
+    $("lt").textContent = "🎵 팝송 듣기"; $("ln").textContent = songs.length + "곡";
+    drawSongs();
+  } else {
+    const ch = PLAYLISTS.find(p => p[1] === id)[0];
+    const d = await loadPl(id);
+    if (view !== id) return;
+    if (!d) { $("list").innerHTML = '<div class="msg">재생목록을 읽지 못했습니다. 잠시 뒤 다시 눌러 주세요.</div>'; return; }
+    $("lt").textContent = ch + " — " + d.title; $("ln").textContent = d.items.length + "편";
+    $("list").innerHTML = '<div class="grid">' + d.items.map((v, i) =>
+      `<div class="v ${cur.pl === id && cur.idx === i ? "on" : ""}" data-i="${i}"><img loading="lazy" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" alt=""><div class="x">${v.id === d.latest ? '<span class="new">최신</span>' : ""}${esc(v.t)}<div class="a">${esc(v.ago)}</div></div></div>`).join("") + "</div>";
+  }
+}
+function drawSongs() {
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = '<div class="grid songs">' + songs.map((s, i) => (!q || (s.title + " " + s.artist).toLowerCase().includes(q)) ?
+    `<div class="v ${cur.pl === POP && cur.idx === i ? "on" : ""}" data-i="${i}"><span class="no">${s.no}</span><div class="x">${esc(s.title)}<div class="a">${esc(s.artist)}${s.year ? " · " + s.year : ""}</div></div></div>` : "").join("") + "</div>";
+}
+$("q").oninput = drawSongs;
+$("list").onclick = e => { const v = e.target.closest(".v"); if (v) play(view, +v.dataset.i); };
+
+// ── 재생 ──
+async function play(pl, idx) {
+  let vid, k, t;
+  if (pl === POP) {
+    await loadPop(); idx = (idx + songs.length) % songs.length;
+    const s = songs[idx]; vid = s.vid; k = "🎵 팝송 " + s.no; t = s.title + " — " + s.artist;
+    showLyrics(s.no);
+  } else {
+    const d = await loadPl(pl); if (!d || !d.items.length) return skip(pl);
+    idx = (idx + d.items.length) % d.items.length;
+    const v = d.items[idx]; vid = v.id; k = PLAYLISTS.find(p => p[1] === pl)[0] + " · " + d.title; t = v.t;
+    showLyrics(null);
+  }
+  cur = { pl, idx }; store.set("cur", cur);
+  $("npk").textContent = (mode === "A" ? "A · 이 목록 반복 — " : "B · 최신 영상 돌기 — ") + k;
+  $("npv").textContent = t; document.title = t + " · Listening and Speaking Practice";
+  if (view !== pl) showList(pl); else { drawSide(); document.querySelectorAll("#list .v").forEach(e => e.classList.toggle("on", +e.dataset.i === idx)); }
+  if (ready) player.loadVideoById(vid); else pendingId = vid;
+}
+function showLyrics(no) {
+  const box = $("lyr"); $("stage").classList.toggle("pop", no != null); box.hidden = no == null;
+  if (no == null) { box.innerHTML = ""; return; }
+  const keys = lyrics[no] || [];
+  box.innerHTML = keys.length ? keys.map(k => `<img src="/my/lyrics/${k.slice(4)}" alt="가사 ${no}">`).join("") : '<div class="none">이 곡은 가사 그림이 없습니다.</div>';
+  box.scrollTop = 0;
+}
+// B 모드: 다음 재생목록의 최신 영상
+async function nextLatest(step = 1) {
+  const ids = PLAYLISTS.map(p => p[1]);
+  let i = ids.indexOf(cur.pl);
+  for (let n = 0; n < ids.length; n++) {
+    i = (i + step + ids.length) % ids.length;
+    const d = await loadPl(ids[i]);
+    if (d && d.latest) return play(ids[i], d.items.findIndex(x => x.id === d.latest));
+  }
+}
+function next(step = 1) {
+  if (mode === "B" && cur.pl !== POP) return nextLatest(step);
+  return play(cur.pl, cur.idx + step);
+}
+function skip(pl) { return mode === "B" ? nextLatest(1) : play(pl, cur.idx + 1); }
+$("next").onclick = () => next(1);
+$("prev").onclick = () => next(-1);
+
+function setMode(m) {
+  mode = m; store.set("mode", m);
+  document.querySelectorAll(".mode button").forEach(b => b.classList.toggle("on", b.dataset.m === m));
+}
+document.querySelectorAll(".mode button").forEach(b => b.onclick = async () => {
+  setMode(b.dataset.m);
+  if (b.dataset.m === "B") {          // 지금 고른 재생목록의 최신 영상부터
+    const pl = view === POP ? PLAYLISTS[0][1] : view, d = await loadPl(pl);
+    if (d) play(pl, d.items.findIndex(x => x.id === d.latest));
+  } else {
+    play(view, view === cur.pl ? cur.idx : 0);
+  }
+});
+
+// YouTube 플레이어
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    playerVars: { rel: 0, modestbranding: 1, playsinline: 1, cc_lang_pref: "en" },
+    events: {
+      onReady: () => { ready = true; if (pendingId) player.cueVideoById(pendingId); },
+      onStateChange: e => { if (e.data === YT.PlayerState.ENDED) next(1); },
+      onError: () => setTimeout(() => next(1), 800),
+    },
+  });
+};
+const tag = document.createElement("script"); tag.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(tag);
+
+// 처음 화면: 지난번 보던 곳에서 이어서(재생은 누를 때)
+setMode(mode); drawSide();
+(async () => {
+  view = cur.pl; await showList(cur.pl);
+  if (cur.pl === POP) { const s = songs[cur.idx] || songs[0]; pendingId = s.vid; showLyrics(s.no); $("npv").textContent = s.title + " — " + s.artist; }
+  else { const d = data[cur.pl]; if (d && d.items[cur.idx]) { pendingId = d.items[cur.idx].id; $("npv").textContent = d.items[cur.idx].t; } }
+  if (ready && pendingId) player.cueVideoById(pendingId);
+  PLAYLISTS.forEach(([, id], i) => setTimeout(() => loadPl(id), 400 * i));   // 왼쪽 제목 채우기
+  setInterval(() => PLAYLISTS.forEach(([, id]) => { delete data[id]; loadPl(id); }), 30 * 60 * 1000);   // 새 영상 반영
+})();
+</script>
+</body>
+</html>

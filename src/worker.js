@@ -70,9 +70,102 @@ document.getElementById("tr").onclick=async()=>{const [ok,d]=await post("/api/tr
 </script></body></html>`, { status: 403, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
 }
 
+// ═══ 나만 쓰는 화면 /my/ — 열쇠(비밀 값 MY_KEY)를 아는 사람만 연다. 가사 그림은 R2(PRIV)에서. ═══
+const MY_COOKIE = "my_k";
+async function myAuthed(env, req) {
+  if (!env.MY_KEY) return false;
+  const v = cookies(req)[MY_COOKIE];
+  return !!v && v === await sign(env.MY_KEY, "my-ok");
+}
+function myLogin(msg) {
+  return new Response(`<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Listening and Speaking Practice</title><style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#14202B;font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:#EAF1F6;padding:20px}
+.box{background:#1E2D3B;border-radius:16px;padding:26px 24px;max-width:360px;width:100%}h1{margin:0 0 6px;font-size:20px}p{color:#A9BBC9;font-size:14px;margin:0 0 14px}
+input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:11px 12px;border:1.5px solid #3A5266;border-radius:10px;background:#14202B;color:#fff}
+button{width:100%;margin-top:10px;font:inherit;font-weight:700;border:0;border-radius:10px;padding:12px;cursor:pointer;background:#F2C14E;color:#14202B}.m{color:#FF8A70;font-size:13.5px;min-height:18px;margin-top:8px}
+</style></head><body><form class="box" id="f"><h1>🎧 Listening and Speaking Practice</h1><p>${msg}</p>
+<input id="k" type="password" placeholder="열쇠" autocomplete="current-password"><button>열기</button><div class="m" id="m"></div></form>
+<script>document.getElementById("f").onsubmit=async e=>{e.preventDefault();const r=await fetch("/my/login",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({key:document.getElementById("k").value})});
+if(r.ok)location.href="/my/";else document.getElementById("m").textContent="열쇠가 맞지 않습니다.";};</script></body></html>`,
+    { status: 401, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", "x-robots-tag": "noindex" } });
+}
+const AGE = { s: 1, m: 60, min: 60, h: 3600, d: 86400, w: 604800, mo: 2592000, y: 31536000 };
+function ageSec(t) {
+  const m = String(t || "").match(/(\d+)\s*(mo|min|s|m|h|d|w|y)[a-z]*\s+ago/i);
+  return m ? +m[1] * AGE[m[2].toLowerCase()] : null;
+}
+function ytWalk(o, out, tok) {
+  if (Array.isArray(o)) { for (const v of o) ytWalk(v, out, tok); return; }
+  if (!o || typeof o !== "object") return;
+  if (o.lockupViewModel) {
+    const L = o.lockupViewModel, md = (L.metadata || {}).lockupMetadataViewModel || {};
+    const texts = []; JSON.stringify(md.metadata || {}).replace(/"content":"((?:[^"\\]|\\.)*)"/g, (_, c) => { texts.push(JSON.parse('"' + c + '"')); });
+    const agoText = texts.find(t => /ago$/.test(t)) || "";
+    if (L.contentId && /^[\w-]{11}$/.test(L.contentId))
+      out.push({ id: L.contentId, t: (md.title || {}).content || "", ago: agoText, sec: ageSec(agoText), ch: texts[0] && !/ago$|^[\d.,]+[KMB]?$/.test(texts[0]) ? texts[0] : "" });
+    return;
+  }
+  if (o.continuationCommand && o.continuationCommand.token) tok.push(o.continuationCommand.token);
+  for (const k in o) ytWalk(o[k], out, tok);
+}
+async function ytPlaylist(id) {
+  const H = { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36", "Accept-Language": "en-US,en;q=0.9" };
+  const html = await (await fetch("https://www.youtube.com/playlist?list=" + encodeURIComponent(id) + "&hl=en", { headers: H })).text();
+  const a = html.indexOf("var ytInitialData = "); if (a < 0) throw new Error("no data");
+  const b = html.indexOf(";</script>", a);
+  const data = JSON.parse(html.slice(a + 20, b));
+  const ver = (html.match(/"INNERTUBE_CLIENT_VERSION":"([^"]+)"/) || [])[1] || "2.20261216.00.00";
+  const title = ((data.metadata || {}).playlistMetadataRenderer || {}).title || "";
+  const items = [], seen = new Set(); let tok = [];
+  ytWalk(data, items, tok);
+  for (let page = 0; tok.length && page < 6; page++) {
+    const r = await fetch("https://www.youtube.com/youtubei/v1/browse?prettyPrint=false", { method: "POST", headers: { ...H, "content-type": "application/json" },
+      body: JSON.stringify({ context: { client: { clientName: "WEB", clientVersion: ver, hl: "en" } }, continuation: tok[tok.length - 1] }) });
+    if (!r.ok) break;
+    tok = []; ytWalk(await r.json(), items, tok);
+  }
+  const list = items.filter(x => !seen.has(x.id) && seen.add(x.id));
+  let latest = 0; list.forEach((x, i) => { if (x.sec != null && (list[latest].sec == null || x.sec < list[latest].sec)) latest = i; });
+  return { id, title, channel: (list.find(x => x.ch) || {}).ch || "", latest: list.length ? list[latest].id : null, items: list.map(({ id, t, ago }) => ({ id, t, ago })), at: Date.now() };
+}
+async function myPage(req, env, url, p) {
+  if (p === "/my") return Response.redirect(url.origin + "/my/", 301);
+  if (!env.MY_KEY) return myLogin("아직 열쇠가 설정되지 않았습니다. (wrangler secret put MY_KEY)");
+  if (p === "/my/login" && req.method === "POST") {
+    const { key } = await req.json().catch(() => ({}));
+    if (String(key || "") !== env.MY_KEY) { await new Promise(r => setTimeout(r, 800)); return json({ error: "no" }, 401); }
+    return json({ ok: true }, 200, { "Set-Cookie": setCookie(MY_COOKIE, await sign(env.MY_KEY, "my-ok"), OWN_MS) });
+  }
+  if (!(await myAuthed(env, req))) return p === "/my/" || p.endsWith(".html") ? myLogin("나만 쓰는 화면입니다. 열쇠를 넣어 주세요.") : json({ error: "locked" }, 401);
+  if (p === "/my/api/pl") {
+    const id = url.searchParams.get("id") || "";
+    if (!/^PL[\w-]{8,40}$/.test(id)) return json({ error: "bad id" }, 400);
+    const ck = new Request("https://cache.englishstudy.kr/my-pl/" + id), cache = caches.default;
+    if (!url.searchParams.has("fresh")) { const hit = await cache.match(ck); if (hit) return hit; }
+    try {
+      const r = json(await ytPlaylist(id), 200, { "cache-control": "public, max-age=1800" });
+      await cache.put(ck, r.clone()); return r;
+    } catch (e) { return json({ error: String(e.message || e) }, 502); }
+  }
+  if (p.startsWith("/my/lyrics/")) {
+    if (!env.PRIV) return json({ error: "no storage" }, 503);
+    const key = "pop/" + p.slice(11).replace(/[^\w.-]/g, "");
+    const obj = await env.PRIV.get(key);
+    if (!obj) return new Response("not found", { status: 404 });
+    return new Response(obj.body, { headers: { "content-type": "image/jpeg", "cache-control": "private, max-age=604800" } });
+  }
+  const res = await env.ASSETS.fetch(req), h = new Headers(res.headers);
+  h.set("x-robots-tag", "noindex"); h.set("cache-control", "no-store");
+  return new Response(res.body, { status: res.status, headers: h });
+}
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url), p = url.pathname;
+
+    // ── 나만 쓰는 화면 (Listening and Speaking Practice) ──
+    if (p === "/my" || p.startsWith("/my/")) return myPage(req, env, url, p);
 
     // ── 교재 잠금 ──
     const m = p.match(/^\/apps\/([a-z0-9-]+)(\/|$)/);
