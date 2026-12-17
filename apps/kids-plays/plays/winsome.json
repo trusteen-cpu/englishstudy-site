@@ -1,0 +1,678 @@
+{
+  "id": "winsome",
+  "title": "The Rescue of the Princess Winsome",
+  "ko": "윈섬 공주 구출 작전",
+  "author": "Annie Fellows Johnston (1863–1931); music by Albion Fellows Bacon (1865–1933)",
+  "book": "The Rescue of the Princess Winsome: A Fairy Play for Old and Young (1908)",
+  "source": "pg18131",
+  "genre": "판타지",
+  "level": "초등 고학년",
+  "about": "미국 작가 애니 펠로스 존스턴이 쓴 요정극이에요. 원래는 인기 동화 「꼬마 대령(The Little Colonel)」 시리즈 속에서 주인공 아이들이 공연하는 연극으로 나왔다가, 1908년에 따로 책으로 나왔어요. 노래 곡은 작가의 동생 앨비언 펠로스 베이컨이 지었어요. 심술궂은 거인(오거)이 왕의 두 아이, 히어로 왕자와 윈섬 공주를 탑에 가두고, 마녀의 물약으로 왕자를 개로 바꿔 버려요. 공주는 대모 요정의 말대로 슬퍼하는 대신 물레를 돌려 '사랑의 금실'을 잣고, 충성스러운 기사 '필'은 요정을 부르는 남풍의 은피리를 찾아 떠나요. 꽃 심부름꾼들이 기사의 소식을 전하고, 마침내 요정들이 금실로 거인과 마녀를 꽁꽁 묶지요. '사랑은 언제나 길을 찾는다(Love will find a way)'는 말이 노래처럼 되풀이되는, 모든 대사가 시로 된 작품이에요. 이 각색본은 공연 20분 안팎에 맞추려고 긴 대사를 줄이고, 여섯 꽃 심부름꾼 가운데 나팔꽃과 데이지만 남기고, 편지와 노래도 조금씩 줄이고, 되풀이되는 노래를 뺐어요. 기사가 '목을 베겠다'고 위협하는 줄도 뺐어요.",
+  "staging": "주요 배역 9명(왕·왕비·히어로 왕자·윈섬 공주·기사 필·거인·마녀·대모 요정·요정 여왕 티타니아) + 꽃 심부름꾼 2명(나팔꽃·데이지) + 요정 합창단(몇 명이든). 원작 초연에서는 진짜 개가 개로 변한 왕자를 맡았는데, 아이가 강아지 옷을 입고 해도 좋아요. 개구리눈 피어섬(거인의 부하)은 대사 없는 역. 소품: 마녀의 솥, 커다란 열쇠, 물병, 물레, 비둘기 인형, 금빛 리본을 감은 큰 실뭉치, 피리, 칼(종이), 요정들의 풍선, 데이지 조화. 노래 다섯 곡(물레 노래, 비둘기 노래, 금실 노래, 요정 합창 두 번)은 아는 곡조에 붙여 불러도 되고 낭송해도 된다. 3막 4장면, 공연 약 21분.",
+  "cast": [
+    {
+      "name": "OGRE",
+      "ko": "거인(오거)",
+      "desc": "왕에게 앙심을 품고 왕자와 공주를 납치한 심술궂은 거인"
+    },
+    {
+      "name": "WITCH",
+      "ko": "마녀",
+      "desc": "금에 눈이 멀어 거인을 돕는 마녀"
+    },
+    {
+      "name": "PRINCESS",
+      "ko": "윈섬 공주",
+      "desc": "왕의 딸. 사랑의 금실을 잣는 재주를 선물받았다"
+    },
+    {
+      "name": "PRINCE HERO",
+      "ko": "히어로 왕자",
+      "desc": "공주의 오빠. 마녀의 물약으로 개가 된다"
+    },
+    {
+      "name": "FROG-EYE FEARSOME",
+      "ko": "개구리눈 피어섬",
+      "desc": "거인의 부하(대사 없음)"
+    },
+    {
+      "name": "KING",
+      "ko": "왕",
+      "desc": "윈섬 공주와 히어로 왕자의 아버지"
+    },
+    {
+      "name": "QUEEN",
+      "ko": "왕비",
+      "desc": "두 아이의 어머니"
+    },
+    {
+      "name": "GODMOTHER",
+      "ko": "대모 요정",
+      "desc": "공주가 태어날 때 축복을 내려 준 요정"
+    },
+    {
+      "name": "KNIGHT",
+      "ko": "기사 필",
+      "desc": "'충성스러운 필'이라 불리는 기사. 남풍의 은피리를 찾아 나선다"
+    },
+    {
+      "name": "MORNING-GLORY",
+      "ko": "나팔꽃",
+      "desc": "첫 번째 꽃 심부름꾼"
+    },
+    {
+      "name": "DAISY",
+      "ko": "데이지",
+      "desc": "두 번째 꽃 심부름꾼. 기사가 피리를 찾았는지 알려 준다"
+    },
+    {
+      "name": "TITANIA",
+      "ko": "티타니아",
+      "desc": "요정들의 여왕"
+    },
+    {
+      "name": "FAIRIES",
+      "ko": "요정 합창단",
+      "desc": "무지개 거품을 타고 오는 요정들. 몇 명이든 좋다"
+    }
+  ],
+  "scenes": [
+    {
+      "act": 1,
+      "scene": 1,
+      "place": "In the Witch's Orchard.",
+      "place_ko": "마녀의 과수원",
+      "summary": "거인이 왕의 두 아이를 납치해 탑에 가둔다. 마녀는 공주를 지키는 요정의 마법 때문에 공주에게는 손을 못 대지만, 금을 받고 왕자를 개로 바꾸는 물약을 만든다.",
+      "lines": [
+        {
+          "dir": "The Witch bends over a fire in the middle of the orchard, brewing a charm in her caldron. The Ogre stalks in, grinning frightfully, swinging his club in triumph.",
+          "ko": "과수원 한가운데 모닥불. 마녀가 솥 위로 몸을 숙이고 마법 약을 끓이고 있다. 거인이 무섭게 히죽거리며 몽둥이를 휘두르면서 의기양양하게 성큼성큼 들어온다."
+        },
+        {
+          "s": "OGRE",
+          "en": "Ha, old witch, it is done at last!\nI have broken the King's stronghold!\nI have stolen away his children twain\nFrom the clutch of their guardsmen bold.\nI have dragged them here to my castle tower.\nPrince Hero is strong and fair.\nBut he and his sister shall rue my power,\nWhen once up yon winding stair.",
+          "ko": "하하, 늙은 마녀야, 드디어 해냈다!\n왕의 성벽을 부수고\n용감한 호위병들 손에서\n왕의 두 아이를 훔쳐 왔지.\n내 성의 탑까지 질질 끌고 왔다.\n히어로 왕자는 힘세고 잘생겼지만,\n저 구불구불한 계단을 올라가고 나면\n왕자도 누이도 내 힘에 땅을 치고 후회할 거다."
+        },
+        {
+          "s": "WITCH",
+          "en": "Now why didst thou plot such a wicked thing?\nThe children no harm have done.",
+          "ko": "왜 그런 못된 짓을 꾸몄어?\n아이들은 아무 잘못도 없잖아."
+        },
+        {
+          "s": "OGRE",
+          "en": "But I have a grudge 'gainst their father, the King,\nA grudge that is old as the sun.\nAnd hark ye, old hag, I must have thy aid\nBefore the new moon be risen.\nNow brew me a charm in thy caldron black,\nThat shall keep them fast in their prison!",
+          "ko": "그 애들 아비인 왕한테 원한이 있지.\n해만큼이나 오래된 원한이야.\n잘 들어라, 늙은 마녀야. 초승달이 뜨기 전에\n네 도움이 꼭 필요하다.\n네 시커먼 솥에 마법 약을 끓여서\n그 애들을 감옥에 꼼짝 못 하게 가둬 다오!"
+        },
+        {
+          "s": "WITCH",
+          "en": "I'll brew thee no charm, thou Ogre dread!\nKnowest thou not full well\nThe Princess thou hast stolen away\nIs guarded by Fairy spell?\nHer godmother over her cradle bent.\n\"O Princess Winsome,\" she said,\n\"I give thee this gift: thou shalt deftly spin,\nAs thou wishest, Love's golden thread.\"\nSo I dare not brew thee a spell 'gainst her.",
+          "ko": "무시무시한 거인아, 그런 약은 못 끓여!\n너도 잘 알잖아.\n네가 훔쳐 온 공주는\n요정의 마법이 지켜 주고 있다고.\n공주가 요람에 누워 있을 때 대모 요정이 몸을 숙이고 말했지.\n'윈섬 공주야,\n너에게 이 선물을 주마. 네가 원하면\n사랑의 금실을 솜씨 좋게 자아낼 수 있으리라.'\n그러니 공주한테 거스르는 마법은 감히 못 걸어."
+        },
+        {
+          "s": "OGRE",
+          "en": "Then give me a charm to bind the prince.\nThou canst do that much at least.\nI'll give thee more gold than hands can hold,\nIf thou'lt change him into some beast.",
+          "ko": "그럼 왕자를 묶어 둘 마법이라도 다오.\n그 정도는 할 수 있겠지.\n왕자를 짐승으로 바꿔 주면\n두 손에 다 못 쥘 만큼 금을 주마."
+        },
+        {
+          "s": "WITCH",
+          "en": "I have need of gold--so on the fire\nI'll pile my fagots higher and higher,\nAnd in the bubbling water stir\nThis hank of hair, this patch of fur\nThis feather and this flapping fin,\nThis claw, this bone, this dried snake skin!\nBubble and boil\nAnd snake skin coil,\nThis charm shall all plans\nBut the Ogre's foil.",
+          "ko": "금이라면 필요하지. 그럼 불 위에\n장작을 높이높이 쌓고,\n보글보글 끓는 물에 휘휘 저어 넣자.\n머리카락 한 타래, 털 한 조각,\n깃털 하나, 퍼덕이는 지느러미,\n발톱, 뼈, 바싹 마른 뱀 껍질!\n보글보글 부글부글,\n뱀 껍질아 똬리를 틀어라.\n이 마법이 거인 말고\n모두의 계획을 망쳐 놓으리라."
+        },
+        {
+          "dir": "As the Witch stirs and sings, the Ogre stalks to the side and calls.",
+          "ko": "마녀가 휘저으며 노래하는 동안, 거인이 한쪽으로 성큼성큼 가서 부른다."
+        },
+        {
+          "s": "OGRE",
+          "en": "Ho, Frog-eye Fearsome, let the sport begin!\nHence to the tower! Drag the captives in!",
+          "ko": "어이, 개구리눈 피어섬, 놀이를 시작하자!\n탑으로 가라! 포로들을 끌고 들어가!"
+        },
+        {
+          "dir": "Frog-eye Fearsome drags Prince Hero and Princess Winsome, bound with ropes, across the stage to the tower door. The Prince tries to reach his sword. The Princess cries out.",
+          "ko": "개구리눈 피어섬이 밧줄에 묶인 히어로 왕자와 윈섬 공주를 끌고 무대를 가로질러 탑 문으로 간다. 왕자는 칼을 잡으려 애쓰고, 공주는 비명을 지른다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "Oh, save us, good, wise witch,\nIn pity, save us, pray.\nThe King, our royal father,\nThy goodness will repay.",
+          "ko": "아, 착하고 지혜로운 마녀님, 살려 주세요.\n불쌍히 여겨 제발 살려 주세요.\n우리 아버지 임금님께서\n꼭 은혜를 갚으실 거예요."
+        },
+        {
+          "dir": "Pulls back, wringing her hands.",
+          "ko": "뒷걸음질 치며 손을 쥐어짠다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "Oh, I cannot, cannot mount the tower!",
+          "ko": "아, 저 탑엔 못 올라가요, 못 올라가요!"
+        },
+        {
+          "dir": "They are dragged into the tower. The door bangs and the Ogre locks it with a key a yard long. The Witch hands him a little bottle filled from the caldron with a black mixture.",
+          "ko": "두 아이가 탑 안으로 끌려 들어간다. 문이 쾅 닫히고 거인이 1미터나 되는 커다란 열쇠로 문을 잠근다. 마녀가 솥에서 퍼 담은 시커먼 물약 병을 거인에게 건넨다."
+        },
+        {
+          "s": "WITCH",
+          "en": "Pour drop by drop upon Prince Hero's tongue.\nFirst he will bark.  His hands and feet\nWill turn to paws, and he will seem a dog.\nSeven drops will make the change complete.\nThe poison has no antidote save one,\nAnd he a prince again can never be,\nUnless seven silver plums he eats,\nPlucked from my golden apple-tree.",
+          "ko": "히어로 왕자 혀 위에 한 방울씩 떨어뜨려라.\n먼저 멍멍 짖을 거야. 그러고 손발이\n앞발이 되어서 개처럼 보이겠지.\n일곱 방울이면 완전히 바뀐다.\n이 독을 푸는 방법은 딱 하나뿐.\n내 금빛 사과나무에서 딴\n은빛 자두 일곱 알을 먹지 않으면\n왕자는 다시는 왕자가 될 수 없지."
+        },
+        {
+          "s": "OGRE",
+          "en": "Revenge is sweet,\nAnd soon 'twill be complete!\nThen to my den I'll haste for gold to delve.\nI'll bring it at the black, bleak hour of twelve!",
+          "ko": "복수는 달콤하구나,\n곧 다 이루어지겠지!\n그럼 나는 굴로 가서 금을 캐 와야지.\n캄캄하고 으스스한 밤 열두 시에 가져오마!"
+        },
+        {
+          "s": "WITCH",
+          "en": "And I upon my broomstick now must fly\nTo woodland tryst. Come, Horned Owl\nAnd Venomed Toad! Now play the spy!\nLet no one through my orchard prowl.",
+          "ko": "나는 빗자루를 타고 날아가\n숲속 모임에 가야지. 이리 오너라, 뿔부엉이야,\n독두꺼비야! 너희가 망을 봐라!\n아무도 내 과수원을 기웃거리지 못하게."
+        },
+        {
+          "dir": "Exit Witch and Ogre to gloomy music.",
+          "ko": "음산한 음악에 맞춰 마녀와 거인 퇴장."
+        }
+      ],
+      "notes": [
+        {
+          "en": "thou / thee / thy",
+          "ko": "너 / 너를 / 너의",
+          "note": "옛 영어에서 you 대신 쓰던 말이에요. thou는 '너는', thee는 '너를', thy는 '너의'예요. 이 극은 옛날 이야기 분위기를 내려고 일부러 옛말을 써요."
+        },
+        {
+          "en": "twain",
+          "ko": "둘",
+          "note": "two의 옛말이에요. 'his children twain'은 '그의 두 아이'예요."
+        },
+        {
+          "en": "rue",
+          "ko": "후회하다",
+          "note": "옛 말투로 '몹시 뉘우치다, 땅을 치고 후회하다'라는 뜻이에요."
+        },
+        {
+          "en": "caldron",
+          "ko": "(마녀의) 큰 솥",
+          "note": "요즘은 cauldron이라고 많이 써요. 마녀가 마법 약을 끓이는 커다란 솥이에요."
+        },
+        {
+          "en": "Bubble and boil",
+          "ko": "보글보글 부글부글",
+          "note": "끓는 소리를 흉내 낸 마녀의 주문이에요. boil과 coil, foil이 운을 맞춰요."
+        },
+        {
+          "en": "antidote",
+          "ko": "해독제",
+          "note": "독을 풀어 주는 약이에요. 왕자를 되돌리는 방법은 은빛 자두 일곱 알뿐이에요."
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "scene": 2,
+      "place": "In front of the Witch's Orchard.",
+      "place_ko": "마녀의 과수원 앞",
+      "summary": "아이들을 잃은 왕과 왕비 앞에 대모 요정이 나타나, 공주가 사랑의 금실을 자아 오빠를 구하게 하겠다고 약속한다. 기사 필이 와서 요정을 부르는 남풍의 은피리를 찾으러 떠난다.",
+      "lines": [
+        {
+          "dir": "Enter King and Queen weeping. They pace up and down, wringing their hands. The Godmother enters from the opposite side.",
+          "ko": "왕과 왕비가 울며 등장. 손을 쥐어짜며 이리저리 서성인다. 반대편에서 대모 요정이 들어온다."
+        },
+        {
+          "s": "KING",
+          "en": "Good dame, Godmother of our daughter dear,\nPerhaps thou'st heard our tale of woe.\nOur children twain are stolen away\nBy Ogre Grim, mine ancient foe.",
+          "ko": "착한 부인, 우리 사랑하는 딸의 대모시여,\n우리 슬픈 소식을 들으셨겠지요.\n내 오랜 원수, 무시무시한 거인이\n우리 두 아이를 훔쳐 갔다오."
+        },
+        {
+          "dir": "The Godmother springs forward, finger to lip, and anxiously waves them away from the orchard.",
+          "ko": "대모 요정이 손가락을 입술에 대고 다급히 다가와, 과수원에서 물러나라고 손짓한다."
+        },
+        {
+          "s": "GODMOTHER",
+          "en": "Nay! Nay! Your Majesty, go not\nWithin that orchard, now I pray!\nThe Witch and Ogre are in league.\nThey've wrought you fearful harm this day.\nShe brewed a draught to change the prince\nInto a dog! Oh, woe is me!\nI passed the tower and heard him bark:\nAlack! That I must tell it thee!",
+          "ko": "안 돼요! 안 돼요! 폐하, 제발\n저 과수원엔 들어가지 마세요!\n마녀와 거인은 한패예요.\n오늘 두 분께 끔찍한 짓을 저질렀어요.\n마녀가 물약을 끓여 왕자님을\n개로 바꿔 버렸어요! 아, 슬프다!\n탑 옆을 지나다 왕자님이 짖는 소리를 들었어요.\n아아! 이런 말씀을 드려야 하다니!"
+        },
+        {
+          "dir": "The Queen cries out and falls back in the King's arms, then recovering, begins to wail.",
+          "ko": "왕비가 비명을 지르며 왕의 팔에 쓰러졌다가, 정신을 차리고 울부짖는다."
+        },
+        {
+          "s": "QUEEN",
+          "en": "My noble son a dog? A beast?\nIt cannot, must not, shall not be!\nI'll brave the Ogre in his den,\nAnd plead upon my bended knee!",
+          "ko": "내 귀한 아들이 개라고? 짐승이라고?\n그럴 리 없어, 그래선 안 돼, 절대 안 돼!\n내가 거인의 굴로 쳐들어가\n무릎 꿇고 애원하겠어요!"
+        },
+        {
+          "s": "GODMOTHER",
+          "en": "Thou couldst not touch his heart of stone.\nHe'd keep thee captive in his lair.\nThe Princess Winsome can alone\nRemove the cause of thy despair.\nAnd I unto the tower will climb,\nAnd ere is gone the sunset's red,\nShall bid her spin a counter charm--\nA skein of Love's own Golden Thread.\nWell can she spin Love's Golden Thread,\nAnd Love can always find a way!",
+          "ko": "그 돌 같은 마음은 꿈쩍도 안 할 거예요.\n왕비님까지 굴에 가둬 버릴걸요.\n왕비님의 슬픔을 없앨 수 있는 건\n오직 윈섬 공주님뿐이에요.\n제가 탑에 올라가서\n저녁노을이 지기 전에\n마법을 풀 마법을 자으라고 할게요.\n사랑의 금실 한 타래를요.\n공주님은 사랑의 금실을 잘 자을 수 있어요.\n그리고 사랑은 언제나 길을 찾는답니다!"
+        },
+        {
+          "dir": "Exit Godmother. The King clasps his hand to his head in thought, then starts forward.",
+          "ko": "대모 요정 퇴장. 왕이 이마를 짚고 생각하다가 벌떡 앞으로 나선다."
+        },
+        {
+          "s": "KING",
+          "en": "I have it now! This hour I'll send\nSwift heralds through my wide domains,\nTo say the knight who rescues them\nShall wed the Princess for his pains.",
+          "ko": "좋은 생각이 났소! 지금 당장\n발 빠른 전령들을 온 나라에 보내\n아이들을 구해 오는 기사는\n그 상으로 공주와 결혼하게 하겠다고 알리겠소."
+        },
+        {
+          "dir": "They start to go, but are met by the Knight on horseback in the centre of the stage. He dismounts and drops to one knee.",
+          "ko": "두 사람이 떠나려는데, 무대 가운데에서 말을 탄 기사와 마주친다. 기사가 말에서 내려 한쪽 무릎을 꿇는다."
+        },
+        {
+          "s": "KING",
+          "en": "Tis Feal the Faithful! Rise, Sir Knight,\nAnd tell us what thou doest here!",
+          "ko": "충성스러운 필이로구나! 일어나라, 기사여.\n여기서 무엇을 하는지 말해 보아라!"
+        },
+        {
+          "s": "KNIGHT",
+          "en": "O Sire, I know your children's plight.\nI go to ease your royal fear.",
+          "ko": "폐하, 왕자님과 공주님이 곤경에 빠지신 걸 압니다.\n폐하의 걱정을 덜어 드리러 갑니다."
+        },
+        {
+          "s": "QUEEN",
+          "en": "Now if thou bringst them back to us,\nA thousand blessings on thy head.",
+          "ko": "아이들을 우리에게 데려와 준다면\n그대에게 천 번의 축복이 있기를."
+        },
+        {
+          "s": "KING",
+          "en": "Ay, half my kingdom shall be thine.\nThe Princess Winsome thou shalt wed.",
+          "ko": "그래, 내 나라의 절반을 그대에게 주겠다.\n윈섬 공주와 결혼하게 해 주마."
+        },
+        {
+          "s": "KNIGHT",
+          "en": "My faithful heart is my only charm,\nI have only to find the South Wind's flute.\nIn the Land of Summer it lies.\nAnd it can summon the fairy folk\nWho never have said me nay.\nThey'll come to my aid at the flute's clear call.\nLove always can find a way.",
+          "ko": "제게 마법이라곤 충성스러운 마음 하나뿐입니다.\n저는 남풍의 피리만 찾으면 됩니다.\n그 피리는 여름 나라에 있지요.\n그 피리는 요정들을 불러올 수 있는데,\n요정들은 제 부탁을 한 번도 거절한 적이 없습니다.\n맑은 피리 소리를 들으면 저를 도우러 올 겁니다.\n사랑은 언제나 길을 찾을 수 있으니까요."
+        },
+        {
+          "s": "KING",
+          "en": "Go, Feal the Faithful. It is well!\nSuccessful mayst thou be,\nAnd all the way that thou dost ride,\nOur blessings follow thee.",
+          "ko": "가거라, 충성스러운 필이여. 좋도다!\n부디 성공하기를.\n그대가 말 달리는 길마다\n우리의 축복이 함께하리라."
+        },
+        {
+          "dir": "Curtain.",
+          "ko": "막."
+        }
+      ],
+      "notes": [
+        {
+          "en": "Your Majesty / Sire",
+          "ko": "폐하",
+          "note": "왕이나 왕비를 높여 부르는 말이에요. Sire는 왕에게만 쓰는 옛말이에요."
+        },
+        {
+          "en": "woe / Alack!",
+          "ko": "슬픔 / 아아!",
+          "note": "woe는 '큰 슬픔', Alack!은 슬플 때 내는 옛날 감탄사예요. 'Woe is me!'는 '아, 슬프도다!'예요."
+        },
+        {
+          "en": "Love's Golden Thread",
+          "ko": "사랑의 금실",
+          "note": "이 극의 중심 물건이에요. 공주가 사랑하는 마음으로 자아낸 금실이 나중에 거인과 마녀를 묶어요."
+        },
+        {
+          "en": "Love can always find a way",
+          "ko": "사랑은 언제나 길을 찾는다",
+          "note": "이 극에서 노래처럼 계속 되풀이되는 말이에요. 사랑하는 마음이 있으면 어려운 일도 해낼 방법이 생긴다는 뜻이에요."
+        },
+        {
+          "en": "I ween",
+          "ko": "내 생각에는",
+          "note": "I think의 아주 오래된 옛말이에요. 시에서 운을 맞추려고 자주 썼어요."
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "scene": 1,
+      "place": "A room in the Ogre's tower.",
+      "place_ko": "거인의 탑 안 방",
+      "summary": "개가 된 오빠를 안고 울던 공주에게 대모 요정이 물레를 주며 노래하며 금실을 자으라고 한다. 비둘기가 기사의 편지를 가져오고, 나팔꽃과 데이지가 기사의 소식을 전한다. 데이지 꽃잎 점을 친 공주는 기사가 은피리를 찾았다는 걸 알게 된다.",
+      "lines": [
+        {
+          "dir": "Princess Winsome kneels with her arm around the Dog's neck.",
+          "ko": "윈섬 공주가 무릎을 꿇고 개(히어로 왕자)의 목을 끌어안고 있다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "Art thou my brother? Can it be\nThat thou hast taken such shape?\nOh turn those sad eyes not on me!\nThere must be some escape.\nIs there no hope? Oh, Hero dear,\nIf thou couldst only speak!",
+          "ko": "정말 오빠야? 어떻게\n이런 모습이 될 수 있어?\n아, 그 슬픈 눈으로 날 보지 마!\n빠져나갈 길이 분명 있을 거야.\n정말 희망이 없을까? 아, 사랑하는 히어로 오빠,\n오빠가 말이라도 할 수 있다면!"
+        },
+        {
+          "dir": "Drops her head and weeps. Enter Godmother, who waves her wand and, throwing back a curtain, shows a spinning-wheel.",
+          "ko": "공주가 고개를 떨구고 운다. 대모 요정이 들어와 지팡이를 흔들고 커튼을 젖히자 물레가 나타난다."
+        },
+        {
+          "s": "GODMOTHER",
+          "en": "Rise, Princess Winsome,\nDry your weeping eyes.\nThe way of escape\nWithin your own hand lies.\nWaste no time in sorrow,\nSpin and sing instead.\nSpin for thy brother's sake,\nA skein of golden thread.\nAll the world helps gladly\nThose who help themselves,\nAnd the thread thou spinnest,\nShall be woven by elves.\nAll good things shall speed thee!\nThy knight, the Faithful Feal,\nIs to thy rescue riding.\nUp! To thy spinning-wheel!",
+          "ko": "일어나요, 윈섬 공주님,\n눈물을 닦아요.\n빠져나갈 길은\n공주님 손안에 있어요.\n슬퍼하느라 시간을 버리지 말고\n대신 실을 자으며 노래해요.\n오빠를 위해\n금실 한 타래를 자아요.\n온 세상은 기꺼이 돕는답니다,\n스스로 돕는 사람을요.\n공주님이 자은 실은\n요정들이 엮어 줄 거예요.\n좋은 일들이 모두 공주님을 도울 거예요!\n공주님의 기사, 충성스러운 필이\n공주님을 구하러 달려오고 있어요.\n자, 일어나 물레 앞으로!"
+        },
+        {
+          "dir": "Disappears behind the curtain.",
+          "ko": "대모 요정이 커튼 뒤로 사라진다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "All good things shall speed me?\nSir Knight, the Faithful Feal,\nIs to my rescue riding?",
+          "ko": "좋은 일들이 모두 나를 돕는다고?\n충성스러운 기사 필이\n나를 구하러 달려오고 있다고?"
+        },
+        {
+          "dir": "In joyful surprise.",
+          "ko": "기쁘게 놀라며."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "Turn, turn, my spinning-wheel!",
+          "ko": "돌아라, 돌아라, 내 물레야!"
+        },
+        {
+          "dir": "She sings the Spinning Wheel Song as she spins.",
+          "ko": "공주가 물레를 돌리며 「물레 노래」를 부른다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "My godmother bids me spin,\nthat my heart may not be sad.\nSpin and sing for my brother's sake,\nand the spinning makes me glad.\nSpin, sing with humming whir,\nthe wheel goes round and round.\nFor my brother's sake, the charm I'll break,\nPrince Hero shall be found.\nSpin, sing, the golden thread,\nGleams in the sun's bright ray,\nThe humming wheel my grief can heal,\nFor love will find a way.",
+          "ko": "대모님이 실을 자으래요,\n내 마음이 슬프지 않게.\n오빠를 위해 자으며 노래해요,\n실을 자으면 기뻐져요.\n잣고 노래해요, 윙윙 돌아가는 소리,\n물레는 빙글빙글 돌아요.\n오빠를 위해 마법을 깨뜨릴 거예요,\n히어로 왕자를 꼭 찾을 거예요.\n잣고 노래해요, 금실이\n밝은 햇살에 반짝여요.\n윙윙 도는 물레가 내 슬픔을 낫게 해요,\n사랑은 길을 찾을 테니까요."
+        },
+        {
+          "dir": "Pauses with uplifted hand.",
+          "ko": "손을 들고 멈춘다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "What's that at my casement tapping?\nSome messenger, maybe.\nPause, good wheel, in thy turning,\nWhile I look out and see.",
+          "ko": "창문을 톡톡 두드리는 게 뭘까?\n심부름꾼인가 봐.\n착한 물레야, 잠깐 멈춰 줘,\n내가 내다볼 동안."
+        },
+        {
+          "dir": "Opens the window and leans out, as if welcoming a carrier dove.",
+          "ko": "창문을 열고 몸을 내밀어, 편지 나르는 비둘기를 반기듯 한다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "Little white dove, from my faithful knight,\nDost thou bring a message to me?",
+          "ko": "작고 하얀 비둘기야, 내 충성스러운 기사에게서 왔니?\n나한테 소식을 가져왔니?"
+        },
+        {
+          "dir": "Finds a note tied to its wing.",
+          "ko": "날개에 묶인 쪽지를 찾는다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "Here is his letter. Ah, well-a-day!\nI'll open it now, and read.",
+          "ko": "그분의 편지야. 아, 어쩌면 좋아!\n지금 열어서 읽어 봐야지."
+        },
+        {
+          "dir": "She reads.",
+          "ko": "편지를 읽는다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "\"O Princess fair, in the Ogre's tower,\nIn the far-off Summer-land\nI seek the South Wind's silver flute,\nTo summon a fairy band.\nNow send me a token by the dove\nThat thou hast read my note.\nSend me the little heart of gold\nFrom the chain about thy throat.\nHere is set the hand and seal\nOf thy own true knight, the faithful--Feal.\"",
+          "ko": "'거인의 탑에 계신 아름다운 공주님,\n저는 머나먼 여름 나라에서\n요정들을 불러 모을\n남풍의 은피리를 찾고 있습니다.\n이 편지를 읽으셨다는 표시로\n비둘기 편에 정표를 보내 주세요.\n공주님 목걸이에 달린\n작은 금빛 하트를 보내 주세요.\n여기 공주님의 진실한 기사,\n충성스러운 필이 서명합니다.'"
+        },
+        {
+          "dir": "The Princess takes the locket from her throat and winds the chain around the dove's neck. She sings the Dove Song.",
+          "ko": "공주가 목에서 하트 목걸이를 풀어 비둘기 목에 감아 준다. 그리고 「비둘기 노래」를 부른다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "Now, flutter and fly, flutter and fly,\nBear him my heart of gold,\nBid him be brave little carrier dove!\nBid him be brave and bold!\nTell him that I at my spinning wheel,\nWill sing while it turns and hums,\nAnd think all day of his love so leal,\nUntil with the flute he comes.",
+          "ko": "자, 파닥파닥 날아가렴, 파닥파닥 날아가렴,\n그분께 내 금빛 하트를 전해 주렴.\n작은 편지 비둘기야, 용감하시라고 전해 줘!\n씩씩하고 용감하시라고 전해 줘!\n나는 물레 앞에서\n물레가 윙윙 돌아가는 동안 노래하며\n온종일 그분의 변함없는 사랑을 생각할 거라고,\n피리를 들고 오실 때까지."
+        },
+        {
+          "dir": "Sets the dove free and turns to the wheel again. The first messenger, dressed as a Morning-glory, appears at the window.",
+          "ko": "비둘기를 날려 보내고 다시 물레 앞에 앉는다. 첫 번째 심부름꾼, 나팔꽃이 창가에 나타난다."
+        },
+        {
+          "s": "MORNING-GLORY",
+          "en": "Fair Princess,\nThis morning, when the early dawn\nWas flushing all the sky,\nBeside the trellis where I bloomed,\nA knight rode slowly by.\nHe stopped and plucked me from my stem,\nAnd said, \"Sweet Morning-glory,\nBe thou my messenger to-day,\nAnd carry back my story.\n\"Go bid the Princess in the tower\nForget all thought of sorrow.\nHer true knight will return to her\nWith joy, on some glad morrow.\"",
+          "ko": "아름다운 공주님,\n오늘 아침, 이른 새벽빛이\n온 하늘을 붉게 물들일 때\n제가 피어 있던 꽃 시렁 곁으로\n기사님이 천천히 지나가셨어요.\n기사님은 멈춰서 저를 꺾더니 말씀하셨어요.\n'예쁜 나팔꽃아,\n오늘은 네가 내 심부름꾼이 되어\n내 이야기를 전해 다오.\n탑에 있는 공주님께 가서\n슬픈 생각은 다 잊으시라고 전해 다오.\n공주님의 진실한 기사가 어느 기쁜 날\n즐겁게 돌아올 거라고.'"
+        },
+        {
+          "dir": "Disappears. The Princess sings.",
+          "ko": "나팔꽃이 사라진다. 공주가 노래한다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "Spin! spin! The golden thread\nHolds no thought of sorrow.\nMy true knight he shall come to me\nWith joy on some glad morrow.",
+          "ko": "잣자! 잣자! 금실에는\n슬픈 생각이 하나도 없어요.\n내 진실한 기사님은 어느 기쁜 날\n즐겁게 내게 오실 거예요."
+        },
+        {
+          "dir": "The last messenger, a Daisy.",
+          "ko": "마지막 심부름꾼, 데이지가 나타난다."
+        },
+        {
+          "s": "DAISY",
+          "en": "O Princess fair,\nFar on the edge of the Summer-land\nI stood with my face to the sun,\nAnd the brave knight counted with strong hand\nMy petals, one by one.\nAnd he said, \"O Daisy, white and gold,\nThe princess must count them too.\nBy thy petals shall she be told\nIf my long, far quest is through.\n\"Whether or not her knight has found\nThe South Wind's flute that he sought.\"\nSo over the hills from the Summer-land,\nYour true knight's token I've brought.",
+          "ko": "아름다운 공주님,\n저 멀리 여름 나라 끝자락에서\n제가 해를 바라보고 서 있을 때,\n용감한 기사님이 힘센 손으로\n제 꽃잎을 하나하나 세셨어요.\n그리고 말씀하셨어요. '하얗고 노란 데이지야,\n공주님도 이 꽃잎을 세어 보셔야 해.\n네 꽃잎이 공주님께 알려 줄 거야.\n나의 길고 먼 여행이 끝났는지,\n공주님의 기사가\n찾던 남풍의 피리를 찾았는지 못 찾았는지.'\n그래서 여름 나라에서 언덕을 넘어\n공주님의 기사님이 보낸 정표를 가져왔어요."
+        },
+        {
+          "dir": "Gives the Princess a large artificial daisy. She counts the petals, slowly dropping them one by one.",
+          "ko": "공주에게 커다란 데이지 조화를 건넨다. 공주가 꽃잎을 하나씩 천천히 떼어 떨어뜨리며 센다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "Far on the edge of the Summer-land,\nO Daisy, white and gold,\nMy true love held you in his hand.\nWhat was the word he told?\nHe's found it. Found it not.\nFound it. Found it not.\nThat magic flute of the South Wind, sweet,\nWill he blow it, over the lea?\nWill the fairy folk its call repeat,\nAnd hasten to rescue me?\nHe's found it, found it not.\nFound it, found it not.\nFound it, found it not.\nHe's found it!",
+          "ko": "저 멀리 여름 나라 끝자락에서\n하얗고 노란 데이지야,\n내 사랑하는 분이 너를 손에 쥐셨구나.\n그분이 뭐라고 하셨니?\n찾았다. 못 찾았다.\n찾았다. 못 찾았다.\n남풍의 고운 마법 피리를\n그분이 풀밭 너머로 불어 주실까?\n요정들이 그 소리를 따라 부르며\n서둘러 나를 구하러 올까?\n찾았다, 못 찾았다.\n찾았다, 못 찾았다.\n찾았다, 못 찾았다.\n찾았다!"
+        },
+        {
+          "dir": "Turning to the dog.",
+          "ko": "개를 돌아보며."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "Come, Hero! Hear me, brother mine;\nThy gladness must indeed be mute,\nBut oh, the joy! We're saved! We're saved!\nMy knight has found the silver flute!",
+          "ko": "이리 와, 히어로! 들어 봐, 오빠.\n오빠는 기뻐도 말을 못 하겠지만,\n아, 너무 기뻐! 우리 살았어! 살았어!\n내 기사님이 은피리를 찾았대!"
+        },
+        {
+          "dir": "She sings.",
+          "ko": "공주가 노래한다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "Spin, wheel, reel out thy golden thread,\nMy happy heart sings glad and gay,\nHero  shall 'scape the Ogre dread,\nAnd I my own true love shall wed,\nFor love has found a way,\nFor love has found a way.",
+          "ko": "돌아라 물레야, 금실을 풀어내라,\n내 행복한 마음이 즐겁게 노래해.\n히어로 오빠는 무서운 거인에게서 빠져나가고\n나는 나의 진실한 사랑과 결혼할 거야.\n사랑이 길을 찾았으니까,\n사랑이 길을 찾았으니까."
+        },
+        {
+          "dir": "Curtain.",
+          "ko": "막."
+        }
+      ],
+      "notes": [
+        {
+          "en": "spinning-wheel / spin",
+          "ko": "물레 / 실을 잣다",
+          "note": "물레는 바퀴를 돌려 솜이나 털에서 실을 뽑아내는 옛날 도구예요. 실을 뽑는 일을 '잣는다'고 해요."
+        },
+        {
+          "en": "All the world helps gladly those who help themselves",
+          "ko": "온 세상은 스스로 돕는 사람을 기꺼이 돕는다",
+          "note": "'하늘은 스스로 돕는 자를 돕는다'는 속담과 같은 뜻이에요. 공주가 울기만 하지 않고 물레를 돌리게 하는 말이에요."
+        },
+        {
+          "en": "casement",
+          "ko": "(여닫이) 창문",
+          "note": "경첩이 달려 바깥으로 열리는 옛날식 창문이에요."
+        },
+        {
+          "en": "leal",
+          "ko": "충성스러운, 변함없는",
+          "note": "loyal의 옛말이에요. wheel, Feal과 운을 맞추려고 썼어요."
+        },
+        {
+          "en": "He's found it. Found it not.",
+          "ko": "찾았다. 못 찾았다.",
+          "note": "꽃잎을 하나씩 떼며 '좋아한다, 안 좋아한다' 하고 점치는 놀이를 흉내 낸 거예요. 마지막 꽃잎이 답이에요."
+        },
+        {
+          "en": "morrow",
+          "ko": "내일, 다음 날",
+          "note": "tomorrow의 옛말이에요. 'some glad morrow'는 '어느 기쁜 날'이라는 뜻이에요."
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "scene": 1,
+      "place": "In front of the Witch's Orchard.",
+      "place_ko": "마녀의 과수원 앞",
+      "summary": "기사가 은피리를 불자 요정들이 나타나, 공주가 자은 금실로 거인과 마녀를 꽁꽁 묶는다. 탑에서 풀려난 공주는 마녀의 은빛 자두로 오빠를 다시 왕자로 되돌리고, 왕은 기사에게 공주와 나라의 절반을 준다.",
+      "lines": [
+        {
+          "dir": "The Knight comes riding by and blows the flute softly under the tower window. The Princess leans out and waves her hand. The Knight dismounts and a little page leads the horse off.",
+          "ko": "기사가 말을 타고 와서 탑 창문 아래에서 피리를 나지막이 분다. 공주가 창밖으로 몸을 내밀고 손을 흔든다. 기사가 말에서 내리자 꼬마 시종이 말을 끌고 나간다."
+        },
+        {
+          "s": "KNIGHT",
+          "en": "Lean out of thy window, O Princess fair,\nRescuers now are at hand.\nThou shalt be led down the winding stair\nBy the Queen of the Fairy band.\nListen, as low on the South Wind's flute\nI call the elves to our tryst.\nDown rainbow bubbles they softly float,\nLight-winged as stars in a mist.",
+          "ko": "아름다운 공주님, 창밖으로 몸을 내밀어 보세요.\n구해 줄 이들이 바로 곁에 왔어요.\n요정 여왕님이 공주님을 데리고\n구불구불한 계단을 내려올 거예요.\n들어 보세요, 남풍의 피리를 나지막이 불어\n요정들을 우리 약속 장소로 부를게요.\n요정들이 무지개 거품을 타고 사뿐히 내려와요,\n안개 속 별처럼 가벼운 날개로."
+        },
+        {
+          "dir": "He blows the flute, and from every direction the Fairies come floating in, their gauzy wings spangled, each carrying a toy balloon on a string. They trip back and forth, their balloons bobbing like rainbow bubbles, singing.",
+          "ko": "기사가 피리를 불자 사방에서 요정들이 둥실둥실 들어온다. 반짝이가 달린 얇은 날개를 달고, 저마다 줄 달린 풍선을 하나씩 들었다. 요정들이 사뿐사뿐 오가며 무지개 거품 같은 풍선을 흔들고 노래한다."
+        },
+        {
+          "s": "FAIRIES",
+          "en": "We come, we come at thy call,\nOn rainbow bubbles we float.\nWe fairies, one and all,\nHave answer'd the wind flute's note.\nThe south wind's silver flute,\nFrom the far-off summer land,\nIt bade us hasten here,\nTo lend a helping hand.\nTo the aid of the gallant knight,\nTo the help of the princess fair,\nTo the rescue of the prince,\nWe come to the Ogre's lair.",
+          "ko": "우리가 왔어요, 부름 듣고 왔어요,\n무지개 거품 타고 둥실둥실.\n우리 요정들 모두 다\n바람 피리 소리에 대답했어요.\n머나먼 여름 나라에서 온\n남풍의 은피리가\n서둘러 여기 와서\n도와주라고 했어요.\n용감한 기사님을 돕고,\n아름다운 공주님을 돕고,\n왕자님을 구하러\n우리는 거인의 굴로 왔어요."
+        },
+        {
+          "dir": "Queen Titania comes forward, waves her star-tipped wand, and looks up toward the Princess at the window.",
+          "ko": "요정 여왕 티타니아가 앞으로 나와 별 달린 지팡이를 흔들고, 창가의 공주를 올려다본다."
+        },
+        {
+          "s": "TITANIA",
+          "en": "Princess Winsome,\nHow much hast thou spun,\nAs thy wheel, a-whirling,\nTurned from sun to sun?",
+          "ko": "윈섬 공주,\n해가 뜨고 질 때까지\n물레를 빙빙 돌려\n얼마나 자았나요?"
+        },
+        {
+          "s": "PRINCESS",
+          "en": "This, O Queen Titania.",
+          "ko": "이만큼이에요, 티타니아 여왕님."
+        },
+        {
+          "dir": "Holding up a mammoth ball of thread.",
+          "ko": "어마어마하게 큰 실뭉치를 들어 보인다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "And winding, winding, winding,\nAt last I wound it all,\nUntil the thread all golden\nMade a mammoth wonder-ball.",
+          "ko": "감고, 감고, 또 감아서\n마침내 다 감았더니\n금실이 모여\n어마어마한 요술 실뭉치가 되었어요."
+        },
+        {
+          "s": "TITANIA",
+          "en": "Here below thy casement\nThy true knight waiting stands.\nDrop the ball thou holdest\nInto his faithful hands.",
+          "ko": "그대 창문 아래에\n진실한 기사가 기다리고 있어요.\n들고 있는 실뭉치를\n그의 충성스러운 두 손에 떨어뜨려요."
+        },
+        {
+          "dir": "The Princess drops the ball; the Knight catches it, and as Titania waves her wand he runs along the line of Fairies, who each take hold. The Witch and Ogre come darting in through the orchard gate, she brandishing her broomstick, he his club. As the ball unwinds, the Fairies march around them, tangling them in yards and yards of narrow yellow ribbon, singing.",
+          "ko": "공주가 실뭉치를 떨어뜨리고 기사가 받는다. 티타니아가 지팡이를 흔들자 기사가 줄지어 선 요정들을 따라 달리고, 요정들이 하나씩 실을 잡는다. 그때 마녀와 거인이 과수원 문으로 뛰어든다. 마녀는 빗자루를, 거인은 몽둥이를 휘두른다. 실뭉치가 풀리는 동안 요정들이 둘의 둘레를 빙빙 돌며 기다란 노란 리본으로 둘을 칭칭 감으며 노래한다."
+        },
+        {
+          "s": "FAIRIES",
+          "en": "We come, we come at thy call,\nThe Witch and Ogre to quell,\nAnd now they both must bow\nTo the might of the fairies' spell.\nLove's Golden Thread can bind\nThe strongest Ogre's arm,\nAnd the spell of the blackest Witch\nMust yield to its mighty charm.",
+          "ko": "우리가 왔어요, 부름 듣고 왔어요,\n마녀와 거인을 물리치러.\n이제 둘 다 고개 숙여야 해요,\n요정 마법의 힘 앞에.\n사랑의 금실은\n가장 힘센 거인의 팔도 묶고,\n가장 시커먼 마녀의 마법도\n그 힘센 마법 앞에 무릎 꿇어요."
+        },
+        {
+          "dir": "The Ogre and Witch stand bound and helpless, tangled in the golden cord, making frightful faces. The King and Queen enter unnoticed. The Knight draws his sword and holds it before the Ogre.",
+          "ko": "거인과 마녀가 금빛 끈에 칭칭 감겨 꼼짝 못 하고 무서운 얼굴만 찡그린다. 왕과 왕비가 모르게 옆에서 들어온다. 기사가 칼을 뽑아 거인 앞에 들이댄다."
+        },
+        {
+          "s": "KNIGHT",
+          "en": "The Key! The key that opens yonder tower!\nNow give it me",
+          "ko": "열쇠! 저 탑을 여는 열쇠를\n당장 내놓아라!"
+        },
+        {
+          "dir": "The Ogre gives the Knight the key. He rushes to the door and unlocks it, and the Princess and the dog burst out. The Queen embraces her, then the King, and the Knight kneels and kisses her hand. The Princess turns to Titania.",
+          "ko": "거인이 기사에게 열쇠를 준다. 기사가 달려가 문을 열자 공주와 개가 뛰쳐나온다. 왕비가 공주를 끌어안고, 왕도 안아 주고, 기사는 무릎 꿇고 공주의 손에 입맞춘다. 공주가 티타니아를 돌아본다."
+        },
+        {
+          "s": "PRINCESS",
+          "en": "But see, your Majesty! the plight\nOf Hero--he the Prince, my brother!\nWilt thou his wrong not set aright?\nAnother favour grant! One other!",
+          "ko": "하지만 보세요, 여왕님! 히어로 오빠가,\n내 오빠 왕자님이 저런 모습이에요!\n오빠에게 생긴 나쁜 일도 바로잡아 주시지 않겠어요?\n부탁 하나만 더 들어주세요! 딱 하나만!"
+        },
+        {
+          "dir": "Titania waves her wand toward the Knight, who springs at the Witch with drawn sword.",
+          "ko": "티타니아가 기사 쪽으로 지팡이를 흔들자, 기사가 칼을 뽑아 든 채 마녀에게 다가선다."
+        },
+        {
+          "s": "KNIGHT",
+          "en": "The spell! The spell that breaks the power\nThat holds Prince Hero in its thrall!\nNow give it me",
+          "ko": "주문! 히어로 왕자님을 붙잡아 둔\n마법을 깨뜨리는 주문을\n당장 말하라!"
+        },
+        {
+          "dir": "Speaking in a high, cracked voice.",
+          "ko": "마녀, 높고 갈라진 목소리로."
+        },
+        {
+          "s": "WITCH",
+          "en": "Pluck with your thumbs\nSeven silver plums\nFrom my golden apple-tree!\nThese the dog must eat.\nThe change will be complete,\nAnd a prince once more the dog will be!",
+          "ko": "엄지로 따라,\n은빛 자두 일곱 알을\n내 금빛 사과나무에서!\n그걸 개가 먹으면\n변신이 다 끝나서\n개는 다시 왕자가 될 거다!"
+        },
+        {
+          "dir": "The Princess darts back into the orchard, followed by the dog, who crouches behind the hedge. She picks the plums and gives them to him behind the hedge. The real Prince Hero leaps up from behind it, and hand in hand they run to the centre of the stage, where the King and Queen embrace the Prince. The Prince turns to the Knight.",
+          "ko": "공주가 과수원 안으로 뛰어가고 개가 뒤따라가 울타리 뒤에 웅크린다. 공주가 자두를 따서 울타리 뒤에서 개에게 먹인다. 그러자 진짜 히어로 왕자가 울타리 뒤에서 벌떡 일어나고, 둘이 손잡고 무대 가운데로 달려온다. 왕과 왕비가 왕자를 끌어안는다. 왕자가 기사를 돌아본다."
+        },
+        {
+          "s": "PRINCE HERO",
+          "en": "Hail, Feal the Faithful!\nMy gratitude I cannot tell,\nThat thou at last hast freed me\nFrom the Witch's fearful spell.",
+          "ko": "만세, 충성스러운 필이여!\n마침내 마녀의 무서운 마법에서\n나를 풀어 주었으니\n고마운 마음을 말로 다 할 수 없구나."
+        },
+        {
+          "dir": "Turns to Titania.",
+          "ko": "티타니아를 돌아본다."
+        },
+        {
+          "s": "PRINCE HERO",
+          "en": "Hail, starry-winged Titania!\nAnd ye fairies, rainbow-hued!\nI have not words sufficient\nTo tell my gratitude,",
+          "ko": "만세, 별빛 날개의 티타니아 여왕님!\n무지갯빛 요정들아!\n고마운 마음을 전할\n말이 모자랍니다!"
+        },
+        {
+          "dir": "All group themselves in a tableau: the Queen and Prince on one side, the Godmother and Titania on the other, the King in the centre with the Princess and the Knight beside him. The Ogre and Witch, still bound and making horrible faces, stand behind. The Fairies form an outer half-circle. The King places the Princess's hand in the Knight's, who kneels to receive it.",
+          "ko": "모두 한 장면 그림처럼 자리 잡는다. 한쪽에 왕비와 왕자, 다른 쪽에 대모 요정과 티타니아, 가운데에 왕과 그 양옆에 공주와 기사. 뒤쪽에는 여전히 묶인 채 얼굴을 찡그리는 거인과 마녀. 요정들이 바깥에 반원을 그리며 선다. 왕이 공주의 손을 기사의 손에 얹어 주고, 기사는 무릎 꿇고 받는다."
+        },
+        {
+          "s": "KING",
+          "en": "And now, brave Knight, requited stand!\nHere is the Princess Winsome's hand.\nTo-morrow thou shalt wedded be,\nAnd half my kingdom is for thee!",
+          "ko": "자, 용감한 기사여, 상을 받아라!\n여기 윈섬 공주의 손이 있다.\n내일 그대는 결혼할 것이며\n내 나라의 절반은 그대의 것이다!"
+        },
+        {
+          "s": "FAIRIES",
+          "en": "The golden thread is spun,\nThe Knight has won his bride,\nAnd now our task is done,\nWe may no longer bide.\nOn rainbow bubbles bright,\nWe fairies float away.\nThe wrong is now set right\nAnd Love has found the way!",
+          "ko": "금실은 다 자았고\n기사님은 신부를 얻었어요.\n이제 우리 할 일은 끝났으니\n더는 머물 수 없어요.\n반짝이는 무지개 거품 타고\n우리 요정들은 둥실 떠나요.\n잘못된 일은 이제 바로잡혔고\n사랑이 길을 찾았어요!"
+        },
+        {
+          "dir": "Curtain.",
+          "ko": "막."
+        }
+      ],
+      "notes": [
+        {
+          "en": "tryst",
+          "ko": "만나기로 한 약속(장소)",
+          "note": "옛 말투로 '약속한 만남'이에요. 1막에서 마녀도 숲속 모임(woodland tryst)에 간다고 했어요."
+        },
+        {
+          "en": "Titania",
+          "ko": "티타니아",
+          "note": "셰익스피어의 「한여름 밤의 꿈」에 나오는 요정 여왕의 이름이에요. 그 뒤로 요정 여왕을 흔히 이 이름으로 불러요."
+        },
+        {
+          "en": "mammoth wonder-ball",
+          "ko": "어마어마한 요술 실뭉치",
+          "note": "mammoth는 옛날 큰 코끼리 '매머드'에서 온 말로 '거대한'이라는 뜻이에요."
+        },
+        {
+          "en": "yonder",
+          "ko": "저기 있는",
+          "note": "옛말로 '저기, 저쪽의'라는 뜻이에요. 'yonder tower'는 '저 탑'이에요."
+        },
+        {
+          "en": "Hail!",
+          "ko": "만세! 반갑도다!",
+          "note": "옛날에 존경하는 사람을 맞이하며 외치던 인사말이에요."
+        },
+        {
+          "en": "requited",
+          "ko": "보답을 받은",
+          "note": "한 일에 걸맞은 상이나 보답을 받는다는 뜻이에요. 왕이 기사에게 상을 주며 하는 말이에요."
+        }
+      ]
+    }
+  ]
+}

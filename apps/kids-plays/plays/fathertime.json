@@ -1,0 +1,567 @@
+{
+ "id": "fathertime",
+ "title": "Father Time and His Children",
+ "ko": "시간 할아버지와 열두 아이",
+ "author": "Marguerite Merington (1857–1951)",
+ "book": "Festival Plays (1913)",
+ "source": "pg74498",
+ "genre": "명절극",
+ "level": "초등 중학년",
+ "about": "새해 첫날을 위한 짧은 낭송극이에요. 세상에서 가장 나이 많은 '시간 할아버지'가 나팔 확성기로 자기 아이들, 곧 1월부터 12월까지 열두 달을 한 명씩 불러내요. 달마다 나와서 그 달의 날씨와 명절, 놀이를 재미있는 시로 소개하지요. 3월은 사자처럼 으르렁대며 들어와 어린 양처럼 살금살금 나가고, 7월과 8월은 서로 먼저 말하겠다고 티격태격해요. 공연 시간에 맞추려고 몇 연만 덜어 내고 나머지는 원작 그대로 실었어요. 리듬이 살아 있는 시라서 소리 내어 읽기 연습에 아주 좋아요.",
+ "staging": "13명(시간 할아버지 1명 + 열두 달 12명)이 필요하고, 인원이 적으면 한 사람이 두세 달을 맡아도 돼요. 소품은 확성기(종이를 말아 만들어도 됨), 해시계나 바위 모형 하나면 충분하고, 달마다 그 계절을 보여 주는 옷이나 소품(1월은 뒤통수 가면, 3월은 사자 갈기와 양털)을 쓰면 좋아요. 공연 시간은 약 19분이에요.",
+ "cast": [
+  {
+   "name": "TIME",
+   "ko": "시간 할아버지",
+   "desc": "세상에서 가장 나이 많은 분, 열두 달의 아버지"
+  },
+  {
+   "name": "JANUARY",
+   "ko": "1월",
+   "desc": "새해, 얼굴이 앞뒤로 둘"
+  },
+  {
+   "name": "FEBRUARY",
+   "ko": "2월",
+   "desc": "가장 키 작은 아이, 네 걸음마다 껑충 뜀"
+  },
+  {
+   "name": "MARCH",
+   "ko": "3월",
+   "desc": "사자처럼 와서 양처럼 가는 장난꾸러기"
+  },
+  {
+   "name": "APRIL",
+   "ko": "4월",
+   "desc": "울다가 웃다가 하는 아이"
+  },
+  {
+   "name": "MAY",
+   "ko": "5월",
+   "desc": "봄의 여왕"
+  },
+  {
+   "name": "JUNE",
+   "ko": "6월",
+   "desc": "장미 같은 여름의 연인"
+  },
+  {
+   "name": "JULY",
+   "ko": "7월",
+   "desc": "여름 방학 형제 중 먼저 말하려는 아이"
+  },
+  {
+   "name": "AUGUST",
+   "ko": "8월",
+   "desc": "여름 방학 형제 중 게으른 아이"
+  },
+  {
+   "name": "SEPTEMBER",
+   "ko": "9월",
+   "desc": "가을과 개학을 알리는 아이"
+  },
+  {
+   "name": "OCTOBER",
+   "ko": "10월",
+   "desc": "단풍과 핼러윈의 달"
+  },
+  {
+   "name": "NOVEMBER",
+   "ko": "11월",
+   "desc": "감사의 달"
+  },
+  {
+   "name": "DECEMBER",
+   "ko": "12월",
+   "desc": "눈과 크리스마스의 달"
+  },
+  {
+   "name": "MONTHS",
+   "ko": "열두 달 모두",
+   "desc": "열두 달이 함께 말함"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "An open stage. A sun-dial at the back.",
+   "place_ko": "빈 무대, 뒤쪽에 해시계",
+   "summary": "시간 할아버지가 자기소개를 하고 열두 달을 차례로 불러낸다. 1월부터 12월까지 저마다 자기 달을 자랑한 뒤, 모두 할아버지 둘레를 돌며 춤추고 노래한다.",
+   "lines": [
+    {
+     "dir": "Music ends with heavy chords marking time. Curtain rises disclosing FATHER TIME. He blows blast through megaphone, then speaks.",
+     "ko": "똑딱똑딱 박자를 맞추는 묵직한 화음으로 음악이 끝난다. 막이 오르면 시간 할아버지가 서 있다. 확성기로 '뿌우' 불고 나서 말한다."
+    },
+    {
+     "s": "TIME",
+     "en": "What ho, hilly ho! Before you you see\nA being as ancient as old can be.\nMethuselah's decades a thousandfold\nWould not have made him one thousandth as old.\nAnd though the agedest ancient you know\nThe longer I live the older I grow!\nOh, no one was ever so old as I,\nNor ever will be, so 'twere vain to try!",
+     "ko": "여봐라, 얼씨구! 여러분 앞에 있는 이 몸은\n더 늙을 수 없을 만큼 늙은 분이시다.\n므두셀라가 산 세월을 천 번 곱해도\n내 나이의 천분의 일도 안 될걸.\n제일 나이 많은 할아버지도 나만큼은 아니란다.\n나는 오래 살수록 더 늙어 가거든!\n나만큼 늙은 이는 아무도 없었고\n앞으로도 없을 테니, 해 봐야 소용없어!"
+    },
+    {
+     "s": "TIME",
+     "en": "For, lo! I am TIME, your old FATHER TIME,\nThe reason of wrinkles, the rhythm of rhyme;\nFirst aboriginal native of space;\nEarliest settler all over the place;\nThe oldest inhabitant here, or there;\nThe latest arrival everywhere.\nBy the wink of my eye your clocks are set,\nAnd the corn you cut when my scythe I whet.\n'Tis the wag of my beard marks music's sound,\nMakes the sun come up, and the world go round.\nAnd you tell by my smile, or shake of head\nWhen to turn out, or to turn into bed!",
+     "ko": "보아라! 나는 시간, 여러분의 시간 할아버지!\n주름살이 생기는 까닭, 시의 박자가 바로 나지.\n우주에서 가장 먼저 태어난 토박이,\n어디에나 제일 먼저 와서 산 사람,\n여기서도 저기서도 가장 오래 산 주민,\n어디서나 가장 늦게 도착하는 손님이란다.\n내가 눈을 깜빡이면 시계가 맞춰지고,\n내가 낫을 갈면 너희는 옥수수를 베지.\n내 수염이 까딱이면 음악이 박자를 타고,\n해가 뜨고 지구가 돈단다.\n내가 웃는지 고개를 젓는지를 보고\n언제 일어나고 언제 잘지 알 수 있지!"
+    },
+    {
+     "s": "TIME",
+     "en": "Now Time is money, so, therefore, you see\nWhoever wants gold must reckon with me;\nThough if I should look with a frown your way\nThe gold of your hair might be changed to grey!\nOr, if your gold is a counterfeit crime,\nYou may cheat the world, but you can't cheat Time!\nFor I can make you dance to ...",
+     "ko": "시간은 돈이라고 하지? 그러니까\n금을 갖고 싶은 사람은 나랑 의논해야 해.\n하지만 내가 너희를 보고 얼굴을 찌푸리면\n금빛 머리카락이 잿빛으로 바뀔지도 몰라!\n가짜 금으로 나쁜 짓을 하면\n세상은 속여도 시간은 못 속인단다!\n나는 너희를 이렇게 춤추게 할 수 있거든…"
+    },
+    {
+     "dir": "Dances and sings.",
+     "ko": "춤추며 노래한다."
+    },
+    {
+     "s": "TIME",
+     "en": "Quick time and slack time; nick o' time and back time!\nBack time and fast time; lack of time and past time!\nLast time and least time; fasting time and feast time!\nLittle time and long time; tittle-tattle wrong time!\nSleep time, and train time; keeping time to gain time!\nBest time to find time; lest you be behind time!\nSaint time and sinner time; fainting-for-dinner time!\nNight-time and daytime; right-you-are-time; playtime!\nMake time and meantime; take-your-time between time!\nSome time and no time; coming time and go time!\nZig time and zag time; jigging time and rag-time!\nPrime time and high time; Time-to-say-good-by time!",
+     "ko": "빠른 시간, 느린 시간, 딱 맞는 시간, 지난 시간!\n되돌린 시간, 서두른 시간, 모자란 시간, 지나간 시간!\n마지막 시간, 아주 짧은 시간, 굶는 시간, 잔치 시간!\n짧은 시간, 긴 시간, 수다 떨다 놓친 시간!\n잠잘 시간, 기차 시간, 박자 맞춰 버는 시간!\n시간 내기 좋은 시간, 늦지 않게 서두를 시간!\n착한 시간, 장난 시간, 배고파 쓰러질 저녁 시간!\n밤 시간, 낮 시간, '맞아요' 시간, 놀이 시간!\n만드는 시간, 그사이 시간, 천천히 하는 틈새 시간!\n어떤 시간, 없는 시간, 오는 시간, 가는 시간!\n지그 시간, 재그 시간, 깡충 춤 시간, 래그타임!\n한창 시간, 바로 이 시간, 안녕히 인사할 시간!"
+    },
+    {
+     "dir": "Stops; wipes brow; speaks.",
+     "ko": "멈추고 이마의 땀을 닦으며 말한다."
+    },
+    {
+     "s": "TIME",
+     "en": "Not so bad for an ancient eh?... And that is the way I shall dance to the END OF TIME!",
+     "ko": "늙은이치고는 꽤 괜찮지? 시간이 끝나는 날까지 나는 이렇게 춤출 거란다!"
+    },
+    {
+     "dir": "Goes to centre of stage.",
+     "ko": "무대 한가운데로 간다."
+    },
+    {
+     "s": "TIME",
+     "en": "And now let me present to you my twelve beautiful children!",
+     "ko": "자, 이제 내 아름다운 열두 아이를 소개하지!"
+    },
+    {
+     "dir": "Begins to call through megaphone.",
+     "ko": "확성기로 부르기 시작한다."
+    },
+    {
+     "s": "TIME",
+     "en": "What, ho!",
+     "ko": "여봐라!"
+    },
+    {
+     "dir": "An unseen clock strikes twelve. TIME counts the strokes, then summons JANUARY. Bells, horns, whistles and cheering behind the scenes. JANUARY appears.",
+     "ko": "보이지 않는 시계가 열두 번 친다. 시간 할아버지가 종소리를 세고 나서 1월을 부른다. 무대 뒤에서 종, 나팔, 호루라기, 환호 소리. 1월 등장."
+    },
+    {
+     "s": "JANUARY",
+     "en": "When the old year dies at midnight's chime\nBehold, I appear!\nThe eldest and youngest child of Time,\nThe Happy New Year!",
+     "ko": "한밤중 종소리에 묵은해가 지면\n보세요, 내가 나타나요!\n시간 할아버지의 맏이이자 막내,\n행복한 새해랍니다!"
+    },
+    {
+     "s": "JANUARY",
+     "en": "Two faces I wear, like the Roman god\nAt the temple door,\nSurveying the path by pilgrims trod,\nAnd the path before.",
+     "ko": "나는 얼굴이 둘이에요, 로마의 신처럼요.\n신전 문 앞에 서서\n나그네들이 걸어온 길도 보고\n앞으로 갈 길도 보지요."
+    },
+    {
+     "s": "JANUARY",
+     "en": "Backward looking, and looking ahead,\nLike that god in Rome;\nWe read the roads we have yet to tread\nBy the roads we've come.",
+     "ko": "로마의 그 신처럼\n뒤도 보고 앞도 보면서\n우리가 걸어온 길을 보고\n앞으로 갈 길을 알아내요."
+    },
+    {
+     "s": "JANUARY",
+     "en": "Then, Janus-wise, with our double view,\nLet us bear in mind\nTo bring no faults to the year that's new\nFrom the years behind;",
+     "ko": "그러니 야누스처럼 두 눈으로 보며\n꼭 기억해요.\n지난해의 잘못은\n새해로 가져오지 말기로요."
+    },
+    {
+     "s": "JANUARY",
+     "en": "Only good counsels by which we live,\nGood thoughts and good cheer,\nFor that is the way to get and give\nA Happy New Year!",
+     "ko": "우리를 살게 하는 좋은 가르침,\n좋은 생각과 즐거운 마음만 가져와요.\n그래야 주고받을 수 있으니까요.\n행복한 새해를요!"
+    },
+    {
+     "dir": "Exit JANUARY. Enter FEBRUARY.",
+     "ko": "1월 퇴장. 2월 등장."
+    },
+    {
+     "s": "FEBRUARY",
+     "en": "Behold the shortest month in all the year—\nAnd yet I hold my head as high\nAs January or July,\nSince Washington by birth belongs to me,\nAnd Lincoln. Greater glory could there be?\nI'm sure you'll all applaud and cry Hear, hear!",
+     "ko": "일 년 중 가장 짧은 달을 보세요.\n그래도 나는 고개를 꼿꼿이 들어요.\n1월이나 7월 못지않게요.\n워싱턴이 내 달에 태어났고\n링컨도 그래요. 이보다 더 큰 영광이 있을까요?\n모두 손뼉 치며 '옳소, 옳소!' 하실 거예요!"
+    },
+    {
+     "dir": "Pauses for this to be done.",
+     "ko": "관객이 손뼉을 칠 때까지 기다린다."
+    },
+    {
+     "s": "FEBRUARY",
+     "en": "Also I proudly claim for mine\nThat favourite Saint Valentine,\nUpon whose day birds pair and build their nest,\nLads rhyme about the maidens they love best,\nAnd maids dream of the lads they hold most dear.",
+     "ko": "또 내가 자랑하는 분이 있어요.\n모두가 좋아하는 성 발렌타인!\n그날엔 새들이 짝을 지어 둥지를 틀고\n소년들은 좋아하는 소녀에게 시를 짓고\n소녀들은 아끼는 소년을 꿈꾸지요."
+    },
+    {
+     "s": "FEBRUARY",
+     "en": "And then, each fourth time I come round\nI have to give a mighty bound,\nLike this! As if at leap-frog did I play.\nThus to my twenty-eight an extra day\nI add, to keep the almanac in gear!",
+     "ko": "그리고 네 번째로 돌아올 때마다\n나는 힘껏 껑충 뛰어야 해요.\n이렇게요! 개구리 뜀뛰기 놀이처럼요.\n그렇게 스물여덟 날에 하루를 더해서\n달력이 잘 맞게 해 준답니다!"
+    },
+    {
+     "dir": "Exit FEBRUARY. MARCH enters roaring.",
+     "ko": "2월 퇴장. 3월이 으르렁거리며 등장."
+    },
+    {
+     "s": "MARCH",
+     "en": "Wrapped in clouds and a flurry of snow,\nLike a roaring lion March comes in;\nAll a boisterous, blustering blow!\nI rattle windows, and doors I slam;\nAnd people's hats, to their great chagrin,\nI snatch and send on a whirling spin;\nThen, hiding in chimneys, laugh Ho, ho!\nOh, what a practical joker I am!",
+     "ko": "구름과 휘날리는 눈에 싸여\n으르렁대는 사자처럼 3월이 와요.\n쌩쌩 휘휘, 요란한 바람!\n창문을 덜컹이고 문을 쾅 닫고,\n사람들 모자를 휙 낚아채\n빙글빙글 날려 보내면 다들 속상해하죠.\n그러고는 굴뚝에 숨어 호호 웃어요!\n난 정말 못 말리는 장난꾸러기예요!"
+    },
+    {
+     "s": "MARCH",
+     "en": "Or, rocking the tree-tops to and fro,\nI climb aloft like a harlequin\nTo play my pranks on the world below.\nStout timbers creak when ice-flows jam\nFrom sea to harbour where ships come in;\nAnd flood and freshet their foam-wreaths throw,\nAnd mill-wheels turn with furious din\nAs the mill-stream rushes over the dam!",
+     "ko": "나무 꼭대기를 이리저리 흔들며\n어릿광대처럼 높이 올라가\n아래 세상에 장난을 쳐요.\n배가 들어오는 항구에 얼음덩이가 꽉 끼면\n튼튼한 나무 기둥이 삐걱대고,\n불어난 물은 하얀 거품을 뿜고,\n둑 위로 냇물이 콸콸 넘치면\n물레방아가 요란하게 돌아가요!"
+    },
+    {
+     "s": "MARCH",
+     "en": "\"O wintry March, will it never go!\"\nYou cry, \"and suffer sweet spring to win,\nWith fields for ploughing and seed to sow?\"\nThen how I laugh, for 'tis all a sham,\nMy blustering roar and lion's skin ...\nMy practical joke, to take you in!\nFor, see! I'm the mildest month you know,\nAs I tiptoe off like a gentle lamb!",
+     "ko": "\"아, 겨울 같은 3월아, 언제 가니?\n밭 갈고 씨 뿌리는 따뜻한 봄이\n이기게 좀 해 주렴!\" 하고 여러분이 외치면\n나는 깔깔 웃어요. 다 가짜거든요.\n요란한 으르렁 소리도, 사자 가죽도…\n여러분을 속이려는 장난이었어요!\n보세요! 나는 가장 순한 달이에요.\n얌전한 어린 양처럼 살금살금 나가잖아요!"
+    },
+    {
+     "dir": "Exit MARCH. Enter APRIL.",
+     "ko": "3월 퇴장. 4월 등장."
+    },
+    {
+     "s": "APRIL",
+     "en": "Ha, ha! Ha, ha! Ha, ha, ha, ha! Oh, dear, Oh, dear, Oh, dear!\nI am the saddest and the gladdest month of all the year!\nI cry and cry and cry until my tears make little pools\nBecause upon my way I meet so many April Fools!\nAnd then I laugh and laugh until my sunshine dries my tears,\nBecause though foolish April Fools those April Fools are dears!",
+     "ko": "하하! 하하! 하하하하! 아이고, 아이고, 아이고!\n나는 일 년 중 가장 슬프고 가장 기쁜 달이에요!\n울고 울고 또 울어서 눈물이 작은 웅덩이가 돼요.\n가는 길마다 만우절 바보를 잔뜩 만나거든요!\n그러다 웃고 또 웃어서 햇살이 눈물을 말려요.\n어리석은 만우절 바보들이지만 정말 귀엽거든요!"
+    },
+    {
+     "s": "APRIL",
+     "en": "For some are foolish flowers that get out of bed too soon,\nMistaking April's laughter for the call of May or June;\nAnd some are foolish children who get out of bed too late,\nAnd go to school with tousled hair and most unseemly gait;\nAnd some are foolish grown-ups. But, in strictest confidence,\nI think.... Don't you? 'tis time that these should have some common-sense!\nHa ha, ha ha, ha ha, ha ha! Oh, dear, Oh, dear, Oh, dear!\nI am the saddest and the gladdest month of all the year!",
+     "ko": "어떤 바보는 너무 일찍 일어난 꽃이에요.\n4월의 웃음을 5월이나 6월이 부르는 줄 알았대요.\n어떤 바보는 너무 늦게 일어난 아이예요.\n머리는 부스스, 허둥지둥 학교에 가지요.\n어떤 바보는 어른이에요. 그런데 이건 비밀인데요,\n제 생각엔… 여러분도 그렇죠? 어른들은 이제 철 좀 들어야 해요!\n하하, 하하, 하하, 하하! 아이고, 아이고, 아이고!\n나는 일 년 중 가장 슬프고 가장 기쁜 달이에요!"
+    },
+    {
+     "dir": "Exit APRIL. Enter MAY.",
+     "ko": "4월 퇴장. 5월 등장."
+    },
+    {
+     "s": "MAY",
+     "en": "Oh, I'm the merry month of May,\nThe time of white and tender green\nThat nature makes a gala day!",
+     "ko": "나는 즐거운 5월이에요.\n하얀 꽃과 연둣빛 새싹의 계절,\n자연이 잔치를 여는 날이죠!"
+    },
+    {
+     "s": "MAY",
+     "en": "Of May-crowned queens I am the queen,\nThe happy, singing heart of spring—\nA maiden turning seventeen.",
+     "ko": "오월 꽃관을 쓴 여왕들 가운데 나는 여왕,\n노래하는 봄의 행복한 마음,\n열일곱 살이 되는 아가씨예요."
+    },
+    {
+     "s": "MAY",
+     "en": "The fairies weave a magic ring\nAbout my footsteps where I roam:\nI have not learned that nettles sting.",
+     "ko": "내가 거니는 발자국 둘레에\n요정들이 마법의 고리를 엮어요.\n쐐기풀이 따갑다는 것도 아직 몰라요."
+    },
+    {
+     "s": "MAY",
+     "en": "Where flowers bloom and linnets sing\nWithin the heart, is aye my home,\nThe shrine of May, the soul of spring!",
+     "ko": "마음속에 꽃이 피고 방울새가 노래하는 곳,\n그곳이 언제나 내 집이에요.\n5월의 성전, 봄의 영혼이랍니다!"
+    },
+    {
+     "dir": "Exit MAY. Enter JUNE.",
+     "ko": "5월 퇴장. 6월 등장."
+    },
+    {
+     "s": "JUNE",
+     "en": "See! The Heavens beam more brightly.\nDays are strewn\nFlowerful, like gardens sightly ...\nI am June!",
+     "ko": "보세요! 하늘이 더 환히 빛나요.\n날마다\n예쁜 꽃밭처럼 꽃이 가득…\n나는 6월이에요!"
+    },
+    {
+     "s": "JUNE",
+     "en": "Hark! The bird-note sounds more tender.\nSweetest rune\nTo my praises poets render ...\nI am June!",
+     "ko": "들어 봐요! 새소리가 더 다정해요.\n시인들은 나를 칭찬하는\n가장 달콤한 노래를 지어요…\n나는 6월이에요!"
+    },
+    {
+     "s": "JUNE",
+     "en": "Speed the parting, hail the comer,\nSun, stars, moon!\nI'm the rose, sweetheart of summer ...\nI am June!",
+     "ko": "떠나는 이는 잘 가라, 오는 이는 어서 와라,\n해님, 별님, 달님!\n나는 장미, 여름의 연인…\n나는 6월이에요!"
+    },
+    {
+     "dir": "Exit JUNE. JULY and AUGUST enter together.",
+     "ko": "6월 퇴장. 7월과 8월이 함께 등장."
+    },
+    {
+     "s": "AUGUST",
+     "en": "AUGUST is my name, and I ...",
+     "ko": "내 이름은 8월이고, 나는…"
+    },
+    {
+     "dir": "JULY interrupts.",
+     "ko": "7월이 말을 가로챈다."
+    },
+    {
+     "s": "JULY",
+     "en": "I speak first. I am JULY.",
+     "ko": "내가 먼저 말할래. 나는 7월이야."
+    },
+    {
+     "s": "BOTH",
+     "en": "Hand in hand we come.",
+     "ko": "우리는 손잡고 와요."
+    },
+    {
+     "s": "AUGUST",
+     "en": "Because!",
+     "ko": "왜냐하면!"
+    },
+    {
+     "s": "JULY",
+     "en": "That's no reason. Nature's laws!",
+     "ko": "그건 이유가 아니야. 자연의 법칙이지!"
+    },
+    {
+     "s": "AUGUST",
+     "en": "Nature's laws? Same thing! Because!",
+     "ko": "자연의 법칙? 그게 그거야! 왜냐하면!"
+    },
+    {
+     "s": "BOTH",
+     "en": "We together on our ways\nScatter summer holidays.",
+     "ko": "우리는 함께 길을 가며\n여름 방학을 뿌려 줘요."
+    },
+    {
+     "s": "JULY",
+     "en": "All the joys that we unfold\nChildren would not change for gold.",
+     "ko": "우리가 펼쳐 주는 즐거움은\n아이들이 금을 준대도 안 바꿔요."
+    },
+    {
+     "s": "AUGUST",
+     "en": "Nor would teachers, I am told!",
+     "ko": "선생님들도 안 바꾼대요!"
+    },
+    {
+     "s": "JULY",
+     "en": "Boating 'mid the lily pads,\nSwimming; fishing for the lads ...",
+     "ko": "수련 잎 사이로 배 타기,\n헤엄치기, 남자아이들은 낚시…"
+    },
+    {
+     "s": "AUGUST",
+     "en": "With a worm upon a hook!",
+     "ko": "낚싯바늘에 지렁이를 끼워서!"
+    },
+    {
+     "s": "JULY",
+     "en": "Or with interesting book ...",
+     "ko": "아니면 재미있는 책을 들고…"
+    },
+    {
+     "dir": "AUGUST interrupts.",
+     "ko": "8월이 말을 가로챈다."
+    },
+    {
+     "s": "AUGUST",
+     "en": "Dozing in some shady nook!",
+     "ko": "그늘진 구석에서 꾸벅꾸벅 졸기!"
+    },
+    {
+     "s": "JULY",
+     "en": "Picking berries by the road;\nRiding on a haycart's load!",
+     "ko": "길가에서 산딸기 따기,\n건초 수레 위에 올라타기!"
+    },
+    {
+     "s": "BOTH",
+     "en": "Oh, the pleasures that we bring ...",
+     "ko": "아, 우리가 가져오는 즐거움이란…"
+    },
+    {
+     "s": "AUGUST",
+     "en": "Sitting idly in a swing,\nJust not doing anything!",
+     "ko": "그네에 가만히 앉아서\n아무것도 안 하기!"
+    },
+    {
+     "s": "BOTH",
+     "en": "But, alas! our song must close.\nSummer passes with the rose!",
+     "ko": "하지만 아쉽게도 노래는 끝나야 해요.\n여름은 장미와 함께 지나가니까요!"
+    },
+    {
+     "dir": "AUGUST starts to go. JULY restrains AUGUST.",
+     "ko": "8월이 가려고 하자 7월이 붙잡는다."
+    },
+    {
+     "s": "JULY",
+     "en": "Wait until July has passed!",
+     "ko": "7월이 다 지날 때까지 기다려!"
+    },
+    {
+     "dir": "AUGUST yawns.",
+     "ko": "8월이 하품한다."
+    },
+    {
+     "s": "AUGUST",
+     "en": "Nothing done from first to last!\nNothing wears one out so fast!",
+     "ko": "처음부터 끝까지 한 일이 하나도 없네!\n아무것도 안 하는 게 제일 피곤해!"
+    },
+    {
+     "dir": "Exeunt JULY and AUGUST. Enter SEPTEMBER.",
+     "ko": "7월과 8월 퇴장. 9월 등장."
+    },
+    {
+     "s": "SEPTEMBER",
+     "en": "It is easy to remember the enchanting month September,\nWith its mellow days, and nights starbright and clear,\nWhen Jack Frost starts to make merry then red leaf and scarlet berry\nAnd the purpling grape proclaim that autumn's here!",
+     "ko": "멋진 9월은 기억하기 쉬워요.\n포근한 낮과 별이 반짝이는 맑은 밤,\n서리 요정 잭 프로스트가 장난을 시작하면\n빨간 잎, 새빨간 열매, 보랏빛 포도가 가을이 왔다고 알려요!"
+    },
+    {
+     "s": "SEPTEMBER",
+     "en": "Maples flame upon the grey side of the mountains, and the wayside\nGolden-rod, gold-hearted asters now adorn:\nLike old friends returned from places far away we greet their faces\nAs we hasten to the husking of the corn.\nThere are dry leaves for the raking, there are bonfires for the making;\nThere are ruddy apples heaped upon the grass;\nAnd in spells of stormy weather, in some attic, barn, together,\nOh, how gaily do we make the moments pass!",
+     "ko": "잿빛 산기슭에 단풍이 불타고, 길가에는\n미역취와 금빛 마음 과꽃이 피어요.\n멀리서 돌아온 옛 친구처럼 꽃들을 반기며\n우리는 옥수수 껍질 벗기러 서둘러 가요.\n갈퀴로 모을 마른 잎도 있고, 피울 모닥불도 있고,\n풀밭엔 빨간 사과가 수북해요.\n비바람 치는 날엔 다락방이나 헛간에 모여\n얼마나 즐겁게 시간을 보내는지 몰라요!"
+    },
+    {
+     "s": "SEPTEMBER",
+     "en": "Then, as misers hoard their treasure, so we count our days of pleasure,\nDays that slip away as thread reels off a spool,\nTill resounding lamentation marks the close of the vacation,\nAs we gather up our books and start for school!",
+     "ko": "구두쇠가 보물을 세듯 우리는 노는 날을 세어요.\n실패에서 실이 풀리듯 술술 빠져나가는 날들을요.\n마침내 방학이 끝나면 다들 '으앙' 하고 울며\n책을 챙겨 학교로 출발한답니다!"
+    },
+    {
+     "dir": "Exit SEPTEMBER. Enter OCTOBER.",
+     "ko": "9월 퇴장. 10월 등장."
+    },
+    {
+     "s": "OCTOBER",
+     "en": "Who says my month is dismal, sober?\nNow that's a libel on October!",
+     "ko": "누가 내 달이 쓸쓸하고 따분하대요?\n그건 10월을 모함하는 말이에요!"
+    },
+    {
+     "s": "OCTOBER",
+     "en": "The winds come tumbling from the hills,\nLike boys at play;\nLike happy girls the mountain rills\nDance on their way.",
+     "ko": "바람이 언덕에서 데굴데굴 굴러 내려와요.\n노는 소년들처럼요.\n산골 시냇물은 신난 소녀들처럼\n춤추며 흘러가요."
+    },
+    {
+     "s": "OCTOBER",
+     "en": "The trees wear coats of golden brown;\nEach breeze that stirs\nFrom chestnut boughs is bringing down\nThe ripened burrs.",
+     "ko": "나무들은 황갈색 외투를 입고,\n산들바람이 불 때마다\n밤나무 가지에서\n잘 익은 밤송이가 떨어져요."
+    },
+    {
+     "s": "OCTOBER",
+     "en": "Then, when abroad the spirits flit,\nUnheard, unseen,\nA night of revels they permit ...\nAll Hallowe'en.",
+     "ko": "그리고 유령들이\n소리 없이, 보이지 않게 날아다니는 밤,\n신나게 놀아도 되는 밤이 있어요…\n바로 핼러윈이에요."
+    },
+    {
+     "s": "OCTOBER",
+     "en": "A merry month indeed, not sober.\nI ought to know, for I'm October!",
+     "ko": "따분하긴커녕 정말 즐거운 달이죠.\n내가 잘 알아요, 내가 10월이니까요!"
+    },
+    {
+     "dir": "Exit OCTOBER. Enter NOVEMBER.",
+     "ko": "10월 퇴장. 11월 등장."
+    },
+    {
+     "s": "NOVEMBER",
+     "en": "November's the month for whole-hearted thanksgiving;\nFor thanks for your being, and thanks for your living;\nFor plenty to-day, and enough for to-morrow;\nFor freedom from sorrow, or hope beyond sorrow.\nAnd if for naught else are you thankful, remember:\nBE THANKFUL YOU STILL ARE ALIVE IN NOVEMBER!",
+     "ko": "11월은 온 마음으로 감사하는 달이에요.\n여러분이 있어서 감사, 살아 있어서 감사,\n오늘 넉넉해서 감사, 내일도 모자라지 않아서 감사,\n슬픔이 없어서, 아니면 슬픔 너머에 희망이 있어서 감사해요.\n다른 것은 몰라도 이것만은 기억하세요.\n11월에도 여전히 살아 있으니 감사하세요!"
+    },
+    {
+     "dir": "Exit NOVEMBER. Enter DECEMBER.",
+     "ko": "11월 퇴장. 12월 등장."
+    },
+    {
+     "s": "DECEMBER",
+     "en": "There are snowdrifts by the wayside, there is writing on the pane,\nWhere Jack Frost has left a message about winter come again;",
+     "ko": "길가엔 눈 더미가 쌓이고, 유리창엔 글씨가 있어요.\n잭 프로스트가 겨울이 다시 왔다고 남긴 쪽지예요."
+    },
+    {
+     "s": "DECEMBER",
+     "en": "There's that tingling in the blood and there are sleigh-bells in the air,\nThere is coasting down the hills, and slipping, sliding, ev'rywhere!\nThere's a stocking by the chimney hung on Christmas eve because\nThere's a chance you'll have a visit from our old friend Santa Claus.\nThere's a bright star in the Heavens that proclaimed a wondrous birth\nWhen the Chosen Child of Children brought His Christmas day to earth;",
+     "ko": "몸이 찌릿찌릿 설레고, 썰매 방울 소리가 울려요.\n언덕에서 썰매 타고, 어디서나 미끄러지고 넘어져요!\n크리스마스이브엔 굴뚝 옆에 양말을 걸어요.\n우리의 오랜 친구 산타클로스가 찾아올지 모르니까요.\n하늘엔 놀라운 탄생을 알린 밝은 별이 있어요.\n아이 중의 아이가 크리스마스를 이 땅에 가져오신 날이지요."
+    },
+    {
+     "s": "DECEMBER",
+     "en": "There are mistletoe and holly in the woods to deck the hall,\nAnd Here's the Christmas spirit wishing Merry Christmas to you all!",
+     "ko": "숲에는 집을 꾸밀 겨우살이와 호랑가시나무가 있어요.\n그리고 크리스마스 마음이 여러분 모두에게 메리 크리스마스를 빌어요!"
+    },
+    {
+     "dir": "Exit DECEMBER. TIME blows a blast.",
+     "ko": "12월 퇴장. 시간 할아버지가 확성기를 '뿌우' 분다."
+    },
+    {
+     "s": "TIME",
+     "en": "What, ho! Stand forth, all ye, my children!",
+     "ko": "여봐라! 내 아이들아, 모두 앞으로 나오너라!"
+    },
+    {
+     "dir": "The MONTHS appear.",
+     "ko": "열두 달이 나타난다."
+    },
+    {
+     "s": "TIME",
+     "en": "These are my children, my children dear.",
+     "ko": "이 아이들이 내 사랑하는 아이들이란다."
+    },
+    {
+     "s": "MONTHS",
+     "en": "Yes, we are the Twelve Months of the Year!",
+     "ko": "네, 우리는 한 해의 열두 달이에요!"
+    },
+    {
+     "s": "TIME",
+     "en": "Every year, for a bite and sup,\nI gobble them up!",
+     "ko": "해마다 한입 꿀꺽 간식 삼아\n이 아이들을 몽땅 삼켜 버리지!"
+    },
+    {
+     "s": "MONTHS",
+     "en": "Gobbles us up!",
+     "ko": "우리를 몽땅 삼켜요!"
+    },
+    {
+     "s": "TIME",
+     "en": "And every year, despite my pain,\nThey bob up again!",
+     "ko": "그런데 해마다 내가 아무리 애써도\n아이들이 다시 쏙 튀어나온단다!"
+    },
+    {
+     "s": "MONTHS",
+     "en": "Bob up again!",
+     "ko": "다시 쏙 튀어나와요!"
+    },
+    {
+     "s": "TIME",
+     "en": "Throughout the world, in every clime;\nAnd so 'twill be, to the END OF TIME!",
+     "ko": "온 세상 어느 땅에서나\n시간이 끝나는 날까지 늘 그럴 거야!"
+    },
+    {
+     "s": "MONTHS",
+     "en": "Throughout the world, in every clime;\nAnd so 'twill be, to the END OF TIME!",
+     "ko": "온 세상 어느 땅에서나\n시간이 끝나는 날까지 늘 그럴 거예요!"
+    },
+    {
+     "dir": "Dance and sing.",
+     "ko": "모두 춤추며 노래한다."
+    },
+    {
+     "s": "MONTHS",
+     "en": "With our play days, jolly days; heydays and holidays!\nMay days and mirth days; gala days and birthdays!\nOlden days; new days; golden days and blue days!\nWork days and school-days; shirk days, April Fool days!\nMondays and Tuesdays; please-to-pay-your-dues days!\nWednesdays and Thursdays; kittens' days and curs' days!\nThursdays and Fridays; up-and-do-or-die days!\nFridays and Saturdays; mad-as-a-hatter days!",
+     "ko": "노는 날, 신나는 날, 한창때와 쉬는 날!\n오월의 날, 웃는 날, 잔칫날과 생일날!\n옛날, 새날, 황금 같은 날과 우울한 날!\n일하는 날, 학교 가는 날, 꾀부리는 날, 만우절!\n월요일과 화요일, 회비 내세요 날!\n수요일과 목요일, 아기 고양이 날과 강아지 날!\n목요일과 금요일, 힘껏 해 보자 날!\n금요일과 토요일, 모자 장수처럼 미친 듯 노는 날!"
+    },
+    {
+     "dir": "They form a ring about TIME and dance round him, repeating the song, while TIME in the centre repeats his dance and song, \"Quick time and slack time,\" etc. CURTAIN.",
+     "ko": "열두 달이 시간 할아버지를 둥글게 둘러싸고 노래를 되풀이하며 춤춘다. 한가운데서 시간 할아버지는 '빠른 시간, 느린 시간…' 노래와 춤을 다시 한다. 막."
+    }
+   ],
+   "notes": [
+    {
+     "en": "What ho!",
+     "ko": "여봐라! / 어이!",
+     "note": "옛날 영어에서 사람을 부르거나 주의를 끌 때 외치던 말이에요. 'hilly ho'는 신나게 덧붙인 소리예요."
+    },
+    {
+     "en": "Time is money",
+     "ko": "시간은 돈이다",
+     "note": "시간을 아껴 쓰라는 유명한 속담이에요. 시간 할아버지는 이 말로 말장난을 하며 '금빛 머리가 잿빛이 된다'고 농담해요."
+    },
+    {
+     "en": "Janus",
+     "ko": "야누스",
+     "note": "얼굴이 앞뒤로 둘인 로마의 문 신이에요. January(1월)라는 이름이 이 신에서 나왔어요. 그래서 1월은 지난해와 새해를 함께 봐요."
+    },
+    {
+     "en": "In like a lion, out like a lamb",
+     "ko": "사자처럼 와서 양처럼 간다",
+     "note": "3월 날씨를 두고 하는 영어 속담이에요. 3월 초에는 바람이 사납지만 끝에는 포근해진다는 뜻이에요."
+    },
+    {
+     "en": "April Fools",
+     "ko": "만우절 바보",
+     "note": "4월 1일 만우절에 장난에 속은 사람을 'April Fool'이라고 불러요."
+    },
+    {
+     "en": "mad as a hatter",
+     "ko": "모자 장수처럼 미쳤다 / 완전히 엉뚱한",
+     "note": "옛날 모자 장수들이 일하다 몸이 상해 이상하게 행동했던 데서 나온 말이에요. 『이상한 나라의 앨리스』의 모자 장수도 여기서 왔어요."
+    }
+   ]
+  }
+ ]
+}

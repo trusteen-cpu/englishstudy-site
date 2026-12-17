@@ -1,0 +1,803 @@
+{
+ "id": "mothergoose",
+ "title": "Mother Goose's Party",
+ "ko": "마더 구스의 파티",
+ "author": "Florence Holbrook (1860–1932)",
+ "book": "Dramatic Reader for Lower Grades (1911)",
+ "source": "pg27764",
+ "genre": "동요극",
+ "level": "초등 저학년",
+ "about": "영국 아이들이 즐겨 부르는 동요 모음 「마더 구스」의 주인공들이 한자리에 모이는 즐거운 극이에요. 마더 구스 할머니가 5월 1일(메이데이)에 정원 파티를 열기로 하고, 아들 잭과 이웃 허버드 할머니와 함께 준비를 해요. 파티 날에는 유명한 영어 동요 속 인물들 — 메리와 어린 양, 리틀 보핍, 잭과 질, 늙은 콜 임금님, 달나라 아저씨 — 이 차례로 나와 자기 노래를 불러요. 영어 동요를 많이 배울 수 있는 극이에요. 원작에서 아이를 때리는 내용이 나오는 노랫말 몇 줄(신발 속 할머니, 톰과 질의 노래)은 이 대본에서 뺐어요.",
+ "staging": "말하는 배역 18명 + 아이들 합창(남자아이·여자아이 나누어). 한 학급이 모두 함께할 수 있고, 배역이 적으면 이름만 불리는 아이들(보이 블루·잭 호너 등)은 합창단이 맡아요. 소품: 찻잔, 빵 바구니, 리본 단 메이폴(긴 막대), 촛대, 강아지 머리띠, 양 인형. 공연 시간 약 20분.",
+ "cast": [
+  {
+   "name": "MOTHER GOOSE",
+   "ko": "마더 구스",
+   "desc": "파티를 여는 다정한 할머니, 동요책의 주인"
+  },
+  {
+   "name": "JACK",
+   "ko": "잭 구스",
+   "desc": "마더 구스의 아들, 촛대를 뛰어넘는 날쌘 아이"
+  },
+  {
+   "name": "MOTHER HUBBARD",
+   "ko": "허버드 할머니",
+   "desc": "빈 찬장으로 유명한 이웃 할머니"
+  },
+  {
+   "name": "DOG",
+   "ko": "강아지",
+   "desc": "허버드 할머니의 춤추는 강아지"
+  },
+  {
+   "name": "A-DILLAR-A-DOLLAR",
+   "ko": "열 시 학생",
+   "desc": "늘 늦게 오는 학생"
+  },
+  {
+   "name": "MARY",
+   "ko": "메리",
+   "desc": "어린 양을 데리고 다니는 소녀"
+  },
+  {
+   "name": "OLD WOMAN IN THE SHOE",
+   "ko": "신발 속 할머니",
+   "desc": "신발 집에 사는, 아이가 아주 많은 할머니"
+  },
+  {
+   "name": "TOMMY TUCKER",
+   "ko": "토미 터커",
+   "desc": "저녁밥을 먹으려고 노래하는 아이, 신발 속 할머니의 아들"
+  },
+  {
+   "name": "JACKY HORNER",
+   "ko": "재키 호너",
+   "desc": "크리스마스 파이를 나눠 주는 아이, 신발 속 할머니의 아들 (대사 없음)"
+  },
+  {
+   "name": "KING COLE",
+   "ko": "콜 임금님",
+   "desc": "바이올린 악사 셋을 거느린 명랑한 임금님"
+  },
+  {
+   "name": "MAN IN THE MOON",
+   "ko": "달나라 아저씨",
+   "desc": "달에서 굴러 내려온 아저씨"
+  },
+  {
+   "name": "JILL",
+   "ko": "질",
+   "desc": "잭과 함께 언덕에 물 길러 가는 소녀"
+  },
+  {
+   "name": "TOM",
+   "ko": "톰",
+   "desc": "피리 부는 사람의 아들"
+  },
+  {
+   "name": "MISTRESS MARY",
+   "ko": "메리 아가씨",
+   "desc": "꽃밭을 가꾸는 '심술쟁이' 메리 아가씨"
+  },
+  {
+   "name": "BO-PEEP",
+   "ko": "리틀 보핍",
+   "desc": "양을 잃어버린 양치기 소녀"
+  },
+  {
+   "name": "MISS MUFFET",
+   "ko": "머핏 아가씨",
+   "desc": "커드와 유청을 좋아하는 소녀"
+  },
+  {
+   "name": "BOY BLUE",
+   "ko": "보이 블루",
+   "desc": "뿔피리 부는 소년 (대사 없음)"
+  },
+  {
+   "name": "NANCY ETTICOAT",
+   "ko": "낸시 에티코트",
+   "desc": "하얀 치마를 입은 소녀 (대사 없음)"
+  },
+  {
+   "name": "BOY IN THE LANE",
+   "ko": "골목길 소년",
+   "desc": "골목길에 사는 소년 (대사 없음)"
+  },
+  {
+   "name": "CHILDREN",
+   "ko": "아이들",
+   "desc": "파티에 온 아이들 모두 (합창)"
+  },
+  {
+   "name": "BOYS",
+   "ko": "남자아이들",
+   "desc": "합창 중 남자아이들"
+  },
+  {
+   "name": "GIRLS",
+   "ko": "여자아이들",
+   "desc": "합창 중 여자아이들"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "Home of Mother Goose",
+   "place_ko": "마더 구스의 집",
+   "summary": "마더 구스가 파티를 열기로 하고, 아들 잭에게 허버드 할머니를 차 마시러 오시라고 모셔 오라는 심부름을 보낸다.",
+   "lines": [
+    {
+     "s": "MOTHER GOOSE",
+     "en": "I really think I must give a party. All my friends have been so good to me and I have been entertained in so many homes! Wherever I go I am sure to see one of my Mother Goose books, and the children all seem to love it so much. Let me see! whom shall I invite? I think I'll ask Old Mother Hubbard to take tea with me and we'll talk about the party together. Jack, Jack!",
+     "ko": "정말이지 파티를 한번 열어야겠어. 친구들이 모두 나한테 잘해 주었고, 나는 여러 집에 초대받아 대접을 받았잖아! 어디를 가든 내 마더 구스 책이 꼭 한 권씩 있고, 아이들은 모두 그 책을 정말 좋아하는 것 같아. 어디 보자! 누구를 초대할까? 허버드 할머니를 차 마시러 오시라고 해서 파티 이야기를 같이 해야겠어. 잭, 잭!"
+    },
+    {
+     "dir": "Jack enters.",
+     "ko": "잭 등장."
+    },
+    {
+     "s": "JACK",
+     "en": "Yes, mother dear, what is it?",
+     "ko": "네, 엄마. 무슨 일이에요?"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Jack Goose, I wish you to run over to Mother Hubbard's house and ask her to take tea with me this afternoon. Now be nimble, Jack,--be quick!",
+     "ko": "잭 구스, 허버드 할머니 댁에 얼른 다녀오렴. 오늘 오후에 나랑 차 한잔 하시자고 말씀드려. 자, 날쌔게, 잭, 빨리!"
+    },
+    {
+     "s": "JACK",
+     "en": "Yes, mother dear. See me jump over the candlestick! Isn't that fine jumping?",
+     "ko": "네, 엄마. 내가 촛대 뛰어넘는 거 보세요! 멋지게 뛰었죠?"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Very fine indeed, Jack. Now do your errand, and hurry home.",
+     "ko": "정말 멋지구나, 잭. 이제 심부름 다녀와서 얼른 돌아오렴."
+    },
+    {
+     "s": "JACK",
+     "en": "Yes, mother, I will. Good-by.",
+     "ko": "네, 엄마, 그럴게요. 다녀오겠습니다."
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Good-by.",
+     "ko": "잘 다녀오렴."
+    }
+   ],
+   "notes": [
+    {
+     "en": "give a party",
+     "ko": "파티를 열다",
+     "note": "party 앞에 give를 써서 '파티를 열다'라는 뜻이 돼요. have a party라고도 해요."
+    },
+    {
+     "en": "take tea with me",
+     "ko": "나랑 차를 마시다",
+     "note": "영국에서는 오후에 차와 과자를 먹는 '티타임'이 있어요. take tea는 '차를 마시다'라는 옛 말투예요."
+    },
+    {
+     "en": "be nimble, Jack",
+     "ko": "날쌔게 굴어라, 잭",
+     "note": "동요 'Jack be nimble, Jack be quick, Jack jump over the candlestick(잭아 날쌔게, 잭아 빨리, 촛대를 뛰어넘어라)'에서 따온 말이에요."
+    },
+    {
+     "en": "do your errand",
+     "ko": "심부름을 하다",
+     "note": "errand는 '심부름'이에요. run an errand(심부름 가다)라고도 해요."
+    },
+    {
+     "en": "Good-by",
+     "ko": "안녕히 계세요",
+     "note": "지금은 Goodbye라고 써요. 옛날 책에서는 Good-by로 썼어요."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "House of Mother Hubbard",
+   "place_ko": "허버드 할머니의 집",
+   "summary": "잭이 허버드 할머니에게 어머니의 초대를 전하고, 할머니가 시장에 간 사이 강아지와 춤추며 집을 지킨다.",
+   "lines": [
+    {
+     "dir": "Jack knocks at the door.",
+     "ko": "잭이 문을 두드린다."
+    },
+    {
+     "s": "JACK",
+     "en": "I wonder if Old Mother Hubbard is at home. Hark! I hear her dog barking. Yes, and I hear her step. Here she is!",
+     "ko": "허버드 할머니가 집에 계실까? 쉿! 강아지 짖는 소리가 들려. 그래, 할머니 발소리도 들려. 오셨다!"
+    },
+    {
+     "dir": "Mother Hubbard opens the door.",
+     "ko": "허버드 할머니가 문을 연다."
+    },
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "Who is this knocking so loud? Oh, it's you, little nimble Jack! Will you come in?",
+     "ko": "누가 이렇게 쾅쾅 두드리나? 어머, 날쌘 꼬마 잭이구나! 들어올래?"
+    },
+    {
+     "s": "JACK",
+     "en": "No, thank you, Mrs. Hubbard. My mother wishes you to come over to our house for tea this afternoon. Will you come?",
+     "ko": "아니에요, 고맙습니다, 허버드 할머니. 우리 엄마가 오늘 오후에 우리 집에 차 드시러 오시래요. 오실 거죠?"
+    },
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "Yes, thank you, Jack, I will. Tell your mother that I'm just going to market to buy my poor doggie a bone.",
+     "ko": "그래, 고맙구나, 잭. 갈게. 엄마한테, 나는 지금 우리 불쌍한 강아지 뼈다귀 사러 시장에 가는 길이라고 전해 주렴."
+    },
+    {
+     "s": "JACK",
+     "en": "O Mother Hubbard! please let me play with your dog. He's such a dear old doggie! Do you remember how he danced a jig the other day?",
+     "ko": "허버드 할머니! 제발 강아지랑 놀게 해 주세요. 정말 귀여운 강아지잖아요! 지난번에 강아지가 지그 춤춘 거 기억나세요?"
+    },
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "Yes, Jack, I do; and I think you danced with him. You are both nimble young things and both like to dance. Well, good-by, now. Have a good time together and I'll bring you something little boys like.",
+     "ko": "그럼, 잭, 기억하지. 너도 같이 췄잖니. 둘 다 날쌘 꼬마들이라 춤추기를 좋아하지. 자, 그럼 다녀올게. 둘이 재미있게 놀고 있으렴. 꼬마들이 좋아하는 걸 사 올게."
+    },
+    {
+     "s": "JACK",
+     "en": "Thank you! Good-by, good-by! Now, doggie, let's dance.\nOld Mother Hubbard, she went to the cupboard,\nTo get the poor doggie a bone;\nBut when she got there, the cupboard was bare,\nAnd so the poor doggie had none.",
+     "ko": "고맙습니다! 안녕히 다녀오세요! 자, 강아지야, 춤추자.\n늙은 허버드 할머니, 찬장으로 갔어요,\n불쌍한 강아지에게 뼈다귀 주려고요.\n그런데 가 보니 찬장이 텅 비었네,\n그래서 불쌍한 강아지는 하나도 못 먹었대요."
+    },
+    {
+     "dir": "The dog barks sadly.",
+     "ko": "강아지가 슬프게 짖는다."
+    },
+    {
+     "s": "DOG",
+     "en": "Bow-wow, bow-wow, bow-wow!",
+     "ko": "멍멍, 멍멍, 멍멍!"
+    },
+    {
+     "s": "JACK",
+     "en": "Oh! you don't like that song! Never mind, old fellow! Mother Hubbard has gone to the butcher's and she'll get you a bone, I'm sure. Wait till she comes back.",
+     "ko": "어! 그 노래가 싫구나! 괜찮아, 친구야! 할머니가 정육점에 가셨으니까 꼭 뼈다귀를 사 오실 거야. 오실 때까지 기다려."
+    },
+    {
+     "dir": "The dog barks gayly.",
+     "ko": "강아지가 신나게 짖는다."
+    },
+    {
+     "s": "DOG",
+     "en": "Bow-wow, bow-wow, bow-wow!",
+     "ko": "멍멍, 멍멍, 멍멍!"
+    },
+    {
+     "s": "JACK",
+     "en": "I thought you would like that. Here she comes now. We've had a lovely dance, Mother Hubbard, and now I must hurry home.",
+     "ko": "그 말은 좋아할 줄 알았어. 아, 할머니 오신다. 허버드 할머니, 우리 신나게 춤췄어요. 이제 저는 얼른 집에 가야 해요."
+    },
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "Thank you for staying and taking good care of my dog. Here are some fresh Banbury buns for you.",
+     "ko": "남아서 우리 강아지 잘 돌봐 줘서 고맙구나. 자, 갓 구운 밴버리 빵이야."
+    },
+    {
+     "s": "JACK",
+     "en": "Oh, thank you, Mother Hubbard. I'm very fond of Banbury buns. Good-by!",
+     "ko": "와, 고맙습니다, 허버드 할머니. 저 밴버리 빵 정말 좋아해요. 안녕히 계세요!"
+    },
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "Good-by, Jack. Tell your mother I'll be over soon.",
+     "ko": "잘 가라, 잭. 엄마한테 곧 간다고 전해 줘."
+    },
+    {
+     "s": "JACK",
+     "en": "Bring your dog with you, and we'll have another dance. Good-by.",
+     "ko": "강아지도 데리고 오세요. 또 같이 춤출래요. 안녕히 계세요."
+    },
+    {
+     "s": "DOG",
+     "en": "Bow-wow! bow-wow! bow-wow!",
+     "ko": "멍멍! 멍멍! 멍멍!"
+    }
+   ],
+   "notes": [
+    {
+     "en": "Hark!",
+     "ko": "쉿, 들어 봐!",
+     "note": "'들어 봐!'라는 옛날 말이에요. 지금은 Listen!이라고 해요."
+    },
+    {
+     "en": "danced a jig",
+     "ko": "지그 춤을 췄다",
+     "note": "jig는 빠르고 경쾌하게 콩콩 뛰는 영국·아일랜드 춤이에요."
+    },
+    {
+     "en": "the cupboard was bare",
+     "ko": "찬장이 텅 비었다",
+     "note": "bare는 '텅 빈, 아무것도 없는'이라는 뜻이에요. 유명한 동요 '늙은 허버드 할머니'의 한 줄이에요."
+    },
+    {
+     "en": "Never mind, old fellow!",
+     "ko": "괜찮아, 친구야!",
+     "note": "Never mind는 '신경 쓰지 마, 괜찮아'예요. old fellow는 친한 친구를 부르는 정다운 말이에요."
+    },
+    {
+     "en": "Banbury buns",
+     "ko": "밴버리 빵",
+     "note": "밴버리는 영국의 작은 도시 이름이에요. 그곳의 건포도 든 둥근 빵이 유명해요."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 3,
+   "place": "Mother Goose and Mother Hubbard at the Tea Table",
+   "place_ko": "찻상 앞의 마더 구스와 허버드 할머니",
+   "summary": "두 할머니가 차를 마시며 누구를 초대할지 의논한다. 모두 부르고 싶은 마더 구스는 5월 1일에 정원 파티를 열기로 한다.",
+   "lines": [
+    {
+     "s": "MOTHER GOOSE",
+     "en": "I am pleased to see you, Mother Hubbard. I hear that your cupboard is no longer bare and empty, and I am very glad you are able to give your poor dog all the bones a good dog should have. Now for our tea. Shall I put two or three lumps in your cup?",
+     "ko": "와 주셔서 반가워요, 허버드 할머니. 이제 찬장이 텅 비지 않았다면서요. 강아지한테 착한 개가 받아야 할 뼈다귀를 넉넉히 줄 수 있게 되어서 정말 기뻐요. 자, 차 드세요. 각설탕 두 개 넣을까요, 세 개 넣을까요?"
+    },
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "Three, please. I like my tea very sweet. And now tell me, Mother Goose, what is the reason you sent for me to-day?",
+     "ko": "세 개요. 나는 차를 아주 달게 마셔요. 그런데 마더 구스, 오늘 나를 왜 부르셨어요?"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Well, I am going to give a party and I wish to ask your advice.",
+     "ko": "실은 파티를 열려고 하는데, 의견을 좀 듣고 싶어서요."
+    },
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "Indeed! Whom do you think of inviting?",
+     "ko": "어머나! 누구누구 초대할 생각이에요?"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "First, the dear Old Woman who lives in the shoe--",
+     "ko": "먼저, 신발 속에 사는 그 다정한 할머니를—"
+    },
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "What! and all her children?",
+     "ko": "뭐라고요! 그 아이들까지 다요?"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "No, only the two eldest. You know the party is for my son Jack, too, and we must have the young people as well as their parents. Old King Cole will come and bring his fiddlers three to play for the young folks who dance.",
+     "ko": "아니요, 맏이 둘만요. 이 파티는 우리 아들 잭을 위한 파티이기도 하니까, 어른들뿐 아니라 아이들도 불러야지요. 콜 임금님도 오셔서, 춤추는 아이들을 위해 바이올린 악사 셋을 데려오실 거예요."
+    },
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "I hope you won't invite Tom the Piper's Son, or My Son John as his mother calls him,--or Humpty-Dumpty. They are not good boys for your son Jack to play with!",
+     "ko": "피리 부는 사람의 아들 톰이나, 엄마가 '우리 아들 존'이라고 부르는 아이나, 험프티 덤프티는 안 불렀으면 좋겠어요. 그 애들은 잭이 같이 놀기에 좋은 아이들이 아니에요!"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "I suppose not; but I like them all, and I dislike to leave out anyone. I don't wish to hurt their feelings.",
+     "ko": "그렇겠지요. 하지만 나는 그 애들이 다 좋고, 누구 하나 빼놓기가 싫어요. 그 애들 마음을 아프게 하고 싶지 않아요."
+    },
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "There are little Bo-Peep and Boy Blue, who are good children, although rather silly; and there are little Miss Muffet and Nancy Etticoat, both very pretty little girls; and there are Jacky Horner and Tommy Tucker and the Man-in-the-Moon and Taffey and Daffey-Down-Dilly and--",
+     "ko": "착하긴 하지만 좀 엉뚱한 리틀 보핍과 보이 블루가 있고, 둘 다 아주 예쁜 꼬마 아가씨인 머핏 아가씨와 낸시 에티코트가 있고, 재키 호너와 토미 터커와 달나라 아저씨와 태피와 대피다운딜리와—"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "I'll have to give a garden party if I invite all those! I can't leave any out, and I think I'll have the party out-of-doors.",
+     "ko": "그 애들을 다 부르려면 정원 파티를 해야겠네요! 아무도 빼놓을 수 없으니, 바깥에서 파티를 열어야겠어요."
+    },
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "That will be fine! I only hope it will be a pleasant day. When will you give it?",
+     "ko": "그거 좋겠네요! 날씨만 좋으면 좋겠어요. 언제 열 거예요?"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Two weeks from to-day, the first of May.",
+     "ko": "오늘부터 두 주 뒤, 5월 1일이요."
+    },
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "That's May Day and a very good day for a party out-of-doors. Well I must go home now. Good-by! If I can help you, please call upon me.",
+     "ko": "메이데이네요. 바깥 파티를 하기에 아주 좋은 날이에요. 자, 이제 집에 가 봐야겠어요. 안녕히 계세요! 도울 일이 있으면 언제든 불러 주세요."
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Thank you, Mother Hubbard! Good-by, and thank you again for coming over.",
+     "ko": "고마워요, 허버드 할머니! 안녕히 가세요. 와 주셔서 다시 한번 고마워요."
+    }
+   ],
+   "notes": [
+    {
+     "en": "two or three lumps",
+     "ko": "각설탕 두 개, 아니면 세 개",
+     "note": "lump는 '덩어리'예요. 여기서는 찻잔에 넣는 각설탕을 말해요."
+    },
+    {
+     "en": "ask your advice",
+     "ko": "의견을 묻다",
+     "note": "advice는 '조언, 충고'예요. 셀 수 없는 말이라 advices라고 하지 않아요."
+    },
+    {
+     "en": "hurt their feelings",
+     "ko": "그 아이들 마음을 아프게 하다",
+     "note": "feelings는 '기분, 마음'이에요. 남의 마음을 상하게 할 때 이렇게 말해요."
+    },
+    {
+     "en": "leave out anyone",
+     "ko": "누구 하나 빼놓다",
+     "note": "leave out은 '빼놓다, 빠뜨리다'라는 뜻이에요."
+    },
+    {
+     "en": "May Day",
+     "ko": "메이데이(5월 1일)",
+     "note": "봄을 맞는 서양의 옛 축제날이에요. 리본 단 메이폴 둘레를 돌며 춤을 춰요."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 4,
+   "place": "At the Party",
+   "place_ko": "파티 자리",
+   "summary": "동요 속 인물들이 하나둘 파티에 와서 자기 노래를 부르고, 메이폴 둘레에서 춤추고 놀이를 하며 맛있는 음식을 나눈 뒤 해 질 녘 작별 인사를 한다.",
+   "lines": [
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "What a lovely day you have for your party, Mother Goose! The sun shines so bright and warm, and the flowers are lovely. Is there anything I can do?",
+     "ko": "마더 구스, 파티 날 날씨가 정말 좋네요! 햇볕이 참 밝고 따뜻하고, 꽃들도 아름다워요. 내가 도울 일은 없어요?"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "No, thank you. I'm glad you came early. Have you seen the tables?",
+     "ko": "없어요, 고마워요. 일찍 와 주셔서 기뻐요. 식탁 보셨어요?"
+    },
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "They are lovely! Where did you get such pretty flowers?",
+     "ko": "정말 예뻐요! 이렇게 예쁜 꽃은 어디서 구했어요?"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "From Mistress Mary, quite contrary. You know she has a garden\nWith cockle shells, and silver bells,\nAnd pretty maids all in a row.",
+     "ko": "심술쟁이 메리 아가씨한테서요. 그 아가씨 꽃밭 아시잖아요.\n조개껍데기랑 은방울이 있고,\n예쁜 아가씨들이 나란히 줄지어 선 꽃밭이요."
+    },
+    {
+     "s": "MOTHER HUBBARD",
+     "en": "I see some one coming.",
+     "ko": "누가 오네요."
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Why, how do you do, A-Dillar-a-Dollar! Are you always in such good time?",
+     "ko": "어머, 안녕, 딜러 달러! 너는 늘 이렇게 제시간에 오니?"
+    },
+    {
+     "s": "A-DILLAR-A-DOLLAR",
+     "en": "I'm afraid not, Mrs. Goose. They call me\nA ten o'clock scholar,\nWhy did you come so soon?\nYou used to come at ten o'clock,\nAnd now you come at noon!",
+     "ko": "아닌 것 같아요, 구스 할머니. 다들 저를 이렇게 불러요.\n열 시에 오는 학생아,\n왜 이렇게 일찍 왔니?\n전에는 열 시에 오더니,\n이제는 열두 시에 오는구나!"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "And here comes Mary with her little lamb. Do you like the lamb better than a Teddy Bear, Mary?",
+     "ko": "저기 메리가 어린 양을 데리고 오는구나. 메리, 곰 인형보다 양이 더 좋니?"
+    },
+    {
+     "s": "MARY",
+     "en": "Yes, indeed, I do. Because the lamb loves me, you know.\nIt followed me to school one day,\nWhich was against the rule;\nIt made the children laugh and play,\nTo see the lamb at school.",
+     "ko": "네, 정말 그래요. 양은 저를 사랑하니까요.\n어느 날 양이 학교까지 따라왔어요,\n그건 규칙에 어긋나는 일이었지요.\n아이들은 웃고 뛰놀았어요,\n학교에 온 양을 보고서요."
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Here comes the Old Woman who lives in a shoe, and her two oldest boys. Dear Mrs. Shoe-woman, I am very glad to see you! How did you leave all of your children?",
+     "ko": "신발 속에 사는 할머니가 맏아들 둘을 데리고 오시네. 신발 할머니, 정말 반가워요! 아이들은 다 잘 있지요?"
+    },
+    {
+     "s": "OLD WOMAN IN THE SHOE",
+     "en": "Oh, dear, Mother Goose! I have so many children I don't know what to do",
+     "ko": "아이고, 마더 구스! 아이들이 너무 많아서 어떻게 해야 할지 모르겠어요!"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Here are all the children coming to the party! Come, children, let us have a dance. All stand around the Maypole as I call your names:\nLittle Miss Muffet and Boy Blue;\nLittle Bo-Peep and Jacky Horner;\nNancy Etticoat and Jack-be-nimble;\nMary and the little Boy who lives in the Lane.\nAll take ribbons and stand around the Maypole. Are you all ready?",
+     "ko": "아이들이 모두 파티에 오고 있어요! 자, 얘들아, 춤을 추자. 내가 이름을 부르면 모두 메이폴 둘레에 서렴.\n머핏 아가씨와 보이 블루,\n리틀 보핍과 재키 호너,\n낸시 에티코트와 날쌘 잭,\n메리와 골목길에 사는 꼬마.\n모두 리본을 잡고 메이폴 둘레에 서렴. 다들 준비됐니?"
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Yes, Mother Goose, we are all ready when the music begins.",
+     "ko": "네, 마더 구스, 음악만 시작되면 다 준비됐어요."
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Old King Cole, will you have your three fiddlers play for the dance?",
+     "ko": "콜 임금님, 악사 셋에게 춤곡을 연주해 달라고 해 주시겠어요?"
+    },
+    {
+     "s": "KING COLE",
+     "en": "With pleasure, dear Mother Goose--and I'll sing:\nHey diddle, diddle! the cat and the fiddle;\nThe cow jumped over the moon;\nThe little dog laughed to see such craft,\nAnd the dish ran away with the spoon.",
+     "ko": "기꺼이 그러지요, 마더 구스. 그리고 내가 노래도 하지요.\n헤이 디들 디들! 고양이와 바이올린,\n암소는 달을 뛰어넘었네.\n강아지는 그 재주를 보고 깔깔 웃었고,\n접시는 숟가락이랑 달아났대요."
+    },
+    {
+     "dir": "The children sing.",
+     "ko": "아이들이 노래한다."
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Old King Cole was a merry old soul;\nAnd a merry old soul was he;\nHe called for his pipe and he called for his bowl,\nAnd he called for his fiddlers three.",
+     "ko": "늙은 콜 임금님은 명랑한 분,\n정말 명랑한 분이셨지.\n파이프를 가져오라, 그릇을 가져오라,\n바이올린 악사 셋을 불러오라 하셨지."
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "These are very good songs, but they will not do for a Maypole dance. Here, Little Tommy Tucker, sing for your supper.",
+     "ko": "참 좋은 노래들이지만, 메이폴 춤에는 안 맞아요. 자, 꼬마 토미 터커, 저녁밥 먹으려면 노래를 불러 보렴."
+    },
+    {
+     "s": "TOMMY TUCKER",
+     "en": "All right, Mother Goose.\nHandy Spandy, Jack-a-dandy,\nLoved plum cake and sugar candy;\nHe bought some at a grocer's shop,\nAnd out he came, hop, hop, hop.",
+     "ko": "좋아요, 마더 구스.\n멋쟁이 핸디 스팬디는\n자두 케이크랑 사탕을 좋아했어요.\n식료품 가게에서 조금 사 가지고\n깡충, 깡충, 깡충 뛰어나왔지요."
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Little Tommy Tucker, sings for his supper;\nWhat shall he eat? White bread and butter;\nHow shall he eat it without any knife?\nHow shall he marry without any wife?",
+     "ko": "꼬마 토미 터커, 저녁밥 먹으려고 노래해요.\n뭘 먹을까? 흰 빵에 버터.\n칼도 없이 어떻게 자를까?\n신부도 없이 어떻게 장가갈까?"
+    },
+    {
+     "dir": "Dance about the Maypole.",
+     "ko": "모두 메이폴 둘레를 돌며 춤춘다."
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Why, who can that man be? He is tumbling down in a very queer way! Who are you?",
+     "ko": "어머, 저 아저씨는 누구지? 아주 이상하게 데굴데굴 굴러 내려오네! 누구세요?"
+    },
+    {
+     "s": "MAN IN THE MOON",
+     "en": "I'm the Man in the Moon,\nCome down too soon\nTo ask the way to Norwich.\nI went by the south,\nAnd burnt my mouth,\nEating cold pease-porridge.\nAre Jack and Jill here?",
+     "ko": "나는 달나라 아저씨,\n너무 일찍 내려왔어요,\n노리치 가는 길을 물으려고요.\n남쪽 길로 갔다가\n입을 데었어요,\n식은 콩죽을 먹다가요.\n잭과 질은 여기 있니?"
+    },
+    {
+     "s": "JACK",
+     "en": "Here I am, Mr. Moon-Man.",
+     "ko": "저 여기 있어요, 달나라 아저씨."
+    },
+    {
+     "s": "JILL",
+     "en": "Oh, dear Mr. Moon-Man, where is your dog and your bundle of sticks?",
+     "ko": "아이, 달나라 아저씨, 아저씨 강아지랑 나뭇가지 다발은 어디 있어요?"
+    },
+    {
+     "s": "JACK",
+     "en": "Tell us what the children play in your country, the Moon!",
+     "ko": "달나라 아이들은 무슨 놀이를 하는지 얘기해 주세요!"
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Please do, Mr. Moon-Man!",
+     "ko": "얘기해 주세요, 달나라 아저씨!"
+    },
+    {
+     "s": "MAN IN THE MOON",
+     "en": "Well, children, I can tell you how they learn to count. They all say--\nOne, two; buckle my shoe;\nThree, four; shut the door;\nFive, six; pick up sticks;\nand then they all pick up sticks and put them on the fire.",
+     "ko": "그래, 얘들아, 거기 아이들이 숫자 세기를 어떻게 배우는지 알려 주마. 모두 이렇게 말한단다.\n하나, 둘, 신발 고리 채우고,\n셋, 넷, 문을 닫고,\n다섯, 여섯, 나뭇가지 주워요.\n그러고는 모두 나뭇가지를 주워서 불에 넣는단다."
+    },
+    {
+     "s": "TOM",
+     "en": "I don't think that is much fun!",
+     "ko": "그건 별로 재미없는 것 같아요!"
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Of course you don't. You don't like sticks.\nTom, Tom, the Piper's Son,\nStole a pig and away he run!\nAnd Tom ran roaring down the street!",
+     "ko": "당연히 너는 그렇겠지. 넌 막대기를 싫어하니까.\n톰, 톰, 피리 부는 사람 아들,\n돼지를 훔쳐서 달아났대요!\n톰은 엉엉 울며 거리를 달려갔대요!"
+    },
+    {
+     "s": "MISTRESS MARY",
+     "en": "Now, children, let us sit in a circle and play games and sing songs. Little Bo-Peep, you may sing your little song first.",
+     "ko": "자, 얘들아, 동그랗게 앉아서 놀이도 하고 노래도 부르자. 리틀 보핍, 네 노래부터 불러 보렴."
+    },
+    {
+     "s": "BO-PEEP",
+     "en": "Little Bo-Peep, she lost her sheep,\nAnd doesn't know where to find them;",
+     "ko": "리틀 보핍, 양들을 잃어버렸어요,\n어디서 찾아야 할지 몰라요."
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Leave them alone and they will come home\nBringing their tails behind them.",
+     "ko": "그냥 두면 집으로 돌아올 거야,\n꼬리를 살랑살랑 흔들며."
+    },
+    {
+     "s": "MISTRESS MARY",
+     "en": "Now Jack and Jill--",
+     "ko": "이번엔 잭과 질—"
+    },
+    {
+     "s": "BOTH",
+     "en": "Shall we go up the hill to get a pail of water?",
+     "ko": "언덕에 올라가서 물 한 통 길어 올까요?"
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Jack and Jill went up the hill\nTo get a pail of water.\nJack fell down and broke his crown,\nAnd Jill came tumbling after.",
+     "ko": "잭과 질이 언덕에 올라갔어요,\n물 한 통 길으러.\n잭이 넘어져 머리를 다쳤고,\n질도 데굴데굴 굴러 따라 내려왔대요."
+    },
+    {
+     "s": "BOYS",
+     "en": "Up Jack got and home did trot\nAs fast as he could caper;\nHe went to bed to mend his head,\nWith vinegar and brown paper.",
+     "ko": "잭은 벌떡 일어나 집으로 달려갔어요,\n있는 힘껏 깡충깡충.\n잠자리에 누워 머리를 고쳤대요,\n식초랑 누런 종이로요."
+    },
+    {
+     "s": "GIRLS",
+     "en": "Jill came in and she did grin,\nTo see his paper plaster;",
+     "ko": "질이 들어와서 히죽 웃었어요,\n잭 머리에 붙인 종이 반창고를 보고서요."
+    },
+    {
+     "s": "MISTRESS MARY",
+     "en": "Now, I'll sing a song and then help Mother Goose with the supper.",
+     "ko": "자, 내가 노래 하나 부르고 나서 마더 구스 할머니 저녁 준비를 도와 드릴게."
+    },
+    {
+     "dir": "Mistress Mary sings.",
+     "ko": "메리 아가씨가 노래한다."
+    },
+    {
+     "s": "MISTRESS MARY",
+     "en": "Sing a song a sixpence,\nPocket full of rye;\nFour-and-twenty blackbirds\nBaked in a pie.\nWhen the pie was opened\nThe birds began to sing,\nWasn't that a dainty dish\nTo set before the king?",
+     "ko": "6펜스 노래를 불러요,\n주머니에는 호밀이 가득.\n검은 새 스물네 마리를\n파이 속에 넣고 구웠대요.\n파이를 열었더니\n새들이 노래를 시작했대요.\n이 얼마나 멋진 요리인가요,\n임금님 앞에 올리기에!"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Now I must have some children to help me.",
+     "ko": "이제 나를 도와줄 아이들이 있어야겠구나."
+    },
+    {
+     "s": "JACK",
+     "en": "I'll take the bean porridge hot and bean porridge cold, mother, and Tommy Tucker can go with me and pass the white bread and butter.",
+     "ko": "제가 뜨거운 콩죽이랑 차가운 콩죽을 나를게요, 엄마. 토미 터커는 저랑 같이 가서 흰 빵이랑 버터를 나눠 주면 돼요."
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "That's my good Jack. Now Tom the Piper's Son may take the roast pig and Mary may pass the Banbury cross buns.",
+     "ko": "우리 착한 잭. 그럼 피리 부는 사람 아들 톰은 돼지 구이를 나르고, 메리는 밴버리 십자 빵을 나눠 주렴."
+    },
+    {
+     "s": "MISS MUFFET",
+     "en": "Dear Mother Goose, may I pass the curds and whey?",
+     "ko": "마더 구스 할머니, 저는 커드와 유청을 나눠 줘도 돼요?"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Yes, my dear child, but be careful not to spill any. Then for the last course Jack Horner will pass the Christmas pie and give every child a big fat plum.",
+     "ko": "그럼, 얘야. 하지만 흘리지 않게 조심하렴. 그리고 마지막으로 잭 호너가 크리스마스 파이를 나눠 주면서 아이들마다 크고 통통한 자두를 하나씩 줄 거란다."
+    },
+    {
+     "dir": "The children sing.",
+     "ko": "아이들이 노래한다."
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Little Jacky Horner\nSitting in a corner\nEating a Christmas pie\nHe put in his thumb\nAnd pulled out a plum\nAnd said--What a great boy am I?",
+     "ko": "꼬마 재키 호너가\n구석에 앉아서\n크리스마스 파이를 먹었어요.\n엄지손가락을 넣어서\n자두 하나를 쏙 꺼내고는\n말했대요. '난 정말 대단한 아이야!'"
+    },
+    {
+     "s": "KING COLE",
+     "en": "Mother Goose, you have given us a beautiful party and we have had a lovely time. We hope you will live to give many more to your friends and the children.",
+     "ko": "마더 구스, 정말 멋진 파티를 열어 주셔서 우리 모두 즐거운 시간을 보냈어요. 오래오래 사셔서 친구들과 아이들에게 이런 파티를 많이 열어 주시길 바라요."
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Yes, Mother Goose, your party was just lovely!",
+     "ko": "맞아요, 마더 구스, 파티가 정말 정말 좋았어요!"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Thank you, dear children.",
+     "ko": "고마워, 얘들아."
+    },
+    {
+     "s": "KING COLE",
+     "en": "Now, little folks, let us sing a good-by song to Mother Goose.",
+     "ko": "자, 꼬마들아, 마더 구스 할머니께 작별 노래를 불러 드리자."
+    },
+    {
+     "dir": "The girls bow to King Cole.",
+     "ko": "여자아이들이 콜 임금님께 절한다."
+    },
+    {
+     "s": "GIRLS",
+     "en": "The king was in the counting room,\nCounting out his money.",
+     "ko": "임금님은 돈 세는 방에서\n돈을 세고 계셨어요."
+    },
+    {
+     "dir": "The boys bow to Mother Goose.",
+     "ko": "남자아이들이 마더 구스에게 절한다."
+    },
+    {
+     "s": "BOYS",
+     "en": "The queen was in the parlor,\nEating bread and honey.",
+     "ko": "왕비님은 응접실에서\n빵에 꿀을 발라 드셨어요."
+    },
+    {
+     "s": "ALL",
+     "en": "The maid was in the garden",
+     "ko": "하녀는 정원에서"
+    },
+    {
+     "dir": "All turn to Mistress Mary.",
+     "ko": "모두 메리 아가씨 쪽을 본다."
+    },
+    {
+     "s": "ALL",
+     "en": "Hanging out the clothes,\nAlong came a blackbird\nAnd nipped off her nose!",
+     "ko": "빨래를 널고 있었는데,\n검은 새가 날아와서\n코를 콕 쪼았대요!"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "And that story means that night is coming and putting the day to sleep.",
+     "ko": "그 이야기는 밤이 와서 낮을 재운다는 뜻이란다."
+    },
+    {
+     "s": "KING COLE",
+     "en": "So it does, and you see the sun is fast going down behind the western hills. Say good-by, children, for it is time to go home.",
+     "ko": "그렇지요. 보세요, 해가 서쪽 언덕 뒤로 빨리 넘어가고 있어요. 얘들아, 작별 인사 하렴. 이제 집에 갈 시간이야."
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Good night, Mother Goose.",
+     "ko": "안녕히 주무세요, 마더 구스."
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Good night, dear children, and don't forget your old Mother Goose.",
+     "ko": "잘 자렴, 얘들아. 늙은 마더 구스를 잊지 말아 다오."
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Forget dear Mother Goose? Never! Good-by, good-by!",
+     "ko": "우리 마더 구스를 잊느냐고요? 절대 안 잊어요! 안녕히 계세요, 안녕히 계세요!"
+    },
+    {
+     "s": "MOTHER GOOSE",
+     "en": "Good-by.",
+     "ko": "잘 가렴."
+    }
+   ],
+   "notes": [
+    {
+     "en": "quite contrary",
+     "ko": "아주 심술궂은",
+     "note": "동요 'Mary, Mary, quite contrary(메리, 메리, 심술쟁이 메리)'에서 온 말이에요. contrary는 '반대로만 하는, 고집 센'이에요."
+    },
+    {
+     "en": "A ten o'clock scholar",
+     "ko": "열 시에 오는 학생",
+     "note": "늦게 학교에 오는 학생을 놀리는 동요예요. 열 시에 오던 아이가 이제는 낮 열두 시(noon)에 온대요!"
+    },
+    {
+     "en": "sing for your supper",
+     "ko": "저녁밥 값으로 노래하다",
+     "note": "토미 터커 동요에서 나온 말이에요. 지금은 '무언가를 얻으려고 대가로 일하다'라는 뜻으로도 써요."
+    },
+    {
+     "en": "buckle my shoe",
+     "ko": "내 신발 고리를 채워요",
+     "note": "'One, two, buckle my shoe'는 숫자를 세며 부르는 동요예요. two-shoe, four-door처럼 소리가 맞아요(라임)."
+    },
+    {
+     "en": "Four-and-twenty blackbirds",
+     "ko": "검은 새 스물네 마리",
+     "note": "four-and-twenty는 twenty-four(24)의 옛날 말투예요. 숫자를 뒤집어서 말했어요."
+    },
+    {
+     "en": "What a great boy am I!",
+     "ko": "난 정말 대단한 아이야!",
+     "note": "재키 호너가 파이에서 자두를 꺼내고 뽐내는 말이에요. 보통은 What a great boy I am!이라고 해요."
+    }
+   ]
+  }
+ ]
+}

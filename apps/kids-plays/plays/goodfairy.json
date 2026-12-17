@@ -1,0 +1,459 @@
+{
+ "id": "goodfairy",
+ "title": "The Good Fairy",
+ "ko": "착한 요정",
+ "author": "Florence Holbrook (1860–1932)",
+ "book": "Dramatic Reader for Lower Grades (1911)",
+ "source": "pg27764",
+ "genre": "판타지",
+ "level": "초등 고학년",
+ "about": "영국 시인 존 밀턴이 1634년에 쓴 가면극 「코머스」를 어린이용으로 쉽게 고친 극이에요. 앨리스 아가씨와 두 오빠가 어두운 숲에서 길을 잃는데, 그 숲에는 나그네에게 마법의 물을 먹여 짐승 머리로 바꿔 버리는 나쁜 마법사 코머스가 살아요. 코머스는 목동으로 변장해 앨리스를 자기 궁전으로 꾀어 가지만, 앨리스는 '착한 마음은 해칠 수 없다'며 끝까지 거절해요. 하늘에서 내려온 착한 요정이 목동 티르시스로 변장해 오빠들을 이끌고, 세번강의 여신 사브리나를 불러 마법을 풀어 줘요. 원작 시의 아름다운 노래 몇 구절도 그대로 들어 있어요.",
+ "staging": "말하는 배역 6명(착한 요정, 코머스, 앨리스 아가씨, 큰오빠, 작은오빠, 사브리나) + 짐승 탈을 쓴 코머스의 무리(대사 없음, 몇 명이든). 짐승 탈, 목동 지팡이, 코머스의 마법 지팡이와 잔, 대리석 의자가 필요해요. 코머스 무리의 춤 장면을 살리면 더 재미있어요. 공연 시간 약 20분.",
+ "cast": [
+  {
+   "name": "GOOD FAIRY",
+   "ko": "착한 요정",
+   "desc": "하늘에서 내려와 앨리스를 지키는 요정, 목동 티르시스로 변장함"
+  },
+  {
+   "name": "COMUS",
+   "ko": "코머스",
+   "desc": "숲속에 사는 나쁜 마법사, 목동으로 변장함"
+  },
+  {
+   "name": "LADY ALICE",
+   "ko": "앨리스 아가씨",
+   "desc": "숲에서 오빠들과 헤어진 착하고 용감한 아가씨"
+  },
+  {
+   "name": "ELDER BROTHER",
+   "ko": "큰오빠",
+   "desc": "침착하고 믿음이 굳은 오빠"
+  },
+  {
+   "name": "SECOND BROTHER",
+   "ko": "작은오빠",
+   "desc": "누이를 걱정하는 오빠"
+  },
+  {
+   "name": "SABRINA",
+   "ko": "사브리나",
+   "desc": "세번강의 여신, 마법을 푸는 힘이 있음"
+  },
+  {
+   "name": "COMUS'S CREW",
+   "ko": "코머스의 무리",
+   "desc": "짐승 머리가 된 사람들 (대사 없음, 춤)"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "In the Wood",
+   "place_ko": "숲속",
+   "summary": "착한 요정이 숲에 내려와 나쁜 마법사 코머스 이야기를 들려준다. 코머스는 혼자 남은 앨리스의 노래를 듣고 목동으로 변장해 앨리스를 꾀어 데려간다.",
+   "lines": [
+    {
+     "s": "GOOD FAIRY",
+     "en": "At last I am in this wood where I must save the Lady Alice from danger. How dark it seems here after the bright light of my skyey home. Surely I shall be glad to return to the courts of fairyland. Yet it is pleasant to be of service to the young and innocent, to those who are good and true. Some there are on earth who do not love the truth, who do not do the things that are honest and kind, and they must be punished. Kind and gentle deeds must be rewarded with our help.\nHere in this dark grove dwells Comus, an evil spirit, who loves not the good. Here he finds the unlucky traveler and takes him to his court. There he offers him food and a pleasant drink. But in the glass is a potion which drives memory from the mind and makes one forget home and friends. Then the unhappy traveler loses his human head and must have the head of some animal or bird. Comus enjoys seeing his victims act like wild and foolish animals or the forest.\nIn this dangerous wood the Lady Alice and her brothers are wandering, and my duty it is to protect them from the evil Comus. Hark! I think I hear the noisy band. Here will I hide and listen.",
+     "ko": "드디어 앨리스 아가씨를 위험에서 구해야 할 이 숲에 왔구나. 환한 하늘나라 집에 있다가 오니 여긴 참 어둡네. 요정 나라 궁전으로 돌아가면 정말 기쁘겠지. 그래도 어리고 순진한 이들, 착하고 참된 이들을 돕는 건 즐거운 일이야. 땅 위에는 진실을 사랑하지 않고, 정직하고 친절한 일을 하지 않는 이들도 있는데, 그런 이들은 벌을 받아야 해. 친절하고 다정한 행동에는 우리가 도움으로 보답해야 하고.\n이 어두운 숲에는 착한 것을 싫어하는 나쁜 정령 코머스가 살아. 코머스는 운 나쁜 나그네를 찾아내 자기 궁전으로 데려가. 거기서 음식과 맛있는 마실 것을 주지. 그런데 그 잔에는 기억을 몰아내서 집도 친구도 잊게 하는 마법의 물약이 들어 있어. 그러면 불쌍한 나그네는 사람 머리를 잃고 짐승이나 새의 머리를 갖게 돼. 코머스는 자기에게 걸려든 사람들이 숲의 사납고 어리석은 짐승처럼 구는 걸 보며 즐거워하지.\n이 위험한 숲에서 앨리스 아가씨와 두 오빠가 헤매고 있어. 나쁜 코머스에게서 그들을 지키는 게 내 할 일이야. 쉿! 시끄러운 무리 소리가 들리는 것 같아. 여기 숨어서 들어 봐야지."
+    },
+    {
+     "dir": "Comus and his crew enter; men and women with animal heads.",
+     "ko": "코머스와 그 무리 등장. 짐승 머리를 한 남자와 여자들이다."
+    },
+    {
+     "s": "COMUS",
+     "en": "Now the sun has gone from the western heavens and the star of night shines over us. This is the hour we love the best. All the serious, wise old people who love the day and its work are weary now and have gone to bed. We who love fun and a merry dance, we wake when the sky is flecked with golden stars. Now the moon calls the fairies from brook and fountain to play their merry games and sing. These are the joys of night in our dark and secret grove. Come, make a merry ring and dance. No care have we nor fear. We will dance and sing until the first ray of light is seen in the east.",
+     "ko": "이제 해는 서쪽 하늘로 넘어가고 밤의 별이 우리 위에서 빛나는구나. 우리가 가장 좋아하는 시간이야. 낮과 일을 좋아하는 진지하고 똑똑한 늙은이들은 이제 지쳐서 모두 잠자리에 들었지. 장난과 신나는 춤을 좋아하는 우리는 하늘에 금빛 별이 총총 뿌려질 때 깨어나. 이제 달님이 시냇물과 샘에서 요정들을 불러내 즐거운 놀이를 하고 노래하게 하지. 이게 우리의 어둡고 비밀스러운 숲에서 누리는 밤의 즐거움이야. 자, 빙 둘러서 춤을 추자. 우리는 걱정도 두려움도 없어. 동쪽에 첫 햇살이 보일 때까지 춤추고 노래하자."
+    },
+    {
+     "dir": "They dance until Comus speaks.",
+     "ko": "코머스가 말할 때까지 모두 춤춘다."
+    },
+    {
+     "s": "COMUS",
+     "en": "Break off! break off! I hear a footstep not our own approaching this place. Run to your places lest you frighten the traveler whoever it may be.",
+     "ko": "멈춰! 멈춰! 우리 것이 아닌 발소리가 이리 다가오는 게 들려. 나그네가 누구든 놀라지 않도록 모두 제자리로 달아나!"
+    },
+    {
+     "dir": "They disappear.",
+     "ko": "무리가 사라진다."
+    },
+    {
+     "s": "COMUS",
+     "en": "I believe some maiden approaches. I will weave my spells and appear to her in the dress of a shepherd and she will not be afraid. Here she comes. I will step aside and learn how she happens to be alone in my grove.",
+     "ko": "어떤 아가씨가 오는 것 같군. 마법을 걸어 목동 옷차림으로 나타나면 아가씨가 무서워하지 않겠지. 저기 온다. 옆으로 비켜서서 어떻게 혼자 내 숲에 오게 되었는지 알아봐야겠다."
+    },
+    {
+     "dir": "Comus hides.",
+     "ko": "코머스가 숨는다."
+    },
+    {
+     "dir": "Lady Alice enters.",
+     "ko": "앨리스 아가씨 등장."
+    },
+    {
+     "s": "LADY ALICE",
+     "en": "I thought I heard the sound of noisy merrymaking,--with music as if many were dancing. Here was the sound, but here I see no one. Alas! I should be sorry to meet rude youths, but where can I go, what can I do, left alone in this dark and gloomy wood? O my brothers, where are you? When they saw me wearied, unable to go farther, they left to find me nourishment and shelter, promising soon to return. Truly they must be lost in this vast forest. O dark night, why have you stolen the way from them and left me alone and helpless? Helpless? No, not helpless, for the good mind has helpers ever present in pure-eyed Faith and white-handed Hope. I will pray to God, who will send me a guardian to guide me to my home. What is that light I see? My brothers seek me and I will sing to them. Perhaps they are not far away and will hear my voice.\nSweet Echo, sweetest nymph, that liv'st unseen\nWithin thy airy shell,\nCanst thou not tell me of a gentle pair\nThat likest thy Narcissus are?\nO if thou have\nHid them in some flowery cave,\nTell me but where,\nSweet Queen of Parley, Daughter of the Sphere!",
+     "ko": "시끌벅적하게 노는 소리가 들린 것 같았는데. 여럿이 춤추는 것 같은 음악 소리도. 소리는 여기서 났는데 아무도 보이지 않네. 아! 버릇없는 젊은이들을 만나면 곤란한데, 이 어둡고 으스스한 숲에 혼자 남아서 어디로 가야 하지, 무엇을 해야 하지? 오빠들, 어디 있어요? 오빠들은 내가 지쳐서 더 걷지 못하는 걸 보고, 먹을 것과 쉴 곳을 찾으러 가면서 곧 돌아오겠다고 했어. 분명히 이 넓은 숲에서 길을 잃었나 봐. 어두운 밤아, 왜 오빠들에게서 길을 빼앗아 나를 혼자 아무 도움도 없이 남겨 두었니? 도움이 없다고? 아니야, 그렇지 않아. 착한 마음에는 맑은 눈의 '믿음'과 하얀 손의 '희망'이라는 도우미가 늘 곁에 있으니까. 하나님께 기도해야지. 나를 집으로 이끌어 줄 지킴이를 보내 주실 거야. 저 불빛은 뭘까? 오빠들이 나를 찾는 거야. 노래를 불러야지. 멀리 있지 않다면 내 목소리를 들을 거야.\n다정한 에코, 가장 다정한 요정아, 보이지 않게 살고 있구나,\n공기로 된 너의 조가비 속에서.\n다정한 두 사람 이야기를 들려줄 수 없겠니?\n네가 사랑한 나르키소스를 꼭 닮은 두 사람을.\n오, 혹시 네가\n꽃 핀 동굴에 그들을 숨겼다면\n어디인지만 알려 다오,\n말의 여왕, 하늘의 딸아!"
+    },
+    {
+     "dir": "Comus speaks to himself.",
+     "ko": "코머스가 혼잣말을 한다."
+    },
+    {
+     "s": "COMUS",
+     "en": "What sweet song is this? Can any mortal sing with such charm and beauty? Such sacred and home-felt delight I never heard till now. I'll speak to her, and she shall be my queen.",
+     "ko": "이 고운 노래는 무엇이지? 사람이 이렇게 매력 있고 아름답게 노래할 수 있단 말인가? 이토록 거룩하고 가슴 깊이 스미는 기쁨은 지금껏 들어 본 적이 없어. 말을 걸어 봐야지. 저 아가씨를 내 왕비로 삼겠어."
+    },
+    {
+     "dir": "Comus comes forward, dressed as a shepherd.",
+     "ko": "코머스가 목동 차림으로 앞에 나선다."
+    },
+    {
+     "s": "COMUS",
+     "en": "Hail, fair goddess! for you must be more than mortal, to sing such sweet and wondrous strain.",
+     "ko": "안녕하십니까, 아름다운 여신님! 그렇게 달콤하고 놀라운 노래를 부르시니 분명히 사람 이상의 분이시겠지요."
+    },
+    {
+     "s": "LADY ALICE",
+     "en": "Nay, gentle shepherd. I sang not as loving my own voice, and praise is lost that falls on unattending ears. Stern necessity compelled my song.",
+     "ko": "아니에요, 친절한 목동님. 제 목소리가 좋아서 부른 게 아니에요. 듣는 이 없는 칭찬은 헛된 거지요. 어쩔 수 없이 노래를 불렀을 뿐이에요."
+    },
+    {
+     "s": "COMUS",
+     "en": "How comes it, Lady, that you are thus alone?",
+     "ko": "아가씨, 어쩌다 이렇게 혼자 계신가요?"
+    },
+    {
+     "s": "LADY ALICE",
+     "en": "My brothers left me upon a grassy turf. Darkness came upon the grove, and I fear they are lost.",
+     "ko": "오빠들이 저를 풀밭에 두고 갔어요. 숲에 어둠이 내려서, 오빠들이 길을 잃었을까 봐 걱정이에요."
+    },
+    {
+     "s": "COMUS",
+     "en": "Were they men full grown or still young?",
+     "ko": "다 큰 어른이었나요, 아직 어린가요?"
+    },
+    {
+     "s": "LADY ALICE",
+     "en": "Young and fair my brothers are.",
+     "ko": "제 오빠들은 젊고 잘생겼어요."
+    },
+    {
+     "s": "COMUS",
+     "en": "Two such I saw, so lovely in their youthful grace I thought I looked upon some fairy scene. If these are the lads you seek, we can easily find them.",
+     "ko": "그런 두 사람을 보았어요. 젊고 고운 모습이 하도 아름다워서 요정 나라 풍경을 보는 줄 알았지요. 아가씨가 찾는 젊은이들이 그들이라면 쉽게 찾을 수 있어요."
+    },
+    {
+     "s": "LADY ALICE",
+     "en": "Gentle villager, quickly tell me the shortest way to them!",
+     "ko": "친절한 마을 분, 오빠들에게 가는 가장 빠른 길을 얼른 알려 주세요!"
+    },
+    {
+     "s": "COMUS",
+     "en": "Due west it lies.",
+     "ko": "바로 서쪽이에요."
+    },
+    {
+     "s": "LADY ALICE",
+     "en": "To find it out, good shepherd, would be too difficult in this darkness to a stranger.",
+     "ko": "친절한 목동님, 이렇게 어두운데 처음 온 사람이 그 길을 찾기는 너무 어려워요."
+    },
+    {
+     "s": "COMUS",
+     "en": "I know every step, fair lady, for I live close by and daily tread the path in caring for my sheep. Gladly will I conduct you and find your brothers if they are still in this grove. Till daybreak you can rest in a cottage near by, where you will be safe until you wish to travel on.",
+     "ko": "아가씨, 저는 이 근처에 살아서 양을 돌보느라 날마다 그 길을 다니니 한 걸음 한 걸음 다 알아요. 기꺼이 모셔다 드리고, 오빠들이 아직 이 숲에 있다면 찾아 드리지요. 날이 샐 때까지 가까운 오두막에서 쉬세요. 다시 길을 떠나실 때까지 거기는 안전할 거예요."
+    },
+    {
+     "s": "LADY ALICE",
+     "en": "Kind shepherd, I take your word, and gladly go to the shelter you mention. Kindness is often found in lowly homes. Lead on, and I will follow.",
+     "ko": "친절한 목동님, 그 말씀을 믿고 말씀하신 쉼터로 기꺼이 갈게요. 친절은 흔히 낮고 작은 집에서 찾을 수 있으니까요. 앞장서 주세요. 따라갈게요."
+    },
+    {
+     "s": "COMUS",
+     "en": "This way, fair lady!",
+     "ko": "이쪽입니다, 아가씨!"
+    }
+   ],
+   "notes": [
+    {
+     "en": "skyey home",
+     "ko": "하늘나라 집",
+     "note": "skyey는 sky에 -ey를 붙인 시 같은 말로 '하늘의'라는 뜻이에요."
+    },
+    {
+     "en": "be of service to",
+     "ko": "~에게 도움이 되다",
+     "note": "service는 '도움, 봉사'예요. be of service는 '도움이 되다'라는 점잖은 말이에요."
+    },
+    {
+     "en": "potion",
+     "ko": "마법의 물약",
+     "note": "마법사나 마녀가 만드는 신기한 물약이에요. love potion(사랑의 묘약)처럼 써요."
+    },
+    {
+     "en": "liv'st / Canst thou",
+     "ko": "사는 / 너는 ~할 수 있니",
+     "note": "옛 시의 말투예요. liv'st는 livest(=live), canst thou는 can you예요. thou는 you의 옛말이에요."
+    },
+    {
+     "en": "Sweet Echo",
+     "ko": "메아리 요정 에코",
+     "note": "그리스 신화에서 에코는 남의 말 끝만 따라 하는 요정이에요. 그래서 '메아리'를 echo라고 해요."
+    },
+    {
+     "en": "Due west",
+     "ko": "바로 서쪽",
+     "note": "due는 방향 앞에서 '정확히, 똑바로'라는 뜻이에요. due north는 '정북쪽'이에요."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "Another Place in the Forest",
+   "place_ko": "숲의 다른 곳",
+   "summary": "누이를 잃은 두 오빠가 걱정하고 있을 때, 목동 티르시스로 변장한 착한 요정이 나타나 코머스의 마법을 깨는 신기한 풀을 보여 준다.",
+   "lines": [
+    {
+     "s": "ELDER BROTHER",
+     "en": "How our steps are stayed by the darkness of the night and of the forest. Would that the moon and stars would pierce the clouds! If only we could see some faint glimmer of a candle in some lowly hut that would guide us on our way.",
+     "ko": "밤과 숲이 너무 어두워서 한 발짝도 나아갈 수가 없구나. 달과 별이 구름을 뚫고 나오면 좋으련만! 우리 갈 길을 비춰 줄 오두막의 희미한 촛불이라도 보이면 좋겠는데."
+    },
+    {
+     "s": "SECOND BROTHER",
+     "en": "Or hear the folded flocks, or sound of village flute or song, or if the cock would crow the watches of the night! Where can our dear sister be now? Does she wander in the deep grove, or against the rugged bark of some broad elm lean her head in fear? Perhaps even while we speak she is the prey of some savage beast!",
+     "ko": "아니면 우리에 갇힌 양 떼 소리나, 마을의 피리 소리나 노랫소리라도 들리면, 아니면 수탉이 밤 시간을 알려 주기라도 하면! 우리 누이는 지금 어디 있을까? 깊은 숲속을 헤매고 있을까, 아니면 커다란 느릅나무의 거친 껍질에 무서워서 머리를 기대고 있을까? 우리가 이렇게 말하는 동안에도 사나운 짐승에게 잡혀 있을지 몰라!"
+    },
+    {
+     "s": "ELDER BROTHER",
+     "en": "Cease, brother, to dream of evils that may not be. No good can come from false alarms. I do not believe my good sister has lost herself in fear. Her faith will keep her calm.",
+     "ko": "얘야, 일어나지도 않을 나쁜 일을 상상하지 마. 괜한 걱정은 아무 도움이 안 돼. 우리 착한 누이가 겁에 질려 정신을 잃었으리라고는 생각하지 않아. 누이의 믿음이 누이를 침착하게 지켜 줄 거야."
+    },
+    {
+     "s": "SECOND BROTHER",
+     "en": "I do not fear the darkness and the fact that she is alone. But I do fear some harm may come to her from rude wanderers in the wood.",
+     "ko": "어둠이나 누이가 혼자라는 건 걱정되지 않아. 하지만 숲을 떠도는 버릇없는 사람들이 누이를 해칠까 봐 정말 걱정돼."
+    },
+    {
+     "s": "ELDER BROTHER",
+     "en": "Yet I believe she is so good and true that evil has no power to harm her. All powers of good surround her and drive evil away. But list! Some faint call sounds on my ear.",
+     "ko": "그래도 나는 누이가 정말 착하고 참되니까 나쁜 것이 누이를 해칠 힘이 없다고 믿어. 모든 착한 힘이 누이를 둘러싸서 나쁜 것을 쫓아낼 거야. 가만, 들어 봐! 희미하게 부르는 소리가 들려."
+    },
+    {
+     "s": "SECOND BROTHER",
+     "en": "Yes, I hear it now. What should it be?",
+     "ko": "응, 이제 나도 들려. 무슨 소리일까?"
+    },
+    {
+     "s": "ELDER BROTHER",
+     "en": "Either some one lost in this wood, like ourselves, or else some roving woodman, or perhaps some robber calling to his fellows!",
+     "ko": "우리처럼 이 숲에서 길을 잃은 사람이거나, 떠돌아다니는 나무꾼이거나, 아니면 도둑이 자기 패거리를 부르는 소리일지도 몰라!"
+    },
+    {
+     "s": "SECOND BROTHER",
+     "en": "God save my sister!",
+     "ko": "하나님, 우리 누이를 지켜 주세요!"
+    },
+    {
+     "s": "ELDER BROTHER",
+     "en": "Who comes here? Speak! Advance no further!",
+     "ko": "거기 누구냐? 말해! 더 다가오지 마!"
+    },
+    {
+     "dir": "The Good Fairy enters, dressed as a shepherd.",
+     "ko": "착한 요정이 목동 차림으로 등장."
+    },
+    {
+     "s": "GOOD FAIRY",
+     "en": "What voice is that? Speak once again.",
+     "ko": "그건 누구 목소리요? 다시 한번 말해 보시오."
+    },
+    {
+     "s": "SECOND BROTHER",
+     "en": "O brother! 'tis my father's shepherd, sure.",
+     "ko": "형! 우리 아버지의 목동이야, 틀림없어."
+    },
+    {
+     "s": "ELDER BROTHER",
+     "en": "Are you Thyrsis? How could you find this dark, secluded spot? Why did you come?",
+     "ko": "티르시스인가? 이 어둡고 외진 곳을 어떻게 찾았지? 왜 왔어?"
+    },
+    {
+     "s": "GOOD FAIRY",
+     "en": "To find out you. But where is your lovely sister? Why is she not with you?",
+     "ko": "도련님들을 찾으러요. 그런데 고운 아가씨는 어디 계세요? 왜 함께 있지 않으세요?"
+    },
+    {
+     "s": "ELDER BROTHER",
+     "en": "Without our fault we lost her as we came.",
+     "ko": "우리 잘못도 아닌데, 오는 길에 누이를 잃어버렸어."
+    },
+    {
+     "s": "GOOD FAIRY",
+     "en": "Alas, then my fears are true!",
+     "ko": "아아, 그렇다면 제 걱정이 맞았군요!"
+    },
+    {
+     "s": "ELDER BROTHER",
+     "en": "What fears, good Thyrsis?",
+     "ko": "무슨 걱정 말이야, 티르시스?"
+    },
+    {
+     "s": "GOOD FAIRY",
+     "en": "I have long known that this wood was held in the power of an evil spirit, and this evening as I sat me down upon a bank I heard most lovely strains as if an angel sang. Listening, I knew it was your sister's voice. I hastened to her and heard her tell Comus of you whom she had lost. To you I came that we may save her from the evil spirit of the wood.",
+     "ko": "저는 이 숲이 나쁜 정령의 손아귀에 있다는 걸 오래전부터 알고 있었어요. 오늘 저녁 둑에 앉아 있는데, 천사가 노래하는 듯한 정말 아름다운 노랫소리가 들렸어요. 귀 기울여 보니 아가씨 목소리였어요. 서둘러 가 보니, 아가씨가 코머스에게 잃어버린 도련님들 이야기를 하고 있더군요. 우리가 함께 숲의 나쁜 정령에게서 아가씨를 구하려고 도련님들께 온 거예요."
+    },
+    {
+     "s": "ELDER BROTHER",
+     "en": "Let us hasten to attack him with our swords.",
+     "ko": "서둘러 가서 칼로 그놈을 무찌르자."
+    },
+    {
+     "s": "GOOD FAIRY",
+     "en": "Alas! Your bravery I praise, but it is vain. The evil charm of Comus can be broken only by a wondrous plant. See, I have it here. With this will we overcome his fairy spells.",
+     "ko": "아아! 용기는 훌륭하지만 소용없어요. 코머스의 나쁜 마법은 신기한 풀 하나로만 깰 수 있어요. 보세요, 여기 제가 가지고 있어요. 이것으로 그의 요술을 이겨 낼 거예요."
+    },
+    {
+     "s": "ELDER BROTHER",
+     "en": "Thyrsis, lead on! And some good angel bear a shield before us!",
+     "ko": "티르시스, 앞장서! 착한 천사가 우리 앞에서 방패를 들어 주기를!"
+    }
+   ],
+   "notes": [
+    {
+     "en": "Would that ...",
+     "ko": "~라면 좋을 텐데",
+     "note": "옛 말투로 바라는 마음을 나타내요. 지금은 I wish ...라고 해요."
+    },
+    {
+     "en": "false alarms",
+     "ko": "괜한 걱정, 헛소동",
+     "note": "실제로는 일어나지 않은 일로 놀라는 것을 말해요. 화재경보가 잘못 울릴 때도 써요."
+    },
+    {
+     "en": "But list!",
+     "ko": "가만, 들어 봐!",
+     "note": "list는 listen의 옛말이에요. 앞에 나온 Hark!와 같은 뜻이에요."
+    },
+    {
+     "en": "'tis",
+     "ko": "그건 ~이야",
+     "note": "it is를 줄인 옛말이에요. 'Tis the season(그런 계절이야) 같은 노래 가사에도 나와요."
+    },
+    {
+     "en": "lead on",
+     "ko": "앞장서라",
+     "note": "on은 '계속 앞으로'라는 느낌이에요. Lead on!은 '어서 앞장서, 따라갈게!'예요."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 3,
+   "place": "The Palace of Comus",
+   "place_ko": "코머스의 궁전",
+   "summary": "코머스가 앨리스에게 마법의 잔을 마시라고 조르지만 앨리스는 끝까지 거절한다. 오빠들이 코머스를 쫓아내고, 착한 요정이 여신 사브리나를 불러 앨리스의 마법을 풀어 준다.",
+   "lines": [
+    {
+     "s": "COMUS",
+     "en": "Drink, Lady, of the wine. You are faint and weary, and this will refresh you. Do not refuse!",
+     "ko": "아가씨, 이 잔을 드세요. 몹시 지치고 힘드실 테니 이걸 마시면 기운이 날 거예요. 사양하지 마세요!"
+    },
+    {
+     "s": "LADY ALICE",
+     "en": "Never will I drink the potion in that glass. You may control the body, but my free mind you can never bind.",
+     "ko": "그 잔에 든 물약은 절대 마시지 않겠어요. 당신은 내 몸은 붙잡아 둘 수 있어도, 내 자유로운 마음은 결코 묶을 수 없어요."
+    },
+    {
+     "s": "COMUS",
+     "en": "Why are you angry, Lady? Here is a place filled with all delight.",
+     "ko": "아가씨, 왜 화를 내세요? 여기는 온갖 즐거움이 가득한 곳인데요."
+    },
+    {
+     "s": "LADY ALICE",
+     "en": "Is this the cottage you told me of, the place of safety where I could rest. None but good men can offer good things. I will never drink what you offer. What monsters are these? I pray Heaven guard me!",
+     "ko": "여기가 당신이 말한 그 오두막인가요, 내가 쉴 수 있다던 안전한 곳이요? 착한 사람만이 좋은 것을 줄 수 있어요. 당신이 주는 건 절대 마시지 않겠어요. 이 괴물들은 다 뭐죠? 하늘이시여, 저를 지켜 주세요!"
+    },
+    {
+     "s": "COMUS",
+     "en": "Dear Lady, stay with me and be my queen. Here may you reign over all my kingdom. See what royal robes are mine, what jewels, what costly tables and shining gold and silver. No sorrow shall you know, but only joy and pleasure.",
+     "ko": "사랑스러운 아가씨, 나와 함께 여기 머물며 내 왕비가 되어 주오. 여기서 내 나라를 모두 다스릴 수 있소. 보시오, 내 임금의 옷과 보석과 값비싼 식탁과 번쩍이는 금은을. 슬픔은 하나도 모르고 오직 기쁨과 즐거움만 누릴 것이오."
+    },
+    {
+     "s": "LADY ALICE",
+     "en": "Cease your words. You cannot move the mind guided by honesty and truth. You cannot frighten me, for well I know goodness is stronger than evil, truth is more powerful than falsehood. The pure heart cannot be harmed.",
+     "ko": "그만하세요. 정직과 진실을 따르는 마음은 흔들 수 없어요. 당신은 나를 겁줄 수도 없어요. 착함이 악함보다 강하고, 진실이 거짓보다 힘이 세다는 걸 나는 잘 알거든요. 깨끗한 마음은 해칠 수 없어요."
+    },
+    {
+     "s": "COMUS",
+     "en": "Cease, cease! all this is foolishness. Be wise and taste. All trouble will be forgotten. Come, I insist!",
+     "ko": "그만, 그만! 다 어리석은 소리요. 현명하게 맛을 보시오. 모든 걱정을 잊게 될 거요. 자, 어서 마셔야 하오!"
+    },
+    {
+     "dir": "The brothers rush in and drive Comus and his crew away. But Lady Alice is entranced and cannot move.",
+     "ko": "오빠들이 뛰어들어 코머스와 그 무리를 쫓아낸다. 하지만 앨리스 아가씨는 마법에 걸려 움직이지 못한다."
+    },
+    {
+     "s": "GOOD FAIRY",
+     "en": "Have you let him escape? You should have seized his wand. Without that he has no power, but now we must have help to release your sister from his wicked power. The goddess of our river Severn, the lovely Sabrina, has power over all the enchantments of Comus. Her will I call.\nSabrina fair,\nListen, where thou art sitting,\nGoddess of the silver lake,\nListen and save.\nCome from your home in the coral caves of the sea and help this lovely maiden in distress.",
+     "ko": "그놈을 놓쳐 버렸어요? 마법 지팡이를 빼앗았어야 했는데. 그게 없으면 아무 힘도 없거든요. 이제 아가씨를 나쁜 마법에서 풀어 내려면 도움이 필요해요. 우리 세번강의 여신, 아름다운 사브리나는 코머스의 모든 마법을 다스리는 힘이 있어요. 사브리나를 불러야겠어요.\n고운 사브리나여,\n어디에 앉아 계시든 들어 주소서,\n은빛 호수의 여신이여,\n들으시고 구해 주소서.\n바닷속 산호 동굴 집에서 나오셔서 곤경에 빠진 이 고운 아가씨를 도와주소서."
+    },
+    {
+     "dir": "Sabrina enters.",
+     "ko": "사브리나 등장."
+    },
+    {
+     "s": "SABRINA",
+     "en": "From off the waters fleet,\nThus I set my printless feet\nO'er the cowslip's velvet head\nThat bends not as I tread;\nGentle swain, at thy request\nI am here!",
+     "ko": "날랜 물결 위에서\n발자국도 남기지 않고 사뿐히 발을 디뎌\n앵초꽃 벨벳 같은 머리 위를 걸어도\n꽃은 고개 숙이지 않아요.\n친절한 젊은이여, 그대의 부탁을 듣고\n내가 왔어요!"
+    },
+    {
+     "s": "GOOD FAIRY",
+     "en": "Dear goddess, we implore your powerful aid to undo the charm wrought by the enchanter on this maiden.",
+     "ko": "여신님, 마법사가 이 아가씨에게 건 마법을 풀어 주시도록 여신님의 큰 도움을 간절히 청합니다."
+    },
+    {
+     "s": "SABRINA",
+     "en": "'Tis my greatest joy to help the pure and good. Gentle Lady, look on me. Thrice upon thy finger tips, thrice upon thy lips, I sprinkle drops from my pure fountain. Then I touch this marble seat and break the spell. All is well. Farewell.",
+     "ko": "착하고 깨끗한 이를 돕는 게 나의 가장 큰 기쁨이에요. 고운 아가씨, 나를 보세요. 손가락 끝에 세 번, 입술에 세 번, 내 맑은 샘물을 뿌려요. 그리고 이 대리석 의자를 짚어 마법을 깨뜨려요. 이제 다 괜찮아요. 안녕히."
+    },
+    {
+     "s": "GOOD FAIRY",
+     "en": "Fair Sabrina, for this aid I pray that all the pretty rills will never cease to flow into your broad river. May your banks ever be fair with groves and meadows sweet, while all men shall praise you for your gentle deeds. Farewell. Now, Lady, let us hasten from this grove. Your parents await their dear children, and we must hasten ere they become alarmed over your delay. Thanks to your pure heart and the aid of the fair Sabrina, you have come safely through the enchanter's wood.",
+     "ko": "고운 사브리나여, 도와주신 보답으로 기도하오니, 예쁜 시냇물들이 끊이지 않고 여신님의 넓은 강으로 흘러들기를. 강둑은 늘 숲과 향긋한 풀밭으로 아름답고, 모든 사람이 여신님의 다정한 일을 기리기를 바랍니다. 안녕히 가세요. 자, 아가씨, 서둘러 이 숲을 떠나요. 부모님이 사랑하는 자녀들을 기다리고 계시니, 늦어서 걱정하시기 전에 서둘러야 해요. 아가씨의 깨끗한 마음과 고운 사브리나의 도움 덕분에, 마법사의 숲을 무사히 빠져나왔어요."
+    }
+   ],
+   "notes": [
+    {
+     "en": "You may control the body, but my free mind you can never bind.",
+     "ko": "몸은 붙잡아도 내 자유로운 마음은 묶을 수 없다",
+     "note": "이 극에서 가장 중요한 말이에요. 착하고 굳은 마음은 나쁜 힘이 꺾을 수 없다는 뜻이에요."
+    },
+    {
+     "en": "I insist!",
+     "ko": "꼭 그래야 해!",
+     "note": "insist는 '고집하다, 우기다'예요. 상대가 싫다는데도 계속 권할 때 써요."
+    },
+    {
+     "en": "in distress",
+     "ko": "곤경에 빠진",
+     "note": "distress는 '큰 어려움, 괴로움'이에요. a damsel in distress(곤경에 빠진 아가씨)라는 말도 있어요."
+    },
+    {
+     "en": "Thrice",
+     "ko": "세 번",
+     "note": "thrice는 three times의 옛말이에요. once(한 번), twice(두 번), thrice(세 번)."
+    },
+    {
+     "en": "ere",
+     "ko": "~하기 전에",
+     "note": "before의 옛말이에요. 시나 옛이야기에 자주 나와요."
+    }
+   ]
+  }
+ ]
+}

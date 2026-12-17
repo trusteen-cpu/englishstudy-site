@@ -1,0 +1,608 @@
+{
+ "id": "alfred",
+ "title": "King Alfred",
+ "ko": "앨프레드 대왕",
+ "author": "Florence Holbrook (1860–1932)",
+ "book": "Dramatic Reader for Lower Grades (1911)",
+ "source": "pg27764",
+ "genre": "역사극",
+ "level": "초등 고학년",
+ "about": "앨프레드 대왕(849~899년)은 영국 역사에서 '대왕(the Great)'이라고 불리는 단 한 사람의 임금이에요. 그 시절 바다 건너 덴마크에서 온 바이킹(데인족)이 영국 땅을 휩쓸어서, 앨프레드는 한때 나라를 잃고 늪지대의 농부 집에 숨어 지냈어요. 이 극에는 어린 앨프레드가 글을 먼저 배워 어머니의 예쁜 책을 상으로 받은 이야기, 숨어 지내던 앨프레드가 생각에 잠겨 농부 아내의 빵을 태워 꾸중을 들은 유명한 '탄 빵' 이야기가 나와요. 앨프레드는 나중에 다시 군대를 모아 이기고, 학교를 세우고 책을 백성의 말로 옮기게 해서 배움을 널리 퍼뜨렸어요. 배우기를 좋아하고, 어려울 때도 백성을 먼저 생각한 임금의 이야기예요.",
+ "staging": "말하는 배역 9명(왕비, 왕자 넷, 오스카 백작, 오둘프, 농부 쿠드레드, 아내 스위다) + 대사 없는 순례자 소년. 왕자 역(애설볼드·애설버트·애설레드)은 2장부터 나오지 않으니 오스카·오둘프·쿠드레드 역과 겹쳐 맡을 수 있어요(최소 6명). 소품: 빨간 표지에 금 걸쇠가 달린 책, 활과 화살, 둥근 귀리 빵, 횃불, 부적 목걸이, 까마귀 깃발. 공연 시간 약 21분.",
+ "cast": [
+  {
+   "name": "QUEEN",
+   "ko": "주디스 왕비",
+   "desc": "왕자들의 어머니, 책과 음악을 사랑함"
+  },
+  {
+   "name": "ETHELBALD",
+   "ko": "애설볼드",
+   "desc": "맏왕자, 사냥과 싸움을 좋아함"
+  },
+  {
+   "name": "ETHELBERT",
+   "ko": "애설버트",
+   "desc": "둘째 왕자"
+  },
+  {
+   "name": "ETHELRED",
+   "ko": "애설레드",
+   "desc": "셋째 왕자, 사냥도 옛이야기도 좋아함"
+  },
+  {
+   "name": "ALFRED",
+   "ko": "앨프레드",
+   "desc": "막내 왕자, 뒷날 앨프레드 대왕"
+  },
+  {
+   "name": "OSCAR",
+   "ko": "오스카 백작",
+   "desc": "앨프레드의 충성스러운 신하"
+  },
+  {
+   "name": "ODULPH",
+   "ko": "오둘프",
+   "desc": "오스카 백작의 아들"
+  },
+  {
+   "name": "CUDRED",
+   "ko": "쿠드레드",
+   "desc": "앨프레드를 숨겨 주는 착한 농부"
+  },
+  {
+   "name": "SWITHA",
+   "ko": "스위다",
+   "desc": "쿠드레드의 아내, 말이 거칠지만 부지런함"
+  },
+  {
+   "name": "PILGRIM BOY",
+   "ko": "순례자 소년",
+   "desc": "빵을 얻으러 온 가난한 소년 (대사 없음)"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "In the Castle",
+   "place_ko": "성 안",
+   "summary": "비 오는 날, 왕비가 아서 왕 이야기가 담긴 아름다운 책을 보여 주며 먼저 글을 읽게 되는 왕자에게 주겠다고 한다. 막내 앨프레드가 책을 빌려 가며 글을 배우겠다고 다짐한다.",
+   "lines": [
+    {
+     "s": "ETHELBALD",
+     "en": "Tell us a story, lady mother.",
+     "ko": "어머님, 이야기 하나 들려주세요."
+    },
+    {
+     "s": "ETHELBERT",
+     "en": "Yes, tell us a story.",
+     "ko": "네, 이야기 해 주세요."
+    },
+    {
+     "s": "ETHELRED",
+     "en": "I wish it would stop raining, so that we might take our hawks for a hunt!",
+     "ko": "비가 그치면 좋겠다. 그럼 매를 데리고 사냥하러 갈 텐데!"
+    },
+    {
+     "s": "QUEEN",
+     "en": "I have something to show you, my princes. Is not this a beautiful book?",
+     "ko": "왕자들아, 보여 줄 것이 있단다. 정말 아름다운 책이지 않니?"
+    },
+    {
+     "s": "ALFRED",
+     "en": "How lovely the red velvet, and see, the clasp is of gold!",
+     "ko": "빨간 벨벳이 참 예뻐요. 보세요, 걸쇠가 금이에요!"
+    },
+    {
+     "s": "ETHELRED",
+     "en": "And there are jewels in the clasp!",
+     "ko": "걸쇠에 보석도 박혀 있어요!"
+    },
+    {
+     "s": "QUEEN",
+     "en": "It is well bound, as so precious a volume should be; but the binding is the least valuable part of the book. Shall we look within?",
+     "ko": "이렇게 귀한 책이니 튼튼하게 묶였지. 하지만 겉표지는 이 책에서 가장 덜 값진 부분이란다. 안을 볼까?"
+    },
+    {
+     "s": "ETHELBALD",
+     "en": "Pray show us, lady mother!",
+     "ko": "어서 보여 주세요, 어머님!"
+    },
+    {
+     "s": "QUEEN",
+     "en": "Observe the forms of mighty warriors, fair ladies, and royal chiefs of the olden times in bright and glowing colors.",
+     "ko": "옛날의 힘센 용사들과 아름다운 귀부인들과 임금님들이 밝고 화려한 빛깔로 그려진 걸 보렴."
+    },
+    {
+     "s": "ETHELBERT",
+     "en": "How brave they look! Who are they? Tell us of them, dear mother.",
+     "ko": "정말 용감해 보여요! 누구예요? 이 사람들 이야기를 해 주세요, 어머님."
+    },
+    {
+     "s": "QUEEN",
+     "en": "These pictures are beautiful and appeal to the eye, but neither they nor the velvet and gold of the binding give the joy which is greatest.",
+     "ko": "이 그림들은 아름답고 눈을 즐겁게 하지. 하지만 그림도, 겉표지의 벨벳과 금도 가장 큰 기쁨을 주지는 못한단다."
+    },
+    {
+     "s": "ALFRED",
+     "en": "What do you mean, dear lady mother?",
+     "ko": "무슨 말씀이세요, 어머님?"
+    },
+    {
+     "s": "QUEEN",
+     "en": "This is a book I greatly enjoy, for it is full of the tales of the mighty King Arthur and his Knights of the Round Table. You will like to hear me read these brave stories when you are tired with your day's work, or on rainy days when you can neither hunt nor ride. Then you know not how to amuse yourselves and time is heavy on your hands, since you can neither read nor play upon the musical instruments that give us so much pleasure.",
+     "ko": "이 책은 내가 아주 좋아하는 책이란다. 힘센 아서 왕과 원탁의 기사들 이야기가 가득하거든. 너희가 하루 일을 마치고 지쳤을 때나, 사냥도 말타기도 못 하는 비 오는 날에, 내가 이 용감한 이야기들을 읽어 주면 좋아할 거야. 그런 날 너희는 무엇을 하고 놀지 몰라 시간을 지루해하지. 우리에게 큰 기쁨을 주는 글도 읽을 줄 모르고 악기도 연주할 줄 모르니까."
+    },
+    {
+     "s": "ETHELRED",
+     "en": "The book is so lovely. Let me take it, lady mother!",
+     "ko": "책이 정말 예뻐요. 제가 가질래요, 어머님!"
+    },
+    {
+     "s": "QUEEN",
+     "en": "I would that the children of my royal husband could read the book.",
+     "ko": "임금님의 아들들이 이 책을 읽을 줄 알면 좋으련만."
+    },
+    {
+     "s": "ETHELBALD",
+     "en": "Our father does not think much of books and music. He likes to hunt and fight, and so do I.",
+     "ko": "아버지는 책이나 음악을 대단하게 여기지 않으세요. 사냥하고 싸우는 걸 좋아하시죠. 저도 그래요."
+    },
+    {
+     "s": "ETHELRED",
+     "en": "And I love to hunt, but I love to hear the stories of great kings and warriors, too.",
+     "ko": "저도 사냥을 좋아해요. 하지만 훌륭한 임금님과 용사들 이야기를 듣는 것도 좋아요."
+    },
+    {
+     "s": "ALFRED",
+     "en": "To which of us wilt thou give the book, lady mother?",
+     "ko": "어머님, 이 책을 우리 중 누구에게 주실 거예요?"
+    },
+    {
+     "s": "QUEEN",
+     "en": "I will bestow it on him who shall first learn how to read it.",
+     "ko": "가장 먼저 이 책을 읽을 줄 알게 되는 아이에게 주겠다."
+    },
+    {
+     "s": "ALFRED",
+     "en": "Will you really, dear mother?",
+     "ko": "정말요, 어머님?"
+    },
+    {
+     "s": "QUEEN",
+     "en": "Yes, upon the faith of a queen, I will. I will not give it to one who cannot read it. Books are meant for the learned and not for the ignorant. The sons of a king should cease to play with toys.",
+     "ko": "그래, 왕비의 이름을 걸고 약속하마. 읽지 못하는 아이에게는 주지 않을 거야. 책은 배운 사람을 위한 것이지, 배우지 않은 사람을 위한 게 아니란다. 임금의 아들들은 이제 장난감은 그만 가지고 놀아야지."
+    },
+    {
+     "s": "ALFRED",
+     "en": "May I take the book a little while?",
+     "ko": "제가 이 책을 잠깐 가져가도 될까요?"
+    },
+    {
+     "s": "QUEEN",
+     "en": "Yes, you may take the precious volume, Alfred, for I know you will not injure it, and I hope you will soon learn how to make its wisdom your own.",
+     "ko": "그래, 이 귀한 책을 가져가렴, 앨프레드. 너는 책을 상하게 하지 않을 테니까. 어서 글을 배워서 이 책의 지혜를 네 것으로 만들기 바란다."
+    },
+    {
+     "s": "ALFRED",
+     "en": "Thank you, lady mother. I shall study the book and learn to read, for I wish to know all about the brave knights of Arthur's court.",
+     "ko": "고맙습니다, 어머님. 이 책으로 공부해서 글을 배울게요. 아서 왕 궁전의 용감한 기사들 이야기를 다 알고 싶거든요."
+    }
+   ],
+   "notes": [
+    {
+     "en": "lady mother",
+     "ko": "어머님",
+     "note": "옛날 왕자들이 왕비인 어머니를 높여 부르던 말이에요."
+    },
+    {
+     "en": "King Arthur and his Knights of the Round Table",
+     "ko": "아서 왕과 원탁의 기사들",
+     "note": "영국의 전설적인 임금과 기사들 이야기예요. 둥근 탁자에 앉아 누구도 윗자리가 없게 했대요."
+    },
+    {
+     "en": "time is heavy on your hands",
+     "ko": "시간이 지루하게 남아돌다",
+     "note": "할 일이 없어서 시간이 무겁게 느껴진다는 뜻이에요."
+    },
+    {
+     "en": "wilt thou",
+     "ko": "당신은 ~하겠어요?",
+     "note": "옛 영어예요. thou는 you, wilt은 will이에요. 극에서 thou, thee, thy(=your)가 자주 나와요."
+    },
+    {
+     "en": "upon the faith of a queen",
+     "ko": "왕비의 이름을 걸고",
+     "note": "'약속을 꼭 지키겠다'고 맹세하는 말이에요."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "Years later, when Alfred is King",
+   "place_ko": "여러 해 뒤, 앨프레드가 임금이 되었을 때",
+   "summary": "데인족에게 져서 숨어야 하는 앨프레드가 충성스러운 오스카와 오둘프를 돌려보내며, 때가 오면 백성을 모아 다시 싸우자고 약속한다.",
+   "lines": [
+    {
+     "s": "ALFRED",
+     "en": "All the others have gone back to their homes. In no other way can ye serve me. Wherefore do ye go about to weep and break my heart?",
+     "ko": "다른 이들은 모두 집으로 돌아갔소. 이제 그대들이 나를 도울 길은 그것뿐이오. 그런데 어찌하여 울면서 내 마음을 아프게 하오?"
+    },
+    {
+     "s": "OSCAR",
+     "en": "We weep, royal Alfred, because thou hast forbidden us to share thy fortunes; as if we were the swarm of summer flies, who follow only while the sun shineth.",
+     "ko": "앨프레드 임금님, 저희가 우는 것은 임금님께서 저희더러 함께 고생하지 못하게 하셨기 때문입니다. 마치 해가 비칠 때만 따라다니는 여름 파리 떼처럼 말입니다."
+    },
+    {
+     "s": "ALFRED",
+     "en": "My valiant Oscar, and you my faithful Odulph, listen to me. I do not despair. The time is not ripe now for further war. Our foes the Danes have conquered us for a time. I trust that the time will come when we shall drive them from our land. But we must do that which seems best for the present and seek to be more successful in the future. We must not sit down and weep; no, this rather shall you do. Go back to your own people and keep me in their memory. When the Dane rules most cruelly, then rise up and cry aloud in the ears of the people, \"Alfred the king yet liveth!\" Then gather the soldiers and I shall come to lead them to victory.",
+     "ko": "용감한 오스카, 그리고 충실한 오둘프, 내 말을 들으시오. 나는 절망하지 않소. 지금은 더 싸울 때가 아니오. 우리 적 데인족이 잠시 우리를 이겼을 뿐이오. 언젠가 그들을 우리 땅에서 몰아낼 때가 오리라 믿소. 하지만 지금은 가장 좋아 보이는 일을 하고, 앞으로 더 잘되도록 힘써야 하오. 주저앉아 울고만 있어서는 안 되오. 그러니 이렇게 하시오. 그대들 백성에게 돌아가 나를 잊지 않게 하시오. 데인족이 가장 모질게 다스릴 때, 일어나서 백성의 귀에 크게 외치시오. '앨프레드 임금님은 아직 살아 계시다!' 그런 다음 군사를 모으면, 내가 가서 그들을 승리로 이끌겠소."
+    },
+    {
+     "s": "OSCAR",
+     "en": "Thou shalt be obeyed, my royal lord. I will return to my men and do as thou hast said. But let my son Odulph stay with thee, if only as thy servant.",
+     "ko": "분부대로 하겠습니다, 임금님. 제 부하들에게 돌아가 말씀하신 대로 하겠습니다. 하지만 제 아들 오둘프는 하인으로라도 임금님 곁에 남게 해 주십시오."
+    },
+    {
+     "s": "ODULPH",
+     "en": "Well will I serve thee, my royal lord. It is not well for the king to fare alone.",
+     "ko": "임금님, 제가 정성껏 모시겠습니다. 임금님께서 홀로 다니시는 건 옳지 않습니다."
+    },
+    {
+     "s": "ALFRED",
+     "en": "I am well content to serve myself, or even to be servant to others, until a happier time shall come. If Odulph desires to serve me, it shall be by bringing good tidings of your success with my people. When the time comes that we may again fight for our country, let him bring me the welcome message. Then we will free our country from the Danish yoke.",
+     "ko": "나는 더 좋은 때가 올 때까지 내 일은 내가 하고, 남의 종노릇을 해도 괜찮소. 오둘프가 나를 돕고 싶다면, 그대들이 백성과 함께 이룬 기쁜 소식을 가져다주는 것으로 도와주오. 다시 나라를 위해 싸울 때가 오면 그 반가운 소식을 가져오게 하시오. 그때 우리는 데인족의 멍에에서 나라를 해방할 것이오."
+    },
+    {
+     "s": "OSCAR",
+     "en": "Farewell, my royal master, since thou wilt have it so.",
+     "ko": "안녕히 계십시오, 임금님. 원하시니 그렇게 하겠습니다."
+    },
+    {
+     "s": "ODULPH",
+     "en": "And may the time soon come when I shall bring the message to thee!",
+     "ko": "그 소식을 가져올 때가 어서 오기를 빕니다!"
+    },
+    {
+     "s": "ALFRED",
+     "en": "Farewell, my loyal friends. All will be well.",
+     "ko": "잘 가시오, 충성스러운 벗들이여. 모든 일이 잘될 것이오."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Wherefore",
+     "ko": "왜",
+     "note": "why의 옛말이에요. 「로미오와 줄리엣」의 'Wherefore art thou Romeo?'도 '왜 당신은 로미오인가요?'라는 뜻이에요."
+    },
+    {
+     "en": "summer flies, who follow only while the sun shineth",
+     "ko": "해 뜰 때만 따라다니는 여름 파리",
+     "note": "좋을 때만 곁에 있고 어려울 때는 떠나는 사람을 빗댄 말이에요. shineth는 shines의 옛말이에요."
+    },
+    {
+     "en": "The time is not ripe",
+     "ko": "아직 때가 아니다",
+     "note": "ripe는 '(과일이) 익은'이에요. 때가 무르익지 않았다는 뜻이에요."
+    },
+    {
+     "en": "Alfred the king yet liveth!",
+     "ko": "앨프레드 임금님은 아직 살아 계시다!",
+     "note": "yet은 '아직', liveth는 lives의 옛말이에요."
+    },
+    {
+     "en": "the Danish yoke",
+     "ko": "데인족의 멍에",
+     "note": "yoke(멍에)는 소 목에 얹는 나무예요. 남의 지배를 받는 괴로움을 뜻해요."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 3,
+   "place": "In the Peasant's Home",
+   "place_ko": "농부의 집",
+   "summary": "떠돌이 차림의 앨프레드가 농부 쿠드레드의 집에 하룻밤 묵기를 청한다. 아내 스위다는 투덜대지만 쿠드레드는 친절하게 대접하고, 앨프레드는 쿠드레드에게만 자기가 임금이라고 밝힌다.",
+   "lines": [
+    {
+     "s": "ALFRED",
+     "en": "Save you, good father! May a Saxon stranger, whom the Danish robbers have made homeless, share a lodging with thy master's cattle for the night?",
+     "ko": "안녕하시오, 어르신! 데인족 도둑들에게 집을 잃은 색슨 나그네가, 오늘 밤 주인댁 소들과 함께 하룻밤 묵어도 되겠소?"
+    },
+    {
+     "s": "CUDRED",
+     "en": "Wilt thou swear to me that thou art not a Dane in disguise?",
+     "ko": "당신이 변장한 데인 놈이 아니라고 맹세하겠소?"
+    },
+    {
+     "s": "ALFRED",
+     "en": "I say to thee, my friend, I am no Dane, but a true Saxon.",
+     "ko": "분명히 말하지요, 나는 데인족이 아니라 참된 색슨 사람이오."
+    },
+    {
+     "s": "CUDRED",
+     "en": "Then thou shalt share the calf's crib to-night. Perchance thou art hungry, too?",
+     "ko": "그럼 오늘 밤은 송아지 여물통 옆에서 같이 자시오. 혹시 배도 고프시오?"
+    },
+    {
+     "s": "ALFRED",
+     "en": "To say truth, father, I have not broken my fast to-day; neither have I had aught to drink save from these marshy streams. I shall be right thankful for some food, even a crust of coarsest rye bread.",
+     "ko": "사실은 어르신, 오늘 아무것도 먹지 못했소. 마실 것도 이 늪의 개울물밖에 없었다오. 거친 호밀빵 한 조각이라도 주시면 정말 고맙겠소."
+    },
+    {
+     "s": "CUDRED",
+     "en": "Rye bread, forsooth! Thou talkest of dainties indeed! Thou wilt get nothing better than flat oaten cakes here.",
+     "ko": "호밀빵이라니, 원 참! 아주 귀한 음식 이야기를 하시는구려! 여기서는 납작한 귀리 빵보다 나은 건 못 얻어먹을 거요."
+    },
+    {
+     "s": "ALFRED",
+     "en": "I have always wished to taste an oaten cake.",
+     "ko": "나는 늘 귀리 빵을 먹어 보고 싶었소."
+    },
+    {
+     "s": "CUDRED",
+     "en": "Follow me, then, and thou shalt have thy desire. Switha, Switha!",
+     "ko": "그럼 따라오시오. 소원대로 먹게 해 주리다. 스위다, 스위다!"
+    },
+    {
+     "s": "SWITHA",
+     "en": "Well, I hear thee!",
+     "ko": "그래, 들려요!"
+    },
+    {
+     "s": "CUDRED",
+     "en": "Switha, I have brought thee home a guest who will be glad to partake of our supper.",
+     "ko": "스위다, 우리 저녁을 같이 먹으면 좋아할 손님을 모시고 왔소."
+    },
+    {
+     "s": "SWITHA",
+     "en": "A guest! And thinkest thou I've naught better to do than broil fish and bake cakes for all the vagabonds who roam the land?",
+     "ko": "손님이라고요! 내가 온 나라를 떠도는 떠돌이들한테 생선 굽고 빵 구워 주는 일 말고는 할 일이 없는 줄 알아요?"
+    },
+    {
+     "s": "CUDRED",
+     "en": "Patience, good Switha. I have not asked thee to cook for a vagabond. This is an honest Saxon whom it will be charity to feed and shelter for the night.",
+     "ko": "참으시오, 스위다. 떠돌이한테 밥해 주라는 게 아니오. 이 사람은 정직한 색슨 사람이니, 하룻밤 먹이고 재워 주는 건 좋은 일이오."
+    },
+    {
+     "s": "SWITHA",
+     "en": "Let me hold the torch and see this Saxon guest. Thou lookest like a guest of fashion, sorry fellow!",
+     "ko": "횃불 좀 들고 이 색슨 손님을 봐야겠네. 퍽이나 멋쟁이 손님처럼 생겼네, 이 꾀죄죄한 양반!"
+    },
+    {
+     "s": "CUDRED",
+     "en": "Cease thy scolding talk, woman! I see by this light that our guest hath not been used to beg for charity from such as thou. Why be so hard of heart and by thy rude taunts make bitter the food he must receive from our hands?",
+     "ko": "그 잔소리 그만두시오! 이 불빛에 보니, 손님은 당신 같은 사람한테 동냥을 비는 데 익숙한 분이 아니오. 왜 그렇게 모질게 굴어서, 우리 손으로 드리는 음식을 못된 말로 쓰게 만드시오?"
+    },
+    {
+     "s": "SWITHA",
+     "en": "I have heard that charity begins at home, and I am sure we are poor enough.",
+     "ko": "자선은 집에서부터라는 말도 있잖아요. 우리도 가난한 건 분명하고요."
+    },
+    {
+     "s": "CUDRED",
+     "en": "Not poor enough to refuse food to the hungry, such as it is. Here is fish, and here an oaten cake which you wish to taste.",
+     "ko": "배고픈 사람한테 음식을 못 줄 만큼 가난하지는 않소. 변변치 않지만 말이오. 여기 생선이 있고, 먹어 보고 싶다던 귀리 빵도 있소."
+    },
+    {
+     "s": "ALFRED",
+     "en": "Thanks for your goodness, kind host. Indeed, I am hungry.",
+     "ko": "친절하게 대해 주셔서 고맙소, 주인장. 정말로 배가 고팠소."
+    },
+    {
+     "s": "SWITHA",
+     "en": "You eat like a hungry wolf.",
+     "ko": "굶주린 늑대처럼 먹는군요."
+    },
+    {
+     "s": "ALFRED",
+     "en": "And now I am hungry no longer. I thank you both for a good supper, and I hope you will never be sorry you have given charity to a stranger. Now, Cudred, I shall be glad to sleep.",
+     "ko": "이제 배가 부르오. 맛있는 저녁을 주셔서 두 분께 고맙소. 낯선 사람을 도와준 일을 결코 후회하지 않으시길 바라오. 자, 쿠드레드, 이제 자고 싶소."
+    },
+    {
+     "s": "CUDRED",
+     "en": "This way, then, to the bed of straw. Now, tell me truly, art thou not some mighty earl in disguise?",
+     "ko": "그럼 이쪽 짚단 잠자리로 오시오. 자, 솔직히 말해 보시오. 당신은 변장한 높은 백작님 아니시오?"
+    },
+    {
+     "s": "ALFRED",
+     "en": "I am Alfred, thy king--I know from thy goodness to me when thou thoughtest me a beggar that thou art a good man, therefore I confide in thee. I know thou wilt not betray thy king.",
+     "ko": "나는 그대의 임금 앨프레드요. 그대가 나를 거지로 여겼을 때도 이렇게 잘해 주었으니 착한 사람인 줄 알겠소. 그래서 그대에게 털어놓는 것이오. 그대는 임금을 배신하지 않으리라 믿소."
+    },
+    {
+     "s": "CUDRED",
+     "en": "Not all the gold of Denmark should tempt me to commit so base a crime, but we must not let Switha know who thou art, my royal master.",
+     "ko": "덴마크의 금을 다 준대도 그런 비열한 짓은 하지 않겠습니다. 하지만 임금님, 스위다에게는 임금님이 누구신지 알리지 않아야 합니다."
+    },
+    {
+     "s": "ALFRED",
+     "en": "I shall be careful. Soon, I hope, my friends will bring me word that my army awaits me, when I shall again try to set my country free.",
+     "ko": "조심하겠소. 머지않아 내 벗들이 내 군대가 나를 기다린다는 소식을 가져오기를 바라오. 그때 다시 나라를 구하러 나서겠소."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Save you",
+     "ko": "안녕하시오",
+     "note": "God save you(하나님이 지켜 주시길)를 줄인 옛 인사예요."
+    },
+    {
+     "en": "broken my fast",
+     "ko": "아침을 먹다",
+     "note": "fast는 '굶기'예요. 굶기를 깨니까 '첫 끼를 먹다'예요. 그래서 아침밥이 breakfast랍니다!"
+    },
+    {
+     "en": "forsooth",
+     "ko": "참말로, 원 세상에",
+     "note": "옛날 말로 '정말로'예요. 여기서는 '호밀빵이라니, 참 별소리 다 듣겠네!' 하는 비꼬는 말투예요."
+    },
+    {
+     "en": "charity begins at home",
+     "ko": "자선은 집에서부터",
+     "note": "남을 돕기 전에 내 가족부터 챙겨야 한다는 영어 속담이에요."
+    },
+    {
+     "en": "in disguise",
+     "ko": "변장한",
+     "note": "disguise는 '변장'이에요. 정체를 숨기려고 다른 사람처럼 꾸민 것을 말해요."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 4,
+   "place": "In the Peasant's Hut",
+   "place_ko": "농부의 오두막",
+   "summary": "빵 굽는 것을 지켜보던 앨프레드가 나라 걱정에 빠져 빵을 태워 스위다에게 혼난다. 앨프레드는 부적을 주고 순례자 소년에게 빵을 나눠 주고, 오둘프가 승리 소식을 가져와 앨프레드가 다시 군대를 이끌러 떠난다.",
+   "lines": [
+    {
+     "s": "ALFRED",
+     "en": "It rains so hard to-day that I cannot hunt, so will mend my bow and make some new arrows. May I sit by your fire, good dame Switha?",
+     "ko": "오늘은 비가 너무 많이 와서 사냥을 못 하겠소. 그러니 활을 고치고 새 화살을 좀 만들어야겠소. 스위다 아주머니, 불가에 앉아도 되겠소?"
+    },
+    {
+     "s": "SWITHA",
+     "en": "Yes, and as I have made a good batch of cakes you might watch them bake.",
+     "ko": "그래요. 마침 빵을 한 판 잘 구워 놨으니, 빵 굽는 것 좀 지켜봐 줘요."
+    },
+    {
+     "s": "ALFRED",
+     "en": "Gladly will I watch them. Show me what I must do.",
+     "ko": "기꺼이 지켜보리다. 어떻게 하면 되는지 알려 주시오."
+    },
+    {
+     "s": "SWITHA",
+     "en": "Turn them often before the fire, thus, so that they will not burn. Now I will go for more wood for the fire.",
+     "ko": "이렇게 불 앞에서 자주 뒤집어요. 타지 않게요. 나는 불 땔 나무를 더 가지러 갈게요."
+    },
+    {
+     "s": "ALFRED",
+     "en": "How long, I wonder, must I remain in hiding. It is very hard to wait. If only I knew how my people were faring. Will the time never come when I can rule over England and unite my people? So many plans have I for their happiness and progress. Schools we must have. The Bible must be translated for the people to read. Roads must be built and the country made safe for all. How long must I sit in Cudred's cottage mending arrows when my heart wishes to help my suffering people!",
+     "ko": "나는 언제까지 숨어 있어야 할까. 기다리는 건 정말 힘들구나. 내 백성이 어떻게 지내는지 알기만 해도 좋으련만. 내가 영국을 다스리며 백성을 하나로 모을 때는 영영 오지 않는 걸까? 백성의 행복과 발전을 위해 세운 계획이 얼마나 많은데. 학교가 있어야 해. 백성이 읽을 수 있게 성경을 우리말로 옮겨야 해. 길을 닦고 온 나라를 누구에게나 안전하게 만들어야 해. 내 마음은 고통받는 백성을 돕고 싶은데, 언제까지 쿠드레드의 오두막에 앉아 화살만 고치고 있어야 할까!"
+    },
+    {
+     "dir": "Switha runs in.",
+     "ko": "스위다가 뛰어 들어온다."
+    },
+    {
+     "s": "SWITHA",
+     "en": "I thought I smelled them burning! Oh, thou lazy, useless fellow! Thou art ready enough to eat the cakes, but too lazy to keep them from burning. No wonder thou hast no home, idle as thou art.",
+     "ko": "빵 타는 냄새가 나는 것 같더라니! 아이고, 이 게으르고 쓸모없는 양반아! 빵 먹을 때는 잘도 먹으면서 타지 않게 지켜보는 건 귀찮다는 거지요. 그렇게 게으르니 집이 없지!"
+    },
+    {
+     "s": "ALFRED",
+     "en": "I pray thee, good dame, forgive me. I was lost in thought of happier days and forgot my duty. Really I am sorry.",
+     "ko": "아주머니, 제발 용서해 주시오. 행복했던 날들을 생각하다가 내 할 일을 잊었소. 정말 미안하오."
+    },
+    {
+     "s": "SWITHA",
+     "en": "Ay, ay, that is always the way with thee. That smooth tongue of thine is better to thee than silver or gold; for it obtains for thee food, lodging, and friends, and softens all the wrath thy faults provoke. However, I shall set by all the burnt cakes for thy portion of the week's bread, I promise thee; and thou shalt have no other till they are all eaten.",
+     "ko": "그래, 그래, 당신은 늘 그런 식이지. 그 번드르르한 말솜씨가 당신한테는 은이나 금보다 낫겠어요. 그걸로 먹을 것도 잠자리도 친구도 얻고, 잘못해서 난 화도 다 풀어 버리니까. 아무튼 탄 빵은 다 따로 두었다가 당신 일주일 치 빵으로 줄 거예요. 정말이에요. 그걸 다 먹을 때까지 다른 건 없어요."
+    },
+    {
+     "s": "ALFRED",
+     "en": "My good mistress, here comes a pilgrim boy to ask thy charity. May I bestow one of these cakes on him?",
+     "ko": "아주머니, 순례자 소년이 동냥하러 오는군요. 이 빵 하나를 저 아이에게 주어도 되겠소?"
+    },
+    {
+     "s": "SWITHA",
+     "en": "Thou mayest do what thou wilt with thine own, man! but do not presume to give away my property to idle fellows like thyself.",
+     "ko": "당신 것은 당신 마음대로 해요! 하지만 내 것을 당신 같은 게으름뱅이들한테 함부로 주지는 마요."
+    },
+    {
+     "s": "ALFRED",
+     "en": "But, mistress, may I not give him that which was to have been my portion for dinner?",
+     "ko": "그럼 아주머니, 내 점심 몫으로 받을 빵을 저 아이에게 주면 안 되겠소?"
+    },
+    {
+     "s": "SWITHA",
+     "en": "No, indeed! I have enough to do with feeding one vagrant without adding all the lazy pilgrims who pass by.",
+     "ko": "안 되고말고요! 떠돌이 하나 먹이는 것도 힘든데, 지나가는 게으른 순례자들까지 다 먹일 수는 없어요."
+    },
+    {
+     "s": "ALFRED",
+     "en": "See, mistress, my amulet! I will give thee this jewel, Switha, if thou wilt permit me to feed this poor pilgrim.",
+     "ko": "보시오, 아주머니, 내 부적이오! 저 불쌍한 순례자를 먹이게 해 주면 이 보석을 드리겠소, 스위다."
+    },
+    {
+     "s": "SWITHA",
+     "en": "Very well, then. Give him thy portion while I go and hide the jewel.",
+     "ko": "좋아요, 그럼. 내가 가서 보석을 숨기는 동안 당신 몫을 그 아이한테 줘요."
+    },
+    {
+     "dir": "Switha goes out as Odulph enters.",
+     "ko": "스위다가 나가고 오둘프가 들어온다."
+    },
+    {
+     "s": "ALFRED",
+     "en": "Welcome, Odulph! Tell me thy tidings. I hunger for good news.",
+     "ko": "어서 오게, 오둘프! 무슨 소식인지 말해 보게. 기쁜 소식이 몹시 듣고 싶네."
+    },
+    {
+     "s": "ODULPH",
+     "en": "My tidings, royal Alfred, are these: Hubba, the Dane, the terror of England, is slain, and his banner of the Raven waves in my father's hall!",
+     "ko": "임금님, 소식은 이렇습니다. 영국을 공포에 떨게 하던 데인족 후바가 죽었고, 그의 까마귀 깃발이 제 아버지의 성 큰방에서 휘날리고 있습니다!"
+    },
+    {
+     "s": "ALFRED",
+     "en": "What? Is thy father's castle in the possession of the Danes?",
+     "ko": "뭐라고? 자네 아버지의 성이 데인족 손에 넘어갔단 말인가?"
+    },
+    {
+     "s": "ODULPH",
+     "en": "Not so, my royal master; but the banner of the Danes, captured by your victorious Saxons, hangs in his hall. We were pent up in the castle by the Danes till our provisions failed. When the last loaf was eaten, and our archers had launched their last arrows, my valiant father led the garrison in an attack upon the foe.",
+     "ko": "그렇지 않습니다, 임금님. 이긴 색슨 군사들이 빼앗은 데인족의 깃발이 아버지의 큰방에 걸려 있다는 말씀입니다. 저희는 먹을 것이 떨어질 때까지 데인족에게 성 안에 갇혀 있었습니다. 마지막 빵 한 덩이까지 먹고 궁수들이 마지막 화살까지 쏘았을 때, 용감한 아버지께서 성의 군사들을 이끌고 적을 공격하셨습니다."
+    },
+    {
+     "s": "ALFRED",
+     "en": "Brave Oscar! And you defeated them!",
+     "ko": "용감한 오스카! 그래서 이겼구나!"
+    },
+    {
+     "s": "ODULPH",
+     "en": "Yes, because of the carelessness of the Danes. They believed they had us in their power, and they never dreamed we would leave the castle walls. Few as we were, we fell upon them and slew their chiefs. The soldiers fled, and left our men victorious. Then my father raised the cry, \"Alfred the king!\" All the country is calling, \"Alfred the king!\"",
+     "ko": "네, 데인족이 방심했기 때문입니다. 그들은 저희를 손아귀에 넣었다고 믿고, 저희가 성벽 밖으로 나오리라고는 꿈에도 생각하지 못했습니다. 저희는 수가 적었지만 그들을 덮쳐 우두머리들을 무찔렀습니다. 적군은 달아났고, 저희 군사가 이겼습니다. 그러자 아버지께서 '앨프레드 임금님!' 하고 외치셨고, 이제 온 나라가 '앨프레드 임금님!' 하고 외치고 있습니다."
+    },
+    {
+     "s": "ALFRED",
+     "en": "The time is ripe. I thank you, Odulph. Your father is a noble man, and I shall know how to show a king's gratitude to you both. Shall we go?",
+     "ko": "때가 무르익었구나. 고맙네, 오둘프. 자네 아버지는 훌륭한 분이야. 자네 부자에게 임금으로서 고마움을 어떻게 갚을지 내가 알고 있네. 이제 갈까?"
+    },
+    {
+     "s": "ODULPH",
+     "en": "Lead on, King Alfred, England is ready. Soon you shall head your army shouting, \"Long live King Alfred!\"",
+     "ko": "앞장서십시오, 앨프레드 임금님. 영국은 준비되었습니다. 곧 임금님께서 군대 앞에 서시면 모두 '앨프레드 임금님 만세!' 하고 외칠 것입니다."
+    }
+   ],
+   "notes": [
+    {
+     "en": "a good batch of cakes",
+     "ko": "한 판 가득 구운 빵",
+     "note": "batch는 '한 번에 만든 양'이에요. 여기서 cake는 케이크가 아니라 납작한 귀리 빵이에요."
+    },
+    {
+     "en": "lost in thought",
+     "ko": "생각에 푹 빠진",
+     "note": "다른 것은 다 잊을 만큼 깊이 생각하고 있다는 뜻이에요."
+    },
+    {
+     "en": "smooth tongue",
+     "ko": "번드르르한 말솜씨",
+     "note": "말을 듣기 좋게 잘해서 남의 마음을 누그러뜨린다는 뜻이에요."
+    },
+    {
+     "en": "tidings",
+     "ko": "소식",
+     "note": "news의 옛말이에요. good tidings는 '기쁜 소식'이에요."
+    },
+    {
+     "en": "Long live King Alfred!",
+     "ko": "앨프레드 임금님 만세!",
+     "note": "Long live ~!는 '~ 오래오래 사시길! 만세!'라는 외침이에요."
+    }
+   ]
+  }
+ ]
+}

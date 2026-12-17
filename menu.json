@@ -72,7 +72,7 @@
       { "name": "인물 · 전기", "url": "" }
     ]},
     { "id": "play", "title": "영어 연극 대본", "ko": "Play Scripts", "icon": "🎭", "color": "#A23B72", "items": [
-      { "name": "어린이 연극", "url": "" },
+      { "name": "어린이 연극", "url": "/apps/kids-plays/", "note": "짧은 어린이 영어 연극" },
       { "name": "짧은 촌극 (Skits)", "url": "" },
       { "name": "명작 동화 각색", "url": "" },
       { "name": "셰익스피어", "url": "/apps/shakespeare/", "note": "명작 10편 · 1시간 공연 대본" }

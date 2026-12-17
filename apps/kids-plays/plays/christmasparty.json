@@ -1,0 +1,1142 @@
+{
+ "id": "christmasparty",
+ "title": "A Christmas Party",
+ "ko": "크리스마스 파티",
+ "author": "Marguerite Merington (1857–1951)",
+ "book": "Festival Plays (1913)",
+ "source": "pg74498",
+ "genre": "명절극",
+ "level": "초등 고학년",
+ "about": "크리스마스이브 밤, 아이 방 벽난로 앞에서 벌어지는 신기한 파티 이야기예요. 엄마가 자장가를 불러 준 뒤 아이 셋(뱁스, 비즈왁스, 딕)이 잠들면, 집안일을 몰래 도와주는 작은 요정 '롭' 셋이 깨어나요. 산타를 기다리다 일어난 아이들이 롭들과 친구가 되어 '옛날 아이들'을 다정하게 부르자, 어린 콜럼버스, 스페인의 어린 왕과 왕비, 장미 소녀, 그림자 없는 소년 페터, 꼬마 나폴레옹, 어린 워싱턴과 링컨이 찾아와요. 마침내 산타클로스가 와서 비눗방울로 '온 세상'을 선물하지요. 원작이 길어서 공연 시간에 맞게 줄였고, 시 대사는 원작 그대로예요.",
+ "staging": "롭 3명, 오늘날 아이 3명, 옛날 아이들(콜럼버스·이사벨·페르디난드·장미 소녀·페터·나폴레옹·조지·패치·에이브), 산타, 엄마·아빠까지 20명 안팎이고, 손님 아이들은 몇 명이 겹쳐 맡아도 돼요. 소품은 작은 침대 셋(또는 이불), 벽난로 그림, 양말, 빗자루 셋, 안락의자, 비눗방울 그릇과 대롱이면 충분해요. 공연 시간은 약 20분이에요.",
+ "cast": [
+  {
+   "name": "FIRST LOB",
+   "ko": "첫째 롭",
+   "desc": "벽난로 곁에 사는 작은 갈색 요정"
+  },
+  {
+   "name": "SECOND LOB",
+   "ko": "둘째 롭",
+   "desc": "잠꾸러기 롭, 잔소리꾼"
+  },
+  {
+   "name": "THIRD LOB",
+   "ko": "셋째 롭",
+   "desc": "귀 밝은 롭"
+  },
+  {
+   "name": "LOBS",
+   "ko": "롭 셋",
+   "desc": "롭 셋이 함께 말함"
+  },
+  {
+   "name": "BABS",
+   "ko": "뱁스",
+   "desc": "본명 에설, 큰딸"
+  },
+  {
+   "name": "BEESWAX",
+   "ko": "비즈왁스",
+   "desc": "본명 재닛, '깔끔쟁이'라는 별명"
+  },
+  {
+   "name": "DICK",
+   "ko": "딕",
+   "desc": "본명 리처드, 남동생"
+  },
+  {
+   "name": "CHILDREN",
+   "ko": "오늘날 아이들",
+   "desc": "뱁스·비즈왁스·딕이 함께 말함"
+  },
+  {
+   "name": "COLUMBUS",
+   "ko": "어린 콜럼버스",
+   "desc": "제노바 직공의 아들, 뱃사람이 꿈"
+  },
+  {
+   "name": "ISABEL",
+   "ko": "이사벨",
+   "desc": "어린 스페인 공주(뒷날의 여왕)"
+  },
+  {
+   "name": "FERDINAND",
+   "ko": "페르디난드",
+   "desc": "어린 스페인 왕자(뒷날의 왕)"
+  },
+  {
+   "name": "ROSE-GIRL",
+   "ko": "장미 소녀",
+   "desc": "잠자는 숲속의 공주 같은 여름 장미"
+  },
+  {
+   "name": "PETER",
+   "ko": "페터 슐레밀",
+   "desc": "그림자를 잃은 키 큰 소년"
+  },
+  {
+   "name": "NAPOLEON",
+   "ko": "꼬마 나폴레옹",
+   "desc": "키 작고 당당한 소년"
+  },
+  {
+   "name": "GEORGE",
+   "ko": "조지(어린 워싱턴)",
+   "desc": "버지니아에서 온 승마복 차림 소년"
+  },
+  {
+   "name": "PATSY",
+   "ko": "패치 댄드리지",
+   "desc": "식민지 시대 옷차림의 소녀"
+  },
+  {
+   "name": "ABE",
+   "ko": "에이브(어린 링컨)",
+   "desc": "일리노이에서 온 수수한 시골 소년"
+  },
+  {
+   "name": "VISITORS",
+   "ko": "옛날 아이들",
+   "desc": "역사 속에서 찾아온 여러 아이"
+  },
+  {
+   "name": "SANTA CLAUS",
+   "ko": "산타클로스",
+   "desc": "크리스마스의 성인"
+  },
+  {
+   "name": "FATHER",
+   "ko": "아빠",
+   "desc": "아이들의 아버지"
+  },
+  {
+   "name": "MOTHER",
+   "ko": "엄마",
+   "desc": "아이들의 어머니"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "A real everyday nursery on Christmas Eve. Three small white beds, a fire on the hearth, stockings hung from the mantelpiece.",
+   "place_ko": "크리스마스이브, 평범한 아이 방. 작은 흰 침대 셋, 벽난로, 난롯가에 걸린 양말",
+   "summary": "아이들이 잠든 사이 롭 셋이 깨어나고, 산타를 기다리던 아이들이 일어나 롭들과 함께 옛날 아이들을 불러 파티를 연다. 한밤중에 산타가 와서 비눗방울로 '세상'을 선물하고 떠나면, 롭들이 아이들을 침대에 눕히고 엄마 아빠가 몰래 선물을 놓고 간다.",
+   "lines": [
+    {
+     "dir": "Before the curtains part the voice of the Mother is heard singing her babes to sleep with A CHRISTMAS EVENSONG.",
+     "ko": "막이 열리기 전, 엄마가 아이들을 재우며 부르는 '크리스마스 저녁 노래'가 들린다."
+    },
+    {
+     "s": "MOTHER",
+     "en": "The angels sing to-day, as then,\nGod's peace on earth, goodwill to men\nHis pledge divine who keep,\nAnd by the tower on the hill\nLo! Christ the Shepherd watches still,\nSo, lambkins, go to sleep!\nGo to sleep!",
+     "ko": "천사들은 그때처럼 오늘도 노래하네.\n땅에는 하느님의 평화, 사람들에게는 선한 뜻을.\n하느님의 약속을 지키는 이들에게.\n언덕 위 탑 곁에서\n목자이신 그리스도가 아직도 지켜 주시니\n어린 양들아, 이제 자렴!\n이제 자렴!"
+    },
+    {
+     "dir": "The curtains part slowly on a dim nursery. The Mother bends over the beds, tucks in the sleeping Children, kisses her hand to them and steals from the room. The fire goes out with a pop; sleigh-bells jingle outside. Then a strange light of hearth-glow, moonbeam and fairyland blue fills the room. Asleep on the hearthrug lie three small brown beings, each cuddling a broom: the Lobs, called Lob-Lie-By-The-Fire.",
+     "ko": "막이 천천히 열리면 어둑한 아이 방이 보인다. 엄마는 침대 위로 몸을 굽혀 잠든 아이들의 이불을 여미고, 손으로 입맞춤을 보낸 뒤 살그머니 나간다. 벽난로 불이 '퐁' 하고 꺼지고, 밖에서 썰매 방울이 짤랑인다. 곧 난롯불과 달빛과 요정 나라의 푸른빛이 섞인 신비한 빛이 방을 채운다. 난로 앞 깔개 위에 빗자루를 하나씩 끌어안은 작은 갈색 요정 셋이 잠들어 있다. '난롯가에 눕는 롭', 줄여서 롭들이다."
+    },
+    {
+     "dir": "FIRST LOB, waking, stirs.",
+     "ko": "첫째 롭이 깨어나 꿈틀거린다."
+    },
+    {
+     "s": "FIRST LOB",
+     "en": "Pray is it time?",
+     "ko": "저기, 시간 됐어?"
+    },
+    {
+     "s": "SECOND LOB",
+     "en": "Eh? Time? 'Tis always time.\nIs ever there a time when 'tis not time?",
+     "ko": "응? 시간? 시간은 언제나 있지.\n시간이 아닌 때가 있기나 해?"
+    },
+    {
+     "s": "FIRST LOB",
+     "en": "I mean, is it the hour for chanticleer\nTo crow the sun up, Lob to vanish?",
+     "ko": "내 말은, 수탉이 꼬끼오 울어 해를 깨우고\n우리 롭들이 사라질 시간이냐고."
+    },
+    {
+     "s": "SECOND LOB",
+     "en": "Nay!\nSo warm the hearth, so bright the embers glow,\nThe night must still be young! Sleep out your sleep,\nAnd let me do the same!",
+     "ko": "아니!\n난로가 이렇게 따뜻하고 숯불이 이렇게 환한걸.\n아직 밤이 한창이야! 실컷 자 둬.\n나도 좀 자게!"
+    },
+    {
+     "s": "FIRST LOB",
+     "en": "Brother, no work\nIs there for us to-night as usual\nIn redding up the place?",
+     "ko": "형제여, 오늘 밤엔\n늘 하던 대로 방 치우는 일이\n없는 거야?"
+    },
+    {
+     "s": "SECOND LOB",
+     "en": "'Tis Christmas Eve!\nA holiday! Our task comes later.",
+     "ko": "크리스마스이브잖아!\n쉬는 날이야! 우리 일은 나중이지."
+    },
+    {
+     "dir": "He turns over and hums drowsily.",
+     "ko": "돌아누워 졸린 목소리로 흥얼거린다."
+    },
+    {
+     "s": "SECOND LOB",
+     "en": "Lob here, Lob there,\nLob everywhere!\nLob, sweep the hearth and mend the toys,\nLob, do the tasks of girls and boys,\nWho would not be a Lob like me,\nA merry Lob-lie-by-the-fire like me!",
+     "ko": "여기도 롭, 저기도 롭,\n어디에나 롭!\n롭아, 난롯가 쓸고 장난감 고쳐라,\n롭아, 아이들이 안 한 일 해 놓아라.\n누군들 나 같은 롭이 되고 싶지 않을까?\n나처럼 즐거운 난롯가 롭이!"
+    },
+    {
+     "dir": "Silence. The light grows brighter. DICK says something in his sleep.",
+     "ko": "조용해진다. 빛이 더 밝아진다. 딕이 잠결에 뭐라고 중얼거린다."
+    },
+    {
+     "s": "THIRD LOB",
+     "en": "What's that?",
+     "ko": "뭐지?"
+    },
+    {
+     "s": "SECOND LOB",
+     "en": "What's what?",
+     "ko": "뭐가 뭐?"
+    },
+    {
+     "s": "THIRD LOB",
+     "en": "Surely\nSomeone said something!",
+     "ko": "분명히\n누가 뭐라고 했어!"
+    },
+    {
+     "s": "SECOND LOB",
+     "en": "Someone I could name\nSaid something! If someone would learn to say\nA trifle less, do more, 'twere better far\nFor someone!",
+     "ko": "누군지 내가 말할 수 있는\n누가 말을 했지! 그 누구는 말을 조금 줄이고\n일을 더 하면 그 누구한테\n훨씬 좋을 텐데!"
+    },
+    {
+     "s": "DICK",
+     "en": "Bells! His flying reindeer cleave\nThe crystal air, shaking the golden stars\nOut of their sockets, scattering their dust\nAll-sparkling on the snow! Oh, listen!",
+     "ko": "방울 소리다! 산타 할아버지의 하늘 나는 순록이\n수정 같은 하늘을 가르며, 금빛 별들을\n흔들어 떨어뜨리고, 반짝이는 별가루를\n눈 위에 흩뿌려! 아, 들어 봐!"
+    },
+    {
+     "s": "THIRD LOB",
+     "en": "Hark!\nThe children wake! And we still here!",
+     "ko": "들어 봐!\n아이들이 깨어난다! 우린 아직 여기 있는데!"
+    },
+    {
+     "s": "SECOND LOB",
+     "en": "Come, brother; wake!",
+     "ko": "어서, 형제여, 일어나!"
+    },
+    {
+     "dir": "He pokes the FIRST LOB with his broom.",
+     "ko": "빗자루로 첫째 롭을 쿡 찌른다."
+    },
+    {
+     "s": "FIRST LOB",
+     "en": "Let be!\nI'm weary!",
+     "ko": "내버려 둬!\n피곤하단 말이야!"
+    },
+    {
+     "dir": "THE CHILDREN come pattering toward the hearth, dragging on their dressing-gowns over their night-gowns.",
+     "ko": "아이들이 잠옷 위에 가운을 걸치며 난롯가로 타박타박 온다."
+    },
+    {
+     "s": "DICK",
+     "en": "I'm sure I heard him!",
+     "ko": "분명히 산타 할아버지 소리를 들었어!"
+    },
+    {
+     "s": "BABS",
+     "en": "Nonsense, Dick. For, see!\nUnfilled our stockings from the mantel hang,\nDangling as when we left them for him!",
+     "ko": "말도 안 돼, 딕. 봐!\n양말이 텅 빈 채로 난로 위에 걸려 있잖아.\n우리가 걸어 둔 그대로 대롱대롱!"
+    },
+    {
+     "s": "DICK",
+     "en": "Oh!\nYou do not think he can have passed us by?\nO Santa Claus, come back!",
+     "ko": "아!\n설마 우리 집을 그냥 지나치신 건 아니겠지?\n산타 할아버지, 돌아오세요!"
+    },
+    {
+     "dir": "BEESWAX catches sight of the THREE LOBS, who stand, brooms shouldered, guarding the hearth.",
+     "ko": "비즈왁스가 빗자루를 어깨에 메고 난롯가를 지키고 선 롭 셋을 본다."
+    },
+    {
+     "s": "BEESWAX",
+     "en": "Oh, look! Dick, Babs! Just look!\nThree wee brown men with brooms!",
+     "ko": "어머, 봐! 딕, 뱁스! 저기 봐!\n빗자루 든 쪼그만 갈색 아저씨가 셋이야!"
+    },
+    {
+     "dir": "She approaches THE LOBS.",
+     "ko": "롭들에게 다가간다."
+    },
+    {
+     "s": "BEESWAX",
+     "en": "I know you! Yes,\nI've read about you in a picture-book!\nYou're Lobs!",
+     "ko": "너희 알아! 그래,\n그림책에서 읽었어!\n너희 롭이지!"
+    },
+    {
+     "dir": "Each LOB salutes in turn.",
+     "ko": "롭들이 차례로 경례한다."
+    },
+    {
+     "s": "FIRST LOB",
+     "en": "Lob here!",
+     "ko": "여기도 롭!"
+    },
+    {
+     "s": "SECOND LOB",
+     "en": "Lob there!",
+     "ko": "저기도 롭!"
+    },
+    {
+     "s": "THIRD LOB",
+     "en": "Lob everywhere!",
+     "ko": "어디에나 롭!"
+    },
+    {
+     "s": "BOTH",
+     "en": "What! Real Lobs? Alive?",
+     "ko": "(딕과 뱁스) 뭐! 진짜 롭이야? 살아 있는?"
+    },
+    {
+     "s": "LOBS",
+     "en": "O silly ones! Whoever heard of Lobs\nUnreal, not alive?",
+     "ko": "바보들 같으니! 가짜 롭, 안 살아 있는 롭이라니\n누가 그런 소릴 들어 봤대?"
+    },
+    {
+     "dir": "They dance about.",
+     "ko": "롭들이 여기저기 춤을 춘다."
+    },
+    {
+     "s": "BABS",
+     "en": "I'm charmed to meet you. Make yourselves at home!",
+     "ko": "만나서 정말 반가워. 너희 집처럼 편히 있어!"
+    },
+    {
+     "s": "LOBS",
+     "en": "We are at home. We live here! But, pray you\nFeel quite at home!",
+     "ko": "여긴 우리 집이야. 우리가 여기 살거든! 그래도\n너희도 편하게 있으렴!"
+    },
+    {
+     "s": "CHILDREN",
+     "en": "In our own home of course\nAt home we feel! We live here!",
+     "ko": "우리 집이니까 당연히\n편하지! 우리가 여기 살아!"
+    },
+    {
+     "s": "LOBS",
+     "en": "Just by day!\nBy night when you go off to sleep the place\nIs ours!",
+     "ko": "낮에만 그렇지!\n밤에 너희가 잠들러 가면 이 집은\n우리 거야!"
+    },
+    {
+     "s": "FIRST LOB",
+     "en": "But, Christmas Eve, a holiday,\nAs guests we welcome you. Our hearth-fire share!",
+     "ko": "하지만 오늘은 크리스마스이브, 쉬는 날이니\n너희를 손님으로 맞을게. 우리 난롯불을 같이 쬐자!"
+    },
+    {
+     "dir": "SECOND and THIRD LOBS invite THE CHILDREN to sit.",
+     "ko": "둘째와 셋째 롭이 아이들에게 앉으라고 손짓한다."
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Thank you, Lobs! How kind they are.",
+     "ko": "고마워, 롭들아! 정말 친절하다."
+    },
+    {
+     "dir": "All sit.",
+     "ko": "모두 앉는다."
+    },
+    {
+     "s": "BABS",
+     "en": "I'm Ethel, Babs for short, since I myself\nWas short to start with, when a baby!",
+     "ko": "나는 에설이야. 줄여서 뱁스라고 해.\n아기 때 내가 쪼그마했거든!"
+    },
+    {
+     "s": "FIRST LOB",
+     "en": "Oh,\nI know you, Babs. (Still short sometimes in marks\nAt school, I fear! However you mean well!)",
+     "ko": "아,\n너 알아, 뱁스. (학교 점수가 아직도\n가끔 모자라더라! 그래도 마음은 착하지!)"
+    },
+    {
+     "s": "BEESWAX",
+     "en": "Named Janet, Beeswax am I called, because\nSo tidy am I!",
+     "ko": "내 이름은 재닛인데 비즈왁스라고 불려.\n내가 아주 깔끔하거든!"
+    },
+    {
+     "s": "SECOND LOB",
+     "en": "Tidy? Ha, ha, ha!\nBehold who overnight fulfills the tasks\nUndone that Beeswax leaves! However well\nYou mean, and so I grumble not!",
+     "ko": "깔끔하다고? 하하하!\n비즈왁스가 안 하고 남긴 일을 밤새\n누가 해 놓는지 좀 보라지! 그래도 마음은\n착하니까 불평은 안 할게!"
+    },
+    {
+     "dir": "DICK starts up, listening.",
+     "ko": "딕이 귀를 기울이며 벌떡 일어난다."
+    },
+    {
+     "s": "DICK",
+     "en": "There are steps\nUpon the stairs, above, and roundabout!",
+     "ko": "발소리가 나!\n계단에서도, 위층에서도, 여기저기서!"
+    },
+    {
+     "s": "BEESWAX",
+     "en": "I also hear them! Little footfalls light\nAs snowflakes!",
+     "ko": "나도 들려! 눈송이처럼\n가벼운 작은 발소리야!"
+    },
+    {
+     "s": "BABS",
+     "en": "Pat-pat-pattering this way\nThey come!",
+     "ko": "타박타박 이쪽으로\n오고 있어!"
+    },
+    {
+     "s": "LOBS",
+     "en": "'Tis but the children of the house\nAt play!",
+     "ko": "이 집 아이들이\n노는 것뿐이야!"
+    },
+    {
+     "s": "CHILDREN",
+     "en": "But we the children of the house\nAre surely!",
+     "ko": "하지만 이 집 아이들은\n분명 우리잖아!"
+    },
+    {
+     "s": "LOBS",
+     "en": "Daytime calls you so! But night\nThe gate sets wide for Children of the Past,\nAll children that have ever been, to roam\nAt pleasure, enter where they will!",
+     "ko": "낮에는 그렇지! 하지만 밤이 되면\n옛날 아이들에게 문이 활짝 열려.\n세상에 있었던 모든 아이가\n마음대로 돌아다니고 어디든 들어온단다!"
+    },
+    {
+     "s": "BEESWAX",
+     "en": "In here\nTheir little feet have sometimes wandered? Oh,\nI wish ... Oh, how I wish that I might see,\nMight speak with, play with them!",
+     "ko": "여기에도\n그 아이들 작은 발이 가끔 왔었다고? 아,\n나도… 아, 정말 보고 싶어.\n얘기도 하고 같이 놀고 싶어!"
+    },
+    {
+     "s": "FIRST LOB",
+     "en": "Call them by name!\nIf lovingly, I'll answer for 't, they'll come!",
+     "ko": "이름을 불러 봐!\n다정하게 부르면, 내가 장담하는데, 올 거야!"
+    },
+    {
+     "s": "BABS",
+     "en": "I'll choose!",
+     "ko": "내가 고를래!"
+    },
+    {
+     "s": "DICK",
+     "en": "No. I will!",
+     "ko": "아니, 내가!"
+    },
+    {
+     "s": "BEESWAX",
+     "en": "I spoke first! Oh, hush!",
+     "ko": "내가 먼저 말했어! 앗, 쉿!"
+    },
+    {
+     "dir": "She listens.",
+     "ko": "귀를 기울인다."
+    },
+    {
+     "s": "BEESWAX",
+     "en": "Fleeing, their footsteps turn the other way!\nOh, Children, stay!",
+     "ko": "발소리가 반대쪽으로 도망가!\n얘들아, 가지 마!"
+    },
+    {
+     "s": "SECOND LOB",
+     "en": "Never where wrangling jars\nThey enter. Only where love reigns!",
+     "ko": "다투는 소리가 나는 곳엔\n절대 안 들어와. 사랑이 있는 곳에만 오지!"
+    },
+    {
+     "s": "BABS",
+     "en": "Then I\nGive up to Beeswax.",
+     "ko": "그럼 나는\n비즈왁스한테 양보할게."
+    },
+    {
+     "s": "BEESWAX",
+     "en": "I to Dick!",
+     "ko": "나는 딕한테!"
+    },
+    {
+     "s": "DICK",
+     "en": "And I\nTo both!... Well, just to start the game.... Here goes\nFor playmates: boys!",
+     "ko": "그럼 나는\n둘 다한테!… 음, 놀이를 시작하려면… 자, 간다.\n놀이 친구들아, 남자아이들 와라!"
+    },
+    {
+     "s": "BOTH",
+     "en": "That's it; just playmates: girls!",
+     "ko": "(뱁스와 비즈왁스, 손뼉 치며) 그거야. 놀이 친구들, 여자아이들도!"
+    },
+    {
+     "dir": "CHILDREN OF THE PAST, of many nationalities, peep forth from under beds, chairs, tables, from behind curtains, screens and doors, crying, \"Here we are! Come, catch us, if you can!\"",
+     "ko": "여러 나라의 옛날 아이들이 침대, 의자, 탁자 밑과 커튼, 칸막이, 문 뒤에서 고개를 내밀며 외친다. \"우리 여기 있어! 잡을 수 있으면 잡아 봐!\""
+    },
+    {
+     "s": "CHILDREN",
+     "en": "O Children, come and play with us!",
+     "ko": "얘들아, 이리 와서 같이 놀자!"
+    },
+    {
+     "dir": "But the CHILDREN OF THE PAST disappear whenever THE PRESENT-DAY CHILDREN draw close to them.",
+     "ko": "하지만 오늘날 아이들이 다가갈 때마다 옛날 아이들은 사라져 버린다."
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Oh, they've gone!",
+     "ko": "아, 가 버렸어!"
+    },
+    {
+     "s": "THIRD LOB",
+     "en": "Wait! Yonder comes one!",
+     "ko": "기다려! 저기 하나 온다!"
+    },
+    {
+     "dir": "From behind the screen emerges a fair little lad, about DICK'S age, in a blue smock and barefooted.",
+     "ko": "칸막이 뒤에서 딕 또래의 금발 소년이 파란 작업복을 입고 맨발로 나온다."
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Oh, a little boy!",
+     "ko": "와, 남자아이다!"
+    },
+    {
+     "s": "COLUMBUS",
+     "en": "Son to the weaver by the Olive Gate\nIn Genoa, Colombo. Named am I\nFor Saint Cristoforo!",
+     "ko": "제노바 올리브 문 옆에 사는\n베 짜는 사람 콜롬보의 아들이야.\n내 이름은 성 크리스토포로를 따서 지었어!"
+    },
+    {
+     "s": "CHILDREN",
+     "en": "'Tis Christopher Columbus! Oh-oh-h-h!",
+     "ko": "크리스토퍼 콜럼버스다! 우와아아!"
+    },
+    {
+     "s": "BABS",
+     "en": "Pray rest yourself! Do take this easy chair!\nHow weary must you be for centuries\nStanding upon a monument!",
+     "ko": "어서 좀 쉬어! 이 푹신한 의자에 앉아!\n몇백 년 동안 기념비 위에 서 있었으니\n얼마나 힘들었겠어!"
+    },
+    {
+     "dir": "BEESWAX helps COLUMBUS climb into the chair that BABS draws up.",
+     "ko": "뱁스가 끌어다 놓은 의자에 비즈왁스가 콜럼버스를 올려 앉힌다."
+    },
+    {
+     "s": "BEESWAX",
+     "en": "Somehow I always think of you as middle-aged!",
+     "ko": "난 왠지 네가 늘 아저씨일 거라고 생각했어!"
+    },
+    {
+     "dir": "COLUMBUS bursts into laughter.",
+     "ko": "콜럼버스가 웃음을 터뜨린다."
+    },
+    {
+     "s": "COLUMBUS",
+     "en": "Me middle-aged! Me on a monument!",
+     "ko": "내가 아저씨라고! 내가 기념비 위에!"
+    },
+    {
+     "dir": "Then becoming suddenly grave.",
+     "ko": "그러다 갑자기 진지해진다."
+    },
+    {
+     "s": "COLUMBUS",
+     "en": "But keep your eye on me! I'll get there yet!",
+     "ko": "하지만 날 잘 지켜봐! 언젠가 꼭 거기 올라갈 테니!"
+    },
+    {
+     "s": "DICK",
+     "en": "Why don't you speak Italian?",
+     "ko": "왜 이탈리아 말을 안 해?"
+    },
+    {
+     "s": "COLUMBUS",
+     "en": "So I do!",
+     "ko": "하고 있는데!"
+    },
+    {
+     "s": "FIRST LOB",
+     "en": "At fairy-parties everybody speaks\nOne language!",
+     "ko": "요정 파티에서는 모두가\n같은 말을 한단다!"
+    },
+    {
+     "dir": "COLUMBUS jumps up and down in the chair.",
+     "ko": "콜럼버스가 의자 위에서 통통 뛴다."
+    },
+    {
+     "s": "COLUMBUS",
+     "en": "What a jolly chair! Hurrah.\nA caravel riding the waves it seems!\nCome close!",
+     "ko": "정말 신나는 의자다! 만세!\n파도를 타는 범선 같아!\n가까이 와 봐!"
+    },
+    {
+     "dir": "He beckons.",
+     "ko": "손짓해 부른다."
+    },
+    {
+     "s": "COLUMBUS",
+     "en": "I'll whisper you my secret! When\nGrown up am I no carding wool for me!\nI mean to be a sailor!",
+     "ko": "내 비밀을 속삭여 줄게! 나는\n어른이 되면 양털 빗는 일은 안 할 거야!\n뱃사람이 될 거야!"
+    },
+    {
+     "dir": "THE CHILDREN clap hands delighted, and cry, \"Bravo, Christopher!\"",
+     "ko": "아이들이 신나서 손뼉 치며 \"멋지다, 크리스토퍼!\" 하고 외친다."
+    },
+    {
+     "s": "COLUMBUS",
+     "en": "Round the world,\nThe round, round world around I'll sail! From Court\nTo Court I'll begging go till Queens and Kings\nHelp make my dreams come true!",
+     "ko": "세상을 빙 돌아,\n둥글고 둥근 세상을 한 바퀴 항해할 거야! 이 궁전\n저 궁전 찾아가 부탁하고 또 부탁해서 여왕과 왕들이\n내 꿈을 이루게 도와주게 할 거야!"
+    },
+    {
+     "dir": "A BOY and GIRL in the Court dress of Spain enter, hand in hand.",
+     "ko": "스페인 궁정 옷을 입은 소년과 소녀가 손잡고 들어온다."
+    },
+    {
+     "s": "CHILDREN",
+     "en": "These royal children hand in hand\nFrom olden time and far-off land\nAre Isabel and Ferdinand—\n'Tis plain as plain can be!",
+     "ko": "(노래) 손잡고 온 이 왕실 아이들은\n먼 옛날 먼 나라에서 온\n이사벨과 페르디난드!\n너무너무 뻔하지!"
+    },
+    {
+     "s": "BOTH",
+     "en": "We're Isabel and Ferdinand!\n'Tis plain as plain can be!",
+     "ko": "(이사벨과 페르디난드, 노래) 우리는 이사벨과 페르디난드!\n너무너무 뻔하지!"
+    },
+    {
+     "s": "COLUMBUS",
+     "en": "O Ferdinand and Isabel,\nYour jewels pray you pawn or sell\nTo fit me out a caravel\nThat I may go to sea!",
+     "ko": "(노래) 페르디난드와 이사벨이여,\n보석을 맡기든 팔든 해서\n내게 범선 한 척 마련해 주오.\n바다로 나갈 수 있게!"
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Aye; fit him out a caravel\nThat he may go to sea!",
+     "ko": "(노래) 그래, 범선 한 척 마련해 줘요.\n바다로 나갈 수 있게!"
+    },
+    {
+     "s": "BOTH",
+     "en": "Brave lad, your prayer is not in vain.\nWhen king are we and queen of Spain\nWe'll send you speeding o'er the main\nTo find that new world's key!",
+     "ko": "(이사벨과 페르디난드, 노래) 용감한 소년아, 네 부탁은 헛되지 않아.\n우리가 스페인의 왕과 여왕이 되면\n너를 넓은 바다 건너 보내 줄게.\n새 세상의 열쇠를 찾으라고!"
+    },
+    {
+     "s": "ALL",
+     "en": "They'll send him speeding o'er the main\nTo find that new world's key!",
+     "ko": "(춤추며 노래) 저 아이를 넓은 바다 건너 보내 준대요.\n새 세상의 열쇠를 찾으라고!"
+    },
+    {
+     "dir": "FERDINAND, ISABEL and COLUMBUS retire to a corner to discuss their plans. DICK joins them. THE LOBS set the room in order.",
+     "ko": "페르디난드, 이사벨, 콜럼버스가 구석으로 가서 계획을 의논한다. 딕도 끼어든다. 롭들은 방을 정리한다."
+    },
+    {
+     "s": "BABS",
+     "en": "Girls, fairy-story playmates let us call:\nRed Riding Hood and Snow White, Cinderella, Sleeping Beauty ... all the rest!",
+     "ko": "얘들아, 동화 속 친구들을 부르자.\n빨간 모자, 백설 공주, 신데렐라, 잠자는 숲속의 공주… 다 같이!"
+    },
+    {
+     "s": "BEESWAX",
+     "en": "Yes, yes! O fairy-story playmates, come to life!",
+     "ko": "그래, 그래! 동화 속 친구들아, 살아서 나와 줘!"
+    },
+    {
+     "dir": "Again CHILDREN peer forth from shadowy hiding-places, calling, \"Here we are! Come, catch us if you can!\" The two little girls try to catch them, but they always elude them.",
+     "ko": "또다시 아이들이 어두운 곳에서 고개를 내밀며 \"우리 여기 있어! 잡을 수 있으면 잡아 봐!\" 하고 부른다. 두 여자아이가 잡으려 하지만 늘 놓친다."
+    },
+    {
+     "s": "BEESWAX",
+     "en": "O Children! One ... if only one would stay!",
+     "ko": "얘들아! 한 명만… 한 명만이라도 있어 줘!"
+    },
+    {
+     "dir": "THE ROSE-GIRL enters, clad in homely clothes of green, with a large flower-like sunbonnet.",
+     "ko": "장미 소녀가 수수한 초록 옷에 꽃잎 같은 큰 햇빛 모자를 쓰고 들어온다."
+    },
+    {
+     "s": "ROSE-GIRL",
+     "en": "Well; here I am!",
+     "ko": "자, 나 왔어!"
+    },
+    {
+     "s": "BABS",
+     "en": "Now who may this be, pray?",
+     "ko": "어머, 넌 누구니?"
+    },
+    {
+     "s": "BEESWAX",
+     "en": "Wait! Your clothes\nOf leaf-like green ... and sunbonneted like\nA petal'd flower ... and sweet-scented.... Oh,\nOf course I know you!",
+     "ko": "잠깐! 잎사귀 같은\n초록 옷… 꽃잎 같은 햇빛 모자…\n그리고 달콤한 향기… 아,\n당연히 알지!"
+    },
+    {
+     "s": "BABS",
+     "en": "So do I! Welcome,\nO rose of summer!",
+     "ko": "나도 알아! 어서 와,\n여름 장미야!"
+    },
+    {
+     "s": "BEESWAX",
+     "en": "Welcome, summer rose!",
+     "ko": "어서 와, 여름 장미야!"
+    },
+    {
+     "dir": "THE ROSE-GIRL laughs for pleasure and returns the kisses with which the two little girls greet her.",
+     "ko": "장미 소녀가 기뻐 웃으며 두 여자아이와 볼 뽀뽀를 나눈다."
+    },
+    {
+     "s": "BABS",
+     "en": "But all the same, and though I love you well\nYou're not a princess from a fairy-book!",
+     "ko": "그래도 말이야, 너를 정말 좋아하지만\n너는 동화책 속 공주는 아니잖아!"
+    },
+    {
+     "s": "ROSE-GIRL",
+     "en": "Oh, but I am! The earth's great wonder-book\nThe story tells of Sleeping-Beauty!",
+     "ko": "아니, 맞아! 땅이라는 커다란 신기한 책에\n잠자는 숲속의 공주 이야기가 나오거든!"
+    },
+    {
+     "dir": "She sings THE SONG OF THE SLEEPING BEAUTY ROSE.",
+     "ko": "'잠자는 공주 장미의 노래'를 부른다."
+    },
+    {
+     "s": "ROSE-GIRL",
+     "en": "We flowers never die!\nAll tucked abed we lie\nThrough our long winter trance,\nTill comes a sunbeam bright,\nA golden-armoured knight,\nWith golden lance!",
+     "ko": "우리 꽃들은 절대 죽지 않아!\n긴 겨울잠 동안\n이불 덮고 누워 있을 뿐,\n밝은 햇살이 올 때까지.\n금빛 갑옷 입은 기사가\n금빛 창을 들고 올 때까지!"
+    },
+    {
+     "s": "ROSE-GIRL",
+     "en": "Our icy bonds he breaks;\nOur comrade-birds he wakes,\nAnd lights our darkened room,\nAs with a kiss he cries,\n\"O flowers, ope your eyes!\nCome forth and bloom!\"",
+     "ko": "기사는 얼음 사슬을 깨뜨리고\n친구 새들을 깨우고\n어두운 방을 밝혀 주지.\n그리고 입 맞추며 외쳐.\n\"꽃들아, 눈을 떠라!\n나와서 활짝 피어라!\""
+    },
+    {
+     "dir": "While the girls applaud, a long, lank boy comes in, lamenting: \"My shadow! I can't find my shadow! O help me find my shadow!\"",
+     "ko": "여자아이들이 손뼉 치는 사이, 키 크고 비쩍 마른 소년이 울먹이며 들어온다. \"내 그림자! 내 그림자를 못 찾겠어! 내 그림자 좀 찾아 줘!\""
+    },
+    {
+     "s": "PETER",
+     "en": "I'm Peter, son to that Schlemihl who sold\nHis shadow to the Evil One! Since when\nHis name who answer to fare shadowless!",
+     "ko": "나는 페터야. 자기 그림자를 악마에게 팔아 버린\n슐레밀의 아들이지! 그때부터\n그 이름을 가진 사람은 모두 그림자 없이 다녀!"
+    },
+    {
+     "s": "BABS",
+     "en": "Poor boy! Draw near the hearth and warm yourself!",
+     "ko": "가엾어라! 난롯가로 와서 몸 좀 녹여!"
+    },
+    {
+     "s": "BEESWAX",
+     "en": "O poor Peter! See! Here's mine!",
+     "ko": "아, 불쌍한 페터! 봐! 내 거 줄게!"
+    },
+    {
+     "dir": "She stands so that the hearth-glow throws her shadow on the wall.",
+     "ko": "난롯불에 자기 그림자가 벽에 비치도록 선다."
+    },
+    {
+     "s": "BEESWAX",
+     "en": "Do take it for a Christmas present!",
+     "ko": "크리스마스 선물로 가져가!"
+    },
+    {
+     "dir": "PETER looks at the shadow, then shakes his head.",
+     "ko": "페터가 그림자를 보더니 고개를 젓는다."
+    },
+    {
+     "s": "PETER",
+     "en": "Kind\nThe thought, but think how funny I should look,\nA long, lank boy, when walking heel to heel\nWith the dark pattern of small, plump maid!",
+     "ko": "마음은 정말\n고마워. 하지만 생각해 봐, 얼마나 우스울지.\n키 크고 비쩍 마른 남자아이 발뒤꿈치에\n작고 통통한 여자아이 그림자가 따라다니면!"
+    },
+    {
+     "dir": "Another boy enters, short, stocky, with masterful air.",
+     "ko": "키 작고 다부진 소년이 으스대며 들어온다."
+    },
+    {
+     "s": "NAPOLEON",
+     "en": "Talking of shadows, watch mine grow! Erelong\nOver the map of Europe will it spread\nAnd spread itself!",
+     "ko": "그림자 얘기라면, 내 그림자가 자라는 걸 봐! 머지않아\n유럽 지도 위로 쫙 퍼지고\n또 퍼질 거야!"
+    },
+    {
+     "s": "NAPOLEON",
+     "en": "I'm all the generals that ever were\nRolled into one ... or shall be, when I'm grown!",
+     "ko": "나는 세상 모든 장군을\n하나로 뭉친 사람이야… 어른이 되면 그렇게 될 거야!"
+    },
+    {
+     "s": "BABS",
+     "en": "Napoleon! Or Mr. Bonaparte, perhaps\nI ought to say! I'm charmed to meet you!",
+     "ko": "나폴레옹이구나! 아니, 보나파르트 씨라고\n불러야 하나! 만나서 정말 반가워!"
+    },
+    {
+     "dir": "A fine brave lad in riding-clothes enters.",
+     "ko": "승마복을 입은 늠름한 소년이 들어온다."
+    },
+    {
+     "s": "GEORGE",
+     "en": "Riding garb\nBut ill equips me for society.\nYet my respects I'd fain in passing pay!",
+     "ko": "승마복 차림이라\n파티에 어울리지 않지만\n지나가는 길에 인사드리고 싶어서요!"
+    },
+    {
+     "dir": "A smartly dressed LITTLE GIRL IN COLONIAL COSTUME runs in.",
+     "ko": "식민지 시대 옷을 곱게 차려입은 소녀가 뛰어 들어온다."
+    },
+    {
+     "s": "PATSY",
+     "en": "I'm Patsy Dandridge. Please may I come in?",
+     "ko": "나는 패치 댄드리지야. 들어가도 돼?"
+    },
+    {
+     "dir": "PATSY is followed by a very plainly dressed little COUNTRY BOY.",
+     "ko": "패치 뒤로 아주 수수한 옷차림의 시골 소년이 따라온다."
+    },
+    {
+     "s": "ABE",
+     "en": "Plain folk from Illinois ... Tom Lincoln's boy ...\nI'm Abe!",
+     "ko": "일리노이에서 온 평범한 사람… 톰 링컨의 아들…\n나는 에이브야!"
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Abe Lincoln, Patsy, and Virginia George,\nBe sure you were expected!",
+     "ko": "에이브 링컨, 패치, 버지니아의 조지,\n너희가 올 줄 알았어!"
+    },
+    {
+     "dir": "Crowds of CHILDREN now appear from the shadows.",
+     "ko": "이제 어둠 속에서 아이들이 우르르 나타난다."
+    },
+    {
+     "s": "VISITORS",
+     "en": "O let us in! O Children, let us in!\nSo many are we, matter not our names!\nWe are just children, born to carry on\nThat endless fairy-tale called history!\nTime was when we, like you, on Christmas Eve\nHung up our stockings for good Santa Claus\nTo fill! O let us once again relive\nThat happy hour!",
+     "ko": "우리도 들여보내 줘! 얘들아, 들여보내 줘!\n우리는 너무 많아서 이름은 상관없어!\n우리는 그냥 아이들이야. 역사라는\n끝없는 동화를 이어 가려고 태어난 아이들!\n우리도 옛날엔 너희처럼 크리스마스이브에\n착한 산타 할아버지가 채워 주시길 바라며\n양말을 걸었어! 그 행복한 시간을\n한 번 더 누리게 해 줘!"
+    },
+    {
+     "s": "CHILDREN",
+     "en": "O welcome, welcome all!",
+     "ko": "어서 와, 모두 환영해!"
+    },
+    {
+     "s": "BEESWAX",
+     "en": "Where's Santa Claus! Why tarries the good saint?",
+     "ko": "산타 할아버지는 어디 계시지? 왜 이렇게 늦으실까?"
+    },
+    {
+     "s": "FIRST LOB",
+     "en": "At midnight is he due! Hark! Even now\nThe old clock on the landing clears its throat\nTo strike!",
+     "ko": "한밤중에 오실 거야! 들어 봐! 지금 막\n층계참의 낡은 시계가 종을 치려고\n목을 가다듬고 있어!"
+    },
+    {
+     "dir": "A clock in the house strikes twelve. A fanfare of elfin horns mingles with the sound of approaching sleigh-bells.",
+     "ko": "집 안의 시계가 열두 번 친다. 요정 나팔 소리와 다가오는 썰매 방울 소리가 어우러진다."
+    },
+    {
+     "s": "ALL",
+     "en": "He comes! He comes, good Santa Claus!",
+     "ko": "오신다! 착한 산타 할아버지가 오신다!"
+    },
+    {
+     "dir": "A rushing breeze sweeps through the nursery. The heavy window curtains part, and SANTA CLAUS appears.",
+     "ko": "바람이 휙 아이 방을 지나간다. 두꺼운 창문 커튼이 열리고 산타클로스가 나타난다."
+    },
+    {
+     "s": "SANTA CLAUS",
+     "en": "Well, children! Here I am! And here it seems are you!",
+     "ko": "자, 얘들아! 내가 왔다! 너희도 다 여기 있구나!"
+    },
+    {
+     "dir": "ALL rush to him with their wishes: \"Here's my stocking! Did you bring me a horse? A motor-car I asked for! I want a doll! A silver thimble! Bow and arrow and a pair of dancing shoes!\"",
+     "ko": "모두 산타에게 달려가 소원을 쏟아 낸다. \"여기 제 양말이요! 말 가져오셨어요? 저는 자동차 부탁했는데요! 인형 갖고 싶어요! 은 골무요! 활과 화살, 춤추는 신발도요!\""
+    },
+    {
+     "s": "SANTA CLAUS",
+     "en": "One at a time! One at a time, I say!...\nTo each and all one only gift I bring:\nThe world!",
+     "ko": "한 명씩! 한 명씩 말하렴!…\n나는 모두에게 딱 한 가지 선물만 가져왔단다.\n바로 세상이야!"
+    },
+    {
+     "s": "ALL",
+     "en": "The world ... a Christmas present?",
+     "ko": "(어리둥절해서) 세상이… 크리스마스 선물이라고요?"
+    },
+    {
+     "s": "SANTA CLAUS",
+     "en": "Aye!\nI'll show you! Lobs, bring hither pipes and bowl!",
+     "ko": "그렇고말고!\n보여 주마! 롭들아, 대롱이랑 그릇을 가져오너라!"
+    },
+    {
+     "dir": "THE LOBS bring a huge crystal bowl filled with soap-suds and a tray of pipes.",
+     "ko": "롭들이 비누 거품이 가득 든 커다란 유리 그릇과 대롱이 담긴 쟁반을 가져온다."
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Oh, soap-bubbles! Hip, hip, hurrah! Hurrah!",
+     "ko": "와, 비눗방울이다! 만세, 만세, 만세!"
+    },
+    {
+     "s": "BEESWAX",
+     "en": "It was the world you promised us!",
+     "ko": "세상을 주신다고 하셨잖아요!"
+    },
+    {
+     "dir": "SANTA CLAUS takes a huge pipe and blows bubbles.",
+     "ko": "산타가 커다란 대롱으로 비눗방울을 분다."
+    },
+    {
+     "s": "SANTA CLAUS",
+     "en": "And see!\nThe world, a perfect sphere, all rainbow-bright,\nIs yours to make, with every breath you draw!",
+     "ko": "자, 보렴!\n둥글고 둥근 무지개빛 세상,\n숨 쉴 때마다 너희가 만들 수 있단다!"
+    },
+    {
+     "dir": "The children take pipes and blow bubbles.",
+     "ko": "아이들도 대롱을 들고 비눗방울을 분다."
+    },
+    {
+     "s": "ALL",
+     "en": "O Santa, see my world ... my round, round world,\nMy rainbow world!",
+     "ko": "산타 할아버지, 제 세상 좀 보세요… 둥글고 둥근 제 세상,\n무지개빛 세상이에요!"
+    },
+    {
+     "s": "ROSE-GIRL",
+     "en": "A storm\nPasses across my bubble!",
+     "ko": "내 비눗방울 위로\n폭풍이 지나가요!"
+    },
+    {
+     "s": "SANTA CLAUS",
+     "en": "What of that?\nYour rainbow, Rose, will overcome the storm!",
+     "ko": "그게 어떠니?\n장미야, 네 무지개가 폭풍을 이길 거란다!"
+    },
+    {
+     "s": "PETER",
+     "en": "All bright ... all rainbow-bright my bubbles! Not\nThe ghostly semblance of a shadow there!\nOh, Santa Claus, is there no place to buy\nA shadow misfit, second-hand?",
+     "ko": "(슬프게) 다 반짝반짝… 내 비눗방울은 다 무지개빛이야! 그림자는\n흐릿한 흔적조차 없어!\n아, 산타 할아버지, 몸에 좀 안 맞아도\n헌 그림자를 살 수 있는 곳은 없나요?"
+    },
+    {
+     "s": "SANTA CLAUS",
+     "en": "Face the sun\nAll fearlessly, good Peter! You will find\nA proper escort shadow in its place ...\nBehind you! Mind you keep it there!",
+     "ko": "해를 마주 보렴,\n하나도 겁내지 말고, 착한 페터야! 그러면\n제자리에서 너를 따라다니는 그림자를 찾을 거야…\n네 등 뒤에서! 꼭 거기 붙어 있게 하렴!"
+    },
+    {
+     "s": "BABS",
+     "en": "How bright\nMy world! All full of happy smiles!",
+     "ko": "(비눗방울을 불며) 내 세상은\n정말 환해! 행복한 웃음으로 가득해!"
+    },
+    {
+     "s": "BEESWAX",
+     "en": "And mine ...\nJust like a song at morning!",
+     "ko": "내 세상은…\n아침에 부르는 노래 같아!"
+    },
+    {
+     "s": "DICK",
+     "en": "As for mine,\nIt is just the finest ...",
+     "ko": "내 세상은\n그냥 최고로 멋진…"
+    },
+    {
+     "dir": "He breaks off, sleepily.",
+     "ko": "졸려서 말끝을 흐린다."
+    },
+    {
+     "s": "DICK",
+     "en": "... finest....",
+     "ko": "…최고로…"
+    },
+    {
+     "dir": "SANTA CLAUS rises as if to end the game.",
+     "ko": "산타가 놀이를 끝내려는 듯 일어선다."
+    },
+    {
+     "s": "SANTA CLAUS",
+     "en": "Come, press your glowing bubbles not too far,\nLest they should break before their time! And now\nI leave you for another year, to build\nA rounded world and keep it rainbow bright!",
+     "ko": "자, 반짝이는 비눗방울을 너무 세게 불지 마라.\n때가 되기도 전에 터지면 안 되니까! 이제\n나는 일 년 동안 떠난단다. 너희는\n둥근 세상을 만들고 늘 무지개빛으로 지켜 주렴!"
+    },
+    {
+     "s": "VISITORS",
+     "en": "O Santa Claus, our bubbles break unread!\nLike butterflies we chase them, but in vain!\nO tell us what the future holds for us!",
+     "ko": "산타 할아버지, 읽어 보기도 전에 방울이 터져요!\n나비 쫓듯 따라가 봐도 소용없어요!\n우리 앞날에 무엇이 있는지 알려 주세요!"
+    },
+    {
+     "s": "SANTA CLAUS",
+     "en": "I'll tell you fifty years ... a hundred ... hence!",
+     "ko": "오십 년… 백 년 뒤에 알려 주마!"
+    },
+    {
+     "dir": "He goes toward the curtains, then turns to say a parting word.",
+     "ko": "커튼 쪽으로 가다가 돌아서서 작별 인사를 한다."
+    },
+    {
+     "s": "SANTA CLAUS",
+     "en": "The world's my Christmas present to each child,\nEach child's my Christmas present to the world!\nFarewell!",
+     "ko": "세상은 아이 하나하나에게 주는 내 크리스마스 선물이고,\n아이 하나하나는 세상에 주는 내 크리스마스 선물이란다!\n잘 있거라!"
+    },
+    {
+     "dir": "He disappears, the CHILDREN crying after him, \"Farewell, O Santa Claus! Come next Christmas Eve!\" A rush of breeze, elfin horns, and the jingle of departing sleigh-bells.",
+     "ko": "산타가 사라지고, 아이들이 뒤에 대고 외친다. \"안녕히 가세요, 산타 할아버지! 내년 크리스마스이브에 또 오세요!\" 바람이 휙 불고, 요정 나팔 소리와 멀어지는 썰매 방울 소리가 들린다."
+    },
+    {
+     "dir": "THE LOBS clear away the pipes and bowl, take up their brooms and address the VISITING CHILDREN.",
+     "ko": "롭들이 대롱과 그릇을 치우고 빗자루를 들어 손님 아이들에게 말한다."
+    },
+    {
+     "s": "LOBS",
+     "en": "Come, come. 'Tis nearly time for cock to crow!\nSo vanish! Not a word! be off with you!",
+     "ko": "자, 자. 곧 수탉이 울 시간이야!\n어서 사라져! 쉿! 다들 돌아가!"
+    },
+    {
+     "dir": "They sweep the VISITING CHILDREN back into the shadows whence they came.",
+     "ko": "롭들이 빗자루로 손님 아이들을 원래 나온 어둠 속으로 쓸어 보낸다."
+    },
+    {
+     "s": "VISITORS",
+     "en": "Good-bye, O Children of the present-day!",
+     "ko": "안녕, 오늘날의 아이들아!"
+    },
+    {
+     "s": "CHILDREN",
+     "en": "Good-bye! O Children! Come again and soon!",
+     "ko": "안녕! 얘들아! 또 와, 금방 와!"
+    },
+    {
+     "dir": "THE PRESENT-DAY CHILDREN become more and more sleepy, and finally fall down in heavy slumber.",
+     "ko": "오늘날 아이들이 점점 졸려 하다가 결국 쓰러져 곯아떨어진다."
+    },
+    {
+     "s": "LOBS",
+     "en": "Well, on the floor! Untidy, lumpy things!",
+     "ko": "어휴, 바닥에서 자네! 지저분한 울퉁불퉁 녀석들!"
+    },
+    {
+     "s": "DICK",
+     "en": "I thought I heard voices ... visitors ... children ... Santa Claus.",
+     "ko": "(잠결에) 목소리가 들린 것 같은데… 손님… 아이들… 산타 할아버지…"
+    },
+    {
+     "s": "LOBS",
+     "en": "Nothing of the sort! Here, back with you to bed!",
+     "ko": "(엄하게) 그런 건 없었어! 자, 침대로 돌아가!"
+    },
+    {
+     "dir": "They drag THE CHILDREN across the floor and heave them into bed behind the screen. The door opens, and the FATHER and MOTHER enter stealthily, their arms full of Christmas packages.",
+     "ko": "롭들이 아이들을 바닥으로 끌고 가 칸막이 뒤 침대에 끙끙 올려 눕힌다. 문이 열리고 아빠와 엄마가 크리스마스 선물을 한 아름 안고 살금살금 들어온다."
+    },
+    {
+     "s": "FATHER",
+     "en": "Hush! Don't wake them!",
+     "ko": "쉿! 깨우지 마!"
+    },
+    {
+     "s": "MOTHER",
+     "en": "Do not wake them! Hush!\nTread lightly!",
+     "ko": "깨우지 마요! 쉿!\n살살 걸어요!"
+    },
+    {
+     "s": "FATHER",
+     "en": "Careful, lest you wake them!",
+     "ko": "조심해, 깨겠어!"
+    },
+    {
+     "s": "BOTH",
+     "en": "HUSH!",
+     "ko": "(아빠와 엄마) 쉿!"
+    },
+    {
+     "dir": "THE LOBS come from behind the screen.",
+     "ko": "롭들이 칸막이 뒤에서 나온다."
+    },
+    {
+     "s": "LOBS",
+     "en": "Hush! Do not wake them!",
+     "ko": "쉿! 깨우지 마!"
+    },
+    {
+     "dir": "THE MOTHER turns.",
+     "ko": "엄마가 돌아본다."
+    },
+    {
+     "s": "MOTHER",
+     "en": "What was that? I thought\nSomeone said Hush!",
+     "ko": "방금 뭐였지? 누가\n'쉿' 한 것 같은데!"
+    },
+    {
+     "dir": "THE LOBS conceal themselves.",
+     "ko": "롭들이 숨는다."
+    },
+    {
+     "s": "FATHER",
+     "en": "'Twas you yourself said Hush!",
+     "ko": "당신이 '쉿' 했잖아!"
+    },
+    {
+     "s": "MOTHER",
+     "en": "Oh, hush! You'll wake them!",
+     "ko": "아이, 쉿! 애들 깨겠어요!"
+    },
+    {
+     "dir": "He tiptoes toward the beds.",
+     "ko": "아빠가 침대 쪽으로 발끝으로 걸어간다."
+    },
+    {
+     "s": "FATHER",
+     "en": "Sound asleep as when\nI kissed them all good-night!",
+     "ko": "내가 잘 자라고 뽀뽀해 줄 때처럼\n푹 자고 있네!"
+    },
+    {
+     "s": "MOTHER",
+     "en": "All sound asleep\nAs when I sang them off to sleep! And, see!\nTheir precious little stockings all a-row!",
+     "ko": "내가 노래 불러 재울 때처럼\n다들 푹 자요! 그리고 봐요!\n귀여운 작은 양말이 나란히 걸렸어요!"
+    },
+    {
+     "s": "FATHER",
+     "en": "And not so little either! Children grow\nLike weeds! God bless them!",
+     "ko": "(뿌듯하게) 그렇게 작지도 않아! 애들은\n잡초처럼 쑥쑥 자란다니까! 하느님, 이 아이들을 축복해 주세요!"
+    },
+    {
+     "s": "MOTHER",
+     "en": "Aye, God bless them!",
+     "ko": "네, 하느님, 축복해 주세요!"
+    },
+    {
+     "s": "BOTH",
+     "en": "Hush!",
+     "ko": "쉿!"
+    },
+    {
+     "dir": "They put some gifts into the stockings and lay the others in three piles on the hearthrug. THE LOBS help them without being discovered.",
+     "ko": "엄마 아빠가 양말에 선물을 넣고, 나머지는 난로 앞 깔개 위에 세 무더기로 놓는다. 롭들이 들키지 않게 몰래 돕는다."
+    },
+    {
+     "s": "MOTHER",
+     "en": "The pretty dears!",
+     "ko": "예쁜 우리 아기들!"
+    },
+    {
+     "s": "FATHER",
+     "en": "Of course our geese are swans!",
+     "ko": "그럼, 우리 거위들은 다 백조지!"
+    },
+    {
+     "s": "BOTH",
+     "en": "SH!",
+     "ko": "쉿!"
+    },
+    {
+     "dir": "An arm about her, THE FATHER leads the MOTHER softly from the room.",
+     "ko": "아빠가 엄마 어깨를 감싸고 조용히 방을 나간다."
+    },
+    {
+     "s": "LOBS",
+     "en": "SH!",
+     "ko": "(흉내 내며 웃는다) 쉿!"
+    },
+    {
+     "dir": "Sweeping up the room, they sing softly.",
+     "ko": "방을 쓸며 나지막이 노래한다."
+    },
+    {
+     "s": "LOBS",
+     "en": "Lob here, Lob there, Lob everywhere!\nLob sweep the hearth, Lob mend the toys,\nLob do the tasks of girls and boys!\nWho would not be a lob like me,\nA merry Lob-lie-by-the-fire like me!",
+     "ko": "여기도 롭, 저기도 롭, 어디에나 롭!\n롭아, 난롯가 쓸어라, 롭아, 장난감 고쳐라,\n롭아, 아이들이 안 한 일 해 놓아라!\n누군들 나 같은 롭이 되고 싶지 않을까?\n나처럼 즐거운 난롯가 롭이!"
+    },
+    {
+     "dir": "A streak of daylight comes between the window-curtains and a distant cock-crow is heard. The LOBS shoulder brooms, salute the audience, and vanish as the curtains close. THE END.",
+     "ko": "창문 커튼 사이로 햇살 한 줄기가 들어오고 멀리서 수탉 우는 소리가 들린다. 롭들이 빗자루를 어깨에 메고 관객에게 경례한 뒤 사라지고, 막이 내린다. 끝."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Lob-lie-by-the-fire",
+     "ko": "난롯가에 눕는 롭",
+     "note": "영국 옛이야기에 나오는 작은 집 요정이에요. 밤에 몰래 집안일을 해 주고 난롯가에서 잠을 잔대요. 우리 옛이야기의 '우렁각시'와 조금 비슷해요."
+    },
+    {
+     "en": "Make yourselves at home!",
+     "ko": "편히 있어! / 자기 집처럼 지내!",
+     "note": "손님에게 하는 인사예요. 그런데 롭들이 '여긴 원래 우리 집이야!'라고 받아쳐서 웃음이 나는 말놀이가 돼요."
+    },
+    {
+     "en": "Babs for short",
+     "ko": "줄여서 뱁스",
+     "note": "'for short'는 '줄여서'라는 뜻이에요. 'short'에는 '키가 작다'는 뜻도 있어서, 뱁스는 '아기 때 작아서'라고 말장난을 하고, 롭은 '점수가 모자라다(short in marks)'고 놀려요."
+    },
+    {
+     "en": "caravel",
+     "ko": "캐러벨, 범선",
+     "note": "15세기 스페인·포르투갈 사람들이 먼 바다를 항해할 때 쓴 작고 빠른 돛배예요. 콜럼버스도 이런 배를 타고 대서양을 건넜어요."
+    },
+    {
+     "en": "'Tis / 'Twas",
+     "ko": "그것은 ~이다 / ~였다",
+     "note": "옛 영어에서 'It is', 'It was'를 줄인 말이에요. 시나 옛 노래에 자주 나와요."
+    },
+    {
+     "en": "our geese are swans",
+     "ko": "우리 거위는 다 백조다",
+     "note": "'고슴도치도 제 새끼는 함함하다'와 비슷한 영어 표현이에요. 부모 눈에는 자기 아이가 누구보다 예뻐 보인다는 뜻이에요."
+    }
+   ]
+  }
+ ]
+}

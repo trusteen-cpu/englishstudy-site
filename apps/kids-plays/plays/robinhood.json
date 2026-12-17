@@ -1,0 +1,546 @@
+{
+ "id": "robinhood",
+ "title": "Robin Hood and the Sad Knight",
+ "ko": "로빈 후드와 슬픈 기사",
+ "author": "Florence Holbrook (1860–1932)",
+ "book": "Dramatic Reader for Lower Grades (1911)",
+ "source": "pg27764",
+ "genre": "역사극",
+ "level": "초등 고학년",
+ "about": "로빈 후드는 수백 년 전 영국 셔우드 숲에 살았다고 전해지는 활 잘 쏘는 의적이에요. 실제 인물인지는 알 수 없지만, 600년도 넘게 노래와 이야기로 전해 왔어요. 로빈 후드와 '즐거운 친구들(merry men)'은 가난한 농부나 일꾼은 건드리지 않고, 약한 사람을 괴롭히는 욕심 많은 부자에게서 빼앗아 어려운 사람을 도왔대요. 이 극은 옛 발라드(이야기 노래)에 나오는 '리의 리처드 경' 이야기예요. 아들을 구하느라 땅을 잡히고 빚을 진 슬픈 기사에게 로빈 후드가 돈을 빌려주고, 기사는 욕심쟁이 수도원장 앞에서 당당하게 빚을 갚아 땅을 되찾아요. 친구가 어려울 때 돕는 우정과 정의를 배울 수 있어요.",
+ "staging": "배역 9명(로빈 후드, 리틀 존, 미지, 윌 스칼렛, 기사, 수도원장, 부원장, 대법관, 리 부인). 1장의 로빈 무리와 2장의 수도원 사람들은 서로 겹쳐 맡을 수 있어 6명으로도 공연할 수 있어요. 소품: 활과 화살, 깃털, 돈 자루, 옷감, 금 박차, 큰 나무(만남의 나무). 윌 스칼렛의 노래는 아는 가락에 붙여 불러도 좋아요. 공연 시간 약 17분.",
+ "cast": [
+  {
+   "name": "ROBIN HOOD",
+   "ko": "로빈 후드",
+   "desc": "셔우드 숲의 의적, 활의 명수"
+  },
+  {
+   "name": "LITTLE JOHN",
+   "ko": "리틀 존",
+   "desc": "로빈의 단짝, 이름과 달리 덩치가 아주 큼"
+  },
+  {
+   "name": "MIDGE",
+   "ko": "미지",
+   "desc": "로빈의 부하, 방앗간 집 아들"
+  },
+  {
+   "name": "WILL SCARLET",
+   "ko": "윌 스칼렛",
+   "desc": "노래를 잘하는 로빈의 부하"
+  },
+  {
+   "name": "KNIGHT",
+   "ko": "리의 리처드 경",
+   "desc": "빚 때문에 땅을 잃게 된 슬픈 기사"
+  },
+  {
+   "name": "ABBOT",
+   "ko": "수도원장",
+   "desc": "기사의 땅을 차지하려는 욕심 많은 수도원장"
+  },
+  {
+   "name": "PRIOR",
+   "ko": "부원장",
+   "desc": "기사를 딱하게 여기는 수도원 사람"
+  },
+  {
+   "name": "LORD JUSTICE",
+   "ko": "대법관",
+   "desc": "런던에서 온 높은 재판관"
+  },
+  {
+   "name": "LADY LEA",
+   "ko": "리 부인",
+   "desc": "기사의 아내"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "In the Greenwood.",
+   "place_ko": "푸른 숲속",
+   "summary": "로빈 후드 무리가 화살을 만들다가 쉬던 중 슬픈 얼굴의 기사를 저녁 식사에 초대한다. 기사가 빚 때문에 땅을 잃게 된 사정을 듣고, 로빈은 400파운드와 옷감과 금 박차를 주며 일 년 뒤에 갚으라고 한다.",
+   "lines": [
+    {
+     "dir": "Robin Hood and his men making arrows.",
+     "ko": "로빈 후드와 부하들이 화살을 만들고 있다."
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "This feather is too short. Give me another, Little John. This is a better one.",
+     "ko": "이 깃털은 너무 짧아. 다른 걸 줘, 리틀 존. 이게 더 낫군."
+    },
+    {
+     "s": "MIDGE",
+     "en": "Making arrows is not a simple thing, is it, my master?",
+     "ko": "화살 만들기는 쉬운 일이 아니지요, 대장님?"
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "Indeed, no; if the feathers be too short, the arrows will not keep true to their course; and if the feathers be too long, the arrows will not fly swiftly.",
+     "ko": "그렇고말고. 깃털이 너무 짧으면 화살이 똑바로 날아가지 않고, 너무 길면 빨리 날지 못하거든."
+    },
+    {
+     "s": "LITTLE JOHN",
+     "en": "If all men knew how to make arrows, their skill in shooting would seem greater. Look to your arrows, say I, before you shoot.",
+     "ko": "화살 만드는 법을 모두가 안다면 활 솜씨가 더 좋아 보일 텐데요. 내 말은, 쏘기 전에 화살부터 잘 살피라는 거예요."
+    },
+    {
+     "s": "WILL SCARLET",
+     "en": "We should thank the gray goose for the even growth of her feathers, which carries our arrows straight to the mark.",
+     "ko": "깃털을 고르게 길러 준 회색 거위한테 고마워해야겠어요. 그 깃털 덕분에 화살이 과녁까지 똑바로 날아가잖아요."
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "First the strong bow that bends to our hand, then the straight arrow, tough and trim, and the feathers that wing it to its mark. But best of all the steady hand and keen eye that direct our winged shaft. But you have worked well this morning, my men, and now we may rest awhile. Sing us a song, Will Scarlet, while we lie beneath the friendly oak.",
+     "ko": "먼저 손에 맞게 휘는 튼튼한 활, 그다음은 단단하고 매끈한 곧은 화살, 그리고 화살을 과녁까지 날려 보내는 깃털이지. 하지만 무엇보다 중요한 건 날아가는 화살을 이끄는 흔들림 없는 손과 날카로운 눈이야. 자, 오늘 아침 다들 열심히 일했으니 이제 좀 쉬자. 윌 스칼렛, 고마운 참나무 아래 누워 있는 동안 노래 한 곡 불러 줘."
+    },
+    {
+     "dir": "Will Scarlet sings.",
+     "ko": "윌 스칼렛이 노래한다."
+    },
+    {
+     "s": "WILL SCARLET",
+     "en": "The hunt is up! the hunt is up!\nAnd it is well-nigh day;\nAnd Harry our king has gone hunting\nTo bring his deer to bay.\nThe east is bright with morning light,\nAnd darkness, it is fled;\nAnd the merry horn wakes up the morn\nTo leave his idle bed.\nAwake, all men! I say again\nBe merry as you may!\nFor Harry our king is gone hunting\nTo bring the deer to bay.",
+     "ko": "사냥이 시작됐다! 사냥이 시작됐다!\n날이 거의 밝았네.\n우리 해리 임금님이 사냥을 나가셨네,\n사슴을 몰아 잡으러.\n동쪽 하늘은 아침 햇살로 환하고,\n어둠은 달아났네.\n즐거운 뿔피리가 아침을 깨우네,\n게으른 잠자리에서 일어나라고.\n모두 일어나라! 다시 말하노니\n마음껏 즐거워하라!\n우리 해리 임금님이 사냥을 나가셨네,\n사슴을 몰아 잡으러."
+    },
+    {
+     "s": "LITTLE JOHN",
+     "en": "This song is well enough in its way, but for me, I should much prefer a good dinner. The morning's work has given me a fine appetite and I long for food.",
+     "ko": "노래도 나름 괜찮지만, 나는 맛있는 저녁이 훨씬 좋겠어. 아침 내내 일했더니 배가 엄청 고파서 밥 생각뿐이야."
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "It is good to eat, but not before we find some rich traveler to pay the bill. Ride out, my man, and find us a host. Willing or unwilling, bid him come.",
+     "ko": "먹는 건 좋지. 하지만 먼저 밥값을 내 줄 부자 나그네를 찾아야지. 나가서 우리 손님이 될 사람을 찾아오게. 좋든 싫든 오라고 하게."
+    },
+    {
+     "s": "LITTLE JOHN",
+     "en": "With right good will, my master; and may I soon meet with him!",
+     "ko": "기꺼이 그러지요, 대장님. 어서 그런 사람을 만나면 좋겠네요!"
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "Remember well, no farmer shall you bring. He works for what he gets and shall live in peace. And the laborer who toils for wife and child you must not harm. Only those who oppress the poor and weak, those who are selfish and unkind, who play while others weep, these shall you bring to me.",
+     "ko": "잘 기억하게. 농부는 데려오지 말게. 농부는 일해서 먹고사니 편히 살게 두어야 해. 아내와 아이들을 위해 애써 일하는 일꾼도 건드려서는 안 되네. 가난하고 약한 사람을 괴롭히는 자, 욕심 많고 못된 자, 남들은 우는데 자기만 노는 자, 그런 사람만 데려오게."
+    },
+    {
+     "s": "WILL SCARLET",
+     "en": "But look, my master, what sorrowing knight rides there? His garments are rich and his horse gayly decked, but his countenance is sad and he rides slowly, careless of the way.",
+     "ko": "그런데 대장님, 저기 말 타고 가는 슬픈 기사는 누굴까요? 옷은 화려하고 말도 멋지게 꾸몄는데, 얼굴은 슬프고 길도 신경 쓰지 않고 천천히 가네요."
+    },
+    {
+     "s": "LITTLE JOHN",
+     "en": "Hail, gentle knight; my master awaits you and fain would have your company at dinner.",
+     "ko": "안녕하십니까, 기사님. 저희 대장님이 기다리고 계십니다. 기사님과 함께 저녁을 드시고 싶어 하십니다."
+    },
+    {
+     "s": "KNIGHT",
+     "en": "At dinner,--in the wood! Who is your master?",
+     "ko": "저녁을? 숲속에서! 너희 대장이 누구냐?"
+    },
+    {
+     "s": "LITTLE JOHN",
+     "en": "Robin Hood is he: and here he is to bid you welcome.",
+     "ko": "로빈 후드이십니다. 마침 저기 오셔서 기사님을 맞으시네요."
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "Welcome, Sir Knight, thrice welcome art thou, for I have fasted beyond the dinner hour. Pray you, dismount.",
+     "ko": "어서 오십시오, 기사님. 정말 정말 환영합니다. 저녁 시간이 훨씬 지나도록 굶고 있었거든요. 어서 말에서 내리시지요."
+    },
+    {
+     "s": "KNIGHT",
+     "en": "God save you and all your company!",
+     "ko": "그대와 그대의 모든 동료에게 하나님의 복이 있기를!"
+    },
+    {
+     "s": "MIDGE",
+     "en": "The dinner is served, my master.",
+     "ko": "저녁 차렸습니다, 대장님."
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "Will you join us, Sir Knight? Here are pheasants and swans and meat of the deer.",
+     "ko": "같이 드시겠습니까, 기사님? 꿩고기와 백조 고기와 사슴 고기가 있습니다."
+    },
+    {
+     "s": "KNIGHT",
+     "en": "Such a good dinner, with so many brave men, I have not eaten for many a day. If I come again to this country, I will make thee as good a dinner. But Heaven knows when that will be!",
+     "ko": "이렇게 용감한 사람들과 이렇게 훌륭한 저녁을 먹어 본 지가 참 오래되었소. 내가 이 고장에 다시 온다면 그대에게도 이만큼 좋은 저녁을 대접하겠소. 하지만 그게 언제가 될지는 하늘만 아시겠지!"
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "Thanks for your kind offer. But in the greenwood our guests must pay for their food. A yeoman does not pay for a rich knight!",
+     "ko": "고마운 말씀입니다. 하지만 푸른 숲에서는 손님이 음식값을 내야 합니다. 부자 기사님 밥값을 농사꾼이 낼 수는 없지요!"
+    },
+    {
+     "s": "KNIGHT",
+     "en": "Sorry am I that you must call me poor. I would that I could pay you, but in my saddlebags are no more than ten shillings.",
+     "ko": "나를 가난하다고 부르게 되어 미안하오. 값을 치를 수 있으면 좋겠지만, 내 안장 가방에는 10실링밖에 없소."
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "Is that indeed the truth, Sir Knight? Look carefully, Little John; if the knight speaks truly, he shall keep the ten shillings, but if not--",
+     "ko": "그게 정말입니까, 기사님? 리틀 존, 잘 살펴보게. 기사님 말씀이 참말이면 그 10실링은 그대로 가지시고, 아니라면—"
+    },
+    {
+     "s": "LITTLE JOHN",
+     "en": "Indeed, my master, the knight speaks truly, for this is all the money I can find.",
+     "ko": "정말입니다, 대장님. 기사님 말씀이 맞아요. 찾아봐도 이게 전부예요."
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "How comes it, noble knight, that thou art so poor? Come, tell me the story. Mayhap I can help thee.",
+     "ko": "훌륭한 기사님, 어쩌다 이렇게 가난해지셨습니까? 자, 이야기해 보세요. 혹시 제가 도울 수 있을지 모릅니다."
+    },
+    {
+     "s": "KNIGHT",
+     "en": "I am Sir Richard of Lea, and my ancestors have been knights for a hundred years. A year ago I had plenty of money to spend as I would. But now I have nothing for my wife and my children, who weep for my absence from them.",
+     "ko": "나는 리의 리처드 경이오. 우리 조상들은 백 년 동안 기사였소. 일 년 전만 해도 쓰고 싶은 대로 쓸 만큼 돈이 많았소. 그런데 지금은 내가 없어서 울고 있는 아내와 아이들에게 줄 것이 하나도 없소."
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "But how did you lose all your money?",
+     "ko": "그런데 어쩌다 돈을 다 잃으셨습니까?"
+    },
+    {
+     "s": "KNIGHT",
+     "en": "Perhaps you will think I lost it in a foolish way. My son, whom I dearly love, is a manly youth. Well can he shoot and joust fairly in the field. But once, in a quarrel, he slew a youth, and to save him, I pledged all my lands. Unless I redeem them by All Saints Day I shall lose them all.",
+     "ko": "어리석게 잃었다고 생각할지도 모르겠소. 내가 몹시 사랑하는 아들은 씩씩한 젊은이요. 활도 잘 쏘고 마상 시합도 훌륭하게 하지. 그런데 한번은 다투다가 그만 한 젊은이를 죽게 했소. 그래서 아들을 구하려고 내 땅을 모두 잡혔소. 만성절까지 그 땅을 되찾지 못하면 모두 잃게 되오."
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "What is the sum you are bound to pay?",
+     "ko": "갚아야 할 돈이 얼마입니까?"
+    },
+    {
+     "s": "KNIGHT",
+     "en": "Four hundred pounds. The day is near and I have nothing.",
+     "ko": "400파운드요. 날은 다가오는데 나에게는 한 푼도 없소."
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "But what canst thou do if thou losest thy land? What wilt thou do?",
+     "ko": "그런데 땅을 잃으면 어떻게 하시렵니까? 무엇을 하실 겁니까?"
+    },
+    {
+     "s": "KNIGHT",
+     "en": "I will sail far away over the seas. I cannot remain in England.",
+     "ko": "바다 건너 멀리 떠나겠소. 영국에 남아 있을 수가 없소."
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "It is a small sum. Hast thou no friends to help thee in thy need?",
+     "ko": "그 정도는 적은 돈입니다. 어려울 때 도와줄 친구가 하나도 없으십니까?"
+    },
+    {
+     "s": "KNIGHT",
+     "en": "Many friends had I when I had money and lands. Now when I need their help they turn away and know me not.",
+     "ko": "돈과 땅이 있을 때는 친구가 많았소. 그런데 도움이 필요한 지금은 모두 등을 돌리고 나를 모르는 척하오."
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "By my faith, gentle knight, thou shalt not want for a friend. Little John, go to the chest and count out four hundred pounds.",
+     "ko": "제 믿음을 걸고 말하지만, 기사님, 친구가 없어서 곤란하시게 두지는 않겠습니다. 리틀 존, 궤짝에 가서 400파운드를 세어 오게."
+    },
+    {
+     "s": "WILL SCARLET",
+     "en": "Shall he not have cloth for a coat, gentle master? He is thinly clad.",
+     "ko": "대장님, 웃옷 지을 옷감도 드리면 어떨까요? 옷이 너무 얇아 보여요."
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "Well said, Will Scarlet; go, get three measures of every kind, that he may be warmly and gayly clad.",
+     "ko": "말 잘했네, 윌 스칼렛. 가서 종류마다 세 필씩 가져오게. 따뜻하고 멋지게 차려입으시도록."
+    },
+    {
+     "s": "LITTLE JOHN",
+     "en": "Here is the money, Robin Hood, and good measure.",
+     "ko": "여기 돈 있습니다, 로빈 후드. 넉넉하게 담았어요."
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "And what will you give, Little John, who are so generous with my money?",
+     "ko": "그럼 내 돈을 그렇게 후하게 쓰는 리틀 존, 자네는 무엇을 드릴 건가?"
+    },
+    {
+     "s": "LITTLE JOHN",
+     "en": "A pair of golden spurs, that he may ride fast to his castle and redeem his lands.",
+     "ko": "금 박차 한 켤레요. 성까지 빨리 달려가서 땅을 되찾으시라고요."
+    },
+    {
+     "s": "KNIGHT",
+     "en": "Many thanks, Little John, and to you, my good friend. Tell me, Robin Hood, when shall I come to return the money you so kindly lend me?",
+     "ko": "정말 고맙네, 리틀 존. 그리고 나의 좋은 친구, 그대에게도 고맙소. 로빈 후드, 이렇게 친절하게 빌려준 돈은 언제 갚으러 오면 되겠소?"
+    },
+    {
+     "s": "ROBIN HOOD",
+     "en": "This day twelvemonth; and a happy year may it be! We will meet under this trysting tree. Till then, be merry!",
+     "ko": "오늘부터 꼭 일 년 뒤에요. 행복한 한 해가 되시길! 이 만남의 나무 아래에서 만납시다. 그때까지 즐겁게 지내세요!"
+    },
+    {
+     "s": "KNIGHT",
+     "en": "I shall be with you a year from to-day. Farewell.",
+     "ko": "오늘부터 일 년 뒤에 꼭 오겠소. 잘 있으시오."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Look to your arrows",
+     "ko": "화살을 잘 살펴라",
+     "note": "look to ~는 '~을 잘 돌보다, 챙기다'예요. 활을 쏘기 전에 화살부터 잘 챙기라는 말이에요."
+    },
+    {
+     "en": "The hunt is up!",
+     "ko": "사냥이 시작됐다!",
+     "note": "옛날 영국 노래예요. be up은 여기서 '시작되다, 일어나다'라는 뜻이에요."
+    },
+    {
+     "en": "fain would",
+     "ko": "기꺼이 ~하고 싶다",
+     "note": "fain은 '기꺼이'라는 옛말이에요. would gladly와 같아요."
+    },
+    {
+     "en": "thrice welcome",
+     "ko": "정말 정말 환영해요",
+     "note": "thrice는 '세 번'이에요. 세 번 환영할 만큼 반갑다는 뜻이에요."
+    },
+    {
+     "en": "ten shillings / four hundred pounds",
+     "ko": "10실링 / 400파운드",
+     "note": "옛 영국 돈 단위예요. 20실링이 1파운드였으니, 400파운드는 기사가 가진 돈의 800배나 돼요!"
+    },
+    {
+     "en": "trysting tree",
+     "ko": "만남의 나무",
+     "note": "tryst는 '만나기로 한 약속'이에요. 다시 만나기로 약속한 나무를 말해요."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "In the Abbot's Hall",
+   "place_ko": "수도원장의 큰방",
+   "summary": "빚 갚는 날, 욕심 많은 수도원장은 기사가 오지 않기를 바란다. 기사는 돈이 없는 척하며 수도원장의 마음을 떠보다가, 끝내 400파운드를 내놓아 땅을 되찾고 아내에게 로빈 후드의 친절을 이야기한다.",
+   "lines": [
+    {
+     "s": "ABBOT",
+     "en": "This day a year ago Sir Richard Lea borrowed four hundred pounds from me. He promised to pay in a year or lose his land. If he does not return to-day, the land will be mine.",
+     "ko": "일 년 전 오늘, 리처드 리 경이 나한테서 400파운드를 빌려 갔지. 일 년 안에 갚지 못하면 땅을 내놓겠다고 약속했어. 오늘 돌아오지 않으면 그 땅은 내 것이 된다."
+    },
+    {
+     "s": "PRIOR",
+     "en": "The day is now far spent. Perhaps he will come yet.",
+     "ko": "벌써 날이 거의 저물었네요. 그래도 아직 올지 모르지요."
+    },
+    {
+     "s": "ABBOT",
+     "en": "I am sure I hope he will not. I trust he has left England.",
+     "ko": "나는 정말 오지 않기를 바라. 영국을 떠났으면 좋겠군."
+    },
+    {
+     "s": "PRIOR",
+     "en": "The land is worth much more than four hundred pounds. It were a pity if he did not redeem it.",
+     "ko": "그 땅은 400파운드보다 훨씬 값어치가 나가는데요. 되찾지 못하면 딱한 일이지요."
+    },
+    {
+     "s": "ABBOT",
+     "en": "Thou art ever crossing me! Speak no more about it! Where is the Lord Justice?",
+     "ko": "너는 늘 내 말에 토를 다는구나! 그 얘기는 그만해! 대법관은 어디 계시지?"
+    },
+    {
+     "dir": "The Lord Justice enters.",
+     "ko": "대법관 등장."
+    },
+    {
+     "s": "LORD JUSTICE",
+     "en": "Here I am. I have just come from London to do justice on that Knight. Where is he?",
+     "ko": "여기 있소. 그 기사를 재판하려고 방금 런던에서 왔소. 그는 어디 있소?"
+    },
+    {
+     "s": "ABBOT",
+     "en": "The Knight has failed to come with the money and this is the day when the land falls to me.",
+     "ko": "기사가 돈을 가지고 오지 않았고, 오늘이 바로 땅이 제 것이 되는 날입니다."
+    },
+    {
+     "s": "LORD JUSTICE",
+     "en": "I dare swear he will not come and thou shalt have his lands. I now declare that the knight, Sir Richard Lea, has failed to keep his promise and his lands are--",
+     "ko": "장담하건대 그는 오지 않을 테니 그 땅은 당신 것이 될 거요. 이제 선언하노라. 기사 리처드 리 경은 약속을 지키지 못했으므로 그의 땅은—"
+    },
+    {
+     "dir": "The Knight enters and kneels before the Abbot.",
+     "ko": "기사가 들어와 수도원장 앞에 무릎을 꿇는다."
+    },
+    {
+     "s": "KNIGHT",
+     "en": "Rejoice with me, Sir Abbot. I am come to keep my day.",
+     "ko": "수도원장님, 저와 함께 기뻐해 주십시오. 약속한 날을 지키러 왔습니다."
+    },
+    {
+     "s": "ABBOT",
+     "en": "What dost thou say? Hast brought the money?",
+     "ko": "뭐라고? 돈은 가져왔소?"
+    },
+    {
+     "dir": "The Knight speaks so as to test the Abbot.",
+     "ko": "기사가 수도원장의 마음을 떠보려고 말한다."
+    },
+    {
+     "s": "KNIGHT",
+     "en": "Not a penny, but--",
+     "ko": "한 푼도 없습니다. 하지만—"
+    },
+    {
+     "s": "ABBOT",
+     "en": "What dost thou here without the money?",
+     "ko": "돈도 없이 여기서 뭘 하는 거요?"
+    },
+    {
+     "s": "KNIGHT",
+     "en": "To ask your kindness and patience, Sir Abbot, for a longer time.",
+     "ko": "수도원장님께 친절을 베풀어 조금만 더 기다려 주십사 부탁하러 왔습니다."
+    },
+    {
+     "s": "LORD JUSTICE",
+     "en": "The day has come. Thou losest thy land, Sir Knight, since thou canst not pay.",
+     "ko": "날이 되었소. 갚을 수 없으니 기사, 당신은 땅을 잃게 되오."
+    },
+    {
+     "s": "KNIGHT",
+     "en": "Good Lord Justice, help me against my foes! I will surely pay, but must have more time.",
+     "ko": "대법관님, 저를 괴롭히는 이들에게서 도와주십시오! 꼭 갚겠습니다. 다만 시간이 좀 더 필요합니다."
+    },
+    {
+     "s": "LORD JUSTICE",
+     "en": "I am sorry for thee, Sir Richard, but the law is plain. Either pay your debt or lose your land.",
+     "ko": "딱하게 되었소, 리처드 경. 하지만 법은 분명하오. 빚을 갚든지 땅을 잃든지 해야 하오."
+    },
+    {
+     "s": "KNIGHT",
+     "en": "Sir Abbot, I pray thee, have pity.",
+     "ko": "수도원장님, 제발 불쌍히 여겨 주십시오."
+    },
+    {
+     "s": "ABBOT",
+     "en": "Get the land when thou canst, thou gettest no pity from me.",
+     "ko": "땅은 찾을 수 있을 때 찾으시오. 나한테서 동정은 받지 못할 거요."
+    },
+    {
+     "s": "KNIGHT",
+     "en": "By my faith, then, if I get not my land again, thou shalt pay dearly for it.",
+     "ko": "내 믿음을 걸고 말하오. 내 땅을 되찾지 못한다면, 당신은 그 값을 톡톡히 치르게 될 것이오."
+    },
+    {
+     "s": "ABBOT",
+     "en": "Get thee gone, false knight! Darest thou threaten me?",
+     "ko": "썩 물러가라, 거짓 기사야! 감히 나를 위협하는 거냐?"
+    },
+    {
+     "s": "KNIGHT",
+     "en": "False knight I am not, for I have fought well for my king.",
+     "ko": "나는 거짓 기사가 아니오. 임금님을 위해 훌륭히 싸운 사람이오."
+    },
+    {
+     "s": "LORD JUSTICE",
+     "en": "Sir Abbot, the day is not yet gone. What wilt thou give the knight to hold his peace?",
+     "ko": "수도원장, 아직 날이 다 가지 않았소. 기사가 입을 다물게 하려면 얼마를 주겠소?"
+    },
+    {
+     "s": "ABBOT",
+     "en": "A hundred pounds.",
+     "ko": "100파운드요."
+    },
+    {
+     "s": "LORD JUSTICE",
+     "en": "Make it two hundred.",
+     "ko": "200파운드로 하시오."
+    },
+    {
+     "s": "KNIGHT",
+     "en": "No, nor nine hundred. Ye shall not have my land! Here, Sir Abbot, are the four hundred pounds. Had you been less covetous, I would have given interest. Now, get you gone, all of you; and learn to deal more justly and kindly with those in need.",
+     "ko": "아니요, 900파운드라도 싫소. 당신들은 내 땅을 가질 수 없소! 수도원장, 여기 400파운드가 있소. 당신이 덜 욕심부렸더라면 이자까지 쳐서 주었을 것이오. 자, 이제 모두 나가시오. 그리고 어려운 사람들을 더 공정하고 친절하게 대하는 법을 배우시오."
+    },
+    {
+     "dir": "The Abbot, the Prior, and the Lord Justice go out.",
+     "ko": "수도원장과 부원장과 대법관이 나간다."
+    },
+    {
+     "dir": "Lady Lea enters.",
+     "ko": "리 부인 등장."
+    },
+    {
+     "s": "LADY LEA",
+     "en": "Oh, my dear husband! how glad I am to hear your voice again.",
+     "ko": "아, 여보! 당신 목소리를 다시 들으니 정말 기뻐요."
+    },
+    {
+     "s": "KNIGHT",
+     "en": "Happy am I to see you and to be at home again. I must tell you how kind Robin Hood has been to me.",
+     "ko": "나도 당신을 보고 집에 다시 오니 행복하오. 로빈 후드가 나에게 얼마나 친절했는지 꼭 이야기해 주어야겠소."
+    },
+    {
+     "s": "LADY LEA",
+     "en": "Robin Hood your friend? Is he not the outlaw of the forest?",
+     "ko": "로빈 후드가 당신 친구라고요? 숲의 무법자 아닌가요?"
+    },
+    {
+     "s": "KNIGHT",
+     "en": "Yes; but he is kind to all who are unhappy or oppressed. He saved me from leaving England and gave me money to redeem my land.",
+     "ko": "그렇소. 하지만 그는 불행하거나 억눌린 사람 누구에게나 친절하오. 내가 영국을 떠나지 않게 해 주었고, 땅을 되찾을 돈도 주었소."
+    },
+    {
+     "s": "LADY LEA",
+     "en": "How I long to thank him for his goodness to you.",
+     "ko": "당신에게 베풀어 준 친절에 얼마나 고마움을 전하고 싶은지 몰라요."
+    },
+    {
+     "s": "KNIGHT",
+     "en": "In a year we will go to him and repay the four hundred pounds.",
+     "ko": "일 년 뒤에 그에게 가서 400파운드를 갚읍시다."
+    },
+    {
+     "s": "LADY LEA",
+     "en": "I shall be glad to see him and his merry men, and try to thank them all.",
+     "ko": "로빈 후드와 그 즐거운 친구들을 만나 모두에게 고맙다고 할 수 있으면 정말 기쁘겠어요."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Abbot / Prior",
+     "ko": "수도원장 / 부원장",
+     "note": "abbot은 수도원의 우두머리, prior는 그다음 자리예요."
+    },
+    {
+     "en": "the day is now far spent",
+     "ko": "날이 거의 다 저물었다",
+     "note": "spent는 '다 써 버린'이에요. 하루가 거의 다 지나갔다는 뜻이에요."
+    },
+    {
+     "en": "Thou art ever crossing me!",
+     "ko": "넌 늘 내 말에 토를 다는구나!",
+     "note": "cross는 여기서 '반대하다, 거스르다'예요. ever는 always의 옛 말투예요."
+    },
+    {
+     "en": "keep my day",
+     "ko": "약속한 날을 지키다",
+     "note": "정해진 날에 약속대로 온다는 뜻이에요. keep a promise(약속을 지키다)와 비슷해요."
+    },
+    {
+     "en": "covetous",
+     "ko": "탐욕스러운",
+     "note": "남의 것을 몹시 갖고 싶어 하는 마음이에요. greedy와 비슷한 말이에요."
+    },
+    {
+     "en": "outlaw",
+     "ko": "무법자, 의적",
+     "note": "법(law)의 보호 밖(out)에 놓인 사람이에요. 로빈 후드는 나라에 쫓기는 몸이었어요."
+    }
+   ]
+  }
+ ]
+}

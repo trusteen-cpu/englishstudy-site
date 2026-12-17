@@ -1,0 +1,272 @@
+{
+ "id": "brokenwing",
+ "title": "The Bird with the Broken Wing",
+ "ko": "날개 다친 작은 새",
+ "author": "Florence Holbrook (1860–1932)",
+ "book": "Dramatic Reader for Lower Grades (1911)",
+ "source": "pg27764",
+ "genre": "판타지",
+ "level": "초등 저학년",
+ "about": "겨울이 오자 새들이 남쪽으로 날아가는데, 날개를 다친 작은 새 한 마리만 숲에 남아요. 작은 새는 크고 튼튼한 참나무, 예쁜 단풍나무, 우아한 버드나무에게 하룻밤만 재워 달라고 부탁하지만 모두 거절당해요. 그때 가문비나무가 가지를 내려 새를 품어 주고, 소나무는 찬바람을 막아 주고, 노간주나무는 열매를 나눠 줘요. 밤이 되자 서리 요정 잭 프로스트가 이 이야기를 듣고 친절한 나무들에게 상을 주어요. 왜 어떤 나무는 겨울에 잎이 지고, 어떤 나무는 사계절 내내 푸른지(상록수) 알려 주는 옛이야기예요.",
+ "staging": "배역 9명(작은 새, 참나무, 단풍나무, 버드나무, 가문비나무, 소나무, 노간주나무, 숲 요정, 잭 프로스트). 날아가는 새 떼 역할로 아이들을 더 넣을 수 있어요. 나무 역은 팔을 가지처럼 벌리고 잎 모양 머리띠를 쓰면 좋아요. 공연 시간 약 11분.",
+ "cast": [
+  {
+   "name": "LITTLE BIRD",
+   "ko": "작은 새",
+   "desc": "날개를 다쳐 남쪽으로 가지 못한 새"
+  },
+  {
+   "name": "OAK",
+   "ko": "참나무",
+   "desc": "크고 튼튼하지만 인정 없는 나무"
+  },
+  {
+   "name": "MAPLE",
+   "ko": "단풍나무",
+   "desc": "예쁜 잎을 뽐내는 깔끔한 나무"
+  },
+  {
+   "name": "WILLOW",
+   "ko": "버드나무",
+   "desc": "우아하지만 졸린 나무"
+  },
+  {
+   "name": "SPRUCE",
+   "ko": "가문비나무",
+   "desc": "작은 새를 품어 주는 친절한 나무"
+  },
+  {
+   "name": "PINE",
+   "ko": "소나무",
+   "desc": "찬바람을 막아 주는 가문비나무의 오빠"
+  },
+  {
+   "name": "JUNIPER",
+   "ko": "노간주나무",
+   "desc": "열매를 나눠 주는 나무"
+  },
+  {
+   "name": "FOREST FAIRY",
+   "ko": "숲 요정",
+   "desc": "숲을 돌보는 요정"
+  },
+  {
+   "name": "JACK FROST",
+   "ko": "잭 프로스트",
+   "desc": "서리 요정, 겨울 임금님의 심부름꾼"
+  },
+  {
+   "name": "TREES",
+   "ko": "나무들",
+   "desc": "숲의 나무들 모두 (함께 말함)"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "In the Woods",
+   "place_ko": "숲속",
+   "summary": "날개 다친 작은 새가 참나무·단풍나무·버드나무에게 차례로 거절당하지만, 가문비나무·소나무·노간주나무가 따뜻하게 돌봐 준다.",
+   "lines": [
+    {
+     "s": "OAK",
+     "en": "See that flock of birds coming! The winter is near and they are flying south.",
+     "ko": "저기 새 떼가 오는 것 좀 봐! 겨울이 다가오니까 남쪽으로 날아가는 거야."
+    },
+    {
+     "s": "MAPLE",
+     "en": "I hope they will not light on my branches; I like to keep my leaves in order.",
+     "ko": "내 가지에는 앉지 않았으면 좋겠어. 나는 내 잎들을 가지런히 두는 게 좋거든."
+    },
+    {
+     "s": "WILLOW",
+     "en": "So many birds will break my tender twigs. I am sure I do not want them either. Here they come!",
+     "ko": "새가 저렇게 많이 앉으면 내 여린 잔가지가 부러질 거야. 나도 정말 싫어. 저기 온다!"
+    },
+    {
+     "dir": "The birds fly over the trees.",
+     "ko": "새들이 나무 위로 날아간다."
+    },
+    {
+     "s": "LITTLE BIRD",
+     "en": "Oh, I can fly no farther! My wing is broken and I cannot hold it up. I am so tired and cold and hungry! I must rest to-night in this forest. I am sure some big strong tree will give me a resting place. I will ask this tall Oak, he looks so strong and his leaves are so thick and warm! May I rest in your branches to-night, great Oak Tree? I am a poor little bird with a broken wing and I am cold and tired and hungry.",
+     "ko": "아, 더는 못 날겠어! 날개가 부러져서 들 수가 없어. 너무 지치고 춥고 배고파! 오늘 밤은 이 숲에서 쉬어야겠어. 크고 튼튼한 나무가 분명히 쉴 자리를 줄 거야. 이 키 큰 참나무한테 부탁해 봐야지. 정말 튼튼해 보이고 잎도 두껍고 따뜻해 보여! 큰 참나무님, 오늘 밤 가지에서 쉬어도 될까요? 저는 날개가 부러진 불쌍한 작은 새인데, 춥고 지치고 배가 고파요."
+    },
+    {
+     "s": "OAK",
+     "en": "I am sorry; but my branches are all engaged by the squirrels, who are getting their acorns in for the winter. I have no room for strange birds.",
+     "ko": "미안하지만 내 가지는 다람쥐들이 다 차지했어. 겨울 날 도토리를 모으고 있거든. 모르는 새한테 내줄 자리는 없어."
+    },
+    {
+     "s": "LITTLE BIRD",
+     "en": "Oh! I am so lonely, so tired! Surely the handsome Maple Tree will take me in. She has no acorns and so the squirrels will not be in her branches. Kind, lovely Maple Tree, may I rest to-night in your branches? I am a poor little bird with a broken wing. I will not harm your pretty leaves.",
+     "ko": "아! 너무 외롭고 너무 지쳤어! 잘생긴 단풍나무님은 분명히 받아 줄 거야. 도토리가 없으니까 다람쥐도 가지에 없을 테니까. 친절하고 고운 단풍나무님, 오늘 밤 가지에서 쉬어도 될까요? 저는 날개가 부러진 불쌍한 작은 새예요. 예쁜 잎은 절대 다치게 하지 않을게요."
+    },
+    {
+     "s": "MAPLE",
+     "en": "My leaves tremble to think of taking in strange birds! My house is in perfect order and I cannot think of disturbing it. Please go away!",
+     "ko": "모르는 새를 들인다고 생각만 해도 내 잎이 떨려! 우리 집은 아주 깔끔하게 정리되어 있어서 어지럽힐 수 없어. 제발 저리 가!"
+    },
+    {
+     "s": "LITTLE BIRD",
+     "en": "Oh, what shall I do? The Oak and the Maple are so unkind and I am shivering with cold and weak with hunger. Surely some tree must be kind. Dear Willow, you are kind, are you not? Will you take me upon your graceful branches just for to-night?",
+     "ko": "아, 어떡하지? 참나무랑 단풍나무는 너무 쌀쌀맞고, 나는 추워서 덜덜 떨리고 배고파서 힘이 없어. 그래도 어떤 나무는 분명히 친절할 거야. 버드나무님, 친절하시죠, 그렇죠? 오늘 밤만 그 고운 가지에 저를 올려 주시겠어요?"
+    },
+    {
+     "s": "WILLOW",
+     "en": "Really, Mr. Bird with the broken wing, I think you should have gone on with the other birds. I cannot take you in. I do not know your name or anything about you. Besides, I am very sleepy, and so, good night!",
+     "ko": "정말이지, 날개 부러진 새 씨, 너는 다른 새들이랑 같이 계속 날아갔어야 해. 너를 받아 줄 수 없어. 나는 네 이름도 모르고 너에 대해 아무것도 몰라. 게다가 나는 너무 졸려. 그러니까 잘 자!"
+    },
+    {
+     "s": "LITTLE BIRD",
+     "en": "Oh, my dear bird friends, how I wish some of you were here! I shall perish with the cold if I must stay on the ground. Where can I go? The Oak, the Maple, and the Willow have all turned me away and the night is coming on.",
+     "ko": "아, 내 새 친구들아, 너희 중 누구라도 여기 있으면 얼마나 좋을까! 땅바닥에 있어야 한다면 추워서 죽고 말 거야. 어디로 가지? 참나무, 단풍나무, 버드나무가 모두 나를 돌려보냈고, 밤은 다가오는데."
+    },
+    {
+     "s": "SPRUCE",
+     "en": "Dear little bird with the broken wing, come to me! Can you hop up into my branches if I hold them down to you? See, here I am! I am not so handsome as the Maple tree, but my leaves grow thick and I'll try to keep you warm through the night. Come!",
+     "ko": "날개 다친 작은 새야, 나한테 오렴! 내가 가지를 내려 주면 깡충 뛰어 올라올 수 있겠니? 봐, 나 여기 있어! 나는 단풍나무처럼 예쁘지는 않지만, 잎이 빽빽하게 나 있어서 밤새 너를 따뜻하게 해 주도록 애써 볼게. 어서 와!"
+    },
+    {
+     "s": "LITTLE BIRD",
+     "en": "Dear Spruce tree, how kind you are! I did not see you at first. Yes, here I am, on your lowest branch. How cosy and warm I feel. Oh, you are so good, and I was so tired and cold. Here I'll rest. I wish I could ever thank you enough for your goodness.",
+     "ko": "가문비나무님, 정말 친절하시네요! 처음엔 미처 못 봤어요. 네, 저 여기 제일 낮은 가지에 올라왔어요. 정말 아늑하고 따뜻해요. 아, 정말 고마워요. 저는 너무 지치고 추웠거든요. 여기서 쉴게요. 이 고마움을 어떻게 다 갚을 수 있을까요."
+    },
+    {
+     "s": "SPRUCE",
+     "en": "Do not speak of that, dear little bird; I am ashamed of the proud, selfish trees that would not shelter you. Should we not all be kind and helpful to one another?",
+     "ko": "그런 말 하지 마, 작은 새야. 너를 재워 주지 않은 그 뽐내고 이기적인 나무들이 나는 부끄러워. 우리 모두 서로 친절하게 돕고 살아야 하지 않겠니?"
+    },
+    {
+     "s": "PINE",
+     "en": "Well said, sister Spruce. And I will do my best to help you. I am not so strong as the Oak tree, little bird, but I will stand between you and the cold north wind. Rest warm and safe in the branches of the kind Spruce tree.",
+     "ko": "말 잘했어, 가문비나무 동생아. 나도 힘껏 도울게. 작은 새야, 나는 참나무만큼 튼튼하지는 않지만, 너와 차가운 북풍 사이에 서 있어 줄게. 친절한 가문비나무 가지에서 따뜻하고 편안하게 쉬렴."
+    },
+    {
+     "s": "LITTLE BIRD",
+     "en": "I thank you, tall Pine tree, for your kindness. You are a good brother of the Spruce and I shall rest well while you are both taking care of me.",
+     "ko": "키 큰 소나무님, 친절하게 대해 주셔서 고마워요. 가문비나무님의 좋은 오빠시네요. 두 분이 저를 돌봐 주시니 푹 쉴 수 있겠어요."
+    },
+    {
+     "s": "JUNIPER",
+     "en": "I cannot keep the strong north wind from you, little bird with the broken wing, but if you are hungry, you may eat of my berries. Perhaps then you will rest better.",
+     "ko": "날개 다친 작은 새야, 나는 센 북풍을 막아 줄 수는 없지만, 배가 고프면 내 열매를 먹어도 돼. 그러면 더 잘 쉴 수 있을 거야."
+    },
+    {
+     "s": "LITTLE BIRD",
+     "en": "Thank you, dear Juniper tree. Why are you all so kind to me? Your berries are good, and now I am cold and hungry no longer. I'll go to sleep. Good night, dear trees!",
+     "ko": "고마워요, 노간주나무님. 왜 다들 저한테 이렇게 친절하세요? 열매가 맛있어요. 이제 춥지도 배고프지도 않아요. 이제 잘게요. 안녕히 주무세요, 나무님들!"
+    },
+    {
+     "s": "TREES",
+     "en": "Good night, little bird, and may you have sweet dreams!",
+     "ko": "잘 자, 작은 새야. 좋은 꿈 꾸렴!"
+    }
+   ],
+   "notes": [
+    {
+     "en": "light on my branches",
+     "ko": "내 가지에 내려앉다",
+     "note": "light는 '빛'이지만 여기서는 '(새가) 내려앉다'라는 뜻이에요."
+    },
+    {
+     "en": "all engaged",
+     "ko": "모두 예약되었다",
+     "note": "engaged는 '이미 쓰이고 있는, 차 있는'이라는 뜻이에요. 다람쥐들이 벌써 자리를 다 차지했대요."
+    },
+    {
+     "en": "take me in",
+     "ko": "나를 받아 주다",
+     "note": "take in은 '(집 없는 사람이나 동물을) 받아들여 재워 주다'예요."
+    },
+    {
+     "en": "turned me away",
+     "ko": "나를 돌려보냈다",
+     "note": "turn away는 '찾아온 사람을 받아 주지 않고 돌려보내다'예요."
+    },
+    {
+     "en": "I shall perish with the cold",
+     "ko": "추위로 죽고 말 거야",
+     "note": "perish는 '죽다, 사라지다'의 어려운 말이에요. shall은 will의 옛 말투예요."
+    },
+    {
+     "en": "sweet dreams",
+     "ko": "좋은 꿈 꿔",
+     "note": "잠자리에 드는 사람에게 하는 다정한 인사예요. Sweet dreams!라고만 해도 돼요."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "Midnight in the Forest",
+   "place_ko": "한밤중의 숲",
+   "summary": "잎을 물들이러 온 잭 프로스트가 숲 요정에게 그날 저녁 일을 듣고, 친절했던 나무들은 일 년 내내 푸른 잎을 지니게 해 준다.",
+   "lines": [
+    {
+     "s": "JACK FROST",
+     "en": "Here I am in the great forest. How I dislike to touch all these beautiful leaves; yet I must obey the orders of King Winter. Here comes the Forest Fairy. Do you know why I have come, dear Fairy of the Forest?",
+     "ko": "커다란 숲에 왔군. 이 아름다운 잎들을 건드리기는 정말 싫지만, 겨울 임금님의 명령을 따라야 해. 저기 숲 요정이 오는군. 숲 요정님, 내가 왜 왔는지 아시오?"
+    },
+    {
+     "s": "FOREST FAIRY",
+     "en": "Yes, Mr. Frost. I know that you must touch all the leaves, turning them into brilliant hues of gold and crimson and brown. I dislike to have them go, and yet you and I must obey the commands of King Winter. But,--",
+     "ko": "네, 프로스트 씨. 모든 잎을 건드려서 눈부신 금빛과 진홍빛과 갈색으로 물들여야 하는 거지요. 잎들이 떠나는 건 싫지만, 당신도 나도 겨울 임금님 명령을 따라야 하니까요. 그런데—"
+    },
+    {
+     "s": "JACK FROST",
+     "en": "But what, dear Fairy? You speak as if you had some wish to make--what is it?",
+     "ko": "그런데 뭐요, 요정님? 무슨 소원이라도 있는 듯이 말하는구려. 뭐요?"
+    },
+    {
+     "s": "FOREST FAIRY",
+     "en": "I must tell you. Such a dear little bird came to the forest this evening. He had a broken wing, and he was cold and very tired. He asked shelter from the great Oak, the proud Maple, and the graceful Willow,--and all refused. I was so ashamed of my trees!",
+     "ko": "꼭 말씀드려야겠어요. 오늘 저녁 아주 귀여운 작은 새가 숲에 왔어요. 날개가 부러졌고, 춥고 몹시 지쳐 있었어요. 큰 참나무와 뽐내는 단풍나무와 우아한 버드나무에게 재워 달라고 했는데, 모두 거절했어요. 내 나무들이 정말 부끄러웠어요!"
+    },
+    {
+     "s": "JACK FROST",
+     "en": "What! did all the trees refuse to help a poor, tired little bird?",
+     "ko": "뭐라고! 나무들이 모두 불쌍하고 지친 작은 새를 돕지 않았단 말이오?"
+    },
+    {
+     "s": "FOREST FAIRY",
+     "en": "Listen! just as I was intending to speak to the trees, I heard the Spruce tell him to come to her branches and she would give him shelter. Then the Pine tree offered to keep the north wind from him, and the Juniper gave him her berries to eat. Could you, dear Jack Frost--",
+     "ko": "들어 보세요! 내가 나무들에게 한마디 하려던 참에, 가문비나무가 새에게 자기 가지로 오면 재워 주겠다고 하는 소리를 들었어요. 그러자 소나무는 북풍을 막아 주겠다고 했고, 노간주나무는 열매를 먹으라고 주었어요. 잭 프로스트 씨, 혹시—"
+    },
+    {
+     "s": "JACK FROST",
+     "en": "Yes, yes, I know what you would ask. Such kindness as this should meet with some reward. The leaves of the proud Oak, the Maple, and the Willow shall fall to the ground when the cold of winter comes; but the Spruce, the Pine, the Juniper, and all their family shall keep their leaves and they shall be green all through the year. They shall be called the Evergreen Trees.",
+     "ko": "그래, 그래, 무엇을 부탁하려는지 알겠소. 이런 친절에는 상이 있어야지. 뽐내는 참나무와 단풍나무와 버드나무의 잎은 겨울 추위가 오면 땅에 떨어질 것이오. 하지만 가문비나무와 소나무와 노간주나무와 그 가족들은 모두 잎을 지니고 일 년 내내 푸를 것이오. 그 나무들은 늘 푸른 나무, 상록수라고 불릴 것이오."
+    }
+   ],
+   "notes": [
+    {
+     "en": "Jack Frost",
+     "ko": "잭 프로스트(서리 요정)",
+     "note": "서양 옛이야기에서 서리와 추위를 몰고 오는 장난꾸러기 요정이에요. 나뭇잎을 울긋불긋 물들이고 유리창에 서리 그림을 그린대요."
+    },
+    {
+     "en": "hues of gold and crimson",
+     "ko": "금빛과 진홍빛",
+     "note": "hue는 '빛깔'이에요. crimson은 짙은 빨강이에요."
+    },
+    {
+     "en": "I was so ashamed of my trees!",
+     "ko": "내 나무들이 정말 부끄러웠어!",
+     "note": "be ashamed of ~는 '~이 부끄럽다'예요."
+    },
+    {
+     "en": "meet with some reward",
+     "ko": "상을 받다",
+     "note": "meet with ~는 여기서 '~을 받다, 겪다'라는 뜻이에요. 친절에는 보답이 있어야 한대요."
+    },
+    {
+     "en": "Evergreen Trees",
+     "ko": "상록수",
+     "note": "ever(언제나)+green(푸른). 겨울에도 잎이 지지 않고 늘 푸른 나무예요."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "id": "weekdays",
+ "title": "The Days of the Week",
+ "ko": "일주일의 요일들",
+ "author": "Florence Holbrook (1860–1932)",
+ "book": "Dramatic Reader for Lower Grades (1911)",
+ "source": "pg27764",
+ "genre": "판타지",
+ "level": "초등 중학년",
+ "about": "월요일부터 일요일까지 일곱 요일이 자매가 되어 차례로 나와 '내가 제일 좋은 요일이야!' 하고 자기 자랑을 하는 극이에요. 영어 요일 이름이 어디에서 왔는지도 배울 수 있어요. Monday는 달(Moon), Sunday는 해(Sun)에서 왔고, Tuesday·Wednesday·Thursday·Friday는 옛날 북유럽 신화의 신 이름(티우, 워든, 토르, 프레이야)에서 왔어요. 요일마다 하는 일(빨래, 다림질, 청소, 빵 굽기, 놀이)도 나와서 100여 년 전 가정의 한 주를 엿볼 수 있어요. 마지막에 일요일 언니가 '날마다 일이나 놀이 속에 저마다의 기쁨이 있다'고 정리해 줘요.",
+ "staging": "배역 7명(요일 일곱 자매). 요일마다 상징 소품(달 모양 왕관, 번개 막대, 빗자루, 케이크, 해 모양 왕관 등)을 들면 좋아요. 한 사람씩 앞으로 나와 대사를 하는 발표식 극이라 연습이 쉬워요. 공연 시간 약 11분.",
+ "cast": [
+  {
+   "name": "MONDAY",
+   "ko": "월요일",
+   "desc": "달의 날, 한 주를 시작하는 맏언니"
+  },
+  {
+   "name": "TUESDAY",
+   "ko": "화요일",
+   "desc": "전쟁의 신 티우의 날"
+  },
+  {
+   "name": "WEDNESDAY",
+   "ko": "수요일",
+   "desc": "신들의 임금 워든(오딘)의 날"
+  },
+  {
+   "name": "THURSDAY",
+   "ko": "목요일",
+   "desc": "천둥의 신 토르의 날"
+  },
+  {
+   "name": "FRIDAY",
+   "ko": "금요일",
+   "desc": "아름다움의 여신 프레이야의 날"
+  },
+  {
+   "name": "SATURDAY",
+   "ko": "토요일",
+   "desc": "명랑한 놀이의 날"
+  },
+  {
+   "name": "SUNDAY",
+   "ko": "일요일",
+   "desc": "해의 날, 가장 큰 기쁨을 가진 날"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "The Days of the Week meet together.",
+   "place_ko": "일곱 요일이 한자리에 모인 곳",
+   "summary": "일곱 요일 자매가 차례로 나와 자기 이름의 뜻과 그날 사람들이 하는 일을 자랑하고, 마지막에 일요일이 모두의 말을 정리한다.",
+   "lines": [
+    {
+     "s": "MONDAY",
+     "en": "Well, I am glad to be here at last. Certainly my work is very important. As the first working day of the week, I begin all business; and I have always heard that if a thing is well begun, it is half done. People call me Moon-day--isn't that a pretty name, the day of the moon? How beautiful the moon is, riding in her silver chariot across the dark blue sky! I am proud of my name. The moon is constantly changing and I like change. I like brightness and cleanliness too, and good housewives wash their clothes on Monday. How white and clean they look hanging on the line! The sun and wind play hide and seek and help to cleanse the clothes. School begins on Monday and the little children run and laugh on their way to school. Every one seems happy that another week has begun.",
+     "ko": "아, 드디어 내 차례가 와서 기뻐. 내 일은 정말 중요해. 한 주의 첫 일하는 날로서 나는 모든 일을 시작하거든. 시작이 좋으면 반은 한 셈이라는 말을 늘 들었어. 사람들은 나를 '달의 날'이라고 불러. 달의 날, 참 예쁜 이름이지? 은빛 마차를 타고 짙푸른 하늘을 건너가는 달은 얼마나 아름다운지! 나는 내 이름이 자랑스러워. 달은 늘 모습이 바뀌고, 나도 바뀌는 게 좋아. 나는 밝고 깨끗한 것도 좋아해서, 살림 잘하는 엄마들은 월요일에 빨래를 해. 빨랫줄에 걸린 옷들이 얼마나 하얗고 깨끗해 보이는지! 해와 바람이 숨바꼭질하며 옷을 깨끗하게 말려 줘. 월요일에는 학교도 시작해서, 꼬마들이 웃고 뛰며 학교에 가. 새로운 한 주가 시작되어서 모두 행복해 보여."
+    },
+    {
+     "s": "TUESDAY",
+     "en": "I am named for Tui, the god of war. In the countries of the north I am greatly honored by all the people. Soldiers when going to war call on Tui for help, and they like to begin a battle on Tuesday. Monday likes to begin work, but I like to make some progress. The children always know their lessons better on Tuesday, and are happier than on Monday. The white clothes are sprinkled and rolled, and now the maids iron the pretty baby dresses and the house linen. They sing and laugh over their work. The world is all running smoothly on Tuesday, and I think I like my work the best.",
+     "ko": "나는 전쟁의 신 티우의 이름을 땄어. 북쪽 나라들에서는 모든 사람이 나를 아주 높이 받들지. 옛날 군인들은 싸움터에 나갈 때 티우에게 도와 달라고 빌었고, 화요일에 싸움을 시작하기를 좋아했대. 월요일 언니는 일을 시작하는 걸 좋아하지만, 나는 일을 앞으로 착착 해 나가는 게 좋아. 아이들은 화요일이 되면 늘 공부를 더 잘 알고, 월요일보다 더 즐거워해. 하얀 빨래에 물을 뿌려 돌돌 말아 두었다가, 이제 아기 옷이랑 집 안 천들을 다림질해. 다림질하며 노래하고 웃지. 화요일에는 세상이 모두 술술 잘 돌아가서, 나는 내 일이 제일 좋은 것 같아."
+    },
+    {
+     "s": "WEDNESDAY",
+     "en": "I should be the best of days, for I am named for Woden, or Odin, the king of the gods. The hardest work of the week is finished when I come, and there is time for a rest. Perhaps mother will bake a special cake for dinner. To-day the children take their music lessons, and the boys go for a lesson in swimming or gymnastic exercise. This is the day young people choose for their wedding day, and you don't know how glad I am to be a part of their happiness. I believe I have more sunshine than the other days, for Woden likes to have clear skies and health-giving breezes. I would not change with any of my sister days.",
+     "ko": "내가 제일 좋은 날이어야 해. 나는 신들의 임금 워든, 곧 오딘의 이름을 땄거든. 내가 오면 한 주에서 가장 힘든 일은 끝나서 쉴 틈이 생겨. 엄마가 저녁에 특별한 케이크를 구워 주실지도 몰라. 오늘 아이들은 음악 수업을 받고, 남자아이들은 수영이나 체조를 배우러 가. 젊은이들이 결혼식 날로 고르는 날도 바로 나야. 그 행복에 함께할 수 있어서 내가 얼마나 기쁜지 너희는 모를 거야. 나는 다른 요일들보다 햇빛이 더 많은 것 같아. 워든은 맑은 하늘과 몸에 좋은 산들바람을 좋아하거든. 나는 다른 자매들 누구와도 바꾸지 않을 거야."
+    },
+    {
+     "s": "THURSDAY",
+     "en": "I bring the thunder and the lightning, and I cleave the dark clouds with my rapid flashes. I glory in a storm, for Thor, the god of thunder, has chosen me for his day, and I bear his name. A life of ease and quiet has no charms for me. I like the din and crash of war, the noise and hurry of business. The fury of the heavens, the crash of falling trees, the roaring of waters,--what can give greater pleasure? Business thrives on Thursday. Men rush to and fro, buying and selling, building great houses, digging in the mines, and sailing the seas. Life and action are my delight. Hurrah for Thor's day!",
+     "ko": "나는 천둥과 번개를 몰고 와서, 번쩍이는 빛으로 시커먼 구름을 쩍 갈라. 나는 폭풍이 정말 좋아. 천둥의 신 토르가 나를 자기 날로 골라서 내가 그 이름을 갖고 있거든. 편하고 조용한 삶은 나한테 하나도 재미없어. 나는 싸움터의 요란한 소리, 바쁘게 돌아가는 장사가 좋아. 성난 하늘, 쿵 쓰러지는 나무, 콸콸 쏟아지는 물소리, 이보다 더 신나는 게 어디 있겠어? 목요일에는 장사가 잘돼. 사람들이 이리저리 뛰어다니며 사고팔고, 큰 집을 짓고, 광산을 파고, 바다를 항해해. 힘차게 움직이는 게 나의 기쁨이야. 토르의 날 만세!"
+    },
+    {
+     "s": "FRIDAY",
+     "en": "After the bustle and work of the week I come to clean and settle all disturbances. Now dirt and dust must disappear under the broom and brush. How the windows shine and how spotless is the hearth! Children rake up the leaves and burn them; all rubbish must be cleared away. Order and neatness I love; and so does Freya, for whom I am named. She is the goddess of beauty, and there is no beauty where neatness and order are absent. Some say that I am an unlucky day, but that is a mistake. See what wonderful things have happened on my day, what great men have been born on Friday! I am the last school day of the week, and to-day the children may forget lessons and play outdoors a little longer. To-day the family gather for a story at the twilight hour, and all is rest and happiness.",
+     "ko": "한 주 동안 바쁘게 일하고 나면, 내가 와서 깨끗이 치우고 어지러운 것을 다 정리해. 이제 때와 먼지는 빗자루와 솔에 쓸려 사라져야 해. 창문은 반짝반짝, 벽난로는 티끌 하나 없지! 아이들은 낙엽을 갈퀴로 모아 태우고, 쓰레기는 모두 치워야 해. 나는 깔끔하고 정돈된 것을 좋아해. 내 이름의 주인인 프레이야도 그렇지. 프레이야는 아름다움의 여신인데, 깔끔하고 정돈되지 않은 곳에는 아름다움이 없대. 어떤 사람들은 내가 운 나쁜 날이라고 하지만, 그건 틀린 말이야. 내 날에 얼마나 멋진 일들이 일어났는지, 얼마나 훌륭한 사람들이 금요일에 태어났는지 봐! 나는 한 주의 마지막 학교 가는 날이라서, 오늘은 아이들이 공부는 잊고 밖에서 좀 더 오래 놀아도 돼. 오늘은 해 질 무렵 가족이 모여 이야기를 듣고, 모두가 쉬며 행복해."
+    },
+    {
+     "s": "SATURDAY",
+     "en": "I am the jolly day of the week. \"School is out!\" the children cry, and all day long they sing and call to each other in their games. To-day I smell the cakes and pies cooking in the range, for Saturday is baking day. How the little children love to watch mother stirring the cake and frosting, and how they beg to clean the sweet stuff out of the bowl. Father comes home earlier to-day, and all go for a walk in the woods or park. All men need a holiday, for \"all work and no play makes Jack a dull boy.\" The boys play ball and run and shout in their joy. The girls have little parties, and cook gives them some fresh cakes. I am named for Saetere, god of the harvest, and he is always merry. So I wish all people to be happy on Saturday, the play day of the week.",
+     "ko": "나는 한 주의 신나는 날이야. 아이들은 '학교 끝났다!' 하고 외치고, 하루 종일 놀이를 하며 노래하고 서로 불러. 오늘은 오븐에서 케이크랑 파이 굽는 냄새가 나. 토요일은 빵 굽는 날이거든. 꼬마들은 엄마가 케이크 반죽과 크림을 젓는 걸 구경하기를 얼마나 좋아하는지, 그릇에 남은 달콤한 걸 싹싹 긁어 먹게 해 달라고 얼마나 조르는지 몰라. 아빠는 오늘 일찍 집에 오시고, 모두 숲이나 공원으로 산책을 가. 누구에게나 쉬는 날이 필요해. '일만 하고 놀지 않으면 잭은 바보가 된다'는 말도 있잖아. 남자아이들은 공놀이를 하고 신이 나서 뛰고 소리쳐. 여자아이들은 작은 파티를 열고, 요리사 아주머니가 갓 구운 케이크를 줘. 나는 추수의 신 새테레의 이름을 땄는데, 그 신은 늘 명랑해. 그래서 나는 한 주의 노는 날인 토요일에 모든 사람이 행복하기를 바라."
+    },
+    {
+     "s": "SUNDAY",
+     "en": "You have all spoken well, my sisters, and each one has some claim to be the best day of the week. How fine it is that every day holds some special joy in work or play! But you all know the highest joy is mine. I am named for the golden sun that gives light to the world. On Sunday men think of the inner light that makes them love the good and the true and persuades them to do right. To-day the family is united, and in the morning with fresh garments and happy faces they seek the knowledge of a higher life. Around the dinner table they talk happily together of their work and play, and they plan how they may do better work during the next week. Love and peace are in all hearts. A desire to help the weak and poor and sad is in every soul. I am happy and blest to be Sunday.",
+     "ko": "자매들아, 모두 말을 잘했어. 너희 모두 저마다 한 주에서 제일 좋은 날이라고 할 만한 까닭이 있구나. 날마다 일이나 놀이 속에 특별한 기쁨이 있다니 정말 멋지지! 하지만 가장 큰 기쁨은 내 것이라는 걸 너희도 알 거야. 나는 온 세상에 빛을 주는 황금빛 해의 이름을 땄어. 일요일에 사람들은 마음속의 빛을 생각해. 그 빛은 착하고 참된 것을 사랑하게 하고, 옳은 일을 하도록 이끌어 줘. 오늘은 온 가족이 함께 모이고, 아침에는 깨끗한 옷을 입고 밝은 얼굴로 더 높은 삶을 배우러 가. 저녁 식탁에 둘러앉아 일과 놀이 이야기를 즐겁게 나누고, 다음 주에는 어떻게 더 잘할지 계획을 세워. 모든 마음에 사랑과 평화가 있어. 약하고 가난하고 슬픈 사람을 돕고 싶은 마음이 모두에게 있어. 나는 일요일이어서 행복하고 복을 받았어."
+    }
+   ],
+   "notes": [
+    {
+     "en": "well begun, it is half done",
+     "ko": "시작이 반이다",
+     "note": "영어 속담 'Well begun is half done.'이에요. 우리말 '시작이 반이다'와 똑같은 뜻이에요."
+    },
+    {
+     "en": "Moon-day",
+     "ko": "달의 날",
+     "note": "Monday는 원래 '달(moon)의 날'이라는 뜻이에요. Sunday는 '해(sun)의 날'이고요."
+    },
+    {
+     "en": "named for Tui",
+     "ko": "티우의 이름을 땄다",
+     "note": "be named for ~는 '~의 이름을 따서 지어졌다'예요. Tuesday는 북유럽 전쟁의 신 티우(Tiw)의 날이에요. Wednesday는 워든(Woden), Thursday는 토르(Thor), Friday는 프레이야(Freya)의 날이에요."
+    },
+    {
+     "en": "Hurrah for Thor's day!",
+     "ko": "토르의 날 만세!",
+     "note": "Hurrah for ~!는 '~ 만세!'라고 신나게 외치는 말이에요. Thor's day가 줄어서 Thursday가 되었어요."
+    },
+    {
+     "en": "all work and no play makes Jack a dull boy",
+     "ko": "일만 하고 놀지 않으면 바보가 된다",
+     "note": "공부나 일만 하고 쉬지 않으면 재미없는 사람이 된다는 영어 속담이에요. 그래서 놀이도 꼭 필요하대요."
+    },
+    {
+     "en": "School is out!",
+     "ko": "학교 끝났다!",
+     "note": "be out은 '끝나다, 쉬다'라는 뜻이에요. 방학이나 수업이 끝났을 때 이렇게 외쳐요."
+    }
+   ]
+  }
+ ]
+}

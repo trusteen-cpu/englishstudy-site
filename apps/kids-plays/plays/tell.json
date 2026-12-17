@@ -1,0 +1,480 @@
+{
+ "id": "tell",
+ "title": "William Tell",
+ "ko": "빌헬름 텔",
+ "author": "Florence Holbrook (1860–1932)",
+ "book": "Dramatic Reader for Lower Grades (1911)",
+ "source": "pg27764",
+ "genre": "역사극",
+ "level": "초등 고학년",
+ "about": "빌헬름 텔(영어로 윌리엄 텔)은 스위스 사람들이 가장 사랑하는 영웅이에요. 700여 년 전(1307년 무렵) 스위스는 오스트리아의 지배를 받았는데, 총독 게슬러는 장대 위에 모자를 걸어 놓고 지나가는 사람마다 그 모자에 절을 하라고 명령했대요. 활의 명수 텔은 자유로운 사람은 빈 모자에 절하지 않는다며 거절했고, 화가 난 게슬러는 텔에게 아들 머리 위의 사과를 화살로 맞히라고 시켰어요. 텔은 단 한 발로 사과를 쪼개 아들을 살렸고, 이 이야기는 스위스가 자유를 찾는 싸움의 시작이 되었다고 전해요. 실제 인물인지는 확실하지 않지만, 독일 작가 실러의 연극과 로시니의 '빌헬름 텔 서곡'으로 온 세계에 알려졌어요.",
+ "staging": "말하는 배역 6명(텔, 아내 아네트, 큰아들 앨버트, 작은아들 루이스, 조카 랄로트, 게슬러) + 병사 2~3명. 1장의 루이스·랄로트는 2장의 병사 역을 겹쳐 맡을 수 있어요. 소품: 장대에 건 모자, 활과 화살 두 개, 사과, 눈가리개, 메추라기 요리 접시. 활쏘기 장면은 화살을 쏘는 척만 하고, 사과는 미리 반으로 잘라 두었다가 바꾸면 안전해요. 공연 시간 약 13분.",
+ "cast": [
+  {
+   "name": "WILLIAM TELL",
+   "ko": "빌헬름 텔",
+   "desc": "활을 잘 쏘는 용감한 스위스 사냥꾼"
+  },
+  {
+   "name": "ANNETTE",
+   "ko": "아네트",
+   "desc": "텔의 아내"
+  },
+  {
+   "name": "ALBERT",
+   "ko": "앨버트",
+   "desc": "텔의 큰아들"
+  },
+  {
+   "name": "LEWIS",
+   "ko": "루이스",
+   "desc": "텔의 작은아들"
+  },
+  {
+   "name": "LALOTTE",
+   "ko": "랄로트",
+   "desc": "텔의 조카, 아이들의 사촌 누나"
+  },
+  {
+   "name": "GESSLER",
+   "ko": "게슬러",
+   "desc": "스위스를 다스리는 오스트리아의 잔인한 총독"
+  },
+  {
+   "name": "SOLDIER",
+   "ko": "병사",
+   "desc": "게슬러의 병사"
+  },
+  {
+   "name": "BOYS",
+   "ko": "두 아들",
+   "desc": "앨버트와 루이스가 함께 말함"
+  },
+  {
+   "name": "SOLDIERS",
+   "ko": "병사들",
+   "desc": "게슬러의 병사들이 함께 말함"
+  }
+ ],
+ "scenes": [
+  {
+   "act": 1,
+   "scene": 1,
+   "place": "At Tell's Home",
+   "place_ko": "텔의 집",
+   "summary": "아이들이 아버지 몫의 메추라기 요리를 탐내다 랄로트와 다투고, 돌아온 텔은 아이들을 재운 뒤 아내에게 서른세 명의 동지와 함께 나라를 자유롭게 하겠다고 맹세했다고 털어놓는다.",
+   "lines": [
+    {
+     "s": "ALBERT",
+     "en": "Lewis, doesn't the quail smell good?",
+     "ko": "루이스, 메추라기 냄새 좋지 않니?"
+    },
+    {
+     "s": "LEWIS",
+     "en": "Yes, I wish I could have some of it!",
+     "ko": "응, 나도 좀 먹을 수 있으면 좋겠다!"
+    },
+    {
+     "s": "LALOTTE",
+     "en": "Hush! the quail is for your father.",
+     "ko": "쉿! 메추라기는 너희 아버지 드릴 거야."
+    },
+    {
+     "s": "ALBERT",
+     "en": "I know that, Lalotte; but I am hungry, and I like quail.",
+     "ko": "알아, 랄로트 누나. 그래도 배고프고, 메추라기 좋단 말이야."
+    },
+    {
+     "s": "LALOTTE",
+     "en": "Your father will be cold and hungry, for he has been on a long journey.",
+     "ko": "너희 아버지는 먼 길을 다녀오셔서 춥고 배고프실 거야."
+    },
+    {
+     "s": "ALBERT",
+     "en": "But perhaps he will not come. Mother, mother! may we have the quail if father is late? It is done now, and it will not be good if it is cooked any more.",
+     "ko": "그래도 아버지가 안 오실지도 모르잖아. 엄마, 엄마! 아버지가 늦으시면 우리가 메추라기 먹어도 돼요? 다 익었는데, 더 구우면 맛없어질 거예요."
+    },
+    {
+     "s": "LALOTTE",
+     "en": "Hush, you greedy boy! If I were your mother, I would send you to bed for thinking of such a thing.",
+     "ko": "쉿, 이 욕심꾸러기야! 내가 너희 엄마라면, 그런 생각을 했다고 너를 당장 재우러 보냈을 거야."
+    },
+    {
+     "s": "ALBERT",
+     "en": "You are not the mistress. You are not the mistress, and I shall not go to bed because you say so!",
+     "ko": "누나가 이 집 안주인은 아니잖아. 누나는 안주인이 아니니까, 누나가 말한다고 나는 자러 안 갈 거야!"
+    },
+    {
+     "dir": "William Tell appears at the door.",
+     "ko": "빌헬름 텔이 문가에 나타난다."
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "But you shall go to bed, young man, if your Cousin Lalotte tells you to do so. Take them to bed, Lalotte.",
+     "ko": "아니, 사촌 랄로트 누나가 자라고 하면 자러 가야지, 꼬마 신사. 랄로트, 아이들 재워 주렴."
+    },
+    {
+     "s": "ALBERT",
+     "en": "Oh, father! We were only joking.",
+     "ko": "어, 아버지! 우리 그냥 장난친 거예요."
+    },
+    {
+     "s": "LEWIS",
+     "en": "Please, father, don't send us to bed.",
+     "ko": "아버지, 제발 우리 자러 보내지 마세요."
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "I must, my boy, because it is late, and I have news for your mother. Good night, my sons.",
+     "ko": "그래야 한단다, 얘야. 시간도 늦었고, 엄마한테 할 이야기가 있거든. 잘 자거라, 내 아들들."
+    },
+    {
+     "s": "BOYS",
+     "en": "Good night, dear father.",
+     "ko": "안녕히 주무세요, 아버지."
+    },
+    {
+     "dir": "The boys go out with Lalotte.",
+     "ko": "아이들이 랄로트와 함께 나간다."
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "Thy father's news is not for young ears.",
+     "ko": "아버지 이야기는 아이들이 들을 게 아니야."
+    },
+    {
+     "s": "ANNETTE",
+     "en": "There is a sadness in thy voice, and trouble in thy face! Tell me what has happened to thee! Wilt thou not trust me?",
+     "ko": "당신 목소리가 슬프고 얼굴에 걱정이 가득해요! 무슨 일이 있었는지 말해 줘요! 나를 믿지 못하는 거예요?"
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "Yes, my Annette! Thou hast ever been a good wife and faithful friend. Why should I conceal my deeds from thee?",
+     "ko": "아니요, 아네트! 당신은 언제나 좋은 아내이고 믿음직한 친구였소. 내가 한 일을 왜 당신에게 숨기겠소?"
+    },
+    {
+     "s": "ANNETTE",
+     "en": "What hast thou done, my husband?",
+     "ko": "여보, 무슨 일을 했어요?"
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "Perhaps thou wilt blame me.",
+     "ko": "당신이 나를 나무랄지도 모르오."
+    },
+    {
+     "s": "ANNETTE",
+     "en": "Nay, for thou art a good man, and whatever thou doest is right in my eyes.",
+     "ko": "아니에요. 당신은 좋은 사람이니, 당신이 하는 일은 내 눈에 다 옳아요."
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "Thou knowest how our foreign rulers oppress the good people of Switzerland?",
+     "ko": "외국에서 온 지배자들이 스위스의 착한 사람들을 얼마나 괴롭히는지 알지요?"
+    },
+    {
+     "s": "ANNETTE",
+     "en": "I do, but why should we poor peasants worry over the affairs of the nobles?",
+     "ko": "알아요. 하지만 왜 우리 같은 가난한 농부가 귀족들 일까지 걱정해야 하죠?"
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "But they are our troubles, too. So to-night I have met with three and thirty men, brave and loyal hearts, who have sworn to resist our oppressors and free our land from tyranny.",
+     "ko": "그건 우리 괴로움이기도 하오. 그래서 오늘 밤 나는 서른세 명의 사람을 만났소. 용감하고 충성스러운 사람들이지. 우리는 억누르는 자들에 맞서고, 우리 땅을 폭정에서 자유롭게 하겠다고 맹세했소."
+    },
+    {
+     "s": "ANNETTE",
+     "en": "But how can three-and-thirty men think to conquer the armies of foreign tyrants?",
+     "ko": "하지만 서른세 명이 어떻게 외국 폭군들의 군대를 이길 생각을 해요?"
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "Sometimes great events are brought about by small means. All the people in their hearts hate the false ruler of our poor country, and many of these will willingly die for her sake.",
+     "ko": "때로는 작은 것에서 큰일이 시작되는 법이오. 모든 사람이 마음속으로는 우리 불쌍한 나라를 다스리는 거짓 지배자를 미워하고, 그중 많은 사람이 나라를 위해 기꺼이 목숨을 바칠 거요."
+    },
+    {
+     "s": "ANNETTE",
+     "en": "Thou art brave, my husband, but what can so few do?",
+     "ko": "당신은 용감해요, 여보. 하지만 그렇게 적은 사람이 무엇을 할 수 있겠어요?"
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "Think of it! The father of one of our band has just been put to a cruel death. No man knows where the tyrant will strike next. Perhaps Gessler will pick me out for the next victim.",
+     "ko": "생각해 보시오! 우리 동지 한 사람의 아버지가 방금 끔찍하게 죽임을 당했소. 폭군이 다음에 누구를 칠지 아무도 모르오. 게슬러가 다음 차례로 나를 고를지도 모르지."
+    },
+    {
+     "s": "ANNETTE",
+     "en": "Thee! What charge could he bring against thee?",
+     "ko": "당신을! 무슨 죄를 씌울 수 있다고요?"
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "He could say that I am the friend of my country, which in the tyrant Gessler's mind is a crime.",
+     "ko": "내가 내 나라의 친구라고 하겠지. 폭군 게슬러 생각에는 그게 죄니까."
+    },
+    {
+     "s": "ANNETTE",
+     "en": "But Gessler will never hear of us, humble peasants. He is too far above us to care what we think.",
+     "ko": "하지만 게슬러는 우리 같은 보잘것없는 농부 이야기는 듣지도 못할 거예요. 우리가 무슨 생각을 하든 신경 쓰기에는 너무 높은 사람이잖아요."
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "Not so, my dear wife. Gessler will not permit us to hold our thoughts in secret. He has a plan to discover our inmost thoughts.",
+     "ko": "그렇지 않소, 여보. 게슬러는 우리가 생각을 마음속에 숨기는 것도 그냥 두지 않을 거요. 우리 속마음을 알아낼 계획을 세웠소."
+    },
+    {
+     "s": "ANNETTE",
+     "en": "What plan can he make to read our minds?",
+     "ko": "우리 마음을 읽으려고 무슨 계획을 세울 수 있다는 거죠?"
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "A clever plan to tell a freeman from a slave. In Altdorf, our capital city, he has set up a pole. Upon the top of this pole he has put the cap of the Austrian king and has ordered every man to take off his hat as he passes by, to show that he yields to the Austrian rule. Is not this a brave plan? He who obeys the tyrant is a slave. Wouldst thou have thy husband doff his cap to his country's tyrant?",
+     "ko": "자유인과 노예를 가려내는 교묘한 계획이오. 우리 도읍 알트도르프에 장대를 하나 세웠소. 그 장대 꼭대기에 오스트리아 임금의 모자를 걸어 놓고, 지나가는 사람은 누구나 모자를 벗어 오스트리아의 지배를 따른다는 걸 보이라고 명령했소. 참 대단한 계획 아니오? 폭군을 따르는 사람은 노예요. 당신 남편이 나라를 괴롭히는 폭군에게 모자를 벗기를 바라오?"
+    },
+    {
+     "s": "ANNETTE",
+     "en": "Never! I should despise thee, couldst thou do it!",
+     "ko": "절대 아니에요! 당신이 그런다면 나는 당신을 업신여길 거예요!"
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "That is my own brave wife! Thou speakest as a free woman, the mother of free children, should speak. And our children shall be free! When I go to Altdorf I shall refuse to obey the order of Gessler and all Switzerland shall know that William Tell will not bow to a foreign tyrant.",
+     "ko": "그래야 나의 용감한 아내지! 자유로운 아이들의 어머니, 자유로운 여인답게 말하는구려. 우리 아이들은 자유롭게 살 거요! 알트도르프에 가면 나는 게슬러의 명령을 따르지 않겠소. 빌헬름 텔은 외국 폭군에게 머리를 숙이지 않는다는 걸 온 스위스가 알게 될 거요."
+    },
+    {
+     "s": "ANNETTE",
+     "en": "But why go to Altdorf, my husband? Thou knowest the power of Gessler and his cruelty!",
+     "ko": "하지만 여보, 왜 알트도르프에 가요? 게슬러가 얼마나 힘이 세고 잔인한지 알잖아요!"
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "Wouldst have me a coward? No, dear wife. When my business calls me to Altdorf I shall go and in all ways act as a free man, loyal to my country and afraid of no one.",
+     "ko": "나더러 겁쟁이가 되라는 거요? 아니오, 여보. 일이 있어 알트도르프에 가게 되면 나는 갈 것이오. 그리고 무슨 일이든 자유인답게, 나라에 충성하고 아무도 두려워하지 않는 사람답게 행동할 거요."
+    },
+    {
+     "s": "ANNETTE",
+     "en": "Thou art a brave man, my husband, and I honor thee.",
+     "ko": "당신은 용감한 사람이에요, 여보. 나는 당신이 자랑스러워요."
+    }
+   ],
+   "notes": [
+    {
+     "en": "quail",
+     "ko": "메추라기",
+     "note": "작은 들새예요. 옛날에는 사냥해서 구워 먹는 귀한 요리였어요."
+    },
+    {
+     "en": "You are not the mistress",
+     "ko": "누나가 이 집 안주인은 아니잖아",
+     "note": "mistress는 여기서 '집안의 여주인'이에요. 누나 말은 안 듣겠다고 대드는 거예요."
+    },
+    {
+     "en": "not for young ears",
+     "ko": "아이들이 들을 얘기가 아니다",
+     "note": "직역하면 '어린 귀를 위한 것이 아니다'예요. 어른끼리 할 이야기라는 뜻이에요."
+    },
+    {
+     "en": "three and thirty",
+     "ko": "서른세 명",
+     "note": "thirty-three의 옛 말투예요. 숫자를 거꾸로 말했어요."
+    },
+    {
+     "en": "doff his cap",
+     "ko": "모자를 벗다",
+     "note": "doff는 do off(벗다)를 줄인 옛말이에요. 모자를 벗는 건 높은 사람에게 인사하는 몸짓이었어요."
+    },
+    {
+     "en": "tell a freeman from a slave",
+     "ko": "자유인과 노예를 가려내다",
+     "note": "tell A from B는 'A와 B를 구별하다'예요. 텔의 이름(Tell)과 같은 낱말이라 재미있어요."
+    }
+   ]
+  },
+  {
+   "act": 1,
+   "scene": 2,
+   "place": "Altdorf: The Market place",
+   "place_ko": "알트도르프의 장터",
+   "summary": "텔은 모자에 절하기를 거부하다 붙잡히고, 게슬러는 아들 앨버트의 머리 위 사과를 쏘라고 명령한다. 텔은 사과를 한 번에 쪼개고, 두 번째 화살을 들고 아들과 함께 달아난다.",
+   "lines": [
+    {
+     "s": "WILLIAM TELL",
+     "en": "Come, my son, I have sold the chamois skins, and now I must buy the things your mother wished me to get for her.",
+     "ko": "가자, 아들아. 샤무아 가죽은 다 팔았으니, 이제 엄마가 부탁한 물건들을 사야겠다."
+    },
+    {
+     "s": "ALBERT",
+     "en": "And, father, please buy some toys for little Lewis.",
+     "ko": "그리고 아버지, 꼬마 루이스한테 줄 장난감도 사 주세요."
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "You are a good boy, Albert, to remember your little brother. We will go to the shop across the square and look there for toys.",
+     "ko": "어린 동생을 생각하다니 착하구나, 앨버트. 광장 건너편 가게에 가서 장난감을 찾아보자."
+    },
+    {
+     "s": "SOLDIER",
+     "en": "Halt, man! Salute yonder cap!",
+     "ko": "멈춰라, 이놈! 저기 저 모자에 경례하라!"
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "Why should I salute a cap of cloth?",
+     "ko": "천으로 된 모자에 왜 경례를 해야 하오?"
+    },
+    {
+     "s": "SOLDIER",
+     "en": "It is the cap of our emperor. If you do not honor the cap, you are a traitor.",
+     "ko": "그건 우리 황제 폐하의 모자다. 모자를 받들지 않으면 너는 반역자야."
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "I am no traitor, and yet I will not bow down to an empty cap. I am a true Swiss and love my country.",
+     "ko": "나는 반역자가 아니오. 그래도 빈 모자에 절하지는 않겠소. 나는 내 나라를 사랑하는 참된 스위스 사람이오."
+    },
+    {
+     "s": "GESSLER",
+     "en": "Ha, ha! Then we have a traitor here who will not yield to our emperor! Arrest him, my men; and we will teach him his manners. Who is this man?",
+     "ko": "하하! 우리 황제 폐하를 따르지 않겠다는 반역자가 여기 있구나! 이놈을 잡아라. 예의를 가르쳐 주마. 이자는 누구냐?"
+    },
+    {
+     "s": "SOLDIER",
+     "en": "His name is William Tell, my lord.",
+     "ko": "이름은 빌헬름 텔이라고 합니다, 나리."
+    },
+    {
+     "s": "GESSLER",
+     "en": "Insolent traitor! Bind him well.",
+     "ko": "건방진 반역자 같으니! 단단히 묶어라."
+    },
+    {
+     "s": "ALBERT",
+     "en": "Oh, father, I am afraid. Do not let the soldiers take me.",
+     "ko": "아, 아버지, 무서워요. 병사들이 저를 못 데려가게 해 주세요."
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "Be calm, my son. No harm will come to thee.",
+     "ko": "침착하렴, 아들아. 너는 아무 일도 없을 거다."
+    },
+    {
+     "s": "GESSLER",
+     "en": "Indeed, and is this your son? Has he come to mock the cap of our royal master, too? Seize the boy and bind him to yonder tree.",
+     "ko": "그래, 이게 네 아들이냐? 이 녀석도 우리 임금님의 모자를 비웃으러 왔느냐? 이 아이를 붙잡아 저기 저 나무에 묶어라."
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "What will you do with the boy? Does a captain war with a child?",
+     "ko": "아이를 어쩌려는 거요? 대장이라는 사람이 아이와 싸운단 말이오?"
+    },
+    {
+     "s": "GESSLER",
+     "en": "We shall see. I hear you are a famous shot, William Tell, and handle well the bow and arrow. We shall soon know your skill. Have you a good arrow in your quiver? Perhaps you can shoot an apple from the head of your child.",
+     "ko": "두고 보면 알겠지. 빌헬름 텔, 네가 이름난 명사수이고 활을 잘 다룬다고 들었다. 곧 네 솜씨를 알게 되겠지. 화살통에 좋은 화살이 있느냐? 어디 네 아이 머리 위의 사과를 쏘아 맞혀 보아라."
+    },
+    {
+     "s": "SOLDIER",
+     "en": "Where shall I bind the boy, my captain?",
+     "ko": "아이를 어디에 묶을까요, 대장님?"
+    },
+    {
+     "s": "GESSLER",
+     "en": "To yonder tree. If his father shoots the apple from his child's head, he shall go free. If he fails he must die. Are you ready?",
+     "ko": "저기 저 나무에. 아비가 아이 머리 위의 사과를 쏘아 맞히면 풀어 주겠다. 못 맞히면 죽어야 한다. 준비됐느냐?"
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "Rather would I die than risk killing my eldest son. Let him go, and take my life.",
+     "ko": "맏아들을 죽일지도 모를 일을 하느니 차라리 내가 죽겠소. 아이는 보내 주고 내 목숨을 가져가시오."
+    },
+    {
+     "s": "GESSLER",
+     "en": "That I shall not do. You must both die unless you save your lives as I have said. Will you try the shot or are you afraid?",
+     "ko": "그럴 수는 없지. 내 말대로 해서 목숨을 구하지 않으면 너희 둘 다 죽는다. 쏘겠느냐, 아니면 겁이 나느냐?"
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "Bind the boy's eyes, I beg. He might move if he saw the arrow coming, and my skill would be in vain.",
+     "ko": "부탁이니 아이 눈을 가려 주시오. 화살이 날아오는 걸 보면 움직일지 모르고, 그러면 내 솜씨도 소용없게 되오."
+    },
+    {
+     "s": "GESSLER",
+     "en": "I am willing, for well I know you cannot cleave the apple at that distance.",
+     "ko": "좋다. 그 거리에서는 절대 사과를 쪼갤 수 없을 테니까."
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "Tyrant! I cannot fail now, when my son's life depends upon me. Stand perfectly still, my brave boy, and father will not hurt you. Now I pray for strength--my trusty arrow must not fail me! There!",
+     "ko": "폭군 같으니! 아들 목숨이 내게 달렸으니 이제 나는 실수할 수 없다. 꼼짝 말고 서 있어라, 용감한 내 아들아. 아버지는 너를 다치게 하지 않는다. 이제 힘을 달라고 기도하자. 믿음직한 내 화살아, 빗나가면 안 된다! 자!"
+    },
+    {
+     "dir": "He shoots.",
+     "ko": "텔이 활을 쏜다."
+    },
+    {
+     "s": "SOLDIER",
+     "en": "See, my captain! The apple is split! That was a fine shot!",
+     "ko": "보십시오, 대장님! 사과가 쪼개졌습니다! 정말 대단한 솜씨입니다!"
+    },
+    {
+     "s": "GESSLER",
+     "en": "Yes, it was a good shot, and I did not believe anyone could make it. I suppose I must set you free. But why have you that other arrow in your hand?",
+     "ko": "그래, 훌륭한 솜씨였다. 누가 그걸 맞힐 수 있으리라고는 믿지 않았지. 풀어 줘야겠군. 그런데 네 손에 있는 그 다른 화살은 왜 들고 있느냐?"
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "To shoot you with it had I killed my darling boy.",
+     "ko": "내가 사랑하는 아들을 죽였다면, 그 화살로 당신을 쏘려고 했소."
+    },
+    {
+     "s": "GESSLER",
+     "en": "Seize him, my men!",
+     "ko": "저놈을 잡아라!"
+    },
+    {
+     "s": "WILLIAM TELL",
+     "en": "Never! Come, Albert! This arrow for him who stops me!",
+     "ko": "어림없다! 가자, 앨버트! 나를 막는 놈은 이 화살을 받아라!"
+    },
+    {
+     "s": "SOLDIERS",
+     "en": "He has escaped!",
+     "ko": "달아났다!"
+    }
+   ],
+   "notes": [
+    {
+     "en": "Salute yonder cap!",
+     "ko": "저기 저 모자에 경례하라!",
+     "note": "yonder는 '저기 저'라는 옛말이에요. salute는 '경례하다, 인사하다'예요."
+    },
+    {
+     "en": "traitor",
+     "ko": "반역자",
+     "note": "나라나 임금을 배신한 사람이라는 뜻이에요."
+    },
+    {
+     "en": "chamois skins",
+     "ko": "샤무아 가죽",
+     "note": "샤무아는 알프스 산에 사는 영양이에요. 가죽이 부드러워 안경 닦는 천으로도 써요."
+    },
+    {
+     "en": "a famous shot",
+     "ko": "이름난 명사수",
+     "note": "shot은 '쏘기'이지만, a good shot처럼 '활이나 총을 잘 쏘는 사람'이라는 뜻도 있어요."
+    },
+    {
+     "en": "cleave the apple",
+     "ko": "사과를 쪼개다",
+     "note": "cleave는 '둘로 쪼개다'예요. 고기 써는 큰 칼을 cleaver라고 해요."
+    },
+    {
+     "en": "Rather would I die than ...",
+     "ko": "~하느니 차라리 죽겠다",
+     "note": "would rather A than B는 'B하느니 차라리 A하겠다'예요."
+    }
+   ]
+  }
+ ]
+}
