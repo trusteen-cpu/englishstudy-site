@@ -1,0 +1,254 @@
+{
+  "id": "twoeyes",
+  "title": "Little Two-Eyes",
+  "ko": "두눈이",
+  "author": "Florence Holbrook (1860–1932)",
+  "book": "Dramatic Reader for Lower Grades (1911)",
+  "source": "pg27764",
+  "genre": "명작 동화극",
+  "level": "초등 저학년",
+  "year": "1911",
+  "about": "눈이 하나인 외눈이, 눈이 셋인 세눈이 사이에서 둘째 두눈이만 '남들처럼 눈이 둘'이라는 까닭으로 엄마와 자매들에게 구박을 받아요. 배고파 울던 두눈이에게 숲의 요정 할머니가 나타나, 염소에게 주문을 외우면 맛있는 음식이 차려진 식탁이 솟아오르는 비밀을 알려 주지요. 그림 형제 동화 「외눈이, 두눈이, 세눈이」를 1911년 미국 어린이 연극으로 꾸민 것으로, 같은 주문과 노래가 되풀이되어 처음 영어를 배우는 아이들도 따라 하기 쉬워요. 겉모습이 남과 다르다고, 또는 남과 같다고 놀리는 일이 얼마나 나쁜지 이야기해 보기 좋은 작품입니다. 7장에서 엄마가 '길고 날카로운 칼을 가져오라'고 하는 한 문장은 어린이에게 너무 무서워서 뺐고, 염소가 죽는 일은 무대 밖에서 일어난 것으로만 전해요.",
+  "staging": "6명(엄마, 외눈이, 두눈이, 세눈이, 숲의 요정, 왕자)에 염소 역 1명이 더 있으면 좋아요. 염소는 '매애' 소리만 내니 가장 어린 친구가 맡거나, 숲의 요정과 왕자를 한 사람이 겹쳐 맡아도 돼요. 외눈이·세눈이는 종이 가면이나 눈 스티커로 눈 개수를 보여 주세요. 소품은 빵 껍질과 그릇, 천을 덮은 작은 식탁(주문을 외우면 밀어 넣었다 빼기), 금사과가 달린 나무(종이 나무에 노란 공), 숨을 수 있는 큰 통이나 상자면 충분해요. 공연 시간은 약 21분.",
+  "cast": [
+    {"name": "MOTHER", "ko": "엄마", "desc": "외눈이와 세눈이만 예뻐하는 엄마"},
+    {"name": "LITTLE ONE-EYE", "ko": "외눈이", "desc": "이마 한가운데 눈이 하나뿐인 맏언니"},
+    {"name": "LITTLE TWO-EYES", "ko": "두눈이", "desc": "남들처럼 눈이 둘이라고 구박받는 착한 아이"},
+    {"name": "LITTLE THREE-EYES", "ko": "세눈이", "desc": "눈이 셋인 막내, 눈치가 빠르다"},
+    {"name": "WOOD FAIRY", "ko": "숲의 요정", "desc": "언덕에 사는 작은 할머니 요정"},
+    {"name": "GOAT", "ko": "염소", "desc": "두눈이가 돌보는 염소"},
+    {"name": "PRINCE", "ko": "왕자", "desc": "말을 타고 지나가는 젊은 왕자"}
+  ],
+  "scenes": [
+    {
+      "act": 1, "scene": 1,
+      "place": "Dining Room at Little Two-Eyes' Home",
+      "place_ko": "두눈이네 집 식당",
+      "summary": "엄마는 외눈이와 세눈이에게만 맛있는 음식을 주고, 두눈이에게는 남은 빵 껍질만 준다. 그리고 두눈이만 염소를 데리고 언덕에 일하러 보낸다.",
+      "lines": [
+        {"s": "MOTHER", "en": "Come to dinner, little One-Eye and little Three-Eyes. Here is some good soup and white bread for you. Little Two-Eyes, you can have what your sisters do not want.", "ko": "외눈아, 세눈아, 밥 먹으러 오렴. 맛있는 수프랑 흰 빵이 있단다. 두눈이 너는 언니랑 동생이 안 먹는 거나 먹어."},
+        {"s": "LITTLE THREE-EYES", "en": "Here's a crust for you. That is enough for a girl with only two eyes.", "ko": "옜다, 빵 껍질. 눈이 겨우 두 개인 애한테는 이거면 충분해."},
+        {"s": "LITTLE ONE-EYE", "en": "What a shame to have a sister with two eyes! You look just like other people! Little Three-Eyes and I are very different.", "ko": "눈이 두 개인 동생이 있다니 창피해! 넌 딴 사람들하고 똑같이 생겼잖아! 세눈이랑 나는 아주 특별한데."},
+        {"s": "LITTLE THREE-EYES", "en": "Here little Two-Eyes, take this bowl. I don't want any more and you can have what is left.", "ko": "자, 두눈아, 이 그릇 가져가. 난 더 먹기 싫으니까 남은 건 너 먹어."},
+        {"s": "MOTHER", "en": "Now, children, run away and play. Little Two-Eyes, take the goat and go out to the hillside. You must stay till it begins to get dark, and then you may come home. You must work, because you have two eyes like other people, but my little One-Eye and Three-Eyes may stay at home and play.", "ko": "자, 얘들아, 나가서 놀아라. 두눈이 너는 염소를 데리고 언덕에 가거라. 어두워지기 시작할 때까지 거기 있다가 집에 오렴. 너는 남들처럼 눈이 둘이니까 일을 해야 해. 하지만 우리 외눈이랑 세눈이는 집에서 놀아도 된단다."}
+      ],
+      "notes": [
+        {"en": "crust", "ko": "빵 껍질", "note": "빵의 딱딱한 겉부분이에요. 피자 가장자리도 crust라고 해요."},
+        {"en": "What a shame", "ko": "창피해라, 안됐다", "note": "'정말 부끄럽다'는 뜻도 있고 '참 안됐다'는 뜻도 있어요. 여기서는 외눈이가 두눈이를 창피하게 여기는 말이에요."},
+        {"en": "run away and play", "ko": "나가서 놀아라", "note": "run away는 '도망가다'지만, 어른이 아이에게 'run away and play'라고 하면 '저리 가서 놀아라'라는 뜻이에요."},
+        {"en": "hillside", "ko": "언덕배기, 산비탈", "note": "hill(언덕)과 side(옆면)를 합친 말이에요. 염소가 풀을 뜯는 곳이에요."}
+      ]
+    },
+    {
+      "act": 1, "scene": 2,
+      "place": "On the Hillside",
+      "place_ko": "언덕",
+      "summary": "배고파 우는 두눈이에게 숲의 요정이 나타나 염소에게 외우는 주문을 가르쳐 준다. 주문을 외우자 맛있는 음식이 차려진 식탁이 솟아오른다.",
+      "lines": [
+        {"s": "LITTLE TWO-EYES", "en": "Come, little goat, here is some green grass for you to eat. I wish that my sisters loved me and that my mother was not ashamed of me. Oh, why do I have two eyes just like all other people? I am so hungry, Oh, dear! Oh, dear!", "ko": "이리 와, 염소야. 여기 파란 풀 먹어. 언니랑 동생이 나를 좋아하고, 엄마가 나를 창피해하지 않으면 좋겠어. 아, 나는 왜 다른 사람들처럼 눈이 둘일까? 너무 배고파. 아, 어떡해! 어떡해!"},
+        {"dir": "Cries.", "ko": "운다."},
+        {"s": "WOOD FAIRY", "en": "My child, why do you cry?", "ko": "얘야, 왜 우니?"},
+        {"s": "LITTLE TWO-EYES", "en": "Because I have only two eyes, and my mother and my sisters treat me badly. I don't have enough to eat and I am so hungry. My dress is old, and my sisters have nice dresses and pretty ribbons. But who are you?", "ko": "제가 눈이 둘뿐이라서 엄마랑 언니랑 동생이 저한테 못되게 굴어요. 먹을 것도 모자라서 너무 배고파요. 제 옷은 낡았는데, 언니랑 동생은 좋은 옷에 예쁜 리본도 있어요. 그런데 할머니는 누구세요?"},
+        {"s": "WOOD FAIRY", "en": "I am the little Old Woman who lives on this hill. I have come to help you. Listen, little Two-Eyes! You need never be hungry again. Say to your little goat:\nLittle goat, bleat!\nLittle table, rise!\nThen a table will rise before you with all the food you can eat. When you have finished eating, you must say:\nLittle goat, bleat!\nLittle table, away!\nand it will disappear before your eyes. Good-by, dear little Two-Eyes. I must go now, but remember what I have told you.", "ko": "나는 이 언덕에 사는 작은 할머니란다. 너를 도와주러 왔어. 잘 들으렴, 두눈아! 이제 다시는 배고플 일이 없을 거야. 염소한테 이렇게 말해 봐.\n염소야, 매애 울어라!\n식탁아, 솟아라!\n그러면 네가 먹을 수 있는 만큼 음식이 가득한 식탁이 네 앞에 솟아오를 거야. 다 먹고 나면 이렇게 말해야 해.\n염소야, 매애 울어라!\n식탁아, 사라져라!\n그러면 식탁이 눈앞에서 사라진단다. 잘 있어라, 두눈아. 나는 이제 가야 하지만, 내가 한 말을 꼭 기억하렴."},
+        {"s": "LITTLE TWO-EYES", "en": "Why, where has that queer looking little woman gone? I am so hungry I'll try now if what she said can be true.\nLittle goat, bleat!\nLittle table, rise!", "ko": "어, 그 이상하게 생긴 작은 할머니가 어디 갔지? 너무 배고프니까 할머니 말이 정말인지 지금 해 봐야지.\n염소야, 매애 울어라!\n식탁아, 솟아라!"},
+        {"s": "GOAT", "en": "Bla-a! Bla-a! Bla-a!", "ko": "매애! 매애! 매애!"},
+        {"s": "LITTLE TWO-EYES", "en": "Oh, look, little goat! what a pretty table! and how good the food looks. Now we shall have all we want to eat. Here is something for you, and here are oranges and meat and pudding for me! Dear little woman! How can I thank her? Now I can eat no more.\nLittle goat, bleat!\nLittle table, away!", "ko": "와, 봐, 염소야! 식탁이 너무 예뻐! 음식도 정말 맛있어 보여. 이제 우리 먹고 싶은 만큼 먹을 수 있어. 이건 네 거, 그리고 나는 오렌지랑 고기랑 푸딩! 고마운 할머니! 어떻게 감사드리지? 이제 더는 못 먹겠어.\n염소야, 매애 울어라!\n식탁아, 사라져라!"},
+        {"s": "GOAT", "en": "Bla-a! Bla-a! Bla-a!", "ko": "매애! 매애! 매애!"},
+        {"s": "LITTLE TWO-EYES", "en": "There, it is gone. Aren't we happy, little goat? But see, it is time to go home. Come, little goat.", "ko": "봐, 사라졌어. 우리 정말 행복하지, 염소야? 어머, 집에 갈 시간이네. 가자, 염소야."}
+      ],
+      "notes": [
+        {"en": "Little goat, bleat!", "ko": "염소야, 매애 울어라!", "note": "bleat는 양이나 염소가 '매애' 하고 우는 것을 말해요. 이 주문은 극에서 여러 번 나오니 함께 외워 보세요."},
+        {"en": "Little table, rise!", "ko": "식탁아, 솟아라!", "note": "rise는 '올라오다, 솟아오르다'예요. 해가 뜨는 것도 'The sun rises.'라고 해요."},
+        {"en": "away!", "ko": "사라져라!", "note": "원래 '멀리'라는 뜻인데, 혼자 외치면 '저리 가!', '사라져라!'라는 명령이 돼요."},
+        {"en": "queer looking", "ko": "이상하게 생긴", "note": "queer는 옛 영어에서 '이상한, 별난'이라는 뜻으로 많이 썼어요. 요즘은 다른 뜻으로 더 많이 쓰니, 평소에는 strange나 funny를 쓰는 게 좋아요."},
+        {"en": "Bla-a!", "ko": "매애!", "note": "염소 울음소리예요. 영어로는 보통 'baa'라고 써요. 우리말 '매애'와 비교해 보세요."}
+      ]
+    },
+    {
+      "act": 1, "scene": 3,
+      "place": "At Home",
+      "place_ko": "집",
+      "summary": "두눈이가 빵 껍질을 먹지 않자 엄마가 이상하게 여기고, 외눈이에게 두눈이를 따라가 비밀을 알아 오라고 한다.",
+      "lines": [
+        {"s": "MOTHER", "en": "Here, little Two-Eyes, here are the crusts your sisters saved for you.", "ko": "옜다, 두눈아. 언니랑 동생이 너 먹으라고 남겨 둔 빵 껍질이다."},
+        {"s": "LITTLE TWO-EYES", "en": "Thank you, mother, but I don't care for any crusts. I'm not hungry.", "ko": "고마워요, 엄마. 하지만 빵 껍질은 괜찮아요. 배 안 고파요."},
+        {"s": "MOTHER", "en": "Not care for them? You are not hungry? You have always eaten them before now and asked for more! You didn't eat any supper last night, either. What does this mean? What did you have to eat to-day?", "ko": "괜찮다고? 배가 안 고프다고? 전에는 늘 다 먹고 더 달라고 했잖아! 어젯밤에도 저녁을 하나도 안 먹었지. 이게 어떻게 된 거야? 오늘 뭘 먹었니?"},
+        {"s": "LITTLE TWO-EYES", "en": "I cannot tell you, mother.", "ko": "그건 말할 수 없어요, 엄마."},
+        {"s": "MOTHER", "en": "You cannot? Then, little One-Eye, you shall go to the hillside with little Two-Eyes and find out why she is no longer hungry.", "ko": "말할 수 없다고? 그럼 외눈아, 네가 두눈이랑 언덕에 가서 얘가 왜 이제 배고파하지 않는지 알아 오너라."},
+        {"s": "LITTLE ONE-EYE", "en": "I don't want to go! The walk is too long, and I shall get tired!", "ko": "가기 싫어요! 너무 멀어서 다리 아플 거예요!"},
+        {"s": "MOTHER", "en": "Just this once, my dear! You will not have to go again. But we must learn the secret.", "ko": "이번 한 번만, 얘야! 다시는 안 가도 돼. 하지만 비밀은 꼭 알아내야 해."},
+        {"s": "LITTLE TWO-EYES", "en": "Come, sister. Come, little goat.", "ko": "가자, 언니. 가자, 염소야."}
+      ],
+      "notes": [
+        {"en": "I don't care for any crusts.", "ko": "빵 껍질은 먹고 싶지 않아요", "note": "care for는 '좋아하다, 먹고 싶다'라는 공손한 말이에요. 'Would you care for some tea?'는 '차 드시겠어요?'예요."},
+        {"en": "asked for more", "ko": "더 달라고 했다", "note": "ask for는 '~을 달라고 하다'예요. ask(묻다)와 조금 달라요."},
+        {"en": "find out", "ko": "알아내다", "note": "숨겨진 것이나 모르는 것을 찾아서 알게 되는 거예요. 아주 자주 쓰는 표현이에요."},
+        {"en": "Just this once", "ko": "이번 한 번만", "note": "부탁할 때 '딱 이번만'이라고 달래는 말이에요."}
+      ]
+    },
+    {
+      "act": 1, "scene": 4,
+      "place": "The Hillside",
+      "place_ko": "언덕",
+      "summary": "따라온 외눈이가 지쳐 눕자 두눈이가 자장가를 불러 재운다. 외눈이가 잠든 사이 두눈이는 몰래 식탁을 불러 밥을 먹는다.",
+      "lines": [
+        {"s": "LITTLE TWO-EYES", "en": "Now we are almost there. Are you tired, little One-Eye?", "ko": "이제 거의 다 왔어. 힘들어, 외눈이 언니?"},
+        {"s": "LITTLE ONE-EYE", "en": "Oh! I am so tired, and my feet hurt so I can hardly walk.", "ko": "아이고! 너무 힘들어. 발이 아파서 걷지도 못하겠어."},
+        {"s": "LITTLE TWO-EYES", "en": "I have to walk this far every day.", "ko": "나는 날마다 이만큼 걸어야 해."},
+        {"s": "LITTLE ONE-EYE", "en": "Yes, but you have two eyes like other people and you must expect to work. I cannot go any farther. I'll lie down here and rest.", "ko": "그래, 하지만 넌 남들처럼 눈이 둘이니까 일하는 게 당연하지. 난 더는 못 가. 여기 누워서 쉴래."},
+        {"s": "LITTLE TWO-EYES", "en": "I'll sing you a pretty song:\nAre you awake, little One-Eye?\nAre you asleep, little One-Eye?\nYes, you are asleep, little One-Eye, and now I can have my dinner.\nLittle goat, bleat!\nLittle table, rise!", "ko": "예쁜 노래 불러 줄게.\n깨어 있니, 외눈아?\n잠들었니, 외눈아?\n그래, 잠들었구나, 외눈이 언니. 이제 밥 먹어야지.\n염소야, 매애 울어라!\n식탁아, 솟아라!"},
+        {"s": "GOAT", "en": "Bla-a! Bla-a! Bla-a!", "ko": "매애! 매애! 매애!"},
+        {"s": "LITTLE TWO-EYES", "en": "Here is the little table again! Oh, how thankful I am for the good food. Dear little old woman, you are very good to send me such nice things to eat. Here is some for you, little goat. Now I have had enough.\nLittle goat, bleat!\nLittle table, away!\nThere, it is gone. Little One-Eye, wake up! It is time to go home.", "ko": "식탁이 또 나왔다! 맛있는 음식, 정말 고마워요. 할머니, 이렇게 맛있는 걸 보내 주시다니 정말 친절하세요. 염소야, 이건 네 거야. 이제 배불러.\n염소야, 매애 울어라!\n식탁아, 사라져라!\n봐, 사라졌어. 외눈이 언니, 일어나! 집에 갈 시간이야."},
+        {"s": "LITTLE ONE-EYE", "en": "Did I go to sleep?", "ko": "나 잤어?"},
+        {"s": "LITTLE TWO-EYES", "en": "Indeed, you did, and now we must hurry home. Come, little goat!", "ko": "응, 푹 잤어. 이제 서둘러 집에 가야 해. 가자, 염소야!"}
+      ],
+      "notes": [
+        {"en": "I can hardly walk", "ko": "거의 못 걷겠어", "note": "hardly는 '딱딱하게'가 아니라 '거의 ~않다'라는 뜻이에요. hard(힘든)와 헷갈리기 쉬워요."},
+        {"en": "Are you awake? / Are you asleep?", "ko": "깨어 있니? / 잠들었니?", "note": "awake(깨어 있는)와 asleep(잠든)은 서로 반대말이에요. 두눈이는 이 노래를 자장가처럼 불러 언니를 재워요."},
+        {"en": "Now I have had enough.", "ko": "이제 배불러", "note": "have had enough는 '충분히 먹었다'는 말이에요. 화가 났을 때 'I've had enough!'라고 하면 '더는 못 참아!'라는 뜻도 돼요."},
+        {"en": "Indeed, you did", "ko": "응, 정말 그랬어", "note": "indeed는 '정말로, 확실히'라는 뜻으로 대답을 힘주어 할 때 써요."}
+      ]
+    },
+    {
+      "act": 1, "scene": 5,
+      "place": "At Home",
+      "place_ko": "집",
+      "summary": "외눈이는 잠들어서 아무것도 보지 못했다고 하고, 엄마는 다음 날 세눈이를 보내기로 한다.",
+      "lines": [
+        {"s": "MOTHER", "en": "Well, little One-Eye, tell us what you have seen. Why doesn't little Two-Eyes eat the food we have for her?", "ko": "그래, 외눈아, 뭘 봤는지 말해 보렴. 두눈이가 왜 우리가 주는 음식을 안 먹는 거지?"},
+        {"s": "LITTLE ONE-EYE", "en": "I don't know, mother. The way was so long and I was so tired; I fell asleep; and when I woke up it was time to come home.", "ko": "몰라요, 엄마. 길이 너무 멀고 너무 힘들어서 잠이 들었어요. 깨어 보니 집에 올 시간이었어요."},
+        {"s": "MOTHER", "en": "It was a hard walk for you, my dear; but we must find out who is giving little Two-Eyes something to eat. To-morrow you must go, little Three-Eyes.", "ko": "힘든 길이었겠구나, 얘야. 하지만 누가 두눈이한테 먹을 걸 주는지 꼭 알아내야 해. 내일은 세눈이 네가 가거라."},
+        {"s": "LITTLE THREE-EYES", "en": "I'll find out, mother. If anyone dares to give food to little Two-Eyes, I'll tell you all about it.", "ko": "제가 알아낼게요, 엄마. 누가 감히 두눈이한테 음식을 주면 다 일러바칠게요."},
+        {"s": "MOTHER", "en": "Yes, my dear, I know you won't go to sleep. I can trust you to find out everything.", "ko": "그래, 얘야. 너는 잠들지 않을 줄 안다. 너라면 다 알아낼 거라고 믿어."}
+      ],
+      "notes": [
+        {"en": "fell asleep", "ko": "잠이 들었다", "note": "fall asleep은 '잠에 빠지다'예요. fall(떨어지다)을 써서 스르르 잠에 빠지는 느낌을 나타내요."},
+        {"en": "If anyone dares", "ko": "누구든 감히 ~한다면", "note": "dare는 '감히 ~하다, 용기를 내어 ~하다'예요. 세눈이의 으름장이 느껴지는 말이에요."},
+        {"en": "I can trust you", "ko": "너를 믿을 수 있어", "note": "trust는 '믿다, 맡기다'예요. 엄마는 눈이 셋인 세눈이라면 절대 잠들지 않을 거라고 믿어요."}
+      ]
+    },
+    {
+      "act": 1, "scene": 6,
+      "place": "On the Hillside",
+      "place_ko": "언덕",
+      "summary": "두눈이가 세눈이에게도 자장가를 불러 주는데, 실수로 '잠들었니, 두눈아?'라고 불러 세눈이의 셋째 눈은 잠들지 않는다. 세눈이는 깜짝 놀랄 일이 있다며 의미심장하게 말한다.",
+      "lines": [
+        {"s": "LITTLE TWO-EYES", "en": "Come, sister, we must go on, for it is a long way to the top of the hill.", "ko": "가자, 세눈아. 계속 걸어야 해. 언덕 꼭대기까지는 한참 멀거든."},
+        {"s": "LITTLE THREE-EYES", "en": "I'm not going any farther, I'm too tired! I'll rest a little here.", "ko": "나 더는 안 가, 너무 힘들어! 여기서 좀 쉴래."},
+        {"s": "LITTLE TWO-EYES", "en": "All right, little Three-Eyes. I'll sing you a song.\nAre you awake, little Three-Eyes?\nAre you asleep, little Two-Eyes?\nYes, you are asleep, and now I'll have my dinner.\nLittle goat, bleat!\nLittle table, rise!", "ko": "그래, 세눈아. 노래 불러 줄게.\n깨어 있니, 세눈아?\n잠들었니, 두눈아?\n그래, 잠들었구나. 이제 밥 먹어야지.\n염소야, 매애 울어라!\n식탁아, 솟아라!"},
+        {"s": "GOAT", "en": "Bla-a! Bla-a! Bla-a!", "ko": "매애! 매애! 매애!"},
+        {"s": "LITTLE TWO-EYES", "en": "Here is our dinner again, little goat. See this fresh lettuce and cabbage and good bread and butter. Here is some honey, too, and cake. Isn't this a good dinner?\nLittle goat, bleat!\nLittle table, away!", "ko": "또 저녁이 나왔어, 염소야. 싱싱한 상추랑 양배추, 맛있는 버터 바른 빵 좀 봐. 꿀이랑 케이크도 있어. 진짜 맛있는 저녁이지?\n염소야, 매애 울어라!\n식탁아, 사라져라!"},
+        {"s": "GOAT", "en": "Bla-a, bla-a, bla-a!", "ko": "매애, 매애, 매애!"},
+        {"s": "LITTLE TWO-EYES", "en": "Now it is gone. Three-Eyes, wake up! It is time home.", "ko": "이제 사라졌어. 세눈아, 일어나! 집에 갈 시간이야."},
+        {"s": "LITTLE THREE-EYES", "en": "How long I have slept! What will my mother say? But I think I have a surprise for you, little Two-Eyes!", "ko": "나 엄청 오래 잤네! 엄마가 뭐라고 하실까? 그래도 두눈아, 너 깜짝 놀랄 일이 있을 거야!"}
+      ],
+      "notes": [
+        {"en": "Are you asleep, little Two-Eyes?", "ko": "잠들었니, 두눈아?", "note": "세눈이한테 불러야 할 노래에서 두눈이가 실수로 '두눈아'라고 불렀어요. 그래서 세눈이의 눈 두 개만 잠들고 셋째 눈은 깨어 있게 돼요. 이야기의 중요한 말놀이예요!"},
+        {"en": "go on", "ko": "계속 가다", "note": "go on은 '계속하다'예요. 'Go on!'이라고 하면 '계속해 봐!'라는 뜻이에요."},
+        {"en": "It is time home.", "ko": "집에 갈 시간이야", "note": "원래는 'It is time to go home.'이어야 하는데 옛 책에 'to go'가 빠진 채 인쇄되어 있어요. 무대에서는 'time to go home'이라고 말해도 좋아요."},
+        {"en": "a surprise for you", "ko": "너를 깜짝 놀라게 할 일", "note": "surprise는 보통 즐거운 깜짝 선물이지만, 여기서 세눈이가 하는 말은 '두고 봐라' 하는 으름장이에요."}
+      ]
+    },
+    {
+      "act": 1, "scene": 7,
+      "place": "At Home",
+      "place_ko": "집",
+      "summary": "세눈이가 셋째 눈으로 본 마법 식탁 이야기를 엄마에게 다 일러바친다. 화가 난 엄마는 염소를 없애 버리고, 두눈이는 슬퍼한다.",
+      "lines": [
+        {"s": "MOTHER", "en": "Well, little Three-Eyes, did you go to sleep, too?", "ko": "그래, 세눈아, 너도 잠들었니?"},
+        {"s": "LITTLE THREE-EYES", "en": "Yes, mother, but only with two eyes. Little Two-Eyes sang to me,\n\"Are you awake, little Three-Eyes?\nAre you asleep, little Two-Eyes?\"\nand so two of my eyes went to sleep, but one stayed awake and watched.", "ko": "네, 엄마. 하지만 눈 두 개만요. 두눈이가 이렇게 노래했거든요.\n\"깨어 있니, 세눈아?\n잠들었니, 두눈아?\"\n그래서 내 눈 두 개는 잠들었지만, 하나는 깨어서 다 지켜봤어요."},
+        {"s": "MOTHER", "en": "What did you see? Tell me quickly, dear little Three-Eyes.", "ko": "뭘 봤니? 어서 말해 보렴, 우리 세눈이."},
+        {"s": "LITTLE THREE-EYES", "en": "First she said,\n\"Little goat, bleat!\nLittle table, rise!\"\nand the goat said, \"Bla-a, bla-a, bla-a!\" Then a table came up out of the ground. Oh! it was such a pretty little table with a white cloth over it and all kinds of good things on it. No wonder little Two-Eyes doesn't eat any of our common food. It isn't good enough for her! She has food fit for a queen,--nuts and cake, and candy, too!", "ko": "먼저 두눈이가 이렇게 말했어요.\n\"염소야, 매애 울어라!\n식탁아, 솟아라!\"\n그랬더니 염소가 \"매애, 매애, 매애!\" 했어요. 그러자 땅에서 식탁이 쑥 올라왔어요. 아! 하얀 식탁보를 덮은 정말 예쁜 작은 식탁이었는데, 맛있는 게 잔뜩 있었어요. 두눈이가 우리 밥을 안 먹는 게 당연해요. 자기한테는 성에 안 차는 거죠! 여왕님이나 먹을 음식을 먹는다니까요. 견과에 케이크에 사탕까지요!"},
+        {"s": "MOTHER", "en": "So that is why little Two-Eyes doesn't eat the crusts we save for her! Well, I'll see if she is going to have better food, than we have.", "ko": "그래서 두눈이가 우리가 남겨 둔 빵 껍질을 안 먹은 거로구나! 흥, 우리보다 더 좋은 걸 먹게 놔둘 줄 알고?"},
+        {"dir": "Goes out and soon returns.", "ko": "나갔다가 곧 돌아온다."},
+        {"s": "MOTHER", "en": "There, now the goat is dead. Little Two-Eyes, perhaps you'll eat the food we give you now!", "ko": "자, 이제 염소는 없다. 두눈아, 이젠 우리가 주는 음식을 먹겠지!"},
+        {"s": "LITTLE TWO-EYES", "en": "Oh, my poor little goat! What shall I do without it!", "ko": "아, 불쌍한 우리 염소! 염소 없이 나는 어떡해!"},
+        {"s": "MOTHER", "en": "Go to bed, and to-morrow morning you shall go to the hillside alone. And you must stay there all day, too.", "ko": "가서 자거라. 내일 아침엔 혼자 언덕에 가. 그리고 하루 종일 거기 있어야 한다."}
+      ],
+      "notes": [
+        {"en": "No wonder", "ko": "~하는 게 당연해", "note": "'놀랄 일도 아니다', 곧 '그럴 만하다'는 뜻이에요. 'No wonder you're tired!'는 '네가 피곤한 게 당연하지!'예요."},
+        {"en": "common food", "ko": "보통 음식", "note": "common은 '흔한, 평범한'이에요. 마법 식탁의 음식과 비교해서 집 음식이 평범하다는 말이에요."},
+        {"en": "food fit for a queen", "ko": "여왕님이나 먹을 음식", "note": "fit for는 '~에게 어울리는'이에요. 아주 훌륭한 음식을 말할 때 'fit for a king/queen'이라고 해요."},
+        {"en": "What shall I do without it!", "ko": "그게 없으면 난 어떡해!", "note": "shall은 옛 영어에서 will처럼 앞일을 말할 때 써요. without은 '~없이'예요."}
+      ]
+    },
+    {
+      "act": 1, "scene": 8,
+      "place": "On the Hillside",
+      "place_ko": "언덕",
+      "summary": "혼자 슬퍼하는 두눈이에게 숲의 요정이 다시 나타나, 염소의 심장을 집 문 앞에 묻으면 놀라운 나무가 자랄 거라고 알려 준다.",
+      "lines": [
+        {"s": "LITTLE TWO-EYES", "en": "Oh, dear! Oh, dear! my poor goat is dead! Now I shall be hungry and lonely too! Where shall I go, and what can I do?", "ko": "아, 어떡해! 어떡해! 불쌍한 우리 염소가 죽었어! 이제 배고프고 외롭기까지 하겠지! 나는 어디로 가야 하고 뭘 할 수 있을까?"},
+        {"s": "WOOD FAIRY", "en": "Little Two-Eyes, why are you weeping?", "ko": "두눈아, 왜 울고 있니?"},
+        {"s": "LITTLE TWO-EYES", "en": "Because my mother has killed my poor goat, and she has sent me here to stay all alone, and I am so hungry and thirsty again.", "ko": "엄마가 불쌍한 우리 염소를 죽이고, 저를 여기 혼자 있으라고 보냈어요. 그래서 또 너무 배고프고 목말라요."},
+        {"s": "WOOD FAIRY", "en": "Little Two-Eyes, let me tell you what to do. Ask your sisters to give you the heart of your goat. Bury it in the ground before the house door. Watch, and to-morrow a wonderful tree will come up out of the ground.", "ko": "두눈아, 어떻게 하면 되는지 알려 줄게. 언니랑 동생한테 염소의 심장을 달라고 하렴. 그걸 집 문 앞 땅에 묻어라. 지켜보렴. 내일이면 땅에서 신기한 나무가 솟아날 거야."},
+        {"s": "LITTLE TWO-EYES", "en": "Thank you, dear little woman! I'll go home and do as you have told me.", "ko": "고맙습니다, 할머니! 집에 가서 말씀하신 대로 할게요."}
+      ],
+      "notes": [
+        {"en": "weeping", "ko": "울고 있는", "note": "weep은 cry와 같은 뜻인데, 소리 없이 눈물을 흘리며 우는 느낌의 조금 점잖은 말이에요."},
+        {"en": "lonely", "ko": "외로운", "note": "alone은 '혼자인', lonely는 '혼자라서 쓸쓸한'이에요. 두 말을 구별해 보세요."},
+        {"en": "bury", "ko": "땅에 묻다", "note": "[베리]라고 읽어요. 철자와 소리가 달라서 헷갈리기 쉬운 말이에요."},
+        {"en": "do as you have told me", "ko": "말씀하신 대로 하다", "note": "as는 여기서 '~대로'라는 뜻이에요. 'Do as I say.'는 '내가 말하는 대로 해.'예요."}
+      ]
+    },
+    {
+      "act": 1, "scene": 9,
+      "place": "At Home",
+      "place_ko": "집",
+      "summary": "두눈이가 염소의 심장을 받아 문 앞에 심고, 슬픈 마음으로 잠자리에 든다.",
+      "lines": [
+        {"s": "LITTLE TWO-EYES", "en": "Little One-Eye and little Three-Eyes, please let me have the heart of my goat!", "ko": "외눈이 언니, 세눈아, 우리 염소 심장을 나한테 줘!"},
+        {"s": "LITTLE ONE-EYE", "en": "Certainly, if that is all you want.", "ko": "그래, 원하는 게 그것뿐이라면."},
+        {"s": "LITTLE THREE-EYES", "en": "Here it is, but I don't see what you want it for!", "ko": "여기 있어. 그런데 그걸 뭐에 쓰려는지 모르겠네!"},
+        {"dir": "Goes to door.", "ko": "문 앞으로 간다."},
+        {"s": "LITTLE TWO-EYES", "en": "Now I'll plant it as the little woman told me. I wonder what kind of a tree will appear to-morrow? Poor little goat, I'm so sorry you have gone! Now I must go into the house and try to sleep.", "ko": "이제 할머니가 말씀하신 대로 심어야지. 내일 어떤 나무가 나올까? 불쌍한 염소야, 네가 떠나서 너무 슬퍼! 이제 집에 들어가서 자 봐야지."}
+      ],
+      "notes": [
+        {"en": "Certainly", "ko": "물론이지, 그래", "note": "'Yes'보다 조금 더 공손하고 분명한 대답이에요."},
+        {"en": "I don't see what you want it for", "ko": "그걸 뭐에 쓰려는지 모르겠어", "note": "여기서 see는 '보다'가 아니라 '알다, 이해하다'예요. 'I see.'는 '알겠어.'라는 뜻이에요."},
+        {"en": "I wonder", "ko": "~일까 궁금하다", "note": "혼잣말로 궁금해할 때 써요. 'I wonder what it is.'는 '그게 뭘까?'예요."}
+      ]
+    },
+    {
+      "act": 1, "scene": 10,
+      "place": "In the Garden",
+      "place_ko": "집 앞뜰",
+      "summary": "문 앞에 금사과 나무가 자랐지만, 엄마와 외눈이·세눈이가 아무리 따려 해도 사과가 달아난다. 두눈이만 사과를 딸 수 있고, 지나가던 왕자가 두눈이를 찾아내 궁전으로 데려가 행복하게 해 주겠다고 한다.",
+      "lines": [
+        {"s": "LITTLE ONE-EYE", "en": "Mamma, mamma, look here! Come quickly! Isn't this a wonderful tree!", "ko": "엄마, 엄마, 이것 좀 봐요! 빨리 와요! 정말 신기한 나무예요!"},
+        {"s": "MOTHER", "en": "Why, how strange! This tree was not here yesterday. I wonder how it came! I never saw such a beautiful tree before!", "ko": "어머, 이상하기도 해라! 어제는 이 나무가 없었는데. 어떻게 생긴 거지! 이렇게 아름다운 나무는 처음 봐!"},
+        {"s": "LITTLE ONE-EYE", "en": "Do you see the golden apples on it? O mamma! may we have some? Please, mother!", "ko": "금사과 달린 거 보여요? 엄마! 우리 좀 따 먹어도 돼요? 네, 엄마!"},
+        {"s": "MOTHER", "en": "Yes, dear little One-Eye. You are the oldest, climb up into the tree and pick some golden apples for us.", "ko": "그래, 우리 외눈아. 네가 맏이니까 나무에 올라가서 금사과 좀 따 오렴."},
+        {"s": "LITTLE ONE-EYE", "en": "That will be fun. Here I go!", "ko": "재밌겠다. 올라간다!"},
+        {"s": "MOTHER", "en": "Why don't you get the apples, little One-Eye?", "ko": "외눈아, 왜 사과를 안 따니?"},
+        {"s": "LITTLE ONE-EYE", "en": "They all get away from me. When I try to pick one it springs back!", "ko": "다 나한테서 도망가요. 하나 따려고 하면 휙 튕겨 나가요!"},
+        {"s": "MOTHER", "en": "Come down, little One-Eye. Now little Three-Eyes, you can see better with your three eyes, than your sister with her one eye. You may climb up and get some apples for us.", "ko": "내려오너라, 외눈아. 자, 세눈아, 너는 눈이 셋이니까 눈 하나인 언니보다 잘 보이겠지. 네가 올라가서 사과 좀 따 오렴."},
+        {"s": "LITTLE THREE-EYES", "en": "I'll pick a lot of them and throw them down for you to catch. Why, how funny they act! I almost get one and it always springs away!", "ko": "잔뜩 따서 던질 테니까 받아요. 어, 이상하네! 거의 다 잡았는데 자꾸 휙 달아나!"},
+        {"s": "MOTHER", "en": "Come down and let me try. I never heard of fruit that would not be picked. Now children, I'll get some of the lovely apples for you. There! Why, what is the matter? I can't reach a single apple.", "ko": "내려와라, 엄마가 해 볼게. 따지지 않는 과일이 있다는 말은 들어 본 적도 없어. 자, 얘들아, 엄마가 예쁜 사과를 따 줄게. 자! 아니, 왜 이러지? 사과 하나도 손에 안 닿네."},
+        {"s": "LITTLE TWO-EYES", "en": "Let me try; perhaps I can pick some.", "ko": "제가 해 볼게요. 어쩌면 딸 수 있을지도 몰라요."},
+        {"s": "MOTHER", "en": "You, with your two eyes! How can you expect to get them if we can't?", "ko": "눈이 둘뿐인 네가! 우리도 못 따는 걸 네가 어떻게 따겠니?"},
+        {"s": "LITTLE TWO-EYES", "en": "Please let me try, mother.", "ko": "한 번만 해 보게 해 주세요, 엄마."},
+        {"s": "MOTHER", "en": "Well, I suppose you can try, but I know you can't get them.", "ko": "뭐, 해 보려면 해 봐라. 하지만 못 딸 게 뻔하다."},
+        {"s": "LITTLE TWO-EYES", "en": "Here they are. Catch them, mother; catch them, little One-Eye! Oh, mother! I see a young man on horseback coming along the road. He looks like a prince.", "ko": "여기 있어요. 받으세요, 엄마. 받아, 외눈이 언니! 어, 엄마! 말을 탄 젊은 남자가 길을 따라 오고 있어요. 왕자님 같아요."},
+        {"s": "MOTHER", "en": "Hurry down, little Two-Eyes! He must not see you,--a girl with two eyes! I'm ashamed of you. Hide under this barrel!", "ko": "어서 내려와, 두눈아! 저분이 너를 보면 안 돼. 눈이 둘인 여자애라니! 창피해. 이 통 밑에 숨어!"},
+        {"dir": "The prince rides up.", "ko": "왕자가 말을 타고 다가온다."},
+        {"s": "PRINCE", "en": "Good morning, ladies, what a lovely tree you have here! She who gives me a branch shall have whatever she wishes.", "ko": "안녕하세요, 숙녀분들. 여기 참 아름다운 나무가 있군요! 이 나뭇가지를 나에게 꺾어 주는 사람은 무엇이든 원하는 걸 갖게 해 주겠어요."},
+        {"s": "LITTLE ONE-EYE", "en": "The tree is ours, Great Prince; but when we try to get its fruit, it slips away from us.", "ko": "위대하신 왕자님, 이 나무는 우리 거예요. 하지만 열매를 따려고 하면 자꾸 빠져나가요."},
+        {"s": "PRINCE", "en": "It is strange, if the tree belongs to you, that you cannot get the fruit! But where do these apples come from?", "ko": "나무가 당신들 거라면서 열매를 못 딴다니 이상하군요! 그런데 이 사과들은 어디서 굴러온 거죠?"},
+        {"s": "LITTLE THREE-EYES", "en": "We have another sister, but she has only two eyes and we are ashamed of her; so we hid her under this barrel, and she has rolled the apples out to you.", "ko": "우리한테 자매가 하나 더 있는데요, 눈이 둘뿐이라 창피해서 이 통 밑에 숨겼어요. 그 애가 왕자님께 사과를 굴려 보냈나 봐요."},
+        {"s": "PRINCE", "en": "Little Two-Eyes, come out. Can you get me a branch from this wonderful tree?", "ko": "두눈아, 나오렴. 이 신기한 나무에서 가지 하나 꺾어 줄 수 있겠니?"},
+        {"s": "LITTLE TWO-EYES", "en": "Yes, Prince; here is a branch with many golden apples on it.", "ko": "네, 왕자님. 여기 금사과가 많이 달린 가지예요."},
+        {"s": "PRINCE", "en": "And what is your wish, little Two-Eyes?", "ko": "그럼 네 소원은 뭐니, 두눈아?"},
+        {"s": "LITTLE TWO-EYES", "en": "O Prince! My mother and my sisters are ashamed of me and do not treat me well. They do not give me enough to eat and they do not like to have me near them. Please take me away where I can be happy and free!", "ko": "왕자님! 엄마랑 언니랑 동생은 저를 창피해하고 잘 대해 주지 않아요. 먹을 것도 넉넉히 안 주고, 제가 가까이 있는 것도 싫어해요. 제가 행복하고 자유롭게 살 수 있는 곳으로 데려가 주세요!"},
+        {"s": "PRINCE", "en": "Come with me, little Two-Eyes; you shall go to my father's palace and be a little princess. There you will be happy and free and never be hungry or lonely again.", "ko": "나와 함께 가자, 두눈아. 우리 아버지의 궁전에 가서 작은 공주님이 되렴. 거기서 너는 행복하고 자유롭게 지낼 거야. 다시는 배고프거나 외롭지 않을 거란다."}
+      ],
+      "notes": [
+        {"en": "springs back", "ko": "휙 튕겨 나가다", "note": "spring은 '봄'도 되지만 '용수철'이나 '튀어 오르다'라는 뜻도 있어요. 사과가 용수철처럼 튀어 달아나는 모습이에요."},
+        {"en": "Here I go!", "ko": "간다!, 시작한다!", "note": "무언가를 막 시작할 때 신나서 외치는 말이에요."},
+        {"en": "barrel", "ko": "큰 통", "note": "나무로 만든 배가 불룩한 둥근 통이에요. 옛날엔 물이나 사과를 담아 두었어요."},
+        {"en": "rides up", "ko": "말을 타고 다가오다", "note": "ride는 '말이나 자전거를 타다'예요. up은 '가까이 다가오다'라는 느낌을 더해요."},
+        {"en": "happy and free", "ko": "행복하고 자유로운", "note": "두눈이의 소원이자 이야기의 마지막 말이에요. free는 '공짜'라는 뜻도 있지만 여기서는 '자유로운'이에요."}
+      ]
+    }
+  ]
+}

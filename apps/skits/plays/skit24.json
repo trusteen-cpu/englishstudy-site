@@ -1,0 +1,381 @@
+{
+  "id": "skit24",
+  "title": "The Genie Who Takes Things Literally",
+  "ko": "말 그대로 들어주는 지니",
+  "original": true,
+  "author": "마스터 영어 창작",
+  "year": "2026",
+  "genre": "판타지",
+  "level": "중학생",
+  "about": "다락방에서 낡은 램프를 닦던 마야 앞에 지니 제드가 나타나 소원 세 가지를 들어주겠다고 합니다. 그런데 이 지니는 모든 말을 글자 그대로만 알아들어요. '배고파서 말이라도 먹겠다'고 하면 말이 나타나고, '비가 억수같이(고양이와 개처럼) 온다'고 하면 고양이와 개가 쏟아지지요. 소원을 두 개나 날린 마야는 마지막 소원만큼은 정확하게 말하려고 머리를 짜냅니다. 'I could eat a horse', 'raining cats and dogs', 'Break a leg!', 'a piece of cake', 'give me a hand'처럼 자주 쓰는 관용 표현의 진짜 뜻과, 하고 싶은 말을 분명하게 말하는 법을 재미있게 익힐 수 있습니다.",
+  "staging": "3명(마야, 레오, 지니 제드). 낡은 램프(주전자도 좋아요), 말 머리 가면이나 말 인형, 고양이·강아지 인형 몇 개, 케이크 모형, 고무장갑으로 만든 '셋째 손'이 필요합니다. 지니가 나타나고 마법을 부릴 때는 종소리나 '펑' 소리를 내면 재미있어요. 공연 시간은 약 7분.",
+  "cast": [
+    {
+      "name": "MAYA",
+      "ko": "마야",
+      "desc": "똑똑하지만 성미 급한 중학생"
+    },
+    {
+      "name": "LEO",
+      "ko": "레오",
+      "desc": "마야의 남동생, 학교 연극 오디션을 앞두고 있다"
+    },
+    {
+      "name": "ZED",
+      "ko": "제드",
+      "desc": "모든 말을 글자 그대로 알아듣는 지니"
+    }
+  ],
+  "scenes": [
+    {
+      "act": 1,
+      "scene": 1,
+      "place": "A dusty attic full of old boxes. Rain is falling outside the window.",
+      "place_ko": "낡은 상자가 가득한 먼지투성이 다락방. 창밖에는 비가 내린다.",
+      "summary": "마야가 램프에서 나온 지니에게 소원을 빌지만, 지니는 관용 표현을 모두 글자 그대로 알아듣는다. 마야는 마지막 소원을 정확하게 말해 지니가 사람들의 말뜻을 이해하게 만든다.",
+      "lines": [
+        {
+          "dir": "Maya is cleaning the attic. She picks up an old lamp.",
+          "ko": "마야가 다락방을 청소하고 있다. 낡은 램프 하나를 집어 든다."
+        },
+        {
+          "s": "MAYA",
+          "en": "Ugh. Mom said cleaning the attic would only take an hour. It's been three. What is this old thing?",
+          "ko": "으. 엄마는 다락방 청소가 한 시간이면 끝난다고 했는데. 벌써 세 시간째야. 이 낡은 건 또 뭐지?"
+        },
+        {
+          "dir": "She rubs the lamp with her sleeve. A puff of smoke. Zed appears and stretches.",
+          "ko": "마야가 소매로 램프를 문지른다. 연기가 펑 피어오른다. 제드가 나타나 기지개를 켠다."
+        },
+        {
+          "s": "ZED",
+          "en": "Ahh! Five hundred years in a lamp. My back is killing me.",
+          "ko": "아아! 램프 속에서 500년. 허리가 끊어질 것 같네."
+        },
+        {
+          "s": "MAYA",
+          "en": "Your back is killing you? Should I call a doctor?",
+          "ko": "허리가 끊어질 것 같다고요? 의사 불러 드려요?"
+        },
+        {
+          "s": "ZED",
+          "en": "It's just an expression. Anyway, hello! I am Zed, the Genie of the Lamp. You have freed me, so I will grant you three wishes.",
+          "ko": "그냥 하는 말이야. 아무튼 안녕! 나는 램프의 지니, 제드다. 네가 나를 풀어 주었으니 소원 세 가지를 들어주마."
+        },
+        {
+          "s": "MAYA",
+          "en": "No way. Three wishes? Seriously?",
+          "ko": "말도 안 돼. 소원 세 개요? 진짜로요?"
+        },
+        {
+          "s": "ZED",
+          "en": "Seriously. But choose your words carefully. I always do exactly what you say.",
+          "ko": "진짜로. 하지만 말은 신중하게 골라라. 나는 언제나 네가 말한 그대로 하니까."
+        },
+        {
+          "s": "MAYA",
+          "en": "Are there any rules? Can I wish for a hundred more wishes?",
+          "ko": "규칙 같은 게 있어? 소원을 백 개 더 달라고 빌어도 돼?"
+        },
+        {
+          "s": "ZED",
+          "en": "Nice try. Everyone asks that. No extra wishes, and no homework. I'm a genie, not a tutor.",
+          "ko": "좋은 시도였다. 다들 그걸 묻지. 소원 추가는 안 되고, 숙제도 안 된다. 난 지니지 과외 선생이 아니거든."
+        },
+        {
+          "s": "MAYA",
+          "en": "Wow. You read my mind.",
+          "ko": "와. 내 마음을 읽었네."
+        },
+        {
+          "s": "ZED",
+          "en": "I did not. Reading minds is against the rules. I'm very careful about that.",
+          "ko": "안 읽었다. 마음 읽기는 규칙 위반이야. 그런 건 아주 조심한다고."
+        },
+        {
+          "s": "MAYA",
+          "en": "Okay. This is going to be harder than I thought.",
+          "ko": "좋아. 생각보다 어렵겠는데."
+        },
+        {
+          "dir": "Leo runs in, out of breath.",
+          "ko": "레오가 숨을 헐떡이며 뛰어 들어온다."
+        },
+        {
+          "s": "LEO",
+          "en": "Maya, have you seen my script? My audition for the school play is in an hour! Whoa. Who is that?",
+          "ko": "누나, 내 대본 봤어? 한 시간 뒤에 학교 연극 오디션이란 말이야! 우와. 저 사람 누구야?"
+        },
+        {
+          "s": "MAYA",
+          "en": "This is Zed. He's a genie. Long story.",
+          "ko": "이쪽은 제드야. 지니래. 얘기하자면 길어."
+        },
+        {
+          "s": "LEO",
+          "en": "Cool. Hi, Zed.",
+          "ko": "멋지다. 안녕하세요, 제드."
+        },
+        {
+          "s": "MAYA",
+          "en": "Okay. Let me think. I've been cleaning all day, and I haven't eaten anything since breakfast. I'm so hungry I could eat a horse.",
+          "ko": "좋아. 생각 좀 해 보자. 하루 종일 청소만 했고, 아침 먹고 나서 아무것도 못 먹었어. 너무 배고파서 말이라도 한 마리 먹겠다."
+        },
+        {
+          "s": "ZED",
+          "en": "Your wish is my command!",
+          "ko": "네 소원은 곧 나의 명령이다!"
+        },
+        {
+          "dir": "Bang! A horse appears in the attic. It says neigh.",
+          "ko": "펑! 다락방에 말 한 마리가 나타난다. 히힝 하고 운다."
+        },
+        {
+          "s": "MAYA",
+          "en": "What? No! I didn't mean a real horse!",
+          "ko": "뭐야? 아니야! 진짜 말을 말한 게 아니라고!"
+        },
+        {
+          "s": "ZED",
+          "en": "You said you could eat a horse. So, enjoy your horse.",
+          "ko": "말이라도 먹겠다며. 그러니 말 맛있게 먹어라."
+        },
+        {
+          "s": "LEO",
+          "en": "We are not eating the horse. Look at his face. His name is Biscuit now.",
+          "ko": "우린 말 안 먹어. 얼굴 좀 봐. 이제부터 얘 이름은 비스킷이야."
+        },
+        {
+          "s": "MAYA",
+          "en": "And we can't keep him, either. He won't even fit down the stairs.",
+          "ko": "그리고 키울 수도 없어. 계단으로 내려가지도 못할걸."
+        },
+        {
+          "s": "MAYA",
+          "en": "It means I'm very hungry! It's an idiom. You don't take it literally.",
+          "ko": "아주 배고프다는 뜻이야! 관용 표현이라고. 글자 그대로 받아들이면 안 돼."
+        },
+        {
+          "s": "ZED",
+          "en": "Hmm. Humans are very confusing. In my day, people just said what they meant.",
+          "ko": "흠. 인간들은 참 헷갈리게 말한단 말이야. 내가 살던 시절엔 다들 하고 싶은 말을 그대로 했는데."
+        },
+        {
+          "s": "MAYA",
+          "en": "Fine. Could you please send the horse back to where he came from?",
+          "ko": "알았어. 그 말 좀 원래 있던 데로 돌려보내 줄래?"
+        },
+        {
+          "s": "ZED",
+          "en": "Is that your second wish?",
+          "ko": "그게 두 번째 소원이냐?"
+        },
+        {
+          "s": "MAYA",
+          "en": "No! Wait. I need to think.",
+          "ko": "아니! 잠깐만. 생각 좀 해야겠어."
+        },
+        {
+          "dir": "Leo pats the horse. Maya walks to the window and looks outside.",
+          "ko": "레오가 말을 쓰다듬는다. 마야는 창가로 걸어가 밖을 내다본다."
+        },
+        {
+          "s": "LEO",
+          "en": "Maya, how am I going to get to school? It's raining cats and dogs out there.",
+          "ko": "누나, 나 학교 어떻게 가? 밖에 비가 억수같이 쏟아지는데."
+        },
+        {
+          "s": "ZED",
+          "en": "Oh! I know this one!",
+          "ko": "오! 이건 내가 알지!"
+        },
+        {
+          "s": "MAYA",
+          "en": "Zed, no! That wasn't a wish! And it wasn't even my wish!",
+          "ko": "제드, 안 돼! 그건 소원이 아니야! 게다가 내 소원도 아니잖아!"
+        },
+        {
+          "dir": "Too late. Toy cats and dogs fall from the ceiling. Meow! Woof!",
+          "ko": "이미 늦었다. 천장에서 고양이와 강아지 인형들이 쏟아진다. 야옹! 멍멍!"
+        },
+        {
+          "s": "ZED",
+          "en": "Sorry. I got excited. That one's on the house.",
+          "ko": "미안. 너무 신이 났네. 그건 공짜로 해 준 거다."
+        },
+        {
+          "s": "LEO",
+          "en": "Actually, this is the best day of my life.",
+          "ko": "사실 오늘이 내 인생 최고의 날이야."
+        },
+        {
+          "s": "MAYA",
+          "en": "Leo, focus! Your audition!",
+          "ko": "레오, 정신 차려! 오디션!"
+        },
+        {
+          "s": "LEO",
+          "en": "Right. I'm so nervous. My hands are shaking.",
+          "ko": "맞다. 너무 떨려. 손이 덜덜 떨려."
+        },
+        {
+          "s": "MAYA",
+          "en": "You'll be great. Go on. Break a leg!",
+          "ko": "넌 잘할 거야. 어서 가. 행운을 빌어!"
+        },
+        {
+          "dir": "Zed raises his hands. Magic sparkles appear.",
+          "ko": "제드가 두 손을 든다. 마법의 반짝이가 나타난다."
+        },
+        {
+          "s": "BOTH",
+          "en": "Stop!",
+          "ko": "멈춰!"
+        },
+        {
+          "s": "MAYA",
+          "en": "Zed, do not break his leg! 'Break a leg' means good luck! People say it to actors before a show.",
+          "ko": "제드, 동생 다리 부러뜨리지 마! '다리를 부러뜨려'는 행운을 빈다는 뜻이야! 공연 전에 배우한테 하는 말이라고."
+        },
+        {
+          "s": "ZED",
+          "en": "Why would you say 'break a leg' when you mean 'good luck'? That makes no sense!",
+          "ko": "행운을 빈다는 뜻이면서 왜 '다리를 부러뜨려'라고 하는 거냐? 말이 안 되잖아!"
+        },
+        {
+          "s": "MAYA",
+          "en": "I know! English is weird! But that's how people talk!",
+          "ko": "나도 알아! 영어가 원래 이상해! 그래도 사람들은 그렇게 말한다고!"
+        },
+        {
+          "s": "LEO",
+          "en": "It's true. My teacher told us to hit the books before the test. So I hit my books. It didn't help at all.",
+          "ko": "맞아. 선생님이 시험 전에 '책을 때려라'(열심히 공부해라)라고 하셨거든. 그래서 책을 때렸어. 하나도 도움 안 되더라."
+        },
+        {
+          "s": "ZED",
+          "en": "Well, you'd better make a wish soon. I'm getting bored, and when I'm bored, I do magic.",
+          "ko": "그럼 얼른 소원을 빌어라. 나 심심해지고 있는데, 심심하면 마법을 부리거든."
+        },
+        {
+          "s": "MAYA",
+          "en": "Okay. Okay. This time I'll say exactly what I mean. Second wish: I wish that the horse, the cats, and the dogs would go safely back to where they came from.",
+          "ko": "알았어. 알았어. 이번엔 하고 싶은 말을 정확하게 할게. 두 번째 소원: 말이랑 고양이랑 강아지들이 모두 원래 있던 곳으로 무사히 돌아갔으면 좋겠어."
+        },
+        {
+          "dir": "Bang! The animals disappear.",
+          "ko": "펑! 동물들이 사라진다."
+        },
+        {
+          "s": "LEO",
+          "en": "Bye, Biscuit. I'll never forget you.",
+          "ko": "잘 가, 비스킷. 절대 너 안 잊을게."
+        },
+        {
+          "s": "ZED",
+          "en": "Very clear. Very good. One wish left.",
+          "ko": "아주 분명하군. 아주 좋아. 이제 소원 하나 남았다."
+        },
+        {
+          "s": "MAYA",
+          "en": "Here's my last wish. I wish that from now on, you, Zed, will understand what people really mean, not just the words they say.",
+          "ko": "마지막 소원이야. 이제부터 제드 네가 사람들이 하는 말을 글자 그대로가 아니라, 그 사람이 진짜 하려는 뜻으로 알아들었으면 좋겠어."
+        },
+        {
+          "dir": "A soft bell sound. Zed blinks and looks surprised.",
+          "ko": "부드러운 종소리가 난다. 제드가 눈을 깜빡이며 놀란 표정을 짓는다."
+        },
+        {
+          "s": "ZED",
+          "en": "Oh. Oh! I get it now! 'Break a leg' means good luck. 'Raining cats and dogs' means it's raining hard. This is amazing! Understanding people is a piece of cake!",
+          "ko": "오. 오! 이제 알겠다! '다리를 부러뜨려'는 행운을 빈다는 뜻이고, '고양이와 개가 내린다'는 비가 세차게 온다는 뜻이구나. 정말 놀랍다! 사람 말 알아듣는 거, 식은 죽 먹기네!"
+        },
+        {
+          "dir": "Bang! A big cake appears in Zed's hands.",
+          "ko": "펑! 제드의 손에 커다란 케이크가 나타난다."
+        },
+        {
+          "s": "ZED",
+          "en": "Oops. Old habits die hard.",
+          "ko": "이런. 오래된 버릇은 쉽게 안 고쳐지네."
+        },
+        {
+          "s": "MAYA",
+          "en": "Actually, I'm starving. I'll take the cake.",
+          "ko": "사실 나 배고파 죽겠어. 케이크는 내가 먹을게."
+        },
+        {
+          "s": "MAYA",
+          "en": "So, Zed, what will you do now that you're free?",
+          "ko": "그런데 제드, 이제 자유가 됐으니 뭐 할 거야?"
+        },
+        {
+          "s": "ZED",
+          "en": "I think I'll take a long vacation. After five hundred years, I could really use a break.",
+          "ko": "긴 휴가를 떠날까 해. 500년이나 지났으니 정말 좀 쉬어야겠어."
+        },
+        {
+          "s": "MAYA",
+          "en": "A break? Don't break anything!",
+          "ko": "쉬어야겠다고(브레이크)? 아무것도 부수지 마!"
+        },
+        {
+          "s": "ZED",
+          "en": "Relax. I know what it means now. I'm a new genie.",
+          "ko": "진정해. 이젠 무슨 뜻인지 안다니까. 난 새 지니라고."
+        },
+        {
+          "s": "LEO",
+          "en": "Wait! Before you go back in the lamp, can you give me a hand with my audition?",
+          "ko": "잠깐! 램프로 돌아가기 전에, 내 오디션 좀 도와줄 수 있어?"
+        },
+        {
+          "dir": "Zed smiles and pulls a large rubber hand out of his sleeve. He gives it to Leo.",
+          "ko": "제드가 씩 웃으며 소매에서 커다란 고무손을 꺼내 레오에게 건넨다."
+        },
+        {
+          "s": "ZED",
+          "en": "Just kidding. I know what you mean now. Let's go. And Leo? Break a leg!",
+          "ko": "농담이야. 이제 무슨 뜻인지 안다고. 가자. 그리고 레오? 행운을 빈다!"
+        },
+        {
+          "s": "LEO",
+          "en": "Thanks, Zed. But please, not literally!",
+          "ko": "고마워요, 제드. 그래도 제발 글자 그대로는 말고요!"
+        }
+      ],
+      "notes": [
+        {
+          "en": "I'm so hungry I could eat a horse.",
+          "ko": "배고파 죽겠어.",
+          "note": "'말 한 마리라도 먹겠다'는 과장 표현으로, 아주 배고프다는 뜻이에요. 'I'm starving.'도 같은 뜻입니다."
+        },
+        {
+          "en": "It's raining cats and dogs.",
+          "ko": "비가 억수같이 와.",
+          "note": "비가 아주 세차게 내릴 때 쓰는 관용 표현이에요. 요즘은 'It's pouring.'도 많이 써요."
+        },
+        {
+          "en": "Break a leg!",
+          "ko": "행운을 빌어!",
+          "note": "공연이나 발표를 앞둔 사람에게 하는 응원이에요. 'Good luck'이라고 하면 오히려 운이 나빠진다는 옛 무대 미신에서 나왔다는 이야기가 있어요."
+        },
+        {
+          "en": "a piece of cake",
+          "ko": "식은 죽 먹기, 아주 쉬운 일",
+          "note": "'The test was a piece of cake.'(시험 정말 쉬웠어.)처럼 써요."
+        },
+        {
+          "en": "Old habits die hard.",
+          "ko": "오래된 버릇은 쉽게 고쳐지지 않는다.",
+          "note": "고치려 해도 자꾸 옛날 습관이 나올 때 웃으며 하는 말이에요."
+        },
+        {
+          "en": "give someone a hand",
+          "ko": "~를 도와주다",
+          "note": "'Can you give me a hand?'는 '좀 도와줄래?'라는 뜻이에요. 손을 건네주라는 말이 아니랍니다."
+        }
+      ]
+    }
+  ]
+}

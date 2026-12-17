@@ -1,0 +1,464 @@
+{
+  "id": "skit19",
+  "title": "The Parrot at the Pet Shop",
+  "ko": "애완동물 가게의 앵무새",
+  "original": true,
+  "author": "마스터 영어 창작",
+  "year": "2026",
+  "genre": "코미디",
+  "level": "초등 저학년",
+  "about": "미아와 벤 남매는 엄마와 함께 애완동물 가게에 새 식구를 고르러 갑니다. 그런데 가게 앵무새 키키가 사람들이 하는 말을 하필이면 가장 곤란한 순간에 그대로 따라 해요. 금붕어는 '지루하다', 아빠는 '코를 곤다'는 말까지 큰 소리로 외치는 바람에 가게는 웃음바다가 되지요. 'How can I help you?', 'take care of', 'No way!', 'Whose side are you on?', 'What did I miss?'처럼 가게와 집에서 매일 쓰는 짧은 표현을 익힐 수 있습니다.",
+  "staging": "6명(미아, 벤, 엄마, 아빠, 가게 주인, 앵무새 키키). 키키 역은 날개 모양 팔토시나 새 머리띠를 하고 의자 위에 앉아 있으면 됩니다. 소품: 어항(빈 상자), 토끼 인형, 강아지 상자, 빗자루. 강아지 짖는 소리는 무대 뒤에서 내요. 공연 시간은 약 5분.",
+  "cast": [
+    {
+      "name": "MIA",
+      "ko": "미아",
+      "desc": "동물을 좋아하는 누나"
+    },
+    {
+      "name": "BEN",
+      "ko": "벤",
+      "desc": "장난꾸러기 남동생"
+    },
+    {
+      "name": "MOM",
+      "ko": "엄마",
+      "desc": "조용한 동물을 원하는 엄마"
+    },
+    {
+      "name": "DAD",
+      "ko": "아빠",
+      "desc": "늦게 도착하는 아빠"
+    },
+    {
+      "name": "MR. FINCH",
+      "ko": "핀치 아저씨",
+      "desc": "친절한 애완동물 가게 주인"
+    },
+    {
+      "name": "KIKI",
+      "ko": "키키",
+      "desc": "무슨 말이든 따라 하는 앵무새"
+    }
+  ],
+  "scenes": [
+    {
+      "act": 1,
+      "scene": 1,
+      "place": "A small pet shop with cages and a fish tank. A parrot sits on a stand.",
+      "place_ko": "새장과 어항이 있는 작은 애완동물 가게. 앵무새 한 마리가 횃대에 앉아 있다.",
+      "summary": "새 애완동물을 고르러 온 가족 앞에서 앵무새 키키가 곤란한 말만 골라 따라 한다. 결국 가족은 키키를 데려가기로 한다.",
+      "lines": [
+        {
+          "dir": "Mr. Finch is sweeping the floor.",
+          "ko": "핀치 아저씨가 바닥을 쓸고 있다."
+        },
+        {
+          "s": "MR. FINCH",
+          "en": "Good morning, Kiki! Can you say good morning?",
+          "ko": "잘 잤니, 키키! '안녕' 해 볼래?"
+        },
+        {
+          "s": "KIKI",
+          "en": "Good morning! Good morning!",
+          "ko": "안녕! 안녕!"
+        },
+        {
+          "s": "MR. FINCH",
+          "en": "Good bird. Oh, here come some customers.",
+          "ko": "착하다. 오, 손님들이 오시네."
+        },
+        {
+          "dir": "Mom, Mia, and Ben enter.",
+          "ko": "엄마, 미아, 벤 등장."
+        },
+        {
+          "s": "MR. FINCH",
+          "en": "Hello! Welcome to Happy Paws Pet Shop. How can I help you?",
+          "ko": "어서 오세요! 해피 포 애완동물 가게입니다. 뭘 도와드릴까요?"
+        },
+        {
+          "s": "MOM",
+          "en": "Hi. We're looking for a pet. Something small and quiet.",
+          "ko": "안녕하세요. 애완동물을 찾고 있어요. 작고 조용한 걸로요."
+        },
+        {
+          "s": "KIKI",
+          "en": "Small and quiet! Small and quiet!",
+          "ko": "작고 조용한 거! 작고 조용한 거!"
+        },
+        {
+          "s": "MIA",
+          "en": "Mom, the bird is talking!",
+          "ko": "엄마, 새가 말을 해!"
+        },
+        {
+          "s": "BEN",
+          "en": "Cool! Can we get the bird?",
+          "ko": "멋지다! 저 새 사면 안 돼?"
+        },
+        {
+          "s": "MOM",
+          "en": "A talking bird is not quiet, Ben.",
+          "ko": "벤, 말하는 새는 조용하지 않잖니."
+        },
+        {
+          "s": "KIKI",
+          "en": "Not quiet! Not quiet! Ha ha ha!",
+          "ko": "안 조용해! 안 조용해! 하하하!"
+        },
+        {
+          "s": "MR. FINCH",
+          "en": "Sorry about that. Kiki is a parrot. She likes to repeat things.",
+          "ko": "죄송해요. 키키는 앵무새라서 말을 따라 하는 걸 좋아해요."
+        },
+        {
+          "s": "MIA",
+          "en": "How old is she?",
+          "ko": "몇 살이에요?"
+        },
+        {
+          "s": "MR. FINCH",
+          "en": "She's five years old.",
+          "ko": "다섯 살이란다."
+        },
+        {
+          "s": "KIKI",
+          "en": "Five years old! I'm a big girl!",
+          "ko": "다섯 살! 나 다 컸어!"
+        },
+        {
+          "s": "BEN",
+          "en": "She's so funny!",
+          "ko": "진짜 웃기다!"
+        },
+        {
+          "s": "MOM",
+          "en": "Let's look at the other pets first, okay?",
+          "ko": "다른 동물들부터 먼저 보자, 알았지?"
+        },
+        {
+          "s": "KIKI",
+          "en": "Okay! Okay! Okay!",
+          "ko": "알았어! 알았어! 알았어!"
+        },
+        {
+          "dir": "They walk to the fish tank.",
+          "ko": "모두 어항 쪽으로 걸어간다."
+        },
+        {
+          "s": "MR. FINCH",
+          "en": "How about a goldfish? Goldfish are easy to take care of.",
+          "ko": "금붕어는 어떠세요? 금붕어는 돌보기 쉬워요."
+        },
+        {
+          "s": "MIA",
+          "en": "Oh, look at that orange one. It's so cute!",
+          "ko": "와, 저 주황색 좀 봐. 너무 귀여워!"
+        },
+        {
+          "s": "BEN",
+          "en": "Fish are boring. They just swim around and around.",
+          "ko": "물고기는 지루해. 맨날 빙글빙글 헤엄만 치잖아."
+        },
+        {
+          "s": "KIKI",
+          "en": "Boring! Boring! Fish are boring!",
+          "ko": "지루해! 지루해! 물고기는 지루해!"
+        },
+        {
+          "s": "MR. FINCH",
+          "en": "Kiki! Don't be rude.",
+          "ko": "키키! 버릇없게 굴면 안 돼."
+        },
+        {
+          "s": "KIKI",
+          "en": "Don't be rude! Don't be rude!",
+          "ko": "버릇없게 굴면 안 돼! 버릇없게 굴면 안 돼!"
+        },
+        {
+          "s": "MOM",
+          "en": "Well, she's not wrong.",
+          "ko": "뭐, 틀린 말은 아니네요."
+        },
+        {
+          "dir": "They move to a cage with a rabbit.",
+          "ko": "모두 토끼장 쪽으로 간다."
+        },
+        {
+          "s": "MR. FINCH",
+          "en": "This is Cotton, our rabbit. He's very soft.",
+          "ko": "이 녀석은 토끼 코튼이에요. 아주 보들보들하죠."
+        },
+        {
+          "s": "MIA",
+          "en": "Can I pet him?",
+          "ko": "쓰다듬어 봐도 돼요?"
+        },
+        {
+          "s": "MR. FINCH",
+          "en": "Sure. Be gentle.",
+          "ko": "그럼. 살살 만져 주렴."
+        },
+        {
+          "s": "MIA",
+          "en": "He's like a little cloud! Mom, can we get Cotton?",
+          "ko": "꼭 작은 구름 같아! 엄마, 코튼 데려가면 안 돼?"
+        },
+        {
+          "s": "MOM",
+          "en": "Hmm. Who will clean his cage every day?",
+          "ko": "음. 날마다 토끼장은 누가 청소할 건데?"
+        },
+        {
+          "s": "BEN",
+          "en": "Mia will!",
+          "ko": "누나가!"
+        },
+        {
+          "s": "MIA",
+          "en": "No way! Ben will!",
+          "ko": "말도 안 돼! 벤이 하면 되지!"
+        },
+        {
+          "s": "KIKI",
+          "en": "No way! No way! Ben will!",
+          "ko": "말도 안 돼! 말도 안 돼! 벤이 해!"
+        },
+        {
+          "s": "BEN",
+          "en": "Hey! Whose side are you on?",
+          "ko": "야! 넌 누구 편이야?"
+        },
+        {
+          "s": "KIKI",
+          "en": "Mia's side! Mia's side!",
+          "ko": "미아 편! 미아 편!"
+        },
+        {
+          "s": "MIA",
+          "en": "Ha! I like this bird.",
+          "ko": "하! 이 새 마음에 든다."
+        },
+        {
+          "dir": "A puppy barks from a box. Woof! Woof!",
+          "ko": "상자 안에서 강아지가 짖는다. 멍! 멍!"
+        },
+        {
+          "s": "BEN",
+          "en": "A puppy! Mom, look! He's wagging his tail!",
+          "ko": "강아지다! 엄마, 봐! 꼬리 흔든다!"
+        },
+        {
+          "s": "MR. FINCH",
+          "en": "That's Max. He loves to play. But he needs a long walk every morning and every evening.",
+          "ko": "그 녀석은 맥스야. 노는 걸 아주 좋아하지. 하지만 아침저녁으로 오래 산책을 시켜 줘야 해."
+        },
+        {
+          "s": "MOM",
+          "en": "Every morning? Even when it's raining?",
+          "ko": "아침마다요? 비가 와도요?"
+        },
+        {
+          "s": "MR. FINCH",
+          "en": "Even when it's raining. Even when it's snowing.",
+          "ko": "비가 와도요. 눈이 와도요."
+        },
+        {
+          "s": "BEN",
+          "en": "I can do it! I'll get up early!",
+          "ko": "나 할 수 있어! 일찍 일어날게!"
+        },
+        {
+          "s": "MIA",
+          "en": "Ben, you never get up early. Mom has to wake you up three times!",
+          "ko": "벤, 넌 한 번도 일찍 일어난 적 없잖아. 엄마가 세 번은 깨워야 일어나면서!"
+        },
+        {
+          "s": "KIKI",
+          "en": "Wake up, Ben! Wake up, Ben! Wake up!",
+          "ko": "일어나, 벤! 일어나, 벤! 일어나!"
+        },
+        {
+          "s": "BEN",
+          "en": "Hey! How does she know that?",
+          "ko": "야! 쟤가 그걸 어떻게 알아?"
+        },
+        {
+          "s": "MR. FINCH",
+          "en": "She doesn't. She's just a very good guesser.",
+          "ko": "모르지. 그냥 눈치가 아주 빠를 뿐이야."
+        },
+        {
+          "s": "MOM",
+          "en": "A puppy is a big job. Let's think about it some more.",
+          "ko": "강아지 키우는 건 큰일이야. 조금 더 생각해 보자."
+        },
+        {
+          "s": "KIKI",
+          "en": "Big job! Big job! Think about it!",
+          "ko": "큰일! 큰일! 생각해 봐!"
+        },
+        {
+          "dir": "Mom pulls Mr. Finch aside and whispers.",
+          "ko": "엄마가 핀치 아저씨를 한쪽으로 데려가 속삭인다."
+        },
+        {
+          "s": "MOM",
+          "en": "To be honest, I don't want a noisy pet. My husband snores very loudly. Our house is noisy enough!",
+          "ko": "솔직히 말하면요, 시끄러운 동물은 싫어요. 남편이 코를 엄청 크게 골거든요. 우리 집은 이미 충분히 시끄러워요!"
+        },
+        {
+          "s": "KIKI",
+          "en": "Husband snores! Husband snores! Very loudly!",
+          "ko": "남편이 코 골아! 남편이 코 골아! 엄청 크게!"
+        },
+        {
+          "s": "MOM",
+          "en": "Shh! Kiki!",
+          "ko": "쉿! 키키!"
+        },
+        {
+          "dir": "Dad enters, a little out of breath.",
+          "ko": "아빠가 조금 숨을 헐떡이며 등장."
+        },
+        {
+          "s": "DAD",
+          "en": "Hi, everyone! Sorry I'm late. What did I miss?",
+          "ko": "다들 안녕! 늦어서 미안. 내가 뭘 놓쳤어?"
+        },
+        {
+          "s": "KIKI",
+          "en": "Husband snores! Husband snores!",
+          "ko": "남편이 코 골아! 남편이 코 골아!"
+        },
+        {
+          "s": "DAD",
+          "en": "Excuse me?",
+          "ko": "뭐라고?"
+        },
+        {
+          "s": "BEN",
+          "en": "Dad, this is Kiki. She repeats everything.",
+          "ko": "아빠, 얘는 키키야. 무슨 말이든 따라 해."
+        },
+        {
+          "s": "DAD",
+          "en": "Everything? Oh, dear.",
+          "ko": "무슨 말이든? 이런."
+        },
+        {
+          "s": "DAD",
+          "en": "So, did you choose a pet yet?",
+          "ko": "그래서, 애완동물은 골랐어?"
+        },
+        {
+          "s": "MOM",
+          "en": "Not yet. The goldfish is boring, the rabbit needs cleaning, and the puppy needs walking.",
+          "ko": "아직이요. 금붕어는 지루하고, 토끼는 청소해 줘야 하고, 강아지는 산책시켜 줘야 하거든요."
+        },
+        {
+          "s": "KIKI",
+          "en": "Boring! Cleaning! Walking! Too much work!",
+          "ko": "지루해! 청소! 산책! 일이 너무 많아!"
+        },
+        {
+          "s": "DAD",
+          "en": "Wow. She really does repeat everything.",
+          "ko": "와. 정말 무슨 말이든 따라 하네."
+        },
+        {
+          "s": "MIA",
+          "en": "Mom, Dad, please? Kiki is funny, and she's on my side.",
+          "ko": "엄마, 아빠, 제발요? 키키는 웃기고, 내 편이란 말이야."
+        },
+        {
+          "s": "BEN",
+          "en": "And she's not boring like a fish!",
+          "ko": "게다가 물고기처럼 지루하지도 않아!"
+        },
+        {
+          "s": "KIKI",
+          "en": "Take me home! Take me home! Please!",
+          "ko": "집에 데려가 줘! 집에 데려가 줘! 제발!"
+        },
+        {
+          "s": "MOM",
+          "en": "Who taught her to say that?",
+          "ko": "누가 저 말을 가르쳤어요?"
+        },
+        {
+          "s": "MR. FINCH",
+          "en": "Nobody! She's never said that before. I think she really likes you.",
+          "ko": "아무도요! 저런 말은 처음 해요. 정말 여러분이 좋은가 봐요."
+        },
+        {
+          "s": "DAD",
+          "en": "Well, she does say please.",
+          "ko": "뭐, 부탁할 줄은 아는구나."
+        },
+        {
+          "s": "MOM",
+          "en": "Okay, Kiki. You can come home with us. But you have to be quiet at night.",
+          "ko": "좋아, 키키. 우리 집에 가자. 하지만 밤에는 조용히 해야 해."
+        },
+        {
+          "s": "KIKI",
+          "en": "Quiet at night! Quiet at night!",
+          "ko": "밤에는 조용히! 밤에는 조용히!"
+        },
+        {
+          "s": "BOTH",
+          "en": "Yay!",
+          "ko": "야호!"
+        },
+        {
+          "s": "DAD",
+          "en": "Good. Finally, someone in this family listens to us.",
+          "ko": "좋아. 드디어 우리 집에 말 잘 듣는 식구가 생기는구나."
+        },
+        {
+          "s": "KIKI",
+          "en": "Husband snores!",
+          "ko": "남편이 코 골아!"
+        },
+        {
+          "dir": "Everyone laughs. Dad covers his face.",
+          "ko": "모두 웃음을 터뜨린다. 아빠는 얼굴을 가린다."
+        }
+      ],
+      "notes": [
+        {
+          "en": "How can I help you?",
+          "ko": "뭘 도와드릴까요?",
+          "note": "가게 점원이 손님을 맞을 때 가장 많이 하는 말이에요."
+        },
+        {
+          "en": "take care of",
+          "ko": "돌보다",
+          "note": "동물이나 동생, 물건을 잘 돌볼 때 써요. 'I take care of my dog.'(나는 우리 개를 돌봐.)"
+        },
+        {
+          "en": "Be gentle.",
+          "ko": "살살 해.",
+          "note": "동물이나 아기를 만질 때 부드럽게 다루라는 말이에요."
+        },
+        {
+          "en": "No way!",
+          "ko": "말도 안 돼! / 절대 싫어!",
+          "note": "깜짝 놀랐을 때나 무언가를 딱 잘라 거절할 때 써요."
+        },
+        {
+          "en": "Whose side are you on?",
+          "ko": "넌 누구 편이야?",
+          "note": "친구가 내 편을 안 들어 줄 때 서운해서 하는 말이에요."
+        },
+        {
+          "en": "What did I miss?",
+          "ko": "내가 뭘 놓쳤어?",
+          "note": "늦게 와서 그동안 무슨 일이 있었는지 물을 때 써요."
+        }
+      ]
+    }
+  ]
+}

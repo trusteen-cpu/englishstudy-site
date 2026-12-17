@@ -1,0 +1,125 @@
+{
+  "id": "redridinghood",
+  "title": "Little Red Riding-Hood",
+  "ko": "빨간 모자",
+  "author": "Florence Holbrook (1860–1932)",
+  "book": "Dramatic Reader for Lower Grades (1911)",
+  "source": "pg27764",
+  "genre": "명작 동화극",
+  "level": "초등 저학년",
+  "year": "1911",
+  "about": "빨간 망토를 입은 꼬마가 엄마 심부름으로 할머니 댁에 꿀과 버터를 가져가다가 숲에서 늑대를 만나는 이야기예요. 미국의 교사 플로렌스 홀브룩이 저학년 어린이들이 교실에서 직접 읽고 연기하도록 옛이야기를 짧은 연극으로 바꾸어 썼어요. 이 대본에서는 할머니가 잡아먹히지 않고, 방앗간 아저씨와 나무꾼들이 달려와 늑대를 쫓아내서 모두 무사해요. '할머니, 눈이 왜 그렇게 반짝여요?' 하고 묻고 답하는 유명한 장면도 그대로 살아 있어요. 원작을 통째로 실었고, 낯선 사람을 함부로 따라가면 안 된다는 이야기를 나누기에 좋아요.",
+  "staging": "6명 이상(빨간 모자, 엄마, 새, 늑대, 방앗간 아저씨, 할머니)에 대사 없는 나무꾼 몇 명. 빨간 망토(또는 빨간 보자기), 작은 바구니, 꽃, 이끼 대신 초록 천, 할머니 침대 대신 의자와 이불, 장난감 도끼가 있으면 좋아요. 공연 시간은 약 10분.",
+  "cast": [
+    {"name": "LITTLE RED RIDING-HOOD", "ko": "빨간 모자", "desc": "빨간 망토를 입은 착하고 씩씩한 꼬마"},
+    {"name": "MOTHER", "ko": "엄마", "desc": "빨간 모자의 엄마"},
+    {"name": "BIRD", "ko": "새", "desc": "숲속에 사는 빨간 모자의 친구"},
+    {"name": "WOLF", "ko": "늑대", "desc": "숲속 깊은 동굴에서 온 꾀 많은 늑대"},
+    {"name": "MILLER", "ko": "방앗간 아저씨", "desc": "물방앗간 주인, 빨간 모자를 도와준다"},
+    {"name": "GRANDMOTHER", "ko": "할머니", "desc": "빨간 모자의 할머니"}
+  ],
+  "scenes": [
+    {
+      "act": 1, "scene": 1,
+      "place": "At Red Riding-Hood's Home",
+      "place_ko": "빨간 모자네 집",
+      "summary": "엄마가 빨간 모자에게 할머니 댁에 꿀과 버터를 가져다드리라고 하고, 숲을 지날 때 조심하라고 당부한다.",
+      "lines": [
+        {"s": "MOTHER", "en": "Would you like to go to grandmother's to-day, my child? The sun is bright and the air is warm and pleasant.", "ko": "얘야, 오늘 할머니 댁에 가 볼래? 해도 쨍쨍하고 날씨도 따뜻하고 좋구나."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Yes, mother, you know I always like to visit dear grandmamma.", "ko": "네, 엄마. 저 할머니 댁 가는 거 언제나 좋아하잖아요."},
+        {"s": "MOTHER", "en": "Then you may go. You may carry your little basket, and I'll put some honey and a jar of butter in it for grandma.", "ko": "그럼 다녀오렴. 네 작은 바구니를 들고 가. 엄마가 할머니 드릴 꿀이랑 버터 한 단지를 넣어 줄게."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Oh, that will be a nice present for her! And may I take her some flowers?", "ko": "와, 할머니가 좋아하실 선물이에요! 꽃도 좀 가져가도 돼요?"},
+        {"s": "MOTHER", "en": "Yes, dear child. Gather some of those you like best.", "ko": "그럼, 우리 딸. 네가 제일 좋아하는 꽃으로 따 가렴."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Here they are, mother--roses and pansies! Aren't they pretty?", "ko": "여기 있어요, 엄마. 장미랑 팬지예요! 예쁘죠?"},
+        {"s": "MOTHER", "en": "Very pretty and sweet. Now put on your little red cloak and take the basket. Be very careful as you pass through the wood, and go directly to grandma's house.", "ko": "아주 예쁘고 향기롭구나. 자, 빨간 망토를 입고 바구니를 들으렴. 숲을 지날 때 정말 조심하고, 딴 데 들르지 말고 곧장 할머니 댁으로 가야 해."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Yes, dear mother. Nothing will harm me. All the birds and animals love me and I love them.", "ko": "네, 엄마. 아무 일 없을 거예요. 새들도 동물들도 다 저를 좋아하고 저도 걔네를 좋아하는걸요."},
+        {"s": "MOTHER", "en": "Good-by, little daughter. Give me a kiss and take my love to dear grandmother.", "ko": "잘 다녀와, 우리 딸. 엄마한테 뽀뽀해 주고, 할머니께 엄마가 사랑한다고 전해 드려."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Good-by, mamma: good-by!", "ko": "다녀오겠습니다, 엄마. 안녕!"}
+      ],
+      "notes": [
+        {"en": "grandmother's", "ko": "할머니 댁", "note": "'grandmother's house'에서 house를 빼고 말한 거예요. 'go to grandma's'처럼 사람 이름 뒤에 's만 붙여도 '그 사람 집'이라는 뜻이 돼요."},
+        {"en": "to-day", "ko": "오늘", "note": "옛날에는 today를 이렇게 가운데에 줄표(-)를 넣어 썼어요. 뒤에 나오는 to-morrow(내일)도 마찬가지예요."},
+        {"en": "Good-by", "ko": "안녕, 잘 가", "note": "요즘은 'Goodbye'라고 써요. 원래 'God be with you(하나님이 함께하시길)'를 줄인 말이에요."},
+        {"en": "cloak", "ko": "망토", "note": "소매 없이 어깨에 둘러 입는 겉옷이에요. 그래서 영어 제목이 '빨간 두건(Riding-Hood)'이에요."},
+        {"en": "go directly", "ko": "곧장 가다", "note": "중간에 다른 곳에 들르지 말고 바로 간다는 뜻이에요."}
+      ]
+    },
+    {
+      "act": 1, "scene": 2,
+      "place": "In the Wood",
+      "place_ko": "숲속",
+      "summary": "노래하며 숲을 걷던 빨간 모자는 새와 인사하고, 늑대를 만나 할머니 댁 가는 길을 알려 준다. 방앗간 아저씨는 늑대가 나쁜 동물이라고 일러 준다.",
+      "lines": [
+        {"dir": "Little Red Riding-Hood, singing.", "ko": "빨간 모자, 노래하며 등장."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Good morning, merry sunshine,\nHow did you come so soon?\nYou chase the little stars away\nAnd shine away the moon.\nI saw you go to sleep last night\nBefore I ceased my playing.\nHow did you get 'way over there,\nAnd where have you been staying?", "ko": "안녕, 즐거운 햇님,\n어쩜 이렇게 일찍 왔니?\n작은 별들을 쫓아내고\n달님도 비춰서 보내 버렸네.\n어젯밤 내가 놀이를 끝내기도 전에\n네가 잠자러 가는 걸 봤는데,\n어떻게 저기까지 건너갔니?\n밤새 어디서 지냈니?"},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "How pretty it is here in the wood! Oh, what a lovely bed of moss! You must come with me, pretty green moss, to grandma's house. Good morning, pretty bird: will you sing to me this morning?", "ko": "숲속은 정말 예쁘다! 와, 이끼가 폭신하게 깔렸네! 예쁜 초록 이끼야, 너도 나랑 할머니 댁에 가자. 안녕, 예쁜 새야. 오늘 아침에 나한테 노래 불러 줄래?"},
+        {"s": "BIRD", "en": "Yes, little Red Riding-Hood. I will sing to you because you love all the birds and can understand my song. Soon I'll show you my little birds who are just big enough to fly.", "ko": "그럼, 빨간 모자야. 넌 새들을 다 좋아하고 내 노래도 알아들으니까 불러 줄게. 곧 이제 막 날 수 있을 만큼 자란 우리 아기 새들도 보여 줄게."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Thank you, dear bird, I shall be glad to see the cunning little things. But now I must hurry to grandmother's with the butter and the honey. Good-by!", "ko": "고마워, 새야. 그 귀여운 아기들 꼭 보고 싶어. 그런데 지금은 버터랑 꿀 들고 할머니 댁에 빨리 가야 해. 안녕!"},
+        {"s": "BIRD", "en": "Good-by, little friend! Chirp, chirp; chirp, chirp!", "ko": "잘 가, 꼬마 친구야! 짹짹, 짹짹!"},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Now the little bird has flown away. I must put this moss in my basket and then hurry along--", "ko": "새가 날아가 버렸네. 이 이끼를 바구니에 담고 얼른 가야지…"},
+        {"s": "WOLF", "en": "Ugh, ugh!", "ko": "으르렁, 으르렁!"},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Oh! how you frightened me, Mister Wolf! Where did you come from?", "ko": "어머! 늑대 아저씨, 깜짝 놀랐잖아요! 어디서 왔어요?"},
+        {"s": "WOLF", "en": "From my pretty cave, far, far in the dark wood, little girl. What is your name?", "ko": "멀고 먼 어두운 숲속, 내 멋진 동굴에서 왔지, 꼬마야. 넌 이름이 뭐니?"},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Why, don't you know me? I'm little Red Riding-Hood.", "ko": "어머, 저 몰라요? 저 빨간 모자예요."},
+        {"s": "WOLF", "en": "I'm a stranger in this place, little girl; but I shall know you the next time I see you--ugh, ugh! What have you in your pretty basket, little Red Riding-Hood? It smells like honey.", "ko": "난 이 동네가 처음이란다, 꼬마야. 하지만 다음에 보면 널 꼭 알아볼 거야. 으르렁, 으르렁! 빨간 모자야, 그 예쁜 바구니엔 뭐가 들었니? 꿀 냄새가 나는구나."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "It is honey, Mr. Wolf. I am taking it to my dear grandmother.", "ko": "진짜 꿀 맞아요, 늑대 아저씨. 우리 할머니께 가져다드리는 거예요."},
+        {"s": "WOLF", "en": "Are you all alone in the wood, my child? Isn't your mother with you? Aren't you afraid?", "ko": "숲속에 너 혼자 온 거니, 얘야? 엄마는 같이 안 왔어? 무섭지 않니?"},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Afraid? no, indeed! Why should I be afraid? All the animals are my friends.", "ko": "무섭냐고요? 하나도 안 무서워요! 왜 무서워요? 동물들은 다 제 친구인데요."},
+        {"s": "WOLF", "en": "Oh, yes, of course they are all your friends! But is it far to your grandmother's house?", "ko": "아, 그렇지, 물론 다 네 친구지! 그런데 할머니 댁은 멀리 있니?"},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "No, Mr. Wolf, only about half a mile. You go down this path to the mill and then turn to the right, and the first house you come to is my grandmother's. It's a little red house.", "ko": "아뇨, 늑대 아저씨. 한 800미터쯤밖에 안 돼요. 이 길로 쭉 가서 방앗간이 나오면 오른쪽으로 돌아요. 그러면 처음 보이는 집이 우리 할머니 댁이에요. 작은 빨간 집이에요."},
+        {"s": "WOLF", "en": "Oh, that is very easy to find! But I know a shorter way through the wood. Let us run a race and see who will get there first.", "ko": "오, 아주 찾기 쉽겠구나! 그런데 난 숲을 가로지르는 지름길을 알지. 우리 달리기 시합 해서 누가 먼저 도착하나 보자."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "All right, Mr. Wolf. Good-by!", "ko": "좋아요, 늑대 아저씨. 안녕!"},
+        {"s": "WOLF", "en": "Ugh, ugh; good-by!", "ko": "으르렁, 으르렁. 잘 가라!"},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "How fast he runs! I know he will win the race. How surprised dear grandma will be when Mr. Wolf knocks at the door! Now I see the mill. I will sing the pretty mill song we learned in school the other day.", "ko": "어쩜 저렇게 빨리 달려! 시합은 늑대 아저씨가 이기겠다. 늑대 아저씨가 문을 두드리면 할머니가 얼마나 놀라실까! 아, 방앗간이 보인다. 며칠 전에 학교에서 배운 예쁜 방앗간 노래를 불러야지."},
+        {"dir": "Begins to sing, then stops suddenly.", "ko": "노래를 부르기 시작하다가 갑자기 멈춘다."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Oh, there is the miller. Good morning, Mr. Miller! Have you seen Mr. Wolf go by?", "ko": "어, 방앗간 아저씨다. 안녕하세요, 아저씨! 늑대 아저씨가 지나가는 거 보셨어요?"},
+        {"s": "MILLER", "en": "No, little Red Riding-Hood. Have you seen a wolf in the wood?", "ko": "아니, 빨간 모자야. 너 숲에서 늑대를 봤니?"},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Yes, Mr. Miller, and he said he would race with me to my grandmother's house.", "ko": "네, 아저씨. 우리 할머니 댁까지 저랑 달리기 시합을 한대요."},
+        {"s": "MILLER", "en": "My dear child, I will call the men who are chopping trees in the forest and they will catch Mr. Wolf. He is no friend of ours, and you must not talk with him, for he is cruel and will do you harm.", "ko": "아이고, 얘야. 숲에서 나무를 베는 사람들을 불러서 늑대를 잡으라고 해야겠다. 늑대는 우리 친구가 아니야. 늑대랑은 말도 하면 안 돼. 아주 사나워서 널 해칠 거란다."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Will he? Then I will never say another word to him. But I must hurry on to dear grandmother's.", "ko": "정말요? 그럼 이제 늑대랑은 한마디도 안 할래요. 그래도 할머니 댁엔 얼른 가야 해요."}
+      ],
+      "notes": [
+        {"en": "cunning", "ko": "귀여운, 깜찍한", "note": "요즘은 주로 '교활한'이라는 뜻이지만, 옛 미국 영어에서는 작고 귀엽다는 뜻으로도 썼어요."},
+        {"en": "'way over there", "ko": "저 멀리까지", "note": "'away over there'에서 a를 빼고 줄인 말이에요. 아침 해가 밤새 하늘 반대편으로 건너간 게 신기하다는 노래예요."},
+        {"en": "Ugh, ugh!", "ko": "으르렁, 으르렁!", "note": "늑대가 내는 무서운 소리를 흉내 낸 말이에요. 배우가 낮고 굵은 목소리로 내면 좋아요."},
+        {"en": "It is honey", "ko": "진짜 꿀 맞아요", "note": "원문에서 is가 기울임 글씨예요. '꿀 같은 게 아니라 정말 꿀이에요'라고 is를 세게 읽어요."},
+        {"en": "half a mile", "ko": "반 마일, 약 800미터", "note": "1마일은 약 1.6킬로미터예요. 미국과 영국에서는 아직도 거리를 마일로 재요."},
+        {"en": "do you harm", "ko": "너를 해치다", "note": "'do + 사람 + harm'은 '누구에게 해를 끼치다'라는 뜻이에요. 1장의 'Nothing will harm me'와 짝을 이뤄요."}
+      ]
+    },
+    {
+      "act": 1, "scene": 3,
+      "place": "Grandmother's House",
+      "place_ko": "할머니 댁",
+      "summary": "할머니 침대에 누운 늑대에게 빨간 모자가 이상한 점을 묻는다. 늑대가 덤비려는 순간 방앗간 아저씨와 나무꾼들이 달려와 늑대를 쫓아내고, 마을에 다녀온 할머니와 빨간 모자가 다시 만난다.",
+      "lines": [
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Here I am at the door; I will knock. May I come in, dear grandmother?", "ko": "문 앞에 다 왔다. 똑똑 두드려야지. 할머니, 들어가도 돼요?"},
+        {"dir": "Wolf, in the house.", "ko": "늑대, 집 안에서."},
+        {"s": "WOLF", "en": "Open the latch and walk in.", "ko": "빗장 열고 들어오렴."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Here I am, dear grandmother! I am so glad the bad wolf did not get here first. Are you so sick you must stay in bed? See the nice butter and honey that mother sent you. And see the pretty flowers I've brought you.", "ko": "할머니, 저 왔어요! 나쁜 늑대가 먼저 안 와서 정말 다행이에요. 누워 계셔야 할 만큼 많이 아프세요? 엄마가 보내신 맛있는 버터랑 꿀 좀 보세요. 그리고 제가 가져온 예쁜 꽃도 보세요."},
+        {"s": "WOLF", "en": "Thank you, my child.", "ko": "고맙구나, 얘야."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "How rough your voice is, grandmother!", "ko": "할머니, 목소리가 왜 이렇게 거칠어요!"},
+        {"s": "WOLF", "en": "That's because I've such a bad cold.", "ko": "감기가 아주 심하게 들어서 그렇단다."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "But how bright your eyes are, grandmother!", "ko": "그런데 할머니, 눈이 왜 이렇게 반짝반짝해요!"},
+        {"s": "WOLF", "en": "The better to see you, my child.", "ko": "너를 더 잘 보려고 그렇지, 얘야."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "How long your arms are, grandmother!", "ko": "할머니, 팔이 왜 이렇게 길어요!"},
+        {"s": "WOLF", "en": "The better to hold you, my child.", "ko": "너를 더 잘 안으려고 그렇지, 얘야."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "And how big your teeth are, grandmother!", "ko": "그리고 할머니, 이는 왜 이렇게 커요!"},
+        {"s": "WOLF", "en": "The better to eat you--ugh! ugh!", "ko": "너를 더 잘 잡아먹으려고 그렇지! 으르렁! 으르렁!"},
+        {"dir": "The miller and the wood choppers rush in.", "ko": "방앗간 아저씨와 나무꾼들이 뛰어 들어온다."},
+        {"s": "MILLER", "en": "Here's an end to you, Mr. Wolf! These men with their axes will stop your cruel deeds.", "ko": "늑대야, 이제 넌 끝이다! 도끼를 든 이 사람들이 네 못된 짓을 멈추게 할 거다."},
+        {"dir": "The wolf runs out, followed by the men.", "ko": "늑대가 달아나고 나무꾼들이 뒤쫓아 나간다."},
+        {"s": "MILLER", "en": "Come, little Red Riding-Hood, don't be afraid. The wolf can't harm you now. Here is your grandmother, who has just come home from the village. She will take care of you.", "ko": "이리 오렴, 빨간 모자야. 무서워하지 마. 이제 늑대는 널 해치지 못해. 여기 마을에 갔다가 막 돌아오신 할머니가 계시잖니. 할머니가 널 돌봐 주실 거야."},
+        {"s": "LITTLE RED RIDING-HOOD", "en": "Dear grandmother! I thought that the wolf was you.", "ko": "할머니! 저는 늑대가 할머니인 줄 알았어요."},
+        {"s": "GRANDMOTHER", "en": "Darling little Red Riding-Hood! How glad I am that you are safe. Now you must stay with me till your mother comes, and we will tell her how the brave men saved you and me from the hungry wolf. Won't she be glad to see her little Red Riding-Hood again?", "ko": "아이고, 우리 귀여운 빨간 모자! 네가 무사해서 얼마나 기쁜지 몰라. 엄마가 오실 때까지 할머니랑 같이 있자. 그리고 용감한 아저씨들이 배고픈 늑대한테서 너랑 할머니를 어떻게 구해 줬는지 엄마한테 이야기해 드리자. 우리 빨간 모자를 다시 보면 엄마가 얼마나 기뻐하실까?"}
+      ],
+      "notes": [
+        {"en": "latch", "ko": "빗장, 걸쇠", "note": "문이 저절로 열리지 않게 거는 쇠고리예요. 'Open the latch'는 '걸쇠를 풀어라'라는 뜻이에요."},
+        {"en": "The better to see you", "ko": "너를 더 잘 보려고", "note": "'(It is) the better to ~'를 줄인 말로 '~하기에 더 좋으라고'라는 뜻이에요. 같은 꼴이 세 번 되풀이되어 점점 무서워져요."},
+        {"en": "a bad cold", "ko": "심한 감기", "note": "영어에서는 감기가 '나쁘다(bad)'고 해서 '심하다'는 뜻을 나타내요. 'I have a bad cold.'는 아주 흔한 말이에요."},
+        {"en": "Here's an end to you", "ko": "이제 넌 끝장이다", "note": "나쁜 사람을 붙잡을 때 하는 말이에요. 이 대본에서는 늑대가 죽지 않고 쫓겨 달아나요."},
+        {"en": "wood choppers", "ko": "나무꾼", "note": "chop은 도끼로 '찍다, 패다'라는 뜻이에요. 요즘은 woodcutter라고도 해요."}
+      ]
+    }
+  ]
+}

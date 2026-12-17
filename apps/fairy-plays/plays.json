@@ -1,0 +1,112 @@
+[
+ {
+  "id": "redridinghood",
+  "title": "Little Red Riding-Hood",
+  "ko": "빨간 모자",
+  "genre": "명작 동화극",
+  "level": "초등 저학년",
+  "author": "Florence Holbrook (1860–1932)",
+  "scenes": 3,
+  "cast": 6,
+  "mins": 10
+ },
+ {
+  "id": "goldilocks",
+  "title": "Goldilocks, or The Three Bears",
+  "ko": "골디락스와 곰 세 마리",
+  "genre": "명작 동화극",
+  "level": "초등 저학년",
+  "author": "Florence Holbrook (1860–1932)",
+  "scenes": 2,
+  "cast": 5,
+  "mins": 12
+ },
+ {
+  "id": "cinderella",
+  "title": "Cinderella",
+  "ko": "신데렐라",
+  "genre": "명작 동화극",
+  "level": "초등 중학년",
+  "author": "Florence Holbrook (1860–1932)",
+  "scenes": 6,
+  "cast": 8,
+  "mins": 21
+ },
+ {
+  "id": "piedpiper",
+  "title": "The Pied Piper",
+  "ko": "하멜른의 피리 부는 사나이",
+  "genre": "명작 동화극",
+  "level": "초등 중학년",
+  "author": "Florence Holbrook (1860–1932)",
+  "scenes": 2,
+  "cast": 15,
+  "mins": 10
+ },
+ {
+  "id": "twoeyes",
+  "title": "Little Two-Eyes",
+  "ko": "두눈이",
+  "genre": "명작 동화극",
+  "level": "초등 저학년",
+  "author": "Florence Holbrook (1860–1932)",
+  "scenes": 10,
+  "cast": 7,
+  "mins": 21
+ },
+ {
+  "id": "hansel",
+  "title": "Hänsel and Gretel",
+  "ko": "헨젤과 그레텔",
+  "genre": "명작 동화극",
+  "level": "초등 저학년",
+  "author": "Florence Holbrook (1860–1932)",
+  "scenes": 3,
+  "cast": 7,
+  "mins": 19
+ },
+ {
+  "id": "gingerbread",
+  "title": "The Gingerbread Man",
+  "ko": "생강과자 사람",
+  "genre": "명작 동화극",
+  "level": "초등 저학년",
+  "author": "Florence Holbrook (1860–1932)",
+  "scenes": 1,
+  "cast": 8,
+  "mins": 10
+ },
+ {
+  "id": "cornelia",
+  "title": "Cornelia and Her Jewels",
+  "ko": "코르넬리아의 보석",
+  "genre": "명작 동화극",
+  "level": "초등 고학년",
+  "author": "Florence Holbrook (1860–1932)",
+  "scenes": 1,
+  "cast": 5,
+  "mins": 5
+ },
+ {
+  "id": "goldengoose",
+  "title": "The Golden Goose",
+  "ko": "황금 거위",
+  "genre": "명작 동화극",
+  "level": "초등 중학년",
+  "author": "Lady Bell (1851–1930)",
+  "scenes": 4,
+  "cast": 5,
+  "mins": 16
+ },
+ {
+  "id": "foolishjack",
+  "title": "Foolish Jack",
+  "ko": "바보 잭",
+  "genre": "명작 동화극",
+  "level": "초등 저학년",
+  "author": "Lady Bell (1851–1930)",
+  "scenes": 1,
+  "cast": 2,
+  "mins": 7
+ }
+]

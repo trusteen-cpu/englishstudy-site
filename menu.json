@@ -75,8 +75,8 @@
     ]},
     { "id": "play", "title": "영어 연극 대본", "ko": "Play Scripts", "icon": "🎭", "color": "#A23B72", "items": [
       { "name": "어린이 연극", "url": "/apps/kids-plays/", "note": "짧은 어린이 영어 연극" },
-      { "name": "짧은 촌극 (Skits)", "url": "" },
-      { "name": "명작 동화 각색", "url": "" },
+      { "name": "짧은 촌극 (Skits)", "url": "/apps/skits/", "note": "5~8분 창작 촌극 24편" },
+      { "name": "명작 동화 각색", "url": "/apps/fairy-plays/", "note": "1911년 동화극 10편" },
       { "name": "셰익스피어", "url": "/apps/shakespeare/", "note": "명작 10편 · 1시간 공연 대본" }
     ]},
     { "id": "subjects", "title": "Subjects in English", "ko": "영어로 배우는 교과", "icon": "🎒", "color": "#3C6E9E", "items": [

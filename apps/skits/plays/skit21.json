@@ -1,0 +1,380 @@
+{
+  "id": "skit21",
+  "title": "The Haunted Classroom",
+  "ko": "유령 나오는 교실",
+  "original": true,
+  "author": "마스터 영어 창작",
+  "year": "2026",
+  "genre": "미스터리",
+  "level": "초등 고학년",
+  "about": "방과 후, 숙제를 하러 교실에 남은 릴리와 주노, 맥스는 아무도 없는 교실에서 이상한 소리를 듣습니다. 끼익거리는 소리, 툭툭 두드리는 소리, 그리고 환풍구에서 들려오는 으스스한 노랫소리까지! 세 친구는 겁을 꾹 참고 단서를 하나씩 쫓아가는데, 마지막에 만난 '유령'의 정체는 전혀 무섭지 않고 오히려 웃음이 나요. 'What was that?', 'Let's check it out', 'Stick together', 'You scared me!', 'Mystery solved!'처럼 친구들과 함께 무언가를 알아낼 때 쓰는 생생한 표현을 익힐 수 있습니다.",
+  "staging": "4명(릴리, 주노, 맥스, 벨 아저씨). 책상 두세 개, 손전등, 햄스터 우리(빈 상자와 인형), 쿠키 봉지, 대걸레가 필요합니다. 소리 효과(끼익, 똑똑, 노랫소리)는 무대 뒤에서 내고, 벨 아저씨의 노래는 처음에 무대 뒤에서 부르다가 나중에 등장하면 돼요. 공연 시간은 약 6분.",
+  "cast": [
+    {
+      "name": "LILY",
+      "ko": "릴리",
+      "desc": "침착하고 똑똑한 탐정 역할"
+    },
+    {
+      "name": "JUNO",
+      "ko": "주노",
+      "desc": "겁이 많지만 의리 있는 친구"
+    },
+    {
+      "name": "MAX",
+      "ko": "맥스",
+      "desc": "늘 배고픈 장난꾸러기"
+    },
+    {
+      "name": "MR. BELL",
+      "ko": "벨 아저씨",
+      "desc": "학교 관리인, 노래 대회를 준비 중"
+    }
+  ],
+  "scenes": [
+    {
+      "act": 1,
+      "scene": 1,
+      "place": "An empty classroom after school. The sky outside is getting dark.",
+      "place_ko": "방과 후 텅 빈 교실. 창밖 하늘이 어두워지고 있다.",
+      "summary": "교실에 남은 세 아이가 이상한 소리를 듣고 조사에 나선다. 소리의 정체는 햄스터와 창문 블라인드, 그리고 노래 연습을 하던 관리인 아저씨였고, 쿠키 도둑은 우리를 빠져나온 햄스터였다.",
+      "lines": [
+        {
+          "dir": "Lily, Juno, and Max sit at desks with their books open.",
+          "ko": "릴리, 주노, 맥스가 책을 펴 놓고 책상에 앉아 있다."
+        },
+        {
+          "s": "MAX",
+          "en": "I can't believe we have to finish this poster today. Everyone else went home an hour ago.",
+          "ko": "이 포스터를 오늘 다 끝내야 한다니 말도 안 돼. 다른 애들은 한 시간 전에 다 집에 갔잖아."
+        },
+        {
+          "s": "LILY",
+          "en": "That's because everyone else started it last week.",
+          "ko": "다른 애들은 지난주에 시작했으니까 그렇지."
+        },
+        {
+          "s": "MAX",
+          "en": "Fair enough. Anyway, I'm starving. Good thing I brought cookies.",
+          "ko": "그건 맞아. 어쨌든 나 배고파 죽겠어. 쿠키 가져오길 잘했다."
+        },
+        {
+          "dir": "Max puts a bag of cookies on his desk.",
+          "ko": "맥스가 쿠키 봉지를 책상 위에 올려놓는다."
+        },
+        {
+          "s": "LILY",
+          "en": "Max, focus. We still have to draw the whole solar system.",
+          "ko": "맥스, 집중해. 아직 태양계 전체를 그려야 한다고."
+        },
+        {
+          "s": "JUNO",
+          "en": "It's so quiet in here. I don't like it.",
+          "ko": "여기 너무 조용하다. 기분 별로야."
+        },
+        {
+          "dir": "A loud squeak comes from the back of the room. Squeak, squeak, squeak.",
+          "ko": "교실 뒤쪽에서 커다란 끼익 소리가 난다. 끼익, 끼익, 끼익."
+        },
+        {
+          "s": "JUNO",
+          "en": "What was that?",
+          "ko": "방금 그거 뭐야?"
+        },
+        {
+          "s": "MAX",
+          "en": "Maybe it's the ghost of a student who never finished his homework.",
+          "ko": "숙제를 끝내지 못한 학생의 유령일지도 몰라."
+        },
+        {
+          "s": "JUNO",
+          "en": "That's not funny, Max!",
+          "ko": "하나도 안 웃겨, 맥스!"
+        },
+        {
+          "s": "LILY",
+          "en": "Calm down. There's always an explanation. Let's check it out.",
+          "ko": "진정해. 뭐든 다 이유가 있는 법이야. 가서 확인해 보자."
+        },
+        {
+          "s": "JUNO",
+          "en": "Okay, but let's stick together. Nobody goes anywhere alone.",
+          "ko": "알았어. 대신 꼭 붙어 다니자. 아무도 혼자 가면 안 돼."
+        },
+        {
+          "dir": "They walk slowly to the back. Lily shines a flashlight on a small cage.",
+          "ko": "셋이 천천히 뒤쪽으로 걸어간다. 릴리가 작은 우리에 손전등을 비춘다."
+        },
+        {
+          "s": "LILY",
+          "en": "Look. It's Peanut, our class hamster. He's running on his wheel.",
+          "ko": "봐. 우리 반 햄스터 땅콩이야. 쳇바퀴를 돌고 있어."
+        },
+        {
+          "s": "MAX",
+          "en": "That wheel needs some oil. It sounds like a horror movie.",
+          "ko": "저 쳇바퀴에 기름 좀 쳐야겠다. 공포 영화 소리 같잖아."
+        },
+        {
+          "s": "JUNO",
+          "en": "Phew. Mystery number one, solved.",
+          "ko": "휴. 첫 번째 미스터리, 해결."
+        },
+        {
+          "dir": "Tap, tap, tap. A tapping sound comes from the window.",
+          "ko": "똑, 똑, 똑. 창문 쪽에서 두드리는 소리가 난다."
+        },
+        {
+          "s": "JUNO",
+          "en": "Mystery number two! Somebody is knocking on the window!",
+          "ko": "두 번째 미스터리! 누가 창문을 두드리고 있어!"
+        },
+        {
+          "s": "MAX",
+          "en": "We're on the second floor, Juno.",
+          "ko": "주노, 여기 2층이야."
+        },
+        {
+          "s": "JUNO",
+          "en": "That makes it worse!",
+          "ko": "그러니까 더 무섭지!"
+        },
+        {
+          "dir": "Lily walks to the window and looks closely.",
+          "ko": "릴리가 창문으로 걸어가 자세히 살펴본다."
+        },
+        {
+          "s": "LILY",
+          "en": "It's just the cord of the blinds. The wind from the fan is blowing it against the glass.",
+          "ko": "그냥 블라인드 줄이야. 선풍기 바람 때문에 줄이 유리창에 부딪히는 거야."
+        },
+        {
+          "s": "MAX",
+          "en": "Wow, Lily. You're like a real detective.",
+          "ko": "와, 릴리. 너 진짜 탐정 같다."
+        },
+        {
+          "s": "LILY",
+          "en": "I watch a lot of mystery shows.",
+          "ko": "추리 프로그램을 많이 보거든."
+        },
+        {
+          "dir": "Suddenly, all the lights go out.",
+          "ko": "갑자기 불이 모두 꺼진다."
+        },
+        {
+          "s": "JUNO",
+          "en": "The lights! Who turned off the lights?",
+          "ko": "불! 누가 불 껐어?"
+        },
+        {
+          "s": "LILY",
+          "en": "Nobody did. The lights in this school turn off by themselves if nobody moves for a while. Wave your arms!",
+          "ko": "아무도 안 껐어. 우리 학교 불은 한동안 아무도 안 움직이면 저절로 꺼져. 팔을 흔들어!"
+        },
+        {
+          "dir": "They all wave their arms wildly. The lights come back on.",
+          "ko": "셋이 팔을 마구 흔든다. 불이 다시 켜진다."
+        },
+        {
+          "s": "MAX",
+          "en": "Ha! We must look so silly right now.",
+          "ko": "하! 우리 지금 엄청 웃기게 보이겠다."
+        },
+        {
+          "s": "JUNO",
+          "en": "I don't care how silly I look. I'm not sitting in the dark.",
+          "ko": "웃겨 보여도 상관없어. 깜깜한 데 앉아 있는 건 싫어."
+        },
+        {
+          "s": "JUNO",
+          "en": "Good. So it's not a ghost. Can we please finish the poster and go home now?",
+          "ko": "다행이다. 그럼 유령은 아닌 거지. 이제 제발 포스터 끝내고 집에 가면 안 될까?"
+        },
+        {
+          "dir": "They return to their desks. Suddenly a strange voice comes from the air vent above them. It sings a long, spooky note.",
+          "ko": "셋이 자리로 돌아간다. 갑자기 머리 위 환풍구에서 이상한 목소리가 들린다. 길고 으스스한 소리로 노래한다."
+        },
+        {
+          "s": "MR. BELL",
+          "en": "Ooooooh! Oh, the moon is high, and the night is long!",
+          "ko": "오오오오! 오, 달은 높이 뜨고, 밤은 길구나!"
+        },
+        {
+          "s": "JUNO",
+          "en": "Okay, THAT is definitely a ghost!",
+          "ko": "좋아, 저건 진짜 확실히 유령이야!"
+        },
+        {
+          "s": "MAX",
+          "en": "A ghost that sings? That's new.",
+          "ko": "노래하는 유령? 그건 처음 보네."
+        },
+        {
+          "s": "LILY",
+          "en": "Shh. Listen. The sound is coming through the vent. Someone is in the next room.",
+          "ko": "쉿. 들어 봐. 소리가 환풍구로 들어오고 있어. 옆 교실에 누가 있어."
+        },
+        {
+          "s": "JUNO",
+          "en": "Or something.",
+          "ko": "아니면 뭔가가 있거나."
+        },
+        {
+          "s": "MR. BELL",
+          "en": "Oh, my heart is a bucket, and it's full of song!",
+          "ko": "오, 내 마음은 양동이, 노래로 가득 찼네!"
+        },
+        {
+          "s": "MAX",
+          "en": "A bucket? What kind of ghost sings about a bucket?",
+          "ko": "양동이? 무슨 유령이 양동이 노래를 불러?"
+        },
+        {
+          "s": "LILY",
+          "en": "I have an idea. Follow me, and don't make a sound.",
+          "ko": "나한테 생각이 있어. 따라와. 소리 내지 말고."
+        },
+        {
+          "dir": "They tiptoe toward the door. Just then, the door opens. Mr. Bell steps in with a mop and a bucket.",
+          "ko": "셋이 살금살금 문 쪽으로 간다. 바로 그때 문이 열리고, 벨 아저씨가 대걸레와 양동이를 들고 들어온다."
+        },
+        {
+          "s": "ALL",
+          "en": "Aaaaah!",
+          "ko": "으아아악!"
+        },
+        {
+          "s": "MR. BELL",
+          "en": "Aaaaah! Goodness me! You scared me half to death! What are you kids still doing here?",
+          "ko": "으아악! 세상에! 너희 때문에 간 떨어질 뻔했다! 너희 아직 여기서 뭐 하니?"
+        },
+        {
+          "s": "LILY",
+          "en": "Sorry, Mr. Bell. We're finishing our science poster. Were you singing just now?",
+          "ko": "죄송해요, 벨 아저씨. 과학 포스터 마저 하고 있었어요. 방금 노래하신 거 아저씨예요?"
+        },
+        {
+          "s": "MR. BELL",
+          "en": "Oh, you heard that? I'm practicing for the teachers' talent show next week. I'm singing a song I wrote myself. It's called 'The Bucket of My Heart.'",
+          "ko": "어, 그걸 들었니? 다음 주 선생님 장기 자랑을 연습하는 중이란다. 내가 직접 쓴 노래를 부를 거야. 제목은 '내 마음의 양동이'지."
+        },
+        {
+          "s": "MAX",
+          "en": "We thought you were a ghost!",
+          "ko": "저희는 아저씨가 유령인 줄 알았어요!"
+        },
+        {
+          "s": "MR. BELL",
+          "en": "A ghost? Was I that bad?",
+          "ko": "유령? 내가 그렇게 못 불렀니?"
+        },
+        {
+          "s": "JUNO",
+          "en": "No, you were that scary! But in a good way.",
+          "ko": "아뇨, 그만큼 무서웠다는 거예요! 좋은 의미로요."
+        },
+        {
+          "s": "MR. BELL",
+          "en": "Hmm. Do you have any advice for me? The show is next Friday.",
+          "ko": "흠. 나한테 해 줄 조언 있니? 공연이 다음 주 금요일이거든."
+        },
+        {
+          "s": "MAX",
+          "en": "Maybe sing about something other than a bucket?",
+          "ko": "양동이 말고 다른 걸 노래하시면 어때요?"
+        },
+        {
+          "s": "MR. BELL",
+          "en": "But I'm a custodian. Buckets are my whole life!",
+          "ko": "하지만 난 학교 관리인인걸. 양동이가 내 인생 전부란다!"
+        },
+        {
+          "s": "LILY",
+          "en": "Then just sing it on the stage, not in the air vent. Nobody gets scared when they can see you.",
+          "ko": "그럼 환풍구 말고 무대에서 부르세요. 얼굴이 보이면 아무도 안 무서워해요."
+        },
+        {
+          "s": "MR. BELL",
+          "en": "Well, I'll take that as a compliment. Now, finish up. I need to lock the room in ten minutes.",
+          "ko": "그럼 칭찬으로 받아들이마. 자, 얼른 마무리해라. 10분 뒤에 교실 문 잠가야 하거든."
+        },
+        {
+          "s": "LILY",
+          "en": "Mystery solved! The squeak was Peanut, the tapping was the blinds, and the ghost was Mr. Bell.",
+          "ko": "미스터리 해결! 끼익 소리는 땅콩이, 똑똑 소리는 블라인드, 그리고 유령은 벨 아저씨였어."
+        },
+        {
+          "s": "MAX",
+          "en": "Wait. There's one more mystery. Who ate my cookies? I left them on my desk.",
+          "ko": "잠깐. 미스터리가 하나 더 있어. 내 쿠키 누가 먹었어? 책상 위에 뒀는데."
+        },
+        {
+          "dir": "Everyone looks around. Lily shines her flashlight into the hamster cage. Peanut is sitting on a pile of cookie crumbs.",
+          "ko": "모두 두리번거린다. 릴리가 햄스터 우리에 손전등을 비춘다. 땅콩이 쿠키 부스러기 더미 위에 앉아 있다."
+        },
+        {
+          "s": "LILY",
+          "en": "I think we found our cookie thief.",
+          "ko": "쿠키 도둑을 찾은 것 같은데."
+        },
+        {
+          "s": "MAX",
+          "en": "Peanut! How did you even get out?",
+          "ko": "땅콩! 너 도대체 어떻게 나왔어?"
+        },
+        {
+          "s": "MR. BELL",
+          "en": "Oh, that might be my fault. I cleaned his cage this afternoon, and I may have forgotten to close the little door.",
+          "ko": "아, 그건 내 탓일지도 모르겠다. 오늘 오후에 우리를 청소했는데, 작은 문 닫는 걸 깜빡했나 보구나."
+        },
+        {
+          "s": "MAX",
+          "en": "So Peanut was the real ghost all along!",
+          "ko": "그럼 처음부터 진짜 유령은 땅콩이었네!"
+        },
+        {
+          "s": "JUNO",
+          "en": "A cookie-eating ghost. Now I've heard everything.",
+          "ko": "쿠키 먹는 유령이라니. 별일을 다 보네."
+        },
+        {
+          "dir": "Mr. Bell starts singing again. The kids laugh and cover their ears.",
+          "ko": "벨 아저씨가 다시 노래를 시작한다. 아이들이 웃으며 귀를 막는다."
+        }
+      ],
+      "notes": [
+        {
+          "en": "What was that?",
+          "ko": "방금 그거 뭐야?",
+          "note": "갑자기 이상한 소리나 움직임을 느꼈을 때 깜짝 놀라 하는 말이에요."
+        },
+        {
+          "en": "Let's check it out.",
+          "ko": "가서 확인해 보자.",
+          "note": "'check out'은 '살펴보다, 알아보다'라는 뜻이에요. 새 가게나 영상을 볼 때도 써요."
+        },
+        {
+          "en": "Let's stick together.",
+          "ko": "꼭 붙어 다니자.",
+          "note": "'stick'은 '붙다'라는 뜻이라서, 흩어지지 말고 함께 있자는 말이 돼요."
+        },
+        {
+          "en": "You scared me half to death!",
+          "ko": "너 때문에 간 떨어질 뻔했어!",
+          "note": "깜짝 놀랐을 때 과장해서 하는 말이에요. 짧게 'You scared me!'라고도 해요."
+        },
+        {
+          "en": "I'll take that as a compliment.",
+          "ko": "칭찬으로 받아들일게.",
+          "note": "칭찬인지 아닌지 애매한 말을 들었을 때 재치 있게 넘기는 표현이에요."
+        },
+        {
+          "en": "Mystery solved!",
+          "ko": "미스터리 해결!",
+          "note": "궁금하던 일의 답을 찾았을 때 신나게 외치는 말이에요."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,563 @@
+{
+  "id": "skit23",
+  "title": "You're on Mute!",
+  "ko": "음소거 되어 있어요!",
+  "original": true,
+  "author": "마스터 영어 창작",
+  "year": "2026",
+  "genre": "코미디",
+  "level": "고등·성인",
+  "about": "월요일 아침 화상 회의. 팀장 린다는 중요한 발표를 하려 하지만, 오언은 계속 음소거 상태로 열심히 말하고, 그레이스의 화면은 우스꽝스러운 얼굴로 멈춰 버리고, 펠릭스는 아이가 켜 놓은 감자 필터를 끄지 못합니다. 게다가 린다의 고양이까지 자판 위를 걸어 다니며 채팅창을 엉망으로 만들지요. 마침내 린다가 모두가 기다리던 좋은 소식을 전하는데, 하필 그때 자기가 음소거 상태입니다. 'Can everyone hear me?', 'You're on mute', 'You're breaking up', 'Let's circle back', 'I'll send a follow-up email'처럼 온라인 회의·수업에서 꼭 쓰는 표현을 익힐 수 있습니다.",
+  "staging": "4명(린다, 오언, 그레이스, 펠릭스). 네 사람이 무대에 나란히 앉아 각자 앞에 액자 모양 틀(화면)을 들고 있으면 화상 회의처럼 보여요. 화면이 멈추면 그 자리에서 우스운 표정으로 굳어 있고, 펠릭스는 감자 모양 가면을 씁니다. 고양이는 인형이나 소리로 대신해요. 공연 시간은 약 8분.",
+  "cast": [
+    {
+      "name": "LINDA",
+      "ko": "린다",
+      "desc": "팀장, 회의를 제시간에 끝내고 싶다"
+    },
+    {
+      "name": "OWEN",
+      "ko": "오언",
+      "desc": "열정적이지만 늘 음소거 상태"
+    },
+    {
+      "name": "GRACE",
+      "ko": "그레이스",
+      "desc": "인터넷이 자꾸 끊기는 팀원"
+    },
+    {
+      "name": "FELIX",
+      "ko": "펠릭스",
+      "desc": "감자 필터를 끄지 못하는 팀원"
+    }
+  ],
+  "scenes": [
+    {
+      "act": 1,
+      "scene": 1,
+      "place": "An online team meeting. Four people in four small boxes on a screen.",
+      "place_ko": "온라인 팀 회의. 화면 속 네 개의 작은 칸에 네 사람이 있다.",
+      "summary": "음소거, 멈춘 화면, 감자 필터, 자판 위의 고양이 때문에 회의가 엉망이 된다. 린다가 마침내 좋은 소식을 전하지만 정작 자신이 음소거 상태였고, 고양이가 회의를 끝내 버린다.",
+      "lines": [
+        {
+          "dir": "Linda sits in front of her laptop and smiles brightly.",
+          "ko": "린다가 노트북 앞에 앉아 환하게 웃는다."
+        },
+        {
+          "s": "LINDA",
+          "en": "Good morning, team! Can everyone hear me?",
+          "ko": "팀원 여러분, 좋은 아침이에요! 다들 제 목소리 들리나요?"
+        },
+        {
+          "s": "GRACE",
+          "en": "Morning, Linda! Yes, I can hear you.",
+          "ko": "안녕하세요, 린다! 네, 잘 들려요."
+        },
+        {
+          "s": "LINDA",
+          "en": "Great. How was everyone's weekend?",
+          "ko": "좋아요. 다들 주말 잘 보냈어요?"
+        },
+        {
+          "s": "GRACE",
+          "en": "Quiet. I spent most of it trying to fix my internet.",
+          "ko": "조용했어요. 거의 내내 인터넷 고치느라 보냈어요."
+        },
+        {
+          "s": "LINDA",
+          "en": "Did it work?",
+          "ko": "고쳐졌어요?"
+        },
+        {
+          "s": "GRACE",
+          "en": "We're about to find out.",
+          "ko": "곧 알게 되겠죠."
+        },
+        {
+          "dir": "Owen is talking with great energy, but no sound comes out.",
+          "ko": "오언이 열정적으로 말하고 있지만 아무 소리도 나지 않는다."
+        },
+        {
+          "s": "LINDA",
+          "en": "Owen? Owen, you're on mute.",
+          "ko": "오언? 오언, 음소거 되어 있어요."
+        },
+        {
+          "dir": "Owen keeps talking and points at a chart behind him.",
+          "ko": "오언은 계속 말하면서 뒤에 있는 도표를 가리킨다."
+        },
+        {
+          "s": "GRACE",
+          "en": "Owen! Mute! Button! Bottom left!",
+          "ko": "오언! 음소거! 버튼! 왼쪽 아래요!"
+        },
+        {
+          "dir": "Owen clicks. Now we can hear him.",
+          "ko": "오언이 버튼을 누른다. 이제 목소리가 들린다."
+        },
+        {
+          "s": "OWEN",
+          "en": "...and that's why I think we need a bigger budget for snacks. Any questions?",
+          "ko": "...그래서 간식 예산을 늘려야 한다고 생각합니다. 질문 있으세요?"
+        },
+        {
+          "s": "LINDA",
+          "en": "Owen, we didn't hear any of that.",
+          "ko": "오언, 우린 하나도 못 들었어요."
+        },
+        {
+          "s": "OWEN",
+          "en": "None of it? I talked for five minutes. I used my best hand gestures.",
+          "ko": "하나도요? 저 5분이나 말했는데요. 제일 멋진 손동작까지 썼는데."
+        },
+        {
+          "s": "LINDA",
+          "en": "They were very nice gestures. Let's circle back to snacks later.",
+          "ko": "손동작은 아주 훌륭했어요. 간식 얘기는 나중에 다시 하죠."
+        },
+        {
+          "s": "LINDA",
+          "en": "So, we have three things on the agenda today. First, Grace's project update. Second, a quick look at the new schedule. And third, I have some exciting news. So let's keep this short and sweet.",
+          "ko": "자, 오늘 안건은 세 가지예요. 첫째, 그레이스의 프로젝트 진행 상황. 둘째, 새 일정 간단히 보기. 셋째, 신나는 소식이 하나 있어요. 그러니 짧고 굵게 끝내죠."
+        },
+        {
+          "dir": "A loud drilling noise comes from Owen's box.",
+          "ko": "오언의 칸에서 요란한 드릴 소리가 난다."
+        },
+        {
+          "s": "LINDA",
+          "en": "Owen, there's a lot of background noise on your end.",
+          "ko": "오언, 그쪽에 잡음이 많이 들려요."
+        },
+        {
+          "s": "OWEN",
+          "en": "Sorry! That's my neighbor. He's been drilling since seven a.m. I think he's building a second house.",
+          "ko": "죄송해요! 이웃집이에요. 아침 7시부터 드릴질을 하고 있어요. 집을 한 채 더 짓나 봐요."
+        },
+        {
+          "s": "LINDA",
+          "en": "Maybe stay on mute when you're not talking.",
+          "ko": "말하지 않을 때는 음소거해 두는 게 좋겠어요."
+        },
+        {
+          "s": "OWEN",
+          "en": "Mute? Me? I'm an expert.",
+          "ko": "음소거요? 저요? 제가 또 전문가죠."
+        },
+        {
+          "dir": "Felix joins the meeting. His face is a cartoon potato.",
+          "ko": "펠릭스가 회의에 들어온다. 얼굴이 만화 감자 모양이다."
+        },
+        {
+          "s": "FELIX",
+          "en": "Hi, everyone. Sorry I'm late. Is my camera working?",
+          "ko": "다들 안녕하세요. 늦어서 죄송해요. 제 카메라 되나요?"
+        },
+        {
+          "s": "GRACE",
+          "en": "Felix, you're a potato.",
+          "ko": "펠릭스, 당신 감자예요."
+        },
+        {
+          "s": "FELIX",
+          "en": "I'm a what?",
+          "ko": "제가 뭐라고요?"
+        },
+        {
+          "s": "OWEN",
+          "en": "A potato. A very handsome potato, but still a potato.",
+          "ko": "감자요. 아주 잘생긴 감자긴 한데, 어쨌든 감자예요."
+        },
+        {
+          "s": "FELIX",
+          "en": "Oh, no. My son was playing with my laptop last night. How do I turn this off?",
+          "ko": "아, 이런. 어젯밤에 아들이 제 노트북을 갖고 놀았거든요. 이거 어떻게 꺼요?"
+        },
+        {
+          "s": "LINDA",
+          "en": "Try clicking on 'Effects' and choosing 'None.'",
+          "ko": "'효과'를 누르고 '없음'을 골라 보세요."
+        },
+        {
+          "dir": "Felix clicks. His potato face becomes a pirate potato.",
+          "ko": "펠릭스가 버튼을 누른다. 감자 얼굴이 해적 감자로 바뀐다."
+        },
+        {
+          "s": "FELIX",
+          "en": "Is it better now?",
+          "ko": "이제 좀 나아졌어요?"
+        },
+        {
+          "s": "GRACE",
+          "en": "Now you're a pirate potato.",
+          "ko": "이제 해적 감자예요."
+        },
+        {
+          "s": "FELIX",
+          "en": "Let me try one more time.",
+          "ko": "한 번만 더 해 볼게요."
+        },
+        {
+          "dir": "Felix clicks again. A sunny beach appears behind him.",
+          "ko": "펠릭스가 다시 누른다. 그의 뒤로 햇살 가득한 해변이 나타난다."
+        },
+        {
+          "s": "GRACE",
+          "en": "Now you're a pirate potato on vacation.",
+          "ko": "이제 휴가 간 해적 감자예요."
+        },
+        {
+          "s": "FELIX",
+          "en": "Honestly, that's the best news I've had all week.",
+          "ko": "솔직히 이번 주 들어 제일 좋은 소식이네요."
+        },
+        {
+          "s": "FELIX",
+          "en": "I'll just stay like this. It's fine. I've made peace with it.",
+          "ko": "그냥 이대로 있을게요. 괜찮아요. 받아들이기로 했어요."
+        },
+        {
+          "s": "LINDA",
+          "en": "Okay. Let's get started. Grace, can you give us an update on the project?",
+          "ko": "좋아요. 시작하죠. 그레이스, 프로젝트 진행 상황 좀 알려 줄래요?"
+        },
+        {
+          "s": "GRACE",
+          "en": "Sure. So, this week we finished the first part, and next week we're going to...",
+          "ko": "네. 그러니까 이번 주에 첫 번째 단계를 끝냈고, 다음 주에는..."
+        },
+        {
+          "dir": "Grace freezes with her mouth open and one eye half closed.",
+          "ko": "그레이스가 입을 벌리고 한쪽 눈을 반쯤 감은 채로 멈춘다."
+        },
+        {
+          "s": "OWEN",
+          "en": "I think Grace froze.",
+          "ko": "그레이스 화면이 멈춘 것 같아요."
+        },
+        {
+          "s": "FELIX",
+          "en": "That's not a great face to freeze on.",
+          "ko": "멈추기 좋은 표정은 아니네요."
+        },
+        {
+          "s": "LINDA",
+          "en": "Grace? Can you hear us? You're breaking up.",
+          "ko": "그레이스? 우리 말 들려요? 소리가 끊겨요."
+        },
+        {
+          "s": "GRACE",
+          "en": "Can... you... hear... me... now?",
+          "ko": "이제... 제... 말... 들... 려요?"
+        },
+        {
+          "s": "LINDA",
+          "en": "A little. Maybe try turning off your video.",
+          "ko": "조금요. 비디오를 꺼 보는 게 어때요?"
+        },
+        {
+          "dir": "Grace's video turns off. Only her name is on the screen.",
+          "ko": "그레이스의 비디오가 꺼진다. 화면에는 이름만 남는다."
+        },
+        {
+          "s": "GRACE",
+          "en": "Is this better? I'm sitting next to my router now. It's in the bathroom.",
+          "ko": "이제 나아요? 지금 공유기 옆에 앉아 있어요. 공유기가 화장실에 있거든요."
+        },
+        {
+          "s": "OWEN",
+          "en": "That's more information than we needed.",
+          "ko": "거기까지는 안 알려 줘도 됐는데요."
+        },
+        {
+          "s": "LINDA",
+          "en": "Okay, great. Grace, please go on.",
+          "ko": "네, 좋아요. 그레이스, 계속하세요."
+        },
+        {
+          "s": "GRACE",
+          "en": "So, next week we'll test everything, and then we're done.",
+          "ko": "그래서 다음 주에 전부 테스트하면 끝이에요."
+        },
+        {
+          "s": "FELIX",
+          "en": "Sorry, could you repeat that? I missed the last part.",
+          "ko": "죄송한데 다시 말씀해 주시겠어요? 마지막 부분을 놓쳤어요."
+        },
+        {
+          "s": "GRACE",
+          "en": "Sure. I said, next week we'll test...",
+          "ko": "네. 그러니까 다음 주에 테스트를..."
+        },
+        {
+          "s": "OWEN",
+          "en": "Oh, sorry, go ahead.",
+          "ko": "아, 죄송해요, 먼저 말씀하세요."
+        },
+        {
+          "s": "GRACE",
+          "en": "No, no, you go ahead.",
+          "ko": "아니에요, 먼저 하세요."
+        },
+        {
+          "s": "OWEN",
+          "en": "No, please. You first.",
+          "ko": "아뇨, 제발요. 먼저 하세요."
+        },
+        {
+          "s": "GRACE",
+          "en": "I insist.",
+          "ko": "아니, 꼭 먼저 하세요."
+        },
+        {
+          "s": "LINDA",
+          "en": "Grace, finish your sentence. Owen, hold that thought.",
+          "ko": "그레이스, 하던 말 끝내요. 오언, 하려던 말은 잠깐 기억해 둬요."
+        },
+        {
+          "s": "GRACE",
+          "en": "Next week we'll test everything, and if it all works, we can launch on the first of the month.",
+          "ko": "다음 주에 전부 테스트하고, 다 잘 되면 다음 달 1일에 출시할 수 있어요."
+        },
+        {
+          "s": "LINDA",
+          "en": "Perfect. Owen, what were you going to say?",
+          "ko": "완벽해요. 오언, 무슨 말 하려고 했어요?"
+        },
+        {
+          "s": "OWEN",
+          "en": "I forgot. It was probably about snacks.",
+          "ko": "까먹었어요. 아마 간식 얘기였을 거예요."
+        },
+        {
+          "s": "LINDA",
+          "en": "Of course it was.",
+          "ko": "그럴 줄 알았어요."
+        },
+        {
+          "s": "LINDA",
+          "en": "Wonderful. Now, I'd like to share my screen. Can everyone see my screen?",
+          "ko": "훌륭해요. 이제 제 화면을 공유할게요. 다들 제 화면 보여요?"
+        },
+        {
+          "s": "FELIX",
+          "en": "We can see a picture of a cat in a tiny hat.",
+          "ko": "작은 모자를 쓴 고양이 사진이 보여요."
+        },
+        {
+          "s": "OWEN",
+          "en": "It's a really nice hat, though. Where did you get it?",
+          "ko": "그래도 모자 정말 예쁘네요. 어디서 샀어요?"
+        },
+        {
+          "s": "LINDA",
+          "en": "Wrong window! Sorry. That's Mochi, my cat. One second.",
+          "ko": "다른 창이에요! 죄송해요. 우리 고양이 모치예요. 잠깐만요."
+        },
+        {
+          "dir": "A real cat walks across Linda's keyboard.",
+          "ko": "진짜 고양이가 린다의 자판 위를 걸어간다."
+        },
+        {
+          "s": "OWEN",
+          "en": "Linda, someone just wrote 'jjjjjjjjjjj' in the chat.",
+          "ko": "린다, 누가 채팅창에 'ㅓㅓㅓㅓㅓㅓㅓㅓ'라고 썼는데요."
+        },
+        {
+          "s": "LINDA",
+          "en": "That was Mochi. She has a lot to say today.",
+          "ko": "모치가 쓴 거예요. 오늘 할 말이 많은가 봐요."
+        },
+        {
+          "s": "GRACE",
+          "en": "Honestly, it's the clearest message in this meeting so far.",
+          "ko": "솔직히 지금까지 이 회의에서 제일 분명한 메시지네요."
+        },
+        {
+          "s": "LINDA",
+          "en": "Okay, here's the schedule. Can you see it now?",
+          "ko": "자, 이게 일정이에요. 이제 보이나요?"
+        },
+        {
+          "s": "FELIX",
+          "en": "Yes. But it's very small. Could you zoom in a little?",
+          "ko": "네. 그런데 너무 작아요. 조금 확대해 주시겠어요?"
+        },
+        {
+          "dir": "Linda zooms in too much.",
+          "ko": "린다가 너무 크게 확대한다."
+        },
+        {
+          "s": "OWEN",
+          "en": "Now we can see one giant letter. I think it's a T.",
+          "ko": "이제 거대한 글자 하나만 보여요. T 같은데요."
+        },
+        {
+          "s": "LINDA",
+          "en": "You know what? I'll put the schedule in the chat. Let's move on.",
+          "ko": "그냥 이렇게 해요. 일정은 채팅창에 올릴게요. 넘어가죠."
+        },
+        {
+          "s": "LINDA",
+          "en": "Okay, everyone, we're running out of time. I have some very important news, so please listen carefully.",
+          "ko": "자, 여러분, 시간이 얼마 없어요. 아주 중요한 소식이 있으니까 잘 들어 주세요."
+        },
+        {
+          "dir": "Mochi steps on the keyboard again. Linda's microphone icon turns red. She keeps talking happily, but there is no sound.",
+          "ko": "모치가 다시 자판을 밟는다. 린다의 마이크 아이콘이 빨갛게 변한다. 린다는 즐겁게 계속 말하지만 아무 소리도 나지 않는다."
+        },
+        {
+          "s": "OWEN",
+          "en": "Linda? Linda!",
+          "ko": "린다? 린다!"
+        },
+        {
+          "s": "FELIX",
+          "en": "She's on mute.",
+          "ko": "음소거 됐어요."
+        },
+        {
+          "s": "GRACE",
+          "en": "Linda, you're on mute!",
+          "ko": "린다, 음소거 되어 있어요!"
+        },
+        {
+          "s": "OWEN",
+          "en": "Should we tell her?",
+          "ko": "알려 드려야 할까요?"
+        },
+        {
+          "s": "FELIX",
+          "en": "We are telling her. She can't hear us. She's too excited.",
+          "ko": "지금 알려 드리고 있잖아요. 못 들으세요. 너무 신나셔서."
+        },
+        {
+          "s": "GRACE",
+          "en": "Maybe we should all wave at her.",
+          "ko": "다 같이 손을 흔들어 보면 어떨까요."
+        },
+        {
+          "dir": "Owen, Grace, and Felix wave wildly. Linda smiles and waves back happily.",
+          "ko": "오언, 그레이스, 펠릭스가 마구 손을 흔든다. 린다는 웃으며 즐겁게 손을 흔들어 답한다."
+        },
+        {
+          "s": "FELIX",
+          "en": "Great. Now she thinks we're saying hello.",
+          "ko": "잘됐네요. 이제 우리가 인사하는 줄 아세요."
+        },
+        {
+          "dir": "Owen holds up a piece of paper that says YOU'RE ON MUTE. Linda finally sees it and clicks.",
+          "ko": "오언이 '음소거 되어 있어요'라고 쓴 종이를 들어 보인다. 린다가 마침내 보고 버튼을 누른다."
+        },
+        {
+          "s": "LINDA",
+          "en": "...so that's the plan! Isn't that wonderful? Any questions?",
+          "ko": "...그게 계획이에요! 정말 멋지지 않아요? 질문 있나요?"
+        },
+        {
+          "s": "ALL",
+          "en": "What plan?",
+          "ko": "무슨 계획이요?"
+        },
+        {
+          "s": "LINDA",
+          "en": "You didn't hear any of it? The bonus, the long weekend, the free lunch on Friday?",
+          "ko": "하나도 못 들었어요? 보너스, 긴 주말 연휴, 금요일 무료 점심까지?"
+        },
+        {
+          "s": "OWEN",
+          "en": "Wait. Did you say bonus?",
+          "ko": "잠깐만요. 방금 보너스라고 하셨어요?"
+        },
+        {
+          "s": "FELIX",
+          "en": "Did you say long weekend?",
+          "ko": "긴 주말 연휴라고 하셨어요?"
+        },
+        {
+          "s": "GRACE",
+          "en": "Did you say free lunch?",
+          "ko": "무료 점심이라고 하셨어요?"
+        },
+        {
+          "s": "OWEN",
+          "en": "And does the free lunch come with snacks?",
+          "ko": "그리고 무료 점심에 간식도 나와요?"
+        },
+        {
+          "s": "LINDA",
+          "en": "Yes! Let me explain it again from the beginning. First of all...",
+          "ko": "네! 처음부터 다시 설명할게요. 우선..."
+        },
+        {
+          "dir": "Mochi jumps onto the keyboard one last time. All the screens go black.",
+          "ko": "모치가 마지막으로 한 번 더 자판 위로 뛰어오른다. 모든 화면이 꺼진다."
+        },
+        {
+          "s": "LINDA",
+          "en": "Hello? Hello? Mochi, did you just end the meeting for everyone?",
+          "ko": "여보세요? 여보세요? 모치, 너 방금 모두의 회의를 끝내 버린 거니?"
+        },
+        {
+          "dir": "Mochi meows. Linda sighs and starts typing.",
+          "ko": "모치가 야옹 하고 운다. 린다는 한숨을 쉬고 자판을 두드리기 시작한다."
+        },
+        {
+          "s": "LINDA",
+          "en": "Fine. I'll send a follow-up email.",
+          "ko": "좋아. 후속 메일로 보내지 뭐."
+        },
+        {
+          "dir": "Mochi walks across the keyboard again. A whoosh sound.",
+          "ko": "모치가 또 자판 위를 걸어간다. 슝 하는 소리."
+        },
+        {
+          "s": "LINDA",
+          "en": "No, no, no! Mochi just sent it. To the whole company. It says 'jjjjjjjjjj.'",
+          "ko": "안 돼, 안 돼! 모치가 그냥 보내 버렸어. 회사 전체에. 'ㅓㅓㅓㅓㅓㅓㅓ'라고."
+        },
+        {
+          "dir": "She looks at the screen and shrugs.",
+          "ko": "린다가 화면을 보더니 어깨를 으쓱한다."
+        },
+        {
+          "s": "LINDA",
+          "en": "Well, at least it's short and sweet.",
+          "ko": "뭐, 적어도 짧고 굵긴 하네."
+        }
+      ],
+      "notes": [
+        {
+          "en": "Can everyone hear me?",
+          "ko": "다들 제 목소리 들리나요?",
+          "note": "온라인 회의나 수업을 시작할 때 가장 먼저 하는 말이에요. 'Can you see my screen?'(제 화면 보이나요?)도 함께 익혀 두세요."
+        },
+        {
+          "en": "You're on mute.",
+          "ko": "음소거 되어 있어요.",
+          "note": "상대가 말하는데 소리가 안 들릴 때 알려 주는 말이에요. 음소거를 풀라는 말은 'Unmute yourself.'"
+        },
+        {
+          "en": "You're breaking up.",
+          "ko": "소리가 끊겨요.",
+          "note": "통화나 화상 회의에서 소리·화면이 뚝뚝 끊길 때 써요. 화면이 멈추면 'You froze.'라고 합니다."
+        },
+        {
+          "en": "Let's circle back to ~ later.",
+          "ko": "~는 나중에 다시 이야기하죠.",
+          "note": "회의에서 지금 다루지 않고 뒤로 미룰 때 쓰는 직장 표현이에요."
+        },
+        {
+          "en": "We're running out of time.",
+          "ko": "시간이 얼마 없어요.",
+          "note": "'run out of ~'는 '~이 다 떨어지다'. 회의를 마무리하자고 할 때 자주 써요."
+        },
+        {
+          "en": "I'll send a follow-up email.",
+          "ko": "후속 메일 보낼게요.",
+          "note": "회의가 끝난 뒤 정리한 내용이나 빠진 내용을 메일로 다시 보낼 때 쓰는 말이에요."
+        }
+      ]
+    }
+  ]
+}

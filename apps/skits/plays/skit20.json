@@ -1,0 +1,441 @@
+{
+  "id": "skit20",
+  "title": "Hotel Check-In Chaos",
+  "ko": "호텔 체크인 대소동",
+  "original": true,
+  "author": "마스터 영어 창작",
+  "year": "2026",
+  "genre": "코미디",
+  "level": "고등·성인",
+  "about": "출장 겸 휴가로 바닷가 호텔에 도착한 다나와 샘. 그런데 예약은 엉뚱한 이름으로 되어 있고, 친절하지만 어딘가 이상한 직원 제럴드가 내주는 방마다 벽에서 침대가 튀어나오거나 샤워기에서 재즈가 흘러나옵니다. 두 사람은 끝까지 예의 바르게 항의하지만, 마지막에 밝혀지는 진실은 모두의 예상을 뒤엎지요. 'I have a reservation under ~', 'I'm afraid there's been a mix-up', 'I hate to be a pain, but ~', 'Would it be possible to ~?', 'Bear with me'처럼 호텔과 여행에서 바로 쓸 수 있는 정중한 요청·항의 표현을 익힐 수 있습니다.",
+  "staging": "4명(다나, 샘, 제럴드, 프라이스 지배인). 프런트 데스크용 책상, 탁상 종, 화분 하나, 여행 가방 두 개, 열쇠 몇 개면 충분합니다. 방에 다녀오는 장면은 두 사람이 무대 옆으로 나갔다가 바로 돌아오면 돼요. 공연 시간은 약 8분.",
+  "cast": [
+    {
+      "name": "DANA",
+      "ko": "다나",
+      "desc": "꼼꼼하고 예의 바른 여행객"
+    },
+    {
+      "name": "SAM",
+      "ko": "샘",
+      "desc": "다나의 동료, 피곤해서 빨리 쉬고 싶다"
+    },
+    {
+      "name": "GERALD",
+      "ko": "제럴드",
+      "desc": "지나치게 친절하고 엉뚱한 호텔 직원, 화분에게 말을 건다"
+    },
+    {
+      "name": "MS. PRICE",
+      "ko": "프라이스 지배인",
+      "desc": "호텔 지배인"
+    }
+  ],
+  "scenes": [
+    {
+      "act": 1,
+      "scene": 1,
+      "place": "The front desk of a small seaside hotel, late in the evening.",
+      "place_ko": "바닷가 작은 호텔의 프런트 데스크, 늦은 저녁",
+      "summary": "예약이 엉망인 호텔에서 다나와 샘이 이상한 방을 연달아 배정받고 정중하게 항의한다. 결국 두 사람이 길 건너 다른 호텔로 잘못 들어왔다는 사실이 드러난다.",
+      "lines": [
+        {
+          "dir": "Gerald is behind the desk, watering a small plant and talking to it.",
+          "ko": "제럴드가 데스크 뒤에서 작은 화분에 물을 주며 말을 걸고 있다."
+        },
+        {
+          "s": "GERALD",
+          "en": "There you go, Steve. Nice and fresh. Don't tell the other plants.",
+          "ko": "자, 스티브. 시원하지? 다른 화분들한테는 비밀이다."
+        },
+        {
+          "dir": "Dana and Sam enter, pulling suitcases.",
+          "ko": "다나와 샘이 여행 가방을 끌고 등장."
+        },
+        {
+          "s": "GERALD",
+          "en": "Good evening, and welcome! How may I make your dreams come true tonight?",
+          "ko": "안녕하십니까, 어서 오세요! 오늘 밤 손님의 어떤 꿈을 이루어 드릴까요?"
+        },
+        {
+          "s": "DANA",
+          "en": "Uh, hi. Just a room would be great. I have a reservation under Dana Lee. Two rooms, actually, for two nights.",
+          "ko": "아, 안녕하세요. 그냥 방이면 충분해요. 다나 리라는 이름으로 예약했어요. 사실 방 두 개, 2박이요."
+        },
+        {
+          "s": "GERALD",
+          "en": "Wonderful. Bear with me for one moment.",
+          "ko": "좋습니다. 잠시만 기다려 주세요."
+        },
+        {
+          "dir": "He types very slowly with one finger.",
+          "ko": "그는 손가락 하나로 아주 천천히 자판을 두드린다."
+        },
+        {
+          "s": "GERALD",
+          "en": "Lee, Lee, Lee. I have a Donna Leigh, arriving next March, one room, one parrot.",
+          "ko": "리, 리, 리. 도나 리 님이 계시네요. 내년 3월 도착, 방 하나, 앵무새 한 마리."
+        },
+        {
+          "s": "DANA",
+          "en": "That's not me. I don't have a parrot.",
+          "ko": "그건 제가 아니에요. 전 앵무새 없어요."
+        },
+        {
+          "s": "GERALD",
+          "en": "Not yet, madam. Not yet.",
+          "ko": "아직은요, 손님. 아직은."
+        },
+        {
+          "s": "SAM",
+          "en": "Could you try searching by my name? Sam Ortiz.",
+          "ko": "제 이름으로 찾아봐 주시겠어요? 샘 오티즈요."
+        },
+        {
+          "s": "GERALD",
+          "en": "Ortiz. Hmm. Nothing. I'm afraid there's been a mix-up.",
+          "ko": "오티즈. 음. 없네요. 아무래도 뭔가 착오가 있었던 것 같습니다."
+        },
+        {
+          "s": "DANA",
+          "en": "But I have the confirmation email right here.",
+          "ko": "하지만 여기 예약 확인 메일이 있는데요."
+        },
+        {
+          "s": "GERALD",
+          "en": "And it's a lovely email. Very well written. But don't worry. I never let a guest sleep in the lobby. Well, almost never.",
+          "ko": "정말 훌륭한 메일이네요. 아주 잘 쓰셨어요. 하지만 걱정 마세요. 저는 손님을 로비에서 재운 적이 한 번도 없습니다. 음, 거의 없죠."
+        },
+        {
+          "s": "SAM",
+          "en": "So you do have rooms available?",
+          "ko": "그럼 빈방이 있긴 한 거죠?"
+        },
+        {
+          "s": "GERALD",
+          "en": "I have one very special room. Room 12. It has a sea view.",
+          "ko": "아주 특별한 방이 하나 있습니다. 12호실이요. 바다가 보이는 방이죠."
+        },
+        {
+          "s": "DANA",
+          "en": "Perfect. We'll take it for now and sort out the second room tomorrow.",
+          "ko": "좋아요. 일단 그 방으로 하고 두 번째 방은 내일 해결하죠."
+        },
+        {
+          "s": "GERALD",
+          "en": "Excellent choice. Here is your key. The elevator is on your left. Please don't make eye contact with it.",
+          "ko": "탁월한 선택입니다. 열쇠 여기 있습니다. 엘리베이터는 왼쪽에 있어요. 엘리베이터랑 눈은 마주치지 마세요."
+        },
+        {
+          "s": "DANA",
+          "en": "Thanks. Oh, and what's the Wi-Fi password?",
+          "ko": "고마워요. 아, 와이파이 비밀번호는 뭐예요?"
+        },
+        {
+          "s": "GERALD",
+          "en": "It's 'Password' with a capital P, then one, two, three, then a small drawing of a cat.",
+          "ko": "대문자 P로 시작하는 'Password', 그다음 1, 2, 3, 그리고 작은 고양이 그림입니다."
+        },
+        {
+          "s": "SAM",
+          "en": "You can't type a drawing.",
+          "ko": "그림은 입력할 수가 없잖아요."
+        },
+        {
+          "s": "GERALD",
+          "en": "That's why nobody has ever connected. And checkout is at eleven, but you're welcome to relax until then.",
+          "ko": "그래서 아직 아무도 접속에 성공한 적이 없죠. 그리고 체크아웃은 11시지만, 그때까지는 편히 쉬셔도 됩니다."
+        },
+        {
+          "dir": "Dana and Sam exit. Gerald rings the bell happily, then talks to the plant.",
+          "ko": "다나와 샘 퇴장. 제럴드는 신이 나서 종을 울리고 다시 화분에게 말을 건다."
+        },
+        {
+          "s": "GERALD",
+          "en": "Nice people, Steve. I think they'll be back soon.",
+          "ko": "좋은 분들이야, 스티브. 금방 다시 올 것 같아."
+        },
+        {
+          "dir": "Dana and Sam return. Sam's hair is wet.",
+          "ko": "다나와 샘이 돌아온다. 샘의 머리가 젖어 있다."
+        },
+        {
+          "s": "DANA",
+          "en": "Hi again. I hate to be a pain, but there are a few small problems with the room.",
+          "ko": "또 왔어요. 귀찮게 해 드려서 죄송한데요, 방에 작은 문제가 몇 가지 있어요."
+        },
+        {
+          "s": "GERALD",
+          "en": "Oh, no. Please, tell me everything.",
+          "ko": "이런. 무엇이든 말씀해 주세요."
+        },
+        {
+          "s": "DANA",
+          "en": "Well, first, the sea view is a painting. A painting of the sea. Taped to the wall.",
+          "ko": "음, 우선 바다 전망이 그림이에요. 바다 그림이요. 벽에 테이프로 붙여 놓은."
+        },
+        {
+          "s": "GERALD",
+          "en": "Yes, but it's a very good painting. My cousin did it.",
+          "ko": "네, 하지만 아주 잘 그린 그림이죠. 제 사촌이 그렸거든요."
+        },
+        {
+          "s": "SAM",
+          "en": "And when I turned on the shower, it started playing jazz. Very loud jazz. And then it sprayed me in the face.",
+          "ko": "그리고 샤워기를 틀었더니 재즈가 나오더라고요. 엄청 크게요. 그러더니 얼굴에 물을 뿜었어요."
+        },
+        {
+          "s": "GERALD",
+          "en": "Ah, the musical shower. It only knows one song, but it's a good one.",
+          "ko": "아, 음악 샤워기요. 아는 노래는 하나뿐이지만 명곡이죠."
+        },
+        {
+          "s": "DANA",
+          "en": "And the window doesn't look outside. It looks into the lobby. I waved at you.",
+          "ko": "그리고 창문이 바깥이 아니라 로비 쪽으로 나 있어요. 제가 손도 흔들었잖아요."
+        },
+        {
+          "s": "GERALD",
+          "en": "I waved back! I thought we had a real connection.",
+          "ko": "저도 흔들었죠! 우리 사이에 뭔가 통하는 줄 알았어요."
+        },
+        {
+          "s": "DANA",
+          "en": "Also, the bed came out of the wall while I was brushing my teeth. It nearly knocked me over.",
+          "ko": "그리고 이 닦고 있는데 침대가 벽에서 튀어나왔어요. 하마터면 넘어질 뻔했다니까요."
+        },
+        {
+          "s": "GERALD",
+          "en": "It does that when it's excited to meet new people.",
+          "ko": "새 손님을 만나면 신이 나서 그래요."
+        },
+        {
+          "s": "SAM",
+          "en": "Would it be possible to get a room with a normal bed? One that stays where it is?",
+          "ko": "평범한 침대가 있는 방으로 바꿔 주실 수 있을까요? 제자리에 가만히 있는 침대로요?"
+        },
+        {
+          "s": "GERALD",
+          "en": "Of course. Let me see what I can do.",
+          "ko": "물론이죠. 제가 알아보겠습니다."
+        },
+        {
+          "dir": "He opens a drawer, looks inside, closes it, and opens another.",
+          "ko": "그는 서랍 하나를 열어 들여다보고 닫은 다음, 다른 서랍을 연다."
+        },
+        {
+          "s": "GERALD",
+          "en": "Good news! Room 7 is free. It has a normal bed, a normal shower, and no paintings at all.",
+          "ko": "좋은 소식입니다! 7호실이 비어 있어요. 평범한 침대, 평범한 샤워기에 그림은 하나도 없습니다."
+        },
+        {
+          "s": "DANA",
+          "en": "That sounds amazing. Is there a catch?",
+          "ko": "정말 좋네요. 혹시 함정이 있나요?"
+        },
+        {
+          "s": "GERALD",
+          "en": "Only a tiny one. There's a goose living on the balcony. His name is Harold. He doesn't like mornings.",
+          "ko": "아주 작은 거 하나요. 발코니에 거위가 살아요. 이름은 해럴드고요. 아침을 싫어하죠."
+        },
+        {
+          "s": "SAM",
+          "en": "A goose. Of course there's a goose.",
+          "ko": "거위라니. 그럼 그렇지, 거위가 있겠지."
+        },
+        {
+          "s": "DANA",
+          "en": "Sam, it's late. Let's just take it.",
+          "ko": "샘, 늦었잖아. 그냥 그 방으로 하자."
+        },
+        {
+          "s": "SAM",
+          "en": "Fine. As long as Harold doesn't play jazz.",
+          "ko": "좋아. 해럴드가 재즈만 안 틀면."
+        },
+        {
+          "s": "SAM",
+          "en": "Just one more question. Is there anywhere to get something to eat? We missed dinner.",
+          "ko": "하나만 더 여쭤볼게요. 뭐 좀 먹을 데가 있을까요? 저녁을 못 먹었거든요."
+        },
+        {
+          "s": "GERALD",
+          "en": "We have room service!",
+          "ko": "룸서비스가 있습니다!"
+        },
+        {
+          "s": "DANA",
+          "en": "Oh, great. What's on the menu?",
+          "ko": "오, 잘됐네요. 메뉴는 뭐가 있어요?"
+        },
+        {
+          "s": "GERALD",
+          "en": "Toast.",
+          "ko": "토스트요."
+        },
+        {
+          "s": "SAM",
+          "en": "Just toast?",
+          "ko": "토스트만요?"
+        },
+        {
+          "s": "GERALD",
+          "en": "Toast, or toast with a smile. The smile costs extra.",
+          "ko": "토스트, 아니면 미소 곁들인 토스트요. 미소는 추가 요금이 붙습니다."
+        },
+        {
+          "s": "DANA",
+          "en": "Two plain toasts, please. Hold the smile.",
+          "ko": "그냥 토스트 두 개 주세요. 미소는 빼고요."
+        },
+        {
+          "s": "GERALD",
+          "en": "Coming right up!",
+          "ko": "바로 준비하겠습니다!"
+        },
+        {
+          "dir": "He doesn't move.",
+          "ko": "그는 꼼짝도 하지 않는다."
+        },
+        {
+          "s": "SAM",
+          "en": "Are you going to make it?",
+          "ko": "직접 만드시는 거예요?"
+        },
+        {
+          "s": "GERALD",
+          "en": "Yes. I'm the only one working tonight. I'll start as soon as I finish my conversation with Steve.",
+          "ko": "네. 오늘 밤엔 저 혼자 근무하거든요. 스티브랑 얘기 끝나면 바로 시작하겠습니다."
+        },
+        {
+          "dir": "Ms. Price enters, holding a clipboard.",
+          "ko": "프라이스 지배인이 클립보드를 들고 등장."
+        },
+        {
+          "s": "MS. PRICE",
+          "en": "Gerald, who are these guests? We don't have any check-ins tonight.",
+          "ko": "제럴드, 이분들은 누구죠? 오늘 밤엔 체크인 예정인 손님이 없는데요."
+        },
+        {
+          "s": "GERALD",
+          "en": "This is Ms. Lee and Mr. Ortiz. They have a lovely email.",
+          "ko": "리 님과 오티즈 님이십니다. 아주 근사한 메일을 갖고 계세요."
+        },
+        {
+          "s": "MS. PRICE",
+          "en": "May I see it?",
+          "ko": "제가 좀 봐도 될까요?"
+        },
+        {
+          "dir": "Dana shows her phone. Ms. Price reads it and smiles politely.",
+          "ko": "다나가 휴대폰을 보여 준다. 프라이스 지배인이 읽어 보고는 공손하게 미소 짓는다."
+        },
+        {
+          "s": "MS. PRICE",
+          "en": "I see the problem. Your booking is at the Grand Hotel. This is the Grand Motel. The Grand Hotel is across the street.",
+          "ko": "문제를 알겠네요. 손님 예약은 그랜드 호텔이에요. 여긴 그랜드 모텔이고요. 그랜드 호텔은 길 건너편에 있습니다."
+        },
+        {
+          "s": "DANA",
+          "en": "Across the street? You mean we've been at the wrong hotel this whole time?",
+          "ko": "길 건너편이요? 그럼 저희가 여태 엉뚱한 호텔에 와 있었다는 거예요?"
+        },
+        {
+          "s": "MS. PRICE",
+          "en": "I'm afraid so. I'm terribly sorry for the confusion.",
+          "ko": "유감이지만 그렇습니다. 혼란을 드려 정말 죄송해요."
+        },
+        {
+          "s": "SAM",
+          "en": "Well, that explains a lot. The parrot. The painting. The goose.",
+          "ko": "뭐, 그러면 많은 게 설명되네요. 앵무새. 그림. 거위."
+        },
+        {
+          "s": "MS. PRICE",
+          "en": "Oh, no. The goose is real. And the jazz shower is in every room. We're very proud of it.",
+          "ko": "아, 아니에요. 거위는 진짜예요. 재즈 샤워기도 모든 방에 있고요. 저희 자랑거리랍니다."
+        },
+        {
+          "s": "SAM",
+          "en": "Gerald, why didn't you say something?",
+          "ko": "제럴드, 왜 진작 말 안 했어요?"
+        },
+        {
+          "s": "GERALD",
+          "en": "You were so polite. I didn't want to let you down.",
+          "ko": "두 분이 너무 예의 바르셔서요. 실망시켜 드리고 싶지 않았어요."
+        },
+        {
+          "dir": "A pause. Dana and Sam look at each other.",
+          "ko": "잠깐의 침묵. 다나와 샘이 서로를 바라본다."
+        },
+        {
+          "s": "MS. PRICE",
+          "en": "I can call the Grand Hotel for you, if you like. It's only a two-minute walk.",
+          "ko": "원하시면 그랜드 호텔에 전화해 드릴게요. 걸어서 2분 거리예요."
+        },
+        {
+          "s": "DANA",
+          "en": "Honestly? I'm too tired to cross the street. Can we keep Room 7?",
+          "ko": "솔직히요? 길 건널 힘도 없어요. 그냥 7호실에 묵어도 될까요?"
+        },
+        {
+          "s": "SAM",
+          "en": "And could someone tell Harold we're friendly?",
+          "ko": "그리고 누가 해럴드한테 우리가 착한 사람들이라고 좀 전해 주시겠어요?"
+        },
+        {
+          "s": "GERALD",
+          "en": "I'll talk to him personally. Enjoy your stay! Breakfast is at seven.",
+          "ko": "제가 직접 얘기해 두겠습니다. 즐거운 시간 보내세요! 아침 식사는 7시입니다."
+        },
+        {
+          "s": "DANA",
+          "en": "Thank you. Where is breakfast served?",
+          "ko": "고맙습니다. 아침은 어디서 먹나요?"
+        },
+        {
+          "s": "GERALD",
+          "en": "At the Grand Hotel. Across the street.",
+          "ko": "그랜드 호텔에서요. 길 건너편이요."
+        },
+        {
+          "dir": "Dana and Sam groan. Gerald smiles and waters the plant.",
+          "ko": "다나와 샘이 끙 하고 앓는 소리를 낸다. 제럴드는 미소 지으며 화분에 물을 준다."
+        }
+      ],
+      "notes": [
+        {
+          "en": "I have a reservation under ~",
+          "ko": "~라는 이름으로 예약했어요",
+          "note": "호텔·식당에 도착해서 예약자 이름을 말할 때 쓰는 기본 표현이에요. 'under' 뒤에 이름을 넣습니다."
+        },
+        {
+          "en": "Bear with me.",
+          "ko": "잠시만 기다려 주세요.",
+          "note": "무언가를 확인하는 동안 상대에게 조금만 참아 달라고 부탁하는 말이에요. 직장과 서비스 업종에서 아주 자주 씁니다."
+        },
+        {
+          "en": "I'm afraid there's been a mix-up.",
+          "ko": "아무래도 착오가 있었던 것 같습니다.",
+          "note": "'I'm afraid'는 '유감이지만'이라는 뜻으로 나쁜 소식을 부드럽게 전할 때 씁니다. 'mix-up'은 혼동·착오."
+        },
+        {
+          "en": "I hate to be a pain, but ~",
+          "ko": "귀찮게 해 드려 죄송하지만 ~",
+          "note": "불편을 정중하게 말하기 전에 붙이는 표현이에요. 'I hate to bother you, but ~'도 같은 뜻입니다."
+        },
+        {
+          "en": "Would it be possible to ~?",
+          "ko": "~해 주실 수 있을까요?",
+          "note": "'Can you ~?'보다 훨씬 공손한 요청 표현이에요. 호텔·식당·사무실에서 두루 씁니다."
+        },
+        {
+          "en": "Is there a catch?",
+          "ko": "혹시 함정(숨은 조건)이 있나요?",
+          "note": "조건이 너무 좋아서 뭔가 숨은 문제가 있지 않은지 물을 때 써요."
+        }
+      ]
+    }
+  ]
+}
