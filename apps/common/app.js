@@ -41,8 +41,8 @@ const sayBtn = t => `<button class="say" data-say="${esc(t)}" title="듣기">�
 
 fetch("index.json").then(r => r.json()).then(d => {
   D = d; drawList();
-  const h = +location.hash.slice(1);
-  if (h) open(Math.max(0, D.items.findIndex(s => s.no === h))); else home();
+  const i = hashIdx();
+  if (i !== null) open(Math.max(0, i)); else home();
 });
 
 function drawList(){
@@ -61,7 +61,14 @@ function drawList(){
 $("q").addEventListener("input", drawList);
 $("list").addEventListener("click", e => { const a = e.target.closest("a[data-i]"); if (!a) return; e.preventDefault(); open(+a.dataset.i); document.body.classList.remove("list"); });
 $("menuBtn").onclick = () => document.body.classList.toggle("list");
-addEventListener("hashchange", () => { const h = +location.hash.slice(1); if (!h) { cur = -1; drawList(); home(); return; } const i = D.items.findIndex(s => s.no === h); if (i >= 0 && i !== cur) open(i); });
+// 주소 끝 #12 → 12번, #g:CNN → 소제목에 CNN이 든 묶음의 첫 항목 (없으면 null)
+function hashIdx() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (!h) return null;
+  if (h.startsWith("g:")) { const k = h.slice(2).toLowerCase(); return D.items.findIndex(s => (s.group || "").toLowerCase().includes(k)); }
+  return +h ? D.items.findIndex(s => s.no === +h) : null;
+}
+addEventListener("hashchange", () => { const i = hashIdx(); if (i === null) { cur = -1; drawList(); home(); return; } if (i >= 0 && i !== cur) open(i); });
 
 function home(){
   const I = D.intro || {};

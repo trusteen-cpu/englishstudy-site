@@ -45,6 +45,9 @@
     ]},
     { "id": "news", "title": "News English", "ko": "뉴스 영어", "icon": "📰", "color": "#4A5A53", "items": [
       { "name": "VOA Learning English", "note": "뉴스 영상 231편 · 6개 분야", "url": "/apps/voa-video/" },
+      { "name": "BBC Learning English", "note": "뉴스로 배우는 영어 · 매주 새 영상", "url": "/apps/news-video/#g:BBC Learning" },
+      { "name": "CNN 10", "note": "10분 세계 뉴스 · 매주 새 영상", "url": "/apps/news-video/#g:CNN" },
+      { "name": "BBC Newsround", "note": "어린이 뉴스 해설 · 매주 새 영상", "url": "/apps/news-video/#g:Newsround" },
       { "name": "헤드라인 읽기", "url": "/apps/headlines/", "note": "제목 문법 · 연습" },
       { "name": "시사 표현", "url": "/apps/current-expressions/", "note": "분야별 뉴스 표현" }
     ]},
