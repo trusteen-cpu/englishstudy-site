@@ -44,6 +44,8 @@ body{background:var(--ground);color:var(--ink);font-family:var(--sans);display:f
 .lv{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--soft);color:var(--accent);margin-left:6px;vertical-align:2px}
 .video{position:relative;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;box-shadow:0 12px 30px -18px rgba(0,0,0,.6)}
 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid var(--line);background:var(--paper);color:var(--ink-2);border-radius:99px;padding:6px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#2B2100}
 .video .none{position:absolute;inset:0;display:grid;place-items:center;color:#ddd;font-size:15px}
 .ytlink{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--ink-3);margin:8px 2px 22px}
 .ytlink a{color:var(--accent);font-weight:700;text-decoration:none}
@@ -94,6 +96,7 @@ body.noko .stz .l-ko{display:none}
   <a class="home" href="/#m-songs">🏠 홈</a>
   <h1>🧸 영어 동요<small>영상으로 듣고 부르며, 가사와 표현을 익혀요</small></h1>
   <span class="sp"></span>
+  <button class="cont-btn" id="contBtn" title="한 곡이 끝나면 다음 곡을 이어서 재생">🔁 연속 재생</button>
   <button class="menu-btn" id="menuBtn">🎶 노래 목록</button>
 </header>
 <div class="main">
@@ -110,7 +113,29 @@ body.noko .stz .l-ko{display:none}
 const $ = id => document.getElementById(id);
 const esc = t => String(t ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const store = (k, v) => { try { if (v !== undefined) localStorage.setItem(k, v); return localStorage.getItem(k); } catch(e) { return null; } };
-let SONGS = [], cur = -1;
+let SONGS = [], cur = -1, player = null, autoNext = false;
+let cont = store("kids.cont") !== "0";   // 연속 재생 (처음엔 켜짐)
+function drawCont(){ $("contBtn").classList.toggle("on", cont); $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; }
+$("contBtn").onclick = () => { cont = !cont; store("kids.cont", cont ? "1" : "0"); drawCont(); };
+drawCont();
+const ytReady = new Promise(res => { window.onYouTubeIframeAPIReady = res; const t = document.createElement("script"); t.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(t); });
+// 다음 곡: 영상 있는 곡만, 끝까지 가면 처음으로
+function nextSong(){
+  for (let k = 1; k <= SONGS.length; k++) { const j = (cur + k) % SONGS.length; if (SONGS[j].vid) { autoNext = true; open(j); return; } }
+}
+async function mountPlayer(s){
+  const play = autoNext; autoNext = false;
+  if (player) { try { player.destroy(); } catch(e) {} player = null; }
+  if (!s.vid) return;
+  await ytReady;
+  if (SONGS[cur] !== s || !document.getElementById("yt")) return;
+  player = new YT.Player("yt", { host: "https://www.youtube-nocookie.com", videoId: s.vid,
+    playerVars: { rel: 0, playsinline: 1, autoplay: play ? 1 : 0 },
+    events: {
+      onStateChange: e => { if (e.data === YT.PlayerState.ENDED && cont) nextSong(); },
+      onError: () => { if (cont && play) setTimeout(nextSong, 1500); }   // 재생 안 되는 영상은 건너뜀
+    } });
+}
 if (store("kids.noko")) document.body.classList.add("noko");
 const seen = new Set((store("kids.seen") || "").split(",").filter(Boolean));
 
@@ -140,7 +165,7 @@ async function open(i){
   $("page").innerHTML = `<p class="loading">불러오는 중…</p>`;
   const n = await fetch(`notes/${String(s.no).padStart(3, "0")}.json`).then(r => r.json()).catch(() => ({}));
   if (cur !== i) return;
-  const vid = s.vid ? `<iframe src="https://www.youtube-nocookie.com/embed/${s.vid}?rel=0" title="${esc(s.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>`
+  const vid = s.vid ? `<div id="yt"></div>`
                     : `<div class="none">이 노래는 영상을 아직 찾지 못했어요</div>`;
   const yt = s.vid ? `https://www.youtube.com/watch?v=${s.vid}` : `https://www.youtube.com/results?search_query=${encodeURIComponent(s.title + " song for kids")}`;
   const lyr = (n.lyrics || []).length ? `<section><h3>🎤 가사 <span style="font-size:13px;color:var(--ink-3);font-weight:500">전래 가사</span></h3>
@@ -167,6 +192,7 @@ async function open(i){
     <div class="navs">${i > 0 ? `<button data-i="${i - 1}">◀ ${esc(SONGS[i - 1].title)}</button>` : ""}${i < SONGS.length - 1 ? `<button data-i="${i + 1}">${esc(SONGS[i + 1].title)} ▶</button>` : ""}</div>
     <p class="credit">가사는 저작권이 끝난 전래 가사이며, 영상 속 가사와 조금 다를 수 있습니다. 저작권이 남아 있을 수 있는 노래는 가사를 싣지 않았습니다. 영상은 되도록 어린이 노래 전문 채널의 것을 연결했습니다. 번역과 해설, 예문은 마스터 영어가 새로 썼습니다.</p>`;
   $("read").scrollTop = 0;
+  mountPlayer(s);
 }
 $("page").addEventListener("click", e => { const k = e.target.closest("button[data-ko]"); if (k) { document.body.classList.toggle("noko"); store("kids.noko", document.body.classList.contains("noko") ? "1" : ""); k.textContent = "한국어 뜻 " + (document.body.classList.contains("noko") ? "보기" : "숨기기"); return; } const b = e.target.closest("button[data-i]"); if (b) open(+b.dataset.i); });
 </script>
