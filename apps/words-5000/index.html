@@ -98,6 +98,7 @@ body{font-family:Arial,sans-serif;background:var(--bg);color:var(--text);min-hei
 ::-webkit-scrollbar{width:4px;}
 ::-webkit-scrollbar-track{background:var(--bg);}
 ::-webkit-scrollbar-thumb{background:var(--hint);border-radius:99px;}
+.kor-pop{margin:-2px 0 8px;padding:8px 12px;border-radius:8px;background:#FFF6DC;color:#5A4300;font-size:15px;line-height:1.5;border-left:4px solid #E0A800}
 </style>
 </head>
 <body>
@@ -216,6 +217,15 @@ function switchView(v){
   else showMemo();
 }
 
+function showKorPop(i){
+  const w=TW[i];if(!w)return;
+  const btn=document.querySelectorAll('.twi .kor-btn')[i];if(!btn)return;
+  const row=btn.closest('.twi');let box=row.nextElementSibling;
+  if(box&&box.classList.contains('kor-pop')){box.remove();btn.classList.remove('on');return;}
+  box=document.createElement('div');box.className='kor-pop';
+  box.textContent=w.k||'(한글 뜻이 아직 없습니다)';
+  row.after(box);btn.classList.add('on');
+}
 function showHome(){
   stage=-1;
   document.getElementById('stage-bar').style.display='none';

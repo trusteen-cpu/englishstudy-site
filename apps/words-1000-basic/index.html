@@ -1089,24 +1089,12 @@ function initToday(){today=shuffle(avail()).slice(0,20);ci=0;stage=0;fl=false;se
 
 function playAudio(word){
   var safe=word.replace(/ /g,'_').replace(/~/g,'_').replace(/'/g,'_');
-  var url='audio/'+safe+'.mp3';
   if(window._curAudio){try{window._curAudio.pause();}catch(e){}}
-  var audio=document.createElement('audio');
-  var src=document.createElement('source');
-  src.src=url; src.type='audio/mpeg';
-  audio.appendChild(src);
-  document.body.appendChild(audio);
-  audio.oncanplaythrough=function(){
-    audio.play().then(function(){
-      audio.onended=function(){if(document.body.contains(audio))document.body.removeChild(audio);};
-    }).catch(function(){
-      if(document.body.contains(audio))document.body.removeChild(audio);
-      tts(word);
-    });
-  };
-  audio.onerror=function(){if(document.body.contains(audio))document.body.removeChild(audio);tts(word);};
+  var audio=new Audio('audio/'+safe+'.mp3'),fell=false;
+  function fb(){if(fell)return;fell=true;tts(word);}
+  audio.onerror=fb;
+  var pr=audio.play();if(pr&&pr.catch)pr.catch(fb);
   window._curAudio=audio;
-  audio.load();
 }
 function tts(word){if(window.speechSynthesis){var u=new SpeechSynthesisUtterance(word);u.lang='en-US';u.rate=0.85;speechSynthesis.cancel();speechSynthesis.speak(u);}}
 
@@ -1179,7 +1167,7 @@ function render(){
         if(!fl)h+='<div class="ce">'+cw.en+'</div><div class="hn">탭하면 뜻이 보입니다</div>';
         else h+='<div class="ck">'+cw.ko+'</div>';
         h+='</div></div>';
-        h+=spkBtn(cw.en).replace('onclick=','onclick="event.stopPropagation();" onclick=');
+        h+=spkBtn(cw.en).replace('onclick="','onclick="event.stopPropagation();');
         h+='<div class="br"><button class="btn gy" onclick="doMaster()">&#10003; 암기완료</button><button class="btn" onclick="next()">다음 &#8594;</button></div>';
 
       } else if(stage===1){
