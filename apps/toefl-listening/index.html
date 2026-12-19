@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TOEFL Listening Practice · 마스터 영어</title>
+<meta property="og:title" content="TOEFL Listening Practice · 마스터 영어">
+<meta property="og:description" content="TOEFL 대비 학술 강의 듣기 연습">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#14181F;color:#EEF1F5;font-family:"IBM Plex Sans KR",system-ui,sans-serif;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#1D232D;border-bottom:1px solid #2C3440;flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:#F2C14E;color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;white-space:nowrap}
+.top h1{font-size:18px;font-weight:700;flex:1;min-width:0}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:#9AA4B2}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid #3A4352;background:#1D232D;color:#C9D0DA;border-radius:10px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#16241F}
+.main{flex:1;display:grid;grid-template-columns:1fr 360px;min-height:0}
+.stage{padding:16px;overflow:auto}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:12px;font-size:17px;font-weight:700}
+.credit{margin-top:14px;font-size:12.5px;color:#8C96A4;line-height:1.6}
+.credit a{color:#F2C14E}
+.side{border-left:1px solid #2C3440;background:#181D25;overflow:auto;padding:10px}
+.side input{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1.5px solid #2C3440;background:#14181F;color:#EEF1F5;margin-bottom:8px}
+.side ol{list-style:none;padding:0}
+.side a{display:flex;gap:9px;padding:8px 9px;border-radius:9px;text-decoration:none;color:#C9D0DA;font-size:14px;line-height:1.35;cursor:pointer}
+.side a:hover{background:#222935}
+.side a.on{background:#2B3445;color:#fff;font-weight:600}
+.side .no{color:#7D8796;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.main{grid-template-columns:1fr;overflow:auto}.side{border-left:0;border-top:1px solid #2C3440;overflow:visible}.stage{overflow:visible}.top h1 small{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-exam">🏠 홈</a>
+  <h1>🎧 TOEFL Listening Practice<small>TOEFL 대비 학술 강의 듣기 연습</small></h1>
+  <button class="cont-btn" id="contBtn"></button>
+</header>
+<div class="main">
+  <section class="stage">
+    <div class="vid"><div id="yt"></div></div>
+    <p class="now" id="now"></p>
+    <p class="credit">영상: <b>English Smarties</b> 유튜브 채널의 재생목록을 공식 퍼가기로 연결했습니다. 채널에 새 영상이 추가되면 여기에도 함께 나옵니다.
+      <a href="https://www.youtube.com/playlist?list=PLjSl_IdITCEWHhMY2zbVNMAAvAKW_uQvS" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></p>
+  </section>
+  <nav class="side" aria-label="영상 목록">
+    <input id="q" type="search" placeholder="주제 찾기 (예: climate)">
+    <ol id="list"></ol>
+  </nav>
+</div>
+<script>
+const LIST = "PLjSl_IdITCEWHhMY2zbVNMAAvAKW_uQvS";
+const T = {"DP8BfE_7ImE": "The Socratic Method for Critical Thinking", "Cp40yxdhsbQ": "English Listening Practice | Barcode Implants", "Zw6IMhcoihI": "Overfishing, Pollution, Climate Change Learn & Save Our Oceans", "qANNhv_bhnM": "The Rise and Fall of Bitcoin  A Deep Dive", "ZVXXA6Qv4vc": "DNA Profiling: A Revolution in Science", "eYeGMnS0low": "Astronauts Stranded in Space: The Boeing Starliner Incident", "HLtI3PoRzPI": "Cultural Etiquette Around the World: Polite or Rude?", "nYBJUO87Vsg": "Technology Inspired by Nature: Biomimicry", "OitZgH9EkZE": "AI’s Impact on the Global Economy: $15.7 Trillion by 2030", "5Gnhl1oI3Z4": "Boost Brain Function with Exercise", "PGq_CrwevkQ": "Emotional Intelligence: The Secret to Thriving in Life and Work", "PKgss0kosac": "Ball Lightning: A Mysterious Meteorological Phenomenon", "vimgrHIpltM": "Culture Shock: What It Is and How to Handle It | English Listening Practice", "ieCZ6v9X8lc": "English Listening Practice: The Science of Happiness | Improve Your English Skills", "KHDD7bkkP3I": "English Listening Practice: Travel & Personal Growth | Boost Your English Skills", "8XNEn05ydtM": "English Listening Practice: Cultural Appropriation vs. Appreciation | Advance Your English Skills", "5YXysjmt1BI": "English Listening Practice Fascinating Language Facts", "30fqDa40tJQ": "English Listening Practice: The Future of Work | Enhance Your English Skills", "qbJTPT1VmPw": "English Listening Practice: Globalization - The Good and The Bad | Improve Your English Skills", "HHeX1H5FPrY": "English Listening Practice: The History of Democracy | Improve Your English Skills", "qW_IUZhLB2g": "The Rise of Nationalism | Improve Your English Skills", "JGKZXZuBaxM": "English Listening Practice: The Power of Bilingualism | Boost Your English Skills", "MeHuJW4eKI4": "English Listening Practice: Global Migration - Causes and Effects | Enhance Your English Skills", "zox_3RLovV8": "English Listening Practice: How Music Affects Our Brains | Improve Your English Skills", "SXql7yX9Eew": "English Listening Practice: How social factors influence our language", "j7GpiEid_Zo": "English listening practice: The Science behind sleep", "KkbtAu7mcT8": "English Listening Practice: Famous Books That Changed the World", "9EaxidpD3Mg": "English Listening Practice Healthy Eating Habits Myths and Facts", "-ElMVKP8pbY": "English Listening Practice Famous Unsolved Mysteries Around the World", "6DH0Yw1-YvQ": "Famous Entrepreneurs", "_InZUSqKhlY": "Famous Historical Figures You Should Know", "L_ZQ-VH311s": "The History of the English language", "FyfnvvOEnBk": "The Power of Mindfulness", "EYWdpSdZDK8": "How to Prepare for a job interview", "AwULHpMBytI": "The Psychology of Motivation | English Listening Practice", "peE6Lc51L2w": "The Impact of Climate Change | English Listening Practice", "LeT9e2OTpr0": "The Art of Negotiation  - English Learning", "OQTCRQYFUyY": "The Future of Space Exploration | English Learning", "kXOVZDAdxZU": "The Art of Storytelling in Communication English Learning", "S0YOUs6NIEo": "The Effects of Deep Diving on Your Body", "5qon3q_tVEk": "Effective Strategies to Overcome Procrastination and Get Things Done", "mTIvcTzmQV0": "Financial Literacy - Unlock Money Skills!", "29X22rYWE6M": "Cancel Culture - Helping or Hurting?", "-H9xdH7-7ew": "The Brain's Ability to Change: Neuroplasticity Explained", "rIvIhqXSZec": "The Ethics of Genetic Engineering", "0GBSx1eQfYY": "Stop Wishing, Start Achieving: The Secret to Setting SMART Goals", "7ssTxyk-Ijw": "How to Have a Difficult Conversation at Work", "cOlHVVDESHY": "The Gig Economy: Freedom, Flexibility, and the Future of Work", "Lls8iQLVTNQ": "Minimalism: The Surprising Secret to a Happier Life", "9cxJMClXKH4": "First Impressions - Why do we judge so quickly?", "qgBMh8Ptdgw": "Are Humans Naturally Competitive or Cooperative", "dy1hw_bzA-g": "The Power of Solitude vs  Loneliness", "r7V2mLx8ysQ": "Digital Minimalism", "3AbMxDPEILY": "How Architecture Affects Our Mood — Design Psychology", "N6VSvYCaEvs": "Emotional Intelligence vs  Academic Intelligence", "pW2Z2Alag0s": "Why Talking To Yourself Is Actually Smart!", "dogcSIcqfQM": "Why We Love Conspiracy Theories", "wm_hl7cBYF0": "Urban Transportation Evolution | From 1800s Carriages to Hyperloop Dreams", "0VK1gvDjuZ8": "\"Giver’s High\": Why Giving Makes You Happy | English Listening Practice", "FhDlAfrVXOs": "Stop Overthinking Today | A Simple Brain Hack That Actually Works"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ids = Object.keys(T), player = null, curId = null;
+let cont = (() => { try { return localStorage.getItem("toeflL.cont") !== "0"; } catch(e) { return true; } })();
+function drawCont(){ $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; $("contBtn").classList.toggle("on", cont); }
+$("contBtn").onclick = () => { cont = !cont; try { localStorage.setItem("toeflL.cont", cont ? "1" : "0"); } catch(e) {} drawCont(); };
+drawCont();
+const title = (id, i) => T[id] || ("영상 " + (i + 1));
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = ids.map((id, i) => [id, i]).filter(([id, i]) => !q || title(id, i).toLowerCase().includes(q))
+    .map(([id, i]) => `<li><a data-i="${i}" class="${id === curId ? "on" : ""}"><span class="no">${i + 1}</span><span>${esc(title(id, i))}</span></a></li>`).join("")
+    || `<li style="padding:8px;color:#8C96A4">찾는 주제가 없어요.</li>`;
+}
+function setNow(){
+  if (!player || !player.getVideoData) return;
+  const id = player.getVideoData().video_id; if (!id || id === curId) return;
+  curId = id; const i = ids.indexOf(id);
+  $("now").textContent = (i >= 0 ? (i + 1) + ". " : "") + title(id, i);
+  drawList(); const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+  try { localStorage.setItem("toeflL.last", String(i)); } catch(e) {}
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-i]"); if (!a || !player) return;
+  player.playVideoAt(+a.dataset.i); window.scrollTo({top:0, behavior:"smooth"});
+});
+drawList();
+const start = (() => { try { return +(localStorage.getItem("toeflL.last") || 0); } catch(e) { return 0; } })();
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    host: "https://www.youtube-nocookie.com",
+    playerVars: { listType: "playlist", list: LIST, index: start, rel: 0, playsinline: 1 },
+    events: {
+      onReady: () => { const pl = player.getPlaylist(); if (pl && pl.length) { ids = pl; drawList(); } setNow(); },
+      onStateChange: e => {
+        const pl = player.getPlaylist(); if (pl && pl.length && pl.length !== ids.length) { ids = pl; drawList(); }
+        setNow();
+        if (e.data === YT.PlayerState.ENDED) {
+          if (cont) { const i = player.getPlaylistIndex(); if (i >= ids.length - 1) player.playVideoAt(0); }
+        }
+      }
+    }
+  });
+};
+// 연속 재생을 끄면 한 편이 끝날 때 다음으로 넘어가지 않게 멈춤
+setInterval(() => {
+  if (cont || !player || !player.getCurrentTime) return;
+  const d = player.getDuration(), t = player.getCurrentTime();
+  if (d && t && d - t < 0.6 && player.getPlayerState() === 1) player.pauseVideo();
+}, 300);
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+</script>
+</body>
+</html>
