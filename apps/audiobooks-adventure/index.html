@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>모험·여행 오디오북 · 마스터 영어</title>
+<meta property="og:title" content="모험·여행 오디오북 · 마스터 영어">
+<meta property="og:description" content="80일간의 세계 일주·보물섬 같은 모험 명작 낭독">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#14181F;color:#EEF1F5;font-family:"IBM Plex Sans KR",system-ui,sans-serif;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#1D232D;border-bottom:1px solid #2C3440;flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:#F2C14E;color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;white-space:nowrap}
+.top h1{font-size:18px;font-weight:700;flex:1;min-width:0}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:#9AA4B2}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid #3A4352;background:#1D232D;color:#C9D0DA;border-radius:10px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#16241F}
+.main{flex:1;display:grid;grid-template-columns:1fr 360px;min-height:0}
+.stage{padding:16px;overflow:auto}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:12px;font-size:17px;font-weight:700}
+.credit{margin-top:14px;font-size:12.5px;color:#8C96A4;line-height:1.6}
+.credit a{color:#F2C14E}
+.side{border-left:1px solid #2C3440;background:#181D25;overflow:auto;padding:10px}
+.side input{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1.5px solid #2C3440;background:#14181F;color:#EEF1F5;margin-bottom:8px}
+.side ol{list-style:none;padding:0}
+.side a{display:flex;gap:9px;padding:8px 9px;border-radius:9px;text-decoration:none;color:#C9D0DA;font-size:14px;line-height:1.35;cursor:pointer}
+.side a:hover{background:#222935}
+.side a.on{background:#2B3445;color:#fff;font-weight:600}
+.side .no{color:#7D8796;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.main{grid-template-columns:1fr;overflow:auto}.side{border-left:0;border-top:1px solid #2C3440;overflow:visible}.stage{overflow:visible}.top h1 small{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-reading">🏠 홈</a>
+  <h1>🧭 모험·여행 오디오북<small>80일간의 세계 일주·보물섬 같은 모험 명작 낭독</small></h1>
+  <button class="cont-btn" id="contBtn"></button>
+</header>
+<div class="main">
+  <section class="stage">
+    <div class="vid"><div id="yt"></div></div>
+    <p class="now" id="now"></p>
+    <p class="credit">영상: <b>Greatest AudioBooks (LibriVox 낭독)</b> 유튜브 채널의 재생목록을 공식 퍼가기로 연결했습니다. 채널에 새 영상이 추가되면 여기에도 함께 나옵니다.
+      <a href="https://www.youtube.com/playlist?list=PLnkWWmhVvhc2hcCrT5VoijXYH0aXeGb2h" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></p>
+  </section>
+  <nav class="side" aria-label="영상 목록">
+    <input id="q" type="search" placeholder="찾기 (예: Verne)">
+    <ol id="list"></ol>
+  </nav>
+</div>
+<script>
+const LIST = "PLnkWWmhVvhc2hcCrT5VoijXYH0aXeGb2h";
+const T = {"lY70PtzxW3g": "CANOEING IN THE WILDERNESS by Henry David Thoreau", "6iQBVuFg9m8": "ROBINSON CRUSOE by Daniel Defoe", "SF7lSyjmZwQ": "The Adventures of Tom Sawyer by Mark Twain", "atBFFhV2Jcs": "Treasure Island", "aeCiiXULIVM": "THE LOST WORLD by Sir Arthur Conan Doyle", "X8CxcumvGkY": "Around The World In Eighty Days by Jules Verne", "kFsktA-HMJw": "THE TIME MACHINE by H.G. Wells", "wnvQsK0KLfc": "Tarzan of the Apes by Edgar Rice Burroughs", "DQJNZv3TfVg": "(채널 안내 영상)", "du55yLMf89w": "THE CALL OF THE WILD", "a2Q-Jmj6ZYU": "CALIFORNIA by Henry Vizetelly", "9kN18bJ6MqI": "A NARRATIVE OF A REVOLUTIONARY SOLDIER by Joseph Plumb Martin", "BaUj9k3xWyM": "From Travels In Alaska by John Muir", "YavVdpkcznc": "The Frozen Pirate by W. Clark Russell", "rtSfndPzB6o": "Typee: A Romance of the South Seas", "foNAQHGVx78": "Rupert of Hentzau", "i-i92aqoJdY": "The Thirty-Nine Steps", "TJdGsIgGkVg": "AROUND THE WORLD IN 80 DAYS by Jules Verne", "UKlKxjnLJiI": "The Man Who Would Be King", "jJHBtOu5aX0": "Alice's Adventures in Wonderland by Lewis Carroll", "L2JbDMtxaA4": "THE IRON HEEL", "vUkNQlaxSpQ": "The Gods of Mars", "lgl7lqCP4ww": "Zanzibar Tales", "Ip3lTsffj20": "The Prisoner of Zenda", "JXNN5-hsVL4": "Adrift on an Ice-Pan", "AtRJkpmvoJc": "King Solomon's Mines", "ESVVf3nmF5Y": "A PRINCESS OF MARS by Edgar Rice Burroughs", "qgkaYLdglQ0": "THE ISLAND OF DOCTOR MOREAU by H.G. WELLS", "g-gfaEtGou8": "THE MERRY ADVENTURES OF ROBIN HOOD", "TU7NGELZlH0": "The Swiss Family Robinson - PART 1 of 2", "EeFw6xbNiXE": "IN THE DAYS OF GIANTS - Thor & Norse Mythology", "dU4m1kERYGg": "THE ROAD by Jack London", "QzenNrKHL10": "SAILING ALONE AROUND THE WORLD", "29RY-8WCq6Y": "THE ADVENTURES OF BUFFALO BILL", "sLJSgkKru_k": "BEOWULF", "_MXfeMIJtxc": "SHERLOCK HOLMES: The Hound of the Baskervilles by Sir Arthur Conan Doyle", "LfxbUWO2j2M": "THE JUNGLE BOOK by Rudyard Kipling", "t6avO2MlejM": "JESSE JAMES, MY FATHER by Jesse James Jr.", "xVGkArXTZxk": "AROUND THE WORLD IN 80 DAYS by Jules Verne", "uR6b_Ov4Ago": "THE ADVENTURES OF HUCKLEBERRY FINN by Mark Twain", "p07oj7r_WuA": "AUTOBIOGRAPHY OF PHINEAS PETT", "gX4fIAojLpA": "MOUNTAINEERING IN THE SIERRA NEVADA", "WOjD7J6HBz4": "THE ADVENTURES OF HUCKLEBERRY FINN by Mark Twain", "5hcFuIcLlaM": "AROUND THE WORLD IN EIGHTY DAYS", "qctXcKO2LCk": "THE BLOCKADE RUNNERS by Jules Verne", "YtsQ7iHiUAM": "Sherlock Holmes: THE SIGN OF THE FOUR", "JiPA8MYwlcY": "The Old Curiosity Shop (Part 1/3) by Charles Dickens", "hEvwdCN5zR4": "The Old Curiosity Shop (Part 2/3) by Charles Dickens", "L6T0wKG94fo": "The Old Curiosity Shop (Part 3/3) by Charles Dickens", "Cu1uyXYlR04": "THE LOST WORLD by Sir Arthur Conan Doyle", "oX4_8ycSnJs": "The Adventures of Sherlock Holmes", "t4FbJWbIOGM": "The Swiss Family Robinson PART 2 of 2", "lBDNIvAxwVM": "WHITE FANG by Jack London", "la918azX4SI": "Nature by Ralph Waldo Emerson", "xDGi7m-HOmU": "The Count of Monte Cristo (Part 1)", "L-mB7F4B1Hw": "The Jungle Book by Rudyard Kipling", "7KDJtM-bMLE": "GLEANINGS IN BUDDHA FIELDS", "2SMt33ttB70": "Sherlock Holmes - The Speckled Band"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ids = Object.keys(T), player = null, curId = null;
+const SKIP = new Set(["DQJNZv3TfVg"]);
+let cont = (() => { try { return localStorage.getItem("audiobooks2.cont") !== "0"; } catch(e) { return true; } })();
+function drawCont(){ $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; $("contBtn").classList.toggle("on", cont); }
+$("contBtn").onclick = () => { cont = !cont; try { localStorage.setItem("audiobooks2.cont", cont ? "1" : "0"); } catch(e) {} drawCont(); };
+drawCont();
+const title = (id, i) => T[id] || ("영상 " + (i + 1));
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = ids.map((id, i) => [id, i]).filter(([id, i]) => !SKIP.has(id)).filter(([id, i]) => !q || title(id, i).toLowerCase().includes(q))
+    .map(([id, i]) => `<li><a data-i="${i}" class="${id === curId ? "on" : ""}"><span class="no">${i + 1}</span><span>${esc(title(id, i))}</span></a></li>`).join("")
+    || `<li style="padding:8px;color:#8C96A4">찾는 곡이 없어요.</li>`;
+}
+function setNow(){
+  if (!player || !player.getVideoData) return;
+  const id = player.getVideoData().video_id; if (!id || id === curId) return;
+  curId = id; const i = ids.indexOf(id);
+  $("now").textContent = (i >= 0 ? (i + 1) + ". " : "") + title(id, i);
+  drawList(); const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+  try { localStorage.setItem("audiobooks2.last", String(i)); } catch(e) {}
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-i]"); if (!a || !player) return;
+  player.playVideoAt(+a.dataset.i); window.scrollTo({top:0, behavior:"smooth"});
+});
+drawList();
+const start = (() => { try { return +(localStorage.getItem("audiobooks2.last") || 0); } catch(e) { return 0; } })();
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    host: "https://www.youtube-nocookie.com",
+    playerVars: { listType: "playlist", list: LIST, index: start, rel: 0, playsinline: 1 },
+    events: {
+      onReady: () => { const pl = player.getPlaylist(); if (pl && pl.length) { ids = pl; drawList(); } setNow(); },
+      onError: () => { if (cont) setTimeout(() => player.nextVideo(), 1500); },
+      onStateChange: e => {
+        if (e.data === 1) { const d = player.getVideoData(); if (d && SKIP.has(d.video_id)) { player.nextVideo(); return; } }
+        const pl = player.getPlaylist(); if (pl && pl.length && pl.length !== ids.length) { ids = pl; drawList(); }
+        setNow();
+        if (e.data === YT.PlayerState.ENDED) {
+          if (cont) { const i = player.getPlaylistIndex(); if (i >= ids.length - 1) player.playVideoAt(0); }
+        }
+      }
+    }
+  });
+};
+// 연속 재생을 끄면 한 편이 끝날 때 다음으로 넘어가지 않게 멈춤
+setInterval(() => {
+  if (cont || !player || !player.getCurrentTime) return;
+  const d = player.getDuration(), t = player.getCurrentTime();
+  if (d && t && d - t < 0.6 && player.getPlayerState() === 1) player.pauseVideo();
+}, 300);
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+</script>
+</body>
+</html>

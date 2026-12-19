@@ -14,7 +14,8 @@
       { "name": "미국 교과서", "url": "/apps/mcguffey/", "note": "McGuffey 읽기 교과서" },
       { "name": "신문기사", "url": "/apps/news-reading/", "note": "VOA 쉬운 영어 기사" },
       { "name": "영어 고전 소설", "note": "45권 · 어려운 낱말 뜻 보기", "url": "/apps/novels/" },
-      { "name": "이솝 우화", "note": "짧은 우화 · 교훈과 표현", "url": "/apps/aesop/" }
+      { "name": "이솝 우화", "note": "짧은 우화 · 교훈과 표현", "url": "/apps/aesop/" },
+      { "name": "영어 오디오북", "url": "/apps/audiobooks/", "note": "명작 동화·소설 낭독 45권 · 통째로 듣기", "more": [ { "name": "모험·여행 오디오북", "url": "/apps/audiobooks-adventure/" } ] }
     ]},
     { "id": "listening", "title": "Listening", "ko": "듣기", "icon": "🎧", "color": "#1F5E8C", "items": [
       { "name": "News", "url": "/apps/news-video/", "note": "영어 뉴스 영상 · 해설" },
