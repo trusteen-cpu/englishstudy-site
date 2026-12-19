@@ -30,7 +30,11 @@
     ]},
     { "id": "songs", "title": "Songs", "ko": "노래", "icon": "🎵", "color": "#7A3E6E", "items": [
       { "name": "Children songs", "note": "영어 동요 142곡 · 영상, 가사, 표현 해설", "url": "/apps/children-songs/" },
-      { "name": "Pop songs", "note": "추억의 팝송 · 공식 영상과 표현 해설", "url": "/apps/pop-songs/" }
+      { "name": "Pop songs", "note": "추억의 팝송 · 공식 영상과 표현 해설", "url": "/apps/pop-songs/" },
+      { "name": "영어 찬송가", "url": "/apps/hymns/", "note": "가사 자막 · 80여 곡" },
+      { "name": "캐롤 송", "url": "/apps/carols/", "note": "크리스마스 캐롤 200곡 · 가사 자막" },
+      { "name": "영어 가곡", "url": "/apps/art-songs/", "note": "영미 가곡 · 영어·한글 가사" },
+      { "name": "영어 히트곡", "url": "/apps/hit-songs/", "note": "Over the Rainbow 같은 명곡 88곡 · 가사 자막" }
     ]},
     { "id": "drama", "title": "Drama English", "ko": "미드·영화 영어", "icon": "🎬", "color": "#B23A48", "items": [
       { "name": "미드 명장면", "url": "/apps/sitcom-scenes/", "note": "공식 클립 · 표현 해설" },

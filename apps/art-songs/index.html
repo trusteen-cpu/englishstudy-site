@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>영어 가곡 · 마스터 영어</title>
+<meta property="og:title" content="영어 가곡 · 마스터 영어">
+<meta property="og:description" content="영어·한글 가사와 함께 듣는 영미 가곡">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#14181F;color:#EEF1F5;font-family:"IBM Plex Sans KR",system-ui,sans-serif;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#1D232D;border-bottom:1px solid #2C3440;flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:#F2C14E;color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;white-space:nowrap}
+.top h1{font-size:18px;font-weight:700;flex:1;min-width:0}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:#9AA4B2}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid #3A4352;background:#1D232D;color:#C9D0DA;border-radius:10px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#16241F}
+.main{flex:1;display:grid;grid-template-columns:1fr 360px;min-height:0}
+.stage{padding:16px;overflow:auto}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:12px;font-size:17px;font-weight:700}
+.credit{margin-top:14px;font-size:12.5px;color:#8C96A4;line-height:1.6}
+.credit a{color:#F2C14E}
+.side{border-left:1px solid #2C3440;background:#181D25;overflow:auto;padding:10px}
+.side input{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1.5px solid #2C3440;background:#14181F;color:#EEF1F5;margin-bottom:8px}
+.side ol{list-style:none;padding:0}
+.side a{display:flex;gap:9px;padding:8px 9px;border-radius:9px;text-decoration:none;color:#C9D0DA;font-size:14px;line-height:1.35;cursor:pointer}
+.side a:hover{background:#222935}
+.side a.on{background:#2B3445;color:#fff;font-weight:600}
+.side .no{color:#7D8796;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.main{grid-template-columns:1fr;overflow:auto}.side{border-left:0;border-top:1px solid #2C3440;overflow:visible}.stage{overflow:visible}.top h1 small{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-songs">🏠 홈</a>
+  <h1>🎼 영어 가곡<small>영어·한글 가사와 함께 듣는 영미 가곡</small></h1>
+  <button class="cont-btn" id="contBtn"></button>
+</header>
+<div class="main">
+  <section class="stage">
+    <div class="vid"><div id="yt"></div></div>
+    <p class="now" id="now"></p>
+    <p class="credit">영상: <b>이마을 Music Letters</b> 유튜브 채널의 재생목록을 공식 퍼가기로 연결했습니다. 채널에 새 영상이 추가되면 여기에도 함께 나옵니다.
+      <a href="https://www.youtube.com/playlist?list=PLc_kJfOHlQQcF11n3dsokmlm4lXea3wxj" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></p>
+  </section>
+  <nav class="side" aria-label="영상 목록">
+    <input id="q" type="search" placeholder="찾기 (예: Holy City)">
+    <ol id="list"></ol>
+  </nav>
+</div>
+<script>
+const LIST = "PLc_kJfOHlQQcF11n3dsokmlm4lXea3wxj";
+const T = {"M6FJ-fJuRqI": "Stein Song *Solo 우정의 노래 (E.A. Fenstad Arr. by R. Wagner / Score_Lyrics_MR)", "cayq_iWmKYQ": "A Love until the end of time", "bQAsfTg4QkM": "O Holy Night *B major (Adolphe Adam 오 거룩한 밤)", "YlIlCJ3lsZg": "The Holy City * Piano (Stephen Adams 거룩한 성)", "awFQoY-T7oc": "You Raise Me Up 날 세우시네", "LhSeGscj_SU": "Jingle Bells 징글벨", "PQeEshGAKNk": "O Holy Night 오 거룩한 밤 (Adolphe Adam . 악보가사MR)", "CJ1JP8RdE_k": "The Lord's Prayer ＊High(Eb Maj.)", "Gli0-baqF8E": "The Lord's Prayer ＊Medium(C Maj.)", "g6e_uWoh6nQ": "Love is a Many Splendored Thing", "gyID7zrPDzE": "Doremi Song * The Sound of Music", "qelJwwBlDOQ": "도레미송 *Do-re-mi 완벽레슨", "xSaR65nN-XE": "Yesterday * the Beatles", "vWEzHdGqMlA": "Love Story - Where Do I Begin (Love Theme from \"Love Story\")", "WlyaN7GFrR4": "Danny Boy 아 목동아 *2회반복 ( English / Korean )", "Ux9lEMDoJSk": "Edelweiss *The Sound of Music (Rodgers & Hammerstein)", "byHdnQj-j-E": "Edelweiss *완벽레슨.3회반복 (영어가사/한글독음/계이름시창)", "GvOFzdbGa4Q": "Beautiful Dreamer *Original (Stephen Foster)", "7zcOCvIhFJY": "Beautiful Dreamer *완벽레슨 (영어가사/한글발음/한글가사)", "Nw4-1RLKGlw": "The Prayer 기도 (악보/가사/한글독음)", "1tvIlMuNgLs": "Autumn Leaves *Les Feuilles Mortes 고엽 ( 英.佛가사 + 佛가사독음) 낙엽", "3soeidGTfBk": "Jingle Bells *완벽레슨(영어가사/한글독음/한글가사)", "FSkLoZPONsM": "White Christmas", "pX6wXrj-Kto": "The Holy City *Low 거룩한 성 (Stephen Adams)", "EvMvxL0UZx4": "The Holy City *Medium/C Maj. 거룩한성 (Stephen Adams)", "kL5k07GkhF0": "The Holy City *High 거룩한 성 (Stephen Adams)", "z8TXo-5mhXw": "Silent Night, Holy Night *(Franz Gruber)", "dklnrhqqHmc": "Love is just a Dream *반주MR (조수미 시.노래. Claude Choe 곡. 악보가사MR) 반주(無音멜로디)MR", "L9_WBqvPJeI": "Love is just a Dream 사랑은 꿈과 같은 것 (조수미 시.노래. Claude Choe 곡. 악보가사MR)", "Z0xpH-EB3ek": "Mother Of Mine 내 어머니 Duet (Bill Parkinson/김규환 편곡/유병무 역사)", "me5_Y_vAF24": "Mother Of Mine 내 어머니 (Bill Parkinson/영어가사/한글가사) Solo", "4Pg7uBZmzD8": "Mother Of Mine 내 어머니 *완벽레슨.3회반복 (영어가사/한글발음/한글가사)", "sk7zUR7Vq-U": "Speak softly, Love 代父 (English + Italian 2회반복) Parla piu piano - The Godfather", "2a0G-yn5PfQ": "Speak softly, Love 代父 *반주MR (無音멜로디 포함) Parla piu piano - The Godfather", "oltdDvry7NQ": "Parla piu piano 代父 (Italian + English) Speak softly, Love from The Godfather", "bnGSbHzMwJ0": "Parla piu piano 대부 *완벽레슨.3회반복 (이태리가사/한글독음/영어가사) Speak softly, Love - The Godfather", "uIUjY3GkI-g": "매기의 추억 *High (When You and I were young, Maggie)", "bGkQoXc-vG4": "When You and I were young, Maggie *Original (영어가사 + 한글가사. ScoreLyricsMR)", "FQOhPg5FfGI": "When You and I were young, Maggie *반주MR (영어가사 + 한글가사)", "YXOvWU0t7G4": "When You and I were young, Maggie *완벽레슨.3회반복 (영어가사 / 한글독음 / 한글가사)", "xIf35t3bfxA": "Silver Threads among The gold 은발 (English/Korean lyrics) 銀髮", "QVIgJN29bg0": "Silver Threads among The gold (Foster & Allen ver.)", "uBOoS0bpfrk": "Silver Threads among The gold (피아노반주MR) 은발 銀髮", "lp4COTqI5xs": "Silver Threads among The gold 완벽레슨.3회반복 (영어가사/한글독음/한글가사) 은발 銀髮", "Jo6NaiC-nj0": "Danny Boy 아 목동아 *Original (Fred. E. Weatherly / English & Korean)", "C9slGfA-d9k": "Danny Boy 아 목동아 *High (Fred. E. Weatherly / English / Korean)", "XaQuEenKVIM": "Danny Boy *Piano Accompaniment (with Melody Muted)", "AGE0upUBJTI": "Danny Boy *완벽레슨.3회반복 (영어가사/한글독음/한글가사)", "ATb6NcdQYkw": "You Raise Me Up *Low 날 세우시네 (English / Korean Lyrics) Westlife Version", "mdth3tz6fag": "You Raise Me Up *Original (Westlife Version) 날 세우시네", "m-gMYVoT8d4": "You Raise Me Up *Piano Accompaniment (with Melody muted) 날 세우시네", "V5y_g_wXBTc": "You Raise Me Up 날 세우시네 *완벽레슨.3회반복 (영어가사/한글독음/한글가사) Westlife Version", "yBJ68SRvLXk": "I Have A Dream (영어가사/한글가사) Low Voice", "AyON2T9j4hk": "I Have A Dream (ABBA/Westlife/영어가사/한글가사) 맘마미아 주제곡", "IMw4qH8dku8": "I Have A Dream (ABBA/Westlife) 반주MR", "W8NyPYXRJ-8": "I Have A Dream 완벽레슨*3회반복 (영어가사/발음/한글가사) 맘마미아 주제곡", "r8PBn1G9XIk": "Silver Threads among The gold (Foster & Allen) 은발 銀髮", "dYsRGdEqSiM": "Silver Threads among The gold (은발 銀髮) 반주MR", "ed63Z4vEdEc": "어머니 Mother of Mine 베이스 (Bill Parkinson/김규환 편곡) Bass", "nUpQEfiZOwM": "어머니 Mother of Mine 테너 (Bill Parkinson/김규환 편곡) Tenor", "D2yZBX6Ij_0": "어머니 Mother of Mine 소프라노 (Bill Parkinson/김규환 편곡) Soprano", "bVydfRoWsmI": "어머니 Mother of Mine 알토 (Bill Parkinson/김규환 편곡) Alto", "phwfEXQBoQc": "어머니 Mother of Mine 합창 (Bill Parkinson/김규환 편곡) All Parts"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ids = Object.keys(T), player = null, curId = null;
+let cont = (() => { try { return localStorage.getItem("artsongs.cont") !== "0"; } catch(e) { return true; } })();
+function drawCont(){ $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; $("contBtn").classList.toggle("on", cont); }
+$("contBtn").onclick = () => { cont = !cont; try { localStorage.setItem("artsongs.cont", cont ? "1" : "0"); } catch(e) {} drawCont(); };
+drawCont();
+const title = (id, i) => T[id] || ("영상 " + (i + 1));
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = ids.map((id, i) => [id, i]).filter(([id, i]) => !q || title(id, i).toLowerCase().includes(q))
+    .map(([id, i]) => `<li><a data-i="${i}" class="${id === curId ? "on" : ""}"><span class="no">${i + 1}</span><span>${esc(title(id, i))}</span></a></li>`).join("")
+    || `<li style="padding:8px;color:#8C96A4">찾는 곡이 없어요.</li>`;
+}
+function setNow(){
+  if (!player || !player.getVideoData) return;
+  const d = player.getVideoData(); const id = d && d.video_id; if (!id || id === curId) return;
+  curId = id; const i = ids.indexOf(id);
+  $("now").textContent = (i >= 0 ? (i + 1) + ". " : "") + title(id, i);
+  drawList(); const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+  try { localStorage.setItem("artsongs.last", String(i)); } catch(e) {}
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-i]"); if (!a || !player) return;
+  player.playVideoAt(+a.dataset.i); window.scrollTo({top:0, behavior:"smooth"});
+});
+drawList();
+const start = (() => { try { return +(localStorage.getItem("artsongs.last") || 0); } catch(e) { return 0; } })();
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    host: "https://www.youtube-nocookie.com",
+    playerVars: { listType: "playlist", list: LIST, index: start, rel: 0, playsinline: 1 },
+    events: {
+      onReady: () => { const pl = player.getPlaylist(); if (pl && pl.length) { ids = pl; drawList(); } setNow(); },
+      onError: () => { if (cont) setTimeout(() => player.nextVideo(), 1500); },
+      onStateChange: e => {
+        const pl = player.getPlaylist(); if (pl && pl.length && pl.length !== ids.length) { ids = pl; drawList(); }
+        setNow();
+        if (e.data === YT.PlayerState.ENDED) {
+          if (cont) { const i = player.getPlaylistIndex(); if (i >= ids.length - 1) player.playVideoAt(0); }
+        }
+      }
+    }
+  });
+};
+// 연속 재생을 끄면 한 편이 끝날 때 다음으로 넘어가지 않게 멈춤
+setInterval(() => {
+  if (cont || !player || !player.getCurrentTime) return;
+  const d = player.getDuration(), t = player.getCurrentTime();
+  if (d && t && d - t < 0.6 && player.getPlayerState() === 1) player.pauseVideo();
+}, 300);
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+</script>
+</body>
+</html>

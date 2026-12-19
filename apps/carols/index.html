@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>캐롤 송 · 마스터 영어</title>
+<meta property="og:title" content="캐롤 송 · 마스터 영어">
+<meta property="og:description" content="가사 자막과 함께 부르는 크리스마스 캐롤">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#14181F;color:#EEF1F5;font-family:"IBM Plex Sans KR",system-ui,sans-serif;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#1D232D;border-bottom:1px solid #2C3440;flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:#F2C14E;color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;white-space:nowrap}
+.top h1{font-size:18px;font-weight:700;flex:1;min-width:0}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:#9AA4B2}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid #3A4352;background:#1D232D;color:#C9D0DA;border-radius:10px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#16241F}
+.main{flex:1;display:grid;grid-template-columns:1fr 360px;min-height:0}
+.stage{padding:16px;overflow:auto}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:12px;font-size:17px;font-weight:700}
+.credit{margin-top:14px;font-size:12.5px;color:#8C96A4;line-height:1.6}
+.credit a{color:#F2C14E}
+.side{border-left:1px solid #2C3440;background:#181D25;overflow:auto;padding:10px}
+.side input{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1.5px solid #2C3440;background:#14181F;color:#EEF1F5;margin-bottom:8px}
+.side ol{list-style:none;padding:0}
+.side a{display:flex;gap:9px;padding:8px 9px;border-radius:9px;text-decoration:none;color:#C9D0DA;font-size:14px;line-height:1.35;cursor:pointer}
+.side a:hover{background:#222935}
+.side a.on{background:#2B3445;color:#fff;font-weight:600}
+.side .no{color:#7D8796;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.main{grid-template-columns:1fr;overflow:auto}.side{border-left:0;border-top:1px solid #2C3440;overflow:visible}.stage{overflow:visible}.top h1 small{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-songs">🏠 홈</a>
+  <h1>🎄 캐롤 송<small>가사 자막과 함께 부르는 크리스마스 캐롤</small></h1>
+  <button class="cont-btn" id="contBtn"></button>
+</header>
+<div class="main">
+  <section class="stage">
+    <div class="vid"><div id="yt"></div></div>
+    <p class="now" id="now"></p>
+    <p class="credit">영상: <b>Christmas Songs and Carols - Love to Sing</b> 유튜브 채널의 재생목록을 공식 퍼가기로 연결했습니다. 채널에 새 영상이 추가되면 여기에도 함께 나옵니다.
+      <a href="https://www.youtube.com/playlist?list=PLI-is5tEGAnSLIab_GIn7Lz4Eq1EseD5N" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></p>
+  </section>
+  <nav class="side" aria-label="영상 목록">
+    <input id="q" type="search" placeholder="찾기 (예: Jingle)">
+    <ol id="list"></ol>
+  </nav>
+</div>
+<script>
+const LIST = "PLI-is5tEGAnSLIab_GIn7Lz4Eq1EseD5N";
+const T = {"apORQJa3NZw": "Santa Claus is Coming To Town", "1tM5pwvUGMI": "O Come All Ye Faithful", "bVhCWYfpack": "We Wish You a Merry Christmas", "bMjlK8DYf1g": "Feliz Navidad", "ufSR0jqW_B0": "12 Days of Christmas", "YD-_l1_Fh_A": "In France they have Pere Noel", "9UOkYTC6SGQ": "I'm a Little Star", "xhjvHCsig3g": "Deck the Halls", "w5BX_nz8XKE": "Jingle Bell Rock Christmas Song", "58OXVtfRcMI": "Ring Ring Ring the Bells", "SIFqnEoctI4": "Deck the Halls", "7F_-lYM0y5o": "Silent Night", "knEuXzMpTbE": "Once in Royal David's City", "rRHuETZuLEo": "Angels We Have Heard on High", "S2YAAer_ZUU": "We All Clap Hands Together", "dxZmKxGI7j0": "This Little Light of Mine", "N1kDVC4W9wk": "Joy to the World", "85Lzam1y49E": "Away in a Manger Christmas Carol & Song", "5Bxnx_12yLY": "Santa Got Stuck Up the Chimney Kids Christmas Songs", "tquYupxUUdw": "Mother Earth", "-4_--goDv70": "Amazing Grace", "wLUrcUyQKY8": "Christmas Alphabet Song", "IWkMzwMT5XI": "The Virgin Mary Had a Baby Boy", "XzGrhrTJ0yw": "We Three Kings", "vofUBWT8GlU": "This Little Light of Mine I'm Gonna Let it Shine", "2DYxBfiRIb4": "Christmas is a Season of Love Christmas Song", "w47Zws39jHs": "Hark the Herald Angels Sing", "TejwDCXuRmE": "Marie Te Po Maori Silent Night", "C1EW5FNfpxU": "Christ was Born on Christmas Day", "UhRL7xlDJIE": "When Santa Got Stuck Up the Chimney", "2Zb7eD0ytQM": "Twelve Days of Christmas", "DmSxlavvAek": "O Little Town of Bethlehem with Lyrics", "OlxvlOJYj5w": "A Christmas Lullaby", "JvXEFrGu6SM": "Hark! The Herald Angels Sing Christmas Carol With Song Lyrics", "juBW1BFfZMc": "A Christmas Lullaby Christmas Carol & Song", "0tmfdi4_r4w": "O Holy Night Christmas Carol & Song", "GJCNgYs-gok": "Good King Wenceslas Christmas Carols & Songs", "qX2qJTXBlaM": "I Saw Three Ships Christmas Songs & Carol", "JKa2zGrRlNM": "Once in Royal David's City", "beHwvJ0JC3s": "Joy to the World Christmas Song & Carol", "YC1-EIUNjV0": "Holly and the Ivy", "tMRj0i6N0E8": "Good King Wenceslas", "Wjd2akr0D24": "The Friendly Beasts with Sing Along Lyrics", "5XkywQmliAs": "God Rest You Merry Gentlemen", "LJCfvFF8dhg": "We Wish You a Merry Christmas", "C6tQlRkF59I": "The First Noel", "Yccv6jTamlE": "Oh Happy Day, On Christmas Day", "vmHhjSdXI5w": "O Come All Ye Faithful Christmas Carol", "VD7WVXHszNs": "I've Got the Joy", "Ifzaff5woBA": "Rudolph The Red Nosed Reindeer", "l7hZGDLZzYI": "Away in a Manger", "YyJt0Qeo7dU": "Hark! The Herald Angels Sing", "Cst2_-DEp_c": "We Three Kings", "5dbGmwlIU-M": "The Virgin Mary Had a Baby Boy", "0eAbuKocKG0": "O Holy Night", "TqfIjm0E1Fk": "It Came Upon a Midnight Clear", "3JjSUZ5-_Xs": "O Come O Come Emmanuel", "p5CZ8STVcks": "Angels from the Realms of Glory", "2c5EuEGIHvo": "Joy to the World Christmas Carol", "1qmtHQw8mX4": "Children Go Where I Send Thee", "fyzz2w2Q3zo": "Christmas is a Season of Love", "rN1s5RYV08Q": "Go Tell it On the Mountain", "mDluHt4_IRM": "The Virgin Mary Had a Baby Boy", "OoUnOMuTxbU": "Once in Royal David's City", "f3Rwf8D6R_M": "21 Traditional Christmas Carols", "zcFTHEg2D_g": "We Wish You a Merry Christmas Original Song and Carol", "3iE0DuQzMV0": "A Christmas Lullaby Christmas Songs and Carols", "KXTd2gLWye0": "YOUR Top 26 Christmas Songs and Carols", "Psn2ZjYHWdk": "We Wish You a Merry Christmas Original🔔Instrumental Music", "m7_AJADXQg4": "Jingle Bells Christmas Songs and Carols", "caCeKvlY9Sg": "4 Hours Best Christmas Songs & Carols", "w9ufTPerYPk": "Top 21 Christmas Songs and Carols", "s20FV2lumEc": "New Christmas Songs and Carols Love to Sing", "BS7Jm2B1rLI": "Top 8 Christmas Songs and Carols", "GE26g9a9gAk": "Have Yourself a Merry Little Christmas Song", "kJo9zBPW5qM": "We Wish You a Merry Christmas and More Christmas Songs and Carols", "92UiLV_F00A": "Top 88 Christmas Songs and Carols", "35x1txY-zqo": "Best Christmas Carols and Christmas Hymns", "XwHHxbXVyDM": "150 Top Christmas Songs and Carols Playlist", "qJSPg7NsavI": "Merry Christmas 🎄 Christmas Songs and Carols", "V0BYlqgJQU8": "Top Holiday Christmas Songs", "3AFSvnW5a4I": "Christmas Golden Oldies Music Best Christmas Songs Playlist", "8q3Dzq__1ho": "It's The Most Wonderful Time Of The Year", "sO64wZJLwMU": "Top 104 Christmas Songs and Carols", "uPaS-549ZMM": "Popular Christmas Songs Playlist", "DvGxLOpim08": "Merry Christmas 2024 Playlist 🎄 Top Christmas Songs", "cynf2o-6pQI": "Top Christmas Carols", "BkzsZba5_4s": "Jolly Old Saint Nicholas", "7bdbbMuic8U": "Jingle Bell Rock", "KeRQ2n285qU": "Merry Christmas Everyone", "rEXWDMFU4xU": "Have Yourself a Merry Little Christmas Song", "2inn8hiVfBs": "12 Days of Christmas", "dpTeAuwLx-0": "Deck the Halls", "DN3gSKyhjy4": "1 Hour Top Christmas Songs and Carols", "YNGsde7zWzw": "Feliz Navidad", "5KUfPTr8V4I": "Jingle Bells Música Latina", "o49KkA6jMMU": "Joy to the World", "SDkl-KQB698": "Joy to the World", "HAcmPcZY6xI": "Jingle Bells", "_7fugWi97z0": "12 Days of Christmas Song KARAOKE Song 🎤🔔 Christmas Love to Sing", "S8zivtjhYjo": "Top 12 Songs for Christmas 🎄 Best Christmas Songs Playlist 🎅 Merry Christmas Music 2024", "NWrLyi72ULA": "Campana Sobre Campana Música KARAOKE 🎤🔔 Canción de Navidad 🎄", "_cpkzVmSHvU": "Hark! The Herald Angels Sing", "eJ2zkV8tSgU": "Mary's Boy Child", "mR5rQZnfnTE": "Mary's Boy Child KARAOKE Christmas Song 🎤🔔 Christmas Love to Sing", "M51fAus2Vnc": "Top 90 Christmas Songs", "TgBKvJ0kFt4": "Away in a Manger Christmas KARAOKE Song 🎤🔔 Christmas Instrumental Love to Sing", "VJrAaNwXvPw": "Silent Night Karaoke 🎤 Instrumental Christmas Song Silent Night with Sing Along Words 🌟🎄", "NNFCkiZ2zto": "Jingle Bells Christmas KARAOKE Song 🎤🔔 Instrumental Christmas Song with Sing Along Words", "jZVUg7Oql6w": "Away in a Manger", "rlfiqodh8-g": "We Wish You A Merry Christmas KARAOKE 🎤🔔 Christmas Karaoke Song Love to Sing 🎄", "UVsSHJp3gzA": "Deck the Hall Fa La La", "akC8IbHSaGg": "Hark! The Herald Angels Sing KARAOKE 🎤🔔 Instrumental Christmas Song Love to Sing 🎄", "nV5apHXHwkE": "Santa Claus is Coming to Town", "t9UhPYLeFiI": "We Wish You a Merry Christmas", "f0Vc0lLHpYc": "This Little Light of Mine Christmas Song", "myqtzu4sWRw": "Jingle Bells Original Christmas KARAOKE Song 🎤🔔 Christmas Songs Love to Sing 🎄", "H9_yLVexmdg": "2+ Hours Top Christmas Songs", "tIzNi_lexdA": "Rudolph the Red Nosed Reindeer", "-se7zpa71DY": "Rockin' Around the Christmas Tree", "Lhpd1Mon0QI": "Merry Christmas Everyone Christmas Karaoke 🎤🔔 Love to Sing Christmas Music", "QOplYYZ8-ts": "Merry Christmas Everyone", "_v0YX9Y3JQU": "Rudolph the Red Nosed Reindeer Christmas KARAOKE Song 🎤🎅 Christmas Love to Sing", "0dDj_RstaNA": "Jingle Bells in Spanish🔔 Merry Christmas Music 🎺 Cascabeles", "oeyTRq218UI": "Go Tell it on the Mountain", "2AQGWFrqoz4": "Deck the Halls Fa La La Christmas KARAOKE Song 🎤🎄 Christmas Love to Sing", "rAnxJ3TM19o": "Rockin' Around The Christmas Tree Christmas KARAOKE Song 🎤🎄 Christmas Love to Sing", "GEZxT3MGfMc": "The BER Months", "OMt0_SzSjnw": "Little Drummer Boy", "1M8VCPX3io0": "This Little Light of Mine Christmas KARAOKE Song 🎤🎄 Christmas Love to Sing 🌟", "xTkANTwPyjs": "We Wish You a Merry Christmas KARAOKE Song 🎤🎄 Christmas Love to Sing 🌟", "ajcsPex5F58": "It Came Upon a Midnight Clear Karaoke 🎤🎄 Instrumental Christmas Song with Sing Along Lyrics", "cMLNkMhIzR4": "Angels from the Realms of Glory Karaoke 🎤🎄 Instrumental Christmas Song with Sing Along Lyrics", "i68M9djkk7M": "Just a Closer Walk with Thee", "xny6xeWmatM": "Angels From the Realms of Glory", "z5LDh83g_Fc": "Let it Snow Christmas Song", "31Y1cvqjB3o": "O Christmas Tree", "M0Zp8CZ2R8c": "Angels We Have Heard on High", "iWwyaJc4W4o": "Best Christmas Medley", "DN77Znv8ot4": "Top 44 Christmas Songs", "oirKlgFzP-M": "The First Noel Christmas Song", "kqjVxVlRcuU": "O Come, O Come, Emmanuel", "G6RPyMsYfu4": "Top 69 Christmas Songs & Popular Christmas Carols 🎅🎄 Best Christmas Music Playlist 🔔", "0oTOxcpaBbc": "Top 10 Christmas Songs", "dp87b7pzDas": "I Saw Mummy Kissing Santa Claus", "PVHRBnVtkMw": "Holly Jolly Christmas", "1nzIHvApS-I": "O Little Town of Bethlehem Christmas Song", "lmKCa0srY1w": "Best Christmas Music Playlist 🎄 Top 2025 Christmas Songs and Carols", "AmdBHPV35bE": "O Holy Night Christmas Song", "VYOQ_gGXEhg": "Top Christmas Songs and Carols 🎄 🎅🏻 Best Christmas Music Playlist 🔔", "3oVTF_z27jg": "O Christmas Tree Original", "BIa7gc1LS_w": "Christmas Alphabet Song", "WKoRbPLWhO4": "Jolly Old Saint Nicholas Christmas Song", "LJ4t3gwON88": "It's the Most Wonderful Time of the Year", "aYJs1p-IQf0": "It Came Upon a Midnight Clear", "VHRMcpTjatw": "Merry Christmas Everyone Remastered", "3YkWLMxKNPE": "Top Christmas Songs of All Time🎄Best Mid Year Christmas Playlist", "N9xNP7Icdqw": "Top 100 Christmas Songs and Carols of All Time 🎄 Best Christmas Music Playlist", "h62KmIcAQow": "All I Want for Christmas is You, Feliz Navidad and More!🎄Top 50 Christmas Songs", "-L8IPXgoAGg": "Top 60 Christmas Songs 🎄 Best Merry Christmas Music Playlist 2025", "PJVb9GMExfk": "Jingle Bells Remix", "rxc9pfFE6Yc": "Best 5 Hour Christmas Songs and Carols 🎄 Top Christmas Music Playlist 2025", "yGqL9wFPu8g": "I've Got the Joy, Joy, Joy, Joy (Jesus in My Heart) ❤️ Top Christmas Song", "ZSoGVtDYBw8": "Top 12 Classic Christmas Songs Playlist 🎄 BEST Christmas Songs", "A47J7uEgR2g": "Top 33 Christmas Songs of All Time", "HTTNQGl8dB4": "Top 14 Christmas Songs and Carols", "28cVmFpjqYo": "Please Come Home for Christmas", "sFMt0YOTLu8": "Top Christmas Songs of All Time 🎄 Best Merry Christmas Music Playlist 2025", "D-dU16cdfcI": "Top 50 Christmas Songs of All Time 🎄 Jingle Bells, Rockin' Around, All I Want and more!", "Z0ebHLjgw2Y": "Christmas is a Season of Love", "iuvuV2VAnHs": "Top 25 Christmas Song of All Time 🎄 Best Christmas Music Playlist", "FsEgOrc4Tbc": "Top 36 Christmas Songs and Carols of All Time 🎄 Best Christmas Music Playlist", "wg4ihdZHlBE": "Holly and the Ivy", "1xedloXNxEw": "Top 80 Christmas Songs of All Time 🎅🎄 Best Christmas Music Playlist", "oIPDx8yCoUQ": "Top 66 Christmas Songs and Carols of All Time 🎅🎄 Best Christmas Music Playlist", "cFdkew9xNlE": "Top 50 Christmas Songs 🎄 Best Merry Christmas Music Playlist 2025", "7bWx4VinGFw": "Children Go Where I Send Thee", "GI5fXmIhDaQ": "Top Classic Christmas Songs of All Time 🎄 All I Want for Christmas, Feliz Navidad & more", "VfaMtzbVqa8": "In France they Have Père Noël", "d6wjRSRuTRg": "Top 200 Christmas Songs and Carols 🎅🎄 Merry Christmas Music 2025", "wAn4SGJK3zs": "Oh Happy Day, on Christmas Day", "8DjPiLg6EGA": "How Great Thou Art", "21hRFnFG_9M": "We Wish You a Merry Christmas", "MI30JM-nTmA": "Best 2 Hour Christmas Songs Playlist 🎅 Top Christmas Music 2026", "urplVJr7x14": "Top 25 Christmas Songs of All Time 🎅 Best Christmas Music 2026", "292jHoapK6c": "Top 50 Christmas Songs of All Time 🎄🎅 Best Christmas Music Playlist 2025", "LT-9sAtQ65Y": "Christ Was Born on Christmas Day", "klud4fBMGvI": "Top 3 Hours Christmas Songs Playlist 🎄 Best Merry Christmas Music 2025", "5IjXeT0RYIY": "Top 40 Christmas Songs of All Time 🎄 Best Christmas Music Playlist", "a_HJ5CuA6Pk": "Top 100 Christmas Songs of All Time 🎄🎅 Best Christmas Music Playlist", "s-sRSQ4_QjA": "Ting a Ling a Jingle", "YtVXv4Br8So": "Top Christmas Songs of All Time 🎄 Best Christmas Music Playlist 2025", "O1QZRj1n-GQ": "Best 2 Hours Christmas Songs Playlist 🎄 Top Christmas Music 2025", "BPDXpGprIig": "Christmas Music Playlist 2026 🎄 Top Christmas Songs of All Time 🎅 Merry Christmas", "LsoDB_6ANFE": "Christmas Songs Playlist 🎄Top 3 Hours Christmas Songs 🎅 Best Christmas Music 2027", "KFxaWKp9uSc": "Jingle Bells", "woaqP99p7Yw": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist", "ybJ4FXJlbfE": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2027", "UWa8xqMLwhw": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2027", "sXDStiuVoA0": "Top 1 Hour Christmas Songs Playlist 🎄 Best Christmas Music 2026"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ids = Object.keys(T), player = null, curId = null;
+let cont = (() => { try { return localStorage.getItem("carols.cont") !== "0"; } catch(e) { return true; } })();
+function drawCont(){ $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; $("contBtn").classList.toggle("on", cont); }
+$("contBtn").onclick = () => { cont = !cont; try { localStorage.setItem("carols.cont", cont ? "1" : "0"); } catch(e) {} drawCont(); };
+drawCont();
+const title = (id, i) => T[id] || ("영상 " + (i + 1));
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = ids.map((id, i) => [id, i]).filter(([id, i]) => !q || title(id, i).toLowerCase().includes(q))
+    .map(([id, i]) => `<li><a data-i="${i}" class="${id === curId ? "on" : ""}"><span class="no">${i + 1}</span><span>${esc(title(id, i))}</span></a></li>`).join("")
+    || `<li style="padding:8px;color:#8C96A4">찾는 곡이 없어요.</li>`;
+}
+function setNow(){
+  if (!player || !player.getVideoData) return;
+  const d = player.getVideoData(); const id = d && d.video_id; if (!id || id === curId) return;
+  curId = id; const i = ids.indexOf(id);
+  $("now").textContent = (i >= 0 ? (i + 1) + ". " : "") + title(id, i);
+  drawList(); const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+  try { localStorage.setItem("carols.last", String(i)); } catch(e) {}
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-i]"); if (!a || !player) return;
+  player.playVideoAt(+a.dataset.i); window.scrollTo({top:0, behavior:"smooth"});
+});
+drawList();
+const start = (() => { try { return +(localStorage.getItem("carols.last") || 0); } catch(e) { return 0; } })();
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    host: "https://www.youtube-nocookie.com",
+    playerVars: { listType: "playlist", list: LIST, index: start, rel: 0, playsinline: 1 },
+    events: {
+      onReady: () => { const pl = player.getPlaylist(); if (pl && pl.length) { ids = pl; drawList(); } setNow(); },
+      onError: () => { if (cont) setTimeout(() => player.nextVideo(), 1500); },
+      onStateChange: e => {
+        const pl = player.getPlaylist(); if (pl && pl.length && pl.length !== ids.length) { ids = pl; drawList(); }
+        setNow();
+        if (e.data === YT.PlayerState.ENDED) {
+          if (cont) { const i = player.getPlaylistIndex(); if (i >= ids.length - 1) player.playVideoAt(0); }
+        }
+      }
+    }
+  });
+};
+// 연속 재생을 끄면 한 편이 끝날 때 다음으로 넘어가지 않게 멈춤
+setInterval(() => {
+  if (cont || !player || !player.getCurrentTime) return;
+  const d = player.getDuration(), t = player.getCurrentTime();
+  if (d && t && d - t < 0.6 && player.getPlayerState() === 1) player.pauseVideo();
+}, 300);
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+</script>
+</body>
+</html>

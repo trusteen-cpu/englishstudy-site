@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>영어 히트곡 · 마스터 영어</title>
+<meta property="og:title" content="영어 히트곡 · 마스터 영어">
+<meta property="og:description" content="Over the Rainbow 같은 명곡을 가사와 함께">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#14181F;color:#EEF1F5;font-family:"IBM Plex Sans KR",system-ui,sans-serif;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#1D232D;border-bottom:1px solid #2C3440;flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:#F2C14E;color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;white-space:nowrap}
+.top h1{font-size:18px;font-weight:700;flex:1;min-width:0}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:#9AA4B2}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid #3A4352;background:#1D232D;color:#C9D0DA;border-radius:10px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#16241F}
+.main{flex:1;display:grid;grid-template-columns:1fr 360px;min-height:0}
+.stage{padding:16px;overflow:auto}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:12px;font-size:17px;font-weight:700}
+.credit{margin-top:14px;font-size:12.5px;color:#8C96A4;line-height:1.6}
+.credit a{color:#F2C14E}
+.side{border-left:1px solid #2C3440;background:#181D25;overflow:auto;padding:10px}
+.side input{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1.5px solid #2C3440;background:#14181F;color:#EEF1F5;margin-bottom:8px}
+.side ol{list-style:none;padding:0}
+.side a{display:flex;gap:9px;padding:8px 9px;border-radius:9px;text-decoration:none;color:#C9D0DA;font-size:14px;line-height:1.35;cursor:pointer}
+.side a:hover{background:#222935}
+.side a.on{background:#2B3445;color:#fff;font-weight:600}
+.side .no{color:#7D8796;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.main{grid-template-columns:1fr;overflow:auto}.side{border-left:0;border-top:1px solid #2C3440;overflow:visible}.stage{overflow:visible}.top h1 small{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-songs">🏠 홈</a>
+  <h1>🌈 영어 히트곡<small>Over the Rainbow 같은 명곡을 가사와 함께</small></h1>
+  <button class="cont-btn" id="contBtn"></button>
+</header>
+<div class="main">
+  <section class="stage">
+    <div class="vid"><div id="yt"></div></div>
+    <p class="now" id="now"></p>
+    <p class="credit">영상: 가사 자막이 있는 유튜브 영상 88곡을 골라 공식 퍼가기로 연결했습니다. 각 영상의 저작권은 올린 채널과 원저작자에게 있습니다.</p>
+  </section>
+  <nav class="side" aria-label="영상 목록">
+    <input id="q" type="search" placeholder="찾기 (예: rainbow)">
+    <ol id="list"></ol>
+  </nav>
+</div>
+<script>
+const T = {"XulvnXo6BJk": "Judy Garland - Somewhere over the rainbow", "R4VJxWhLM6Y": "Crazy-Patsy Cline", "5PzL8aL6jtI": "Tomorrow (annie)", "CcWbZUgymkw": "Doris Day - Que Sera, Sera", "BTCfQ6Bb8QE": "Stand By Me-Ben E. King", "1moWxHdTkT0": "Elizabeth Mitchell - You Are My Sunshine", "bZh7nRw6gl8": "My Girl by The Temptations", "MRQm7Yt77k0": "Under The Boardwalk-Drifters", "O21xFX7QBpE": "Bill Haley - Rock Around the Clock", "6E2hYDIFDIU": "Frank Sinatra - My Way", "fmnvAyxuHs0": "Elvis Presley - Jailhouse Rock", "9WOfkhz2EBE": "These Boots Are Made For Walking Nancy Sinatra", "kQc0xu2r4-U": "Etta James - At Last", "m_urVDCrf5A": "Bobby Darin - Dream Lover", "s6kqFXDL8RQ": "Chuck Berry - Johnny B Goode", "eFW2cYc4t-w": "twist and shout-the beatles", "5IYJtdtr678": "The Beach Boys - Good Vibrations", "M6TK9xKgGmk": "Beach Boys Wouldn't It Be Nice", "klUs9CjDoRw": "Fun, Fun, Fun - The Beach Boys", "CJ2lYHxYV-Y": "Delilah by Tom Jones Song", "YNXq6Jxp3dM": "John Denver country roads", "y-cdDnq7tcU": "Blue Swede - Hooked on a feeling", "a6MkMdU7bwI": "Tom Jones - Shes a lady", "mc1ta1UMGeo": "Here comes the sun", "DX8y2L1WvM8": "Doggie in the Window Patti Page", "H-kBmh-mqUY": "Rockin' Robin", "2664YmH-1Ms": "Peter Gabriel - Book of love", "bXsmGSnq3lE": "Bon Jovi - Living on a Prayer", "LhhcHMkmyF8": "Happy Together - The Turtles", "36AX554A3ew": "The Tokens The Lion Sleeps Tonight", "mdf_megD7GU": "John Denver My Sweet Lady", "u7SISw5KLMs": "I'm A Believer -The Monkees", "pIswy-Pjm6c": "Sugar Sugar-The Archies", "1HoVF6iv7OE": "Wonderful World SAM COOKE", "OT1HCQcSHW0": "BJ Thomas - Raindrops Keep Falling On My Head", "K9iqB52nK_8": "Ricky Nelson - Hello Mary Lou", "XjBwAYIxUso": "Crowded House - Don't Dream It's Over", "lpv-RGZJjP0": "Brian Hyland -Itsy Bitsy Teenie Weenie Yellow Polka Dot Bikini", "fQrIKOhIclo": "please, mr postman The carpenters", "8J7VQaWt1uQ": "Johnny Cash - Folsom Prison Blues", "T-2Z08mp7n8": "Daydream Believer- The Monkees", "e2DJKvIBWzM": "Here Comes The Sun - The Beatles", "5v9-InvDwMw": "on the road again Willie Nelson", "cj5dkmB34ko": "YMCA - Village People", "lxO9zPI_Uzw": "I CAN SEE CLEARLY NOW- JIMMY CLIFF", "6e4Zv-0O3uc": "Landslide - The Chicks", "s7VxvF1DkSM": "We'll Meet Again - Vera Lynn (tribute)", "AaaK5-WEzyk": "The white cliffs of Dover - Vera Lynn", "RBXR_5Qokmo": "It Hurts To Say Goodbye - Vera Lynn", "iO-FA9ou4nA": "Max Bygraves - Tulips From Amsterdam (Karaoke Version)", "ryBorTnEfv0": "Ricky Nelson - Travelin' Man", "H80uOUTZq0U": "Johnny Cash-I Walk The Line", "IpMkidNsf34": "L-O-V-E Nat King Cole", "UeTUsykymyY": "Goodnight Irene", "iO8i7c5MMEE": "Those lazy, hazy, crazy days of summer by Nat King Cole", "HdBsu7jiYTU": "Mona Lisa by Nat King Cole", "ejnSBdd5XIo": "The Chordettes - Mr. Sandman", "hyf1rPqibjY": "Jazz•Street / Ella Fitzgerald - It don't mean a thing", "OjqiaXKdWz8": "Jimmy Buffet & Friends - Hey Good Lookin'", "3Rqx14kkpK0": "THE FOUR SEASONS - Oh What A Night", "8YR0E1EbtxA": "Luck Be A Lady", "IVvkjuEAwgU": "Stevie Wonder-Isn't She Lovely", "owpdDjsErA4": "Walkin' After Midnight-Patsy Cline", "C9YMXXXh8BM": "The Everly Brothers - Bye Bye Love", "cUWyODR1_sA": "Bobby Darin - Splish Splash", "Uwh2QloOnS0": "I Can't Help Myself (Sugar Pie, Honey Bunch) By Four Tops", "efl6nkFVmoI": "Hello Dolly-Louis Armstrong", "i-ZUXQuFcnw": "Frank Sinatra-New York,New York", "3rYoRaxgOE0": "Chordettes - Lollipop", "A3yCcXgbKrE": "Louis Armstrong - What A Wonderful World", "K1V7auwgpP0": "I Love You (For Sentimental Reasons) by Nat King Cole", "N5jlPL1tNDY": "Lean On Me by Bill Withers", "NH9K5YTR2k4": "La Bamba by Ritchie Valens with English & Spanish", "S-cbOl96RFM": "Etta James - At Last", "5tepYJno7rU": "\"Ain't No Mountain High Enough\"", "z1UXbhZ3ysc": "Dean Martin - Mambo Italiano", "5FoBPMuWWHQ": "Tony Bennett & Lady Gaga - I Can't Give You Anything But Love", "FdrYYUuT07Q": "Chattanooga Choo Choo - The Andrews Sisters", "iol0B-clFFM": "The Foundations - Build Me Up Buttercup", "3tmkcuawemc": "Blue Moon", "SBWhh2F2x5I": "Willie Nelson-Blue Skies", "k5VxvFOxB-U": "Earth Angel", "Y39N72hN7iQ": "Nat King Cole - When I Fall In Love", "7EI2-x3eZdc": "Louis Armstrong - When you're smiling", "k-ObJ9_LckE": "Louis Armstrong - A Kiss To Build A Dream On", "__l4DbiY3Zk": "Ricky Nelson - Poor Little Fool", "FNGPVwUpftY": "Ricky Nelson You Are The Only One", "Vp0FLwU9QMo": "RICKY NELSON - IT'S UP TO YOU"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ids = Object.keys(T), player = null, curId = null;
+let cont = (() => { try { return localStorage.getItem("hitsongs.cont") !== "0"; } catch(e) { return true; } })();
+function drawCont(){ $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; $("contBtn").classList.toggle("on", cont); }
+$("contBtn").onclick = () => { cont = !cont; try { localStorage.setItem("hitsongs.cont", cont ? "1" : "0"); } catch(e) {} drawCont(); };
+drawCont();
+const title = (id, i) => T[id] || ("영상 " + (i + 1));
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = ids.map((id, i) => [id, i]).filter(([id, i]) => !q || title(id, i).toLowerCase().includes(q))
+    .map(([id, i]) => `<li><a data-i="${i}" class="${id === curId ? "on" : ""}"><span class="no">${i + 1}</span><span>${esc(title(id, i))}</span></a></li>`).join("")
+    || `<li style="padding:8px;color:#8C96A4">찾는 곡이 없어요.</li>`;
+}
+function setNow(){
+  if (!player || !player.getVideoData) return;
+  const d = player.getVideoData(); const id = d && d.video_id; if (!id || id === curId) return;
+  curId = id; const i = ids.indexOf(id);
+  $("now").textContent = (i >= 0 ? (i + 1) + ". " : "") + title(id, i);
+  drawList(); const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+  try { localStorage.setItem("hitsongs.last", String(i)); } catch(e) {}
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-i]"); if (!a || !player) return;
+  player.playVideoAt(+a.dataset.i); window.scrollTo({top:0, behavior:"smooth"});
+});
+drawList();
+const start = (() => { try { return +(localStorage.getItem("hitsongs.last") || 0); } catch(e) { return 0; } })();
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    host: "https://www.youtube-nocookie.com",
+    playerVars: { rel: 0, playsinline: 1 },
+    events: {
+      onReady: () => { player.cuePlaylist(ids, Math.min(start, ids.length - 1)); const pl = player.getPlaylist(); if (pl && pl.length) { ids = pl; drawList(); } setNow(); },
+      onError: () => { if (cont) setTimeout(() => player.nextVideo(), 1500); },
+      onStateChange: e => {
+        const pl = player.getPlaylist(); if (pl && pl.length && pl.length !== ids.length) { ids = pl; drawList(); }
+        setNow();
+        if (e.data === YT.PlayerState.ENDED) {
+          if (cont) { const i = player.getPlaylistIndex(); if (i >= ids.length - 1) player.playVideoAt(0); }
+        }
+      }
+    }
+  });
+};
+// 연속 재생을 끄면 한 편이 끝날 때 다음으로 넘어가지 않게 멈춤
+setInterval(() => {
+  if (cont || !player || !player.getCurrentTime) return;
+  const d = player.getDuration(), t = player.getCurrentTime();
+  if (d && t && d - t < 0.6 && player.getPlayerState() === 1) player.pauseVideo();
+}, 300);
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+</script>
+</body>
+</html>
