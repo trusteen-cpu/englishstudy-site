@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>영화로 배우는 영어 · 마스터 영어</title>
+<meta property="og:title" content="영화로 배우는 영어 · 마스터 영어">
+<meta property="og:description" content="Learn English with Movies — 할리우드 영화 장면 해설">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#14181F;color:#EEF1F5;font-family:"IBM Plex Sans KR",system-ui,sans-serif;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#1D232D;border-bottom:1px solid #2C3440;flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:#F2C14E;color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;white-space:nowrap}
+.top h1{font-size:18px;font-weight:700;flex:1;min-width:0}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:#9AA4B2}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid #3A4352;background:#1D232D;color:#C9D0DA;border-radius:10px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#16241F}
+.main{flex:1;display:grid;grid-template-columns:1fr 360px;min-height:0}
+.stage{padding:16px;overflow:auto}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:12px;font-size:17px;font-weight:700}
+.credit{margin-top:14px;font-size:12.5px;color:#8C96A4;line-height:1.6}
+.credit a{color:#F2C14E}
+.side{border-left:1px solid #2C3440;background:#181D25;overflow:auto;padding:10px}
+.side input{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1.5px solid #2C3440;background:#14181F;color:#EEF1F5;margin-bottom:8px}
+.side ol{list-style:none;padding:0}
+.side a{display:flex;gap:9px;padding:8px 9px;border-radius:9px;text-decoration:none;color:#C9D0DA;font-size:14px;line-height:1.35;cursor:pointer}
+.side a:hover{background:#222935}
+.side a.on{background:#2B3445;color:#fff;font-weight:600}
+.side .no{color:#7D8796;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.main{grid-template-columns:1fr;overflow:auto}.side{border-left:0;border-top:1px solid #2C3440;overflow:visible}.stage{overflow:visible}.top h1 small{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-cinema">🏠 홈</a>
+  <h1>🎓 영화로 배우는 영어<small>Learn English with Movies — 할리우드 영화 장면 해설</small></h1>
+  <button class="cont-btn" id="contBtn"></button>
+</header>
+<div class="main">
+  <section class="stage">
+    <div class="vid"><div id="yt"></div></div>
+    <p class="now" id="now"></p>
+    <p class="credit">영상: <b>Learn English With TV Series</b> 유튜브 채널의 재생목록을 공식 퍼가기로 연결했습니다. 채널에 새 영상이 추가되면 여기에도 함께 나옵니다.
+      <a href="https://www.youtube.com/playlist?list=PLlpAWCqcstzpmyRgyqRYd1oJwMkoM93ih" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></p>
+  </section>
+  <nav class="side" aria-label="영상 목록">
+    <input id="q" type="search" placeholder="찾기 (예: Notting Hill)">
+    <ol id="list"></ol>
+  </nav>
+</div>
+<script>
+const LIST = "PLlpAWCqcstzpmyRgyqRYd1oJwMkoM93ih";
+const T = {"UUAENx1NANg": "Learn English with Pirates Of The Caribbean", "pKoH9GkEKxQ": "Learn English with Movies | Will Smith - The Pursuit of Happyness", "OyNA4FA47do": "Learn English With Avengers", "FMD3VcoCWGw": "Learn English With Movies | \"Notting Hill\" with Julia Roberts", "YR1n_jid024": "Learn English With Movies | \"Men In Black\" with Will Smith & Chris Hemsworth", "Xmgohhgb3pA": "Learn English With Movies | Leonardo DiCaprio & Brad Pitt - \"Once Upon A Time In Hollywood\"", "_9SlkMt4FqY": "Learn English With Fast And Furious", "SZWxZ_p7ZAo": "Learn English With Movies | \"Aladdin\" with Will Smith", "HgB2UHli0fU": "Learn English With The Lion King", "aTYNX1pjwwk": "Learn English with Beauty And The Beast & Emma Watson", "HUYN0uKIFUA": "Learn English With Angelina Jolie | Maleficent", "-hWE1DbQ43s": "Learn English With Iron Man", "lQDUEQd9jIs": "LEARN ENGLISH with Frozen", "3ZAMTYEjEv8": "Learn English With Home Alone", "B6O50rwHkX0": "Learn English With Movies | Shrek", "ovQnCvrUohA": "Learn English with Star Wars", "xQI0Kqu7x4o": "Learn English with Movies | FIFTY SHADES OF GREY", "QaP6nhNyHb0": "Learn English with Movies | Leonardo DiCaprio - “Wolf of Wall Street”", "sWeZ1VbsuCY": "Learn English with Movies | Tom Hanks - “Forrest Gump”", "Cd2pxyKaKUM": "Learn English With Movies | Kill Bill [Advanced Lesson]", "qSBNioIIQi4": "Learn English with Lucy | Scarlett Johansson Movie [Advanced Lesson]", "WsdwmoQcjiw": "Learn English with Avengers: Endgame", "FikAJxtVgOY": "Learn English with Zootopia", "k9MTueetF38": "Learn English with Movies | Spider-Man [Advanced Lesson]", "8cjTEJseLUk": "Learn English with Jim Carrey | Sonic the Hedgehog", "fRseMUZ2NOM": "Learn English Through Movies | AVATAR", "SAY6Mptrj5s": "Learn English with Kung Fu Panda [Intermediate Lesson]", "TY4SCcNFg84": "Learn English With The Hunger Games", "Cm8_2cNqYXM": "Learn English With Dwayne Johnson (the Rock) | Jumanji [Intermediate Lesson]", "V1mhdFpsYFA": "10 Great MOVIES To Learn English", "-aUIiirSTJ8": "Learn English With Back To The Future [Advanced Lesson]", "RjNka8csfYU": "Learn English With Ice Age", "edvu5y-phhY": "Learn English Through Movies | Mean Girls", "QgzAB94c2Vw": "Learn English With Speeches | Independence Day with Will Smith", "vVZYHrvih4A": "Learn English With Movies | Jurassic Park", "Dp1I_iFRRVA": "Learn English With Inside Out | How to Speak About Emotions in English", "b7gAeHKKhds": "Learn English with Movies | Despicable Me", "G08plrW_NWg": "Learn English With Brad Pitt | Inglourious Basterds [Advanced Lesson]", "mJHR-D3GQ0Q": "Learn 7 Advanced Phrasal Verbs with Doctor Strange", "TzizA5rjM_Y": "How To Have A Native Accent: 4 Tips with Dev Patel", "SNvjZZneE6k": "Learn English with Avatar: The Last Airbender", "Wv0_rOzy48c": "Learn College Vocabulary Words with Legally Blonde", "BrWkotDAvfg": "How to Sound Romantic in English | Learn English With Adam Sandler & Drew Barrymore", "iBNhoo0LMk4": "English for Dinner Parties | Learn Polite Manners with Shrek 2!", "aRbaIHNttv4": "Don't Be Rude At Work - Learn English with The Devil Wears Prada", "Q5wMunSQHK4": "DO NOT Say 'Really' - Use These Advanced English Words Instead!", "tCrpvHJ52T0": "Learn English With Chris Evans | Captain America", "fbF4s4Eq2O0": "Learn English With Marvel Movies I Deadpool", "hlc2-yjt-yo": "Learn English With Movies | Gladiator", "DAqIjeG047M": "Top 10 Christmas Movies to Learn English", "o2_-FzihJUY": "Learn English with Minions and Sandra Bullock", "E8MeessYDTA": "Learn English With Twilight", "IGV_dWJBqDU": "Fun English Lesson with Madagascar", "xZIh2so3-AU": "Learn English with Ratatouille | Describing an Extraordinary Dish", "viuGjQKO0cY": "Learn English With Books: The Hunger Games", "2cNGCdekJXk": "Learn English with BOOKS That Became MOVIES", "S0SJiGPUkBk": "Learn English with HOW TO TRAIN YOUR DRAGON | Vikings and Dragons", "5uLvms-CIXk": "The Best 10 Movies To Learn English On Netflix", "wb_k1dUtQKc": "Learn English with Brad Pitt and Angelina Jolie", "bW9eojSocio": "How to Speak About Movies and Actors in English | Oscars 2021", "ICVQ6wfZr3c": "Learn English with Pirates of the Caribbean 2 | Jack Sparrow vs Davy Jones", "dcCn9a8TC_I": "Learn English with PULP FICTION | John Travolta, Samuel L. Jackson & Uma Thurman", "67E6Dl6LaW4": "Learn English With Disney Movies | Cruella", "ufCndfbsfpw": "Learn English With High School Musical", "wUUIG1_lQBI": "Learn English with Angelina & Johnny Depp | THE TOURIST", "OKMMLjCKWqs": "Learn English with MOVIES | SCHOOL OF ROCK", "wdh9y2TkIns": "Learn English with BLACK WIDOW | Scarlett Johansson", "36EJUmw9flU": "10 Best Kids Movies To Learn English", "kIls54gjJC0": "Learn English with Movies | EAT, PRAY, LOVE", "x-gMO5wHw8s": "Learn English With Movies | RIO", "Zca21dnB0D4": "Learn English With Cinderella | Camila Cabello", "FtTGhVnjReY": "Learn English With Zootopia", "TKhUn8aLDQ8": "Learn English with Alice in Wonderland | Advanced Lesson", "FTHpPLghxFs": "Learn English with Encanto", "3GCmsMI5iAY": "Learn English with Movies | HOUSE OF GUCCI (Lady Gaga, Al Pacino, Jared Leto, Salma Hayek)", "ilICGM4vH40": "Learn English with Movies | SPIDER-MAN: No Way Home", "wYodBKlvJ78": "Learn English With Home Alone 2: Lost in New York", "3MRsTNAnIJs": "Learn English for Business with WILL SMITH | The Pursuit of Happyness", "HeQTJE99OXo": "Learn English with The Lion King | DISNEY CLASSIC", "mNCS4_wqaPY": "Learn English with DON'T LOOK UP | Leo DiCaprio & Jennifer Lawrence", "jwZROb1dOcg": "Learn English With Angelina Jolie | SALT", "67b2RzwCqsI": "Learn English with MOVIES | Along Came Polly with JENNIFER ANISTON & BEN STILLER", "GVloe3ztJhA": "Learn English with DISNEY Movies | The Emperor's New Groove", "tdn81jlykww": "Learn English with The FATE OF THE FURIOUS | Vin Diesel & Charlize Theron", "3W2gRl5UIDY": "Learn English with UNCHARTED | New Movie with Tom Holland", "lHE4RysZgR0": "4 Things You Can Learn from Will Smith in Offensive Situations", "qVecDG5qIq8": "THE GODFATHER | Learn English with Mafia Movies", "JK7TJBkNwY4": "Learn English with Johnny Depp movie | Edward Scissorhands", "6lggL2ivrBY": "Learn English with DOCTOR STRANGE | Benedict Cumberbatch", "FZXyYuiyq2I": "Learn English with MOVIES | Adam Sandler in HAPPY GILMORE", "jjdCyaVrQO8": "Learn English with MOVIES | The Truman Show", "nZL0WhW1phE": "Learn English with LITTLE WOMEN | Movie with Emma Watson", "VeexZCGO4xQ": "Learn Advanced English with MOVIES | Charlie's Angels", "q8B9u1HdDQw": "Learn English with NETFLIX Movies | Enola Holmes", "gSTtANPfyMI": "Learn English with BOND... James Bond — CASINO ROYALE", "Xz4q93l6uvQ": "Learn English with WAR OF THE WORLDS — Film with TOM CRUISE", "-AlyTy_A6NY": "Learn English with DAMSEL — NETFLIX Movie", "q8likKqHzbk": "Learn English with Movies — THE BOURNE IDENTITY", "T2-rJnv_QQk": "Learn English with JIM CARREY — The Truman Show", "fHnvnRxuISU": "Learn English with Movies — LEGALLY BLONDE", "YFLZp8pXcUU": "Learn English Through Movies | TITANIC", "fpbdQBcuJ_E": "Learn English with Movies — THE MUMMY", "oJDLlWL79I8": "Learn English with MOVIES — Matilda", "pvDVv7VS7DA": "Learn English with THE DEVIL WEARS PRADA — Andy's Transformation", "3IH17MEWMlM": "Learn ENGLISH with QUEEN — Freddie Mercury Movie", "HBVX1D1SerE": "Learn English with EMINEM — 8 Mile movie", "oL9eb863gLM": "Learn English with HUNGER GAMES — Katniss Meets Peeta", "2uYHIfVOcvE": "Learn Advanced English with MOVIES — Now You See Me", "u6wDxUMjeeU": "Learn English with the SUPER MARIO MOVIE — Mario Meets Princess Peach", "znO5Jjf4D78": "Learn English with TWILIGHT — Bella Meets Edward", "Ejb9b0veUPA": "Learn English with AVATAR", "Rf921oXN7e4": "Learn English with DESPICABLE ME — Gru is a Fairy Princess", "gn0X9ZNfHNI": "Learn English with The PRINCESS DIARIES — Fancy Dinner", "r_vbkAnwXm8": "Learn English with MADAGASCAR — \"You Didn't See Anything\"", "tuQv00PPSeA": "Learn English with PRIDE & PREJUDICE — You Have Bewitched Me", "wAMZAKi4Ws0": "Learn English with RYAN GOSLING movie — Project Hail Mary", "G_Mm2Elf8ik": "Learn English with Julia Roberts — NOTTING HILL", "P06aqqMODaI": "Learn Airport English Vocabulary | Fluent English for TRAVEL with TV Series", "yM2chwCaeoI": "Learn English with DESPICABLE ME — Meet Gru Jr.", "PMTlHfW3jI0": "Learn English with TOM HANKS — CAST AWAY", "oFUjih69vcI": "Learn English with SPIDER-MAN — Peter Parker Meets Tony Stark", "oqrPZN-edPU": "Learn English with KUNG FU PANDA — Po Meets His Panda Dad", "WPcFivlifno": "Learn English with WEDNESDAY — Fighting Bianca 🤺", "q8tCETQ89X8": "Learn English with PIRATES OF THE CARIBBEAN — Jack Sparrow and Elizabeth", "Ql1uaURIq_Q": "Learn English with SHREK — Meet the Fairy Godmother", "K0PtX2BiowA": "Learn English with SUITS – Louis Wants to Be Harvey", "OXeWVcFPwzg": "Learn English with MIRACULOUS — Ladybug & Cat Noir", "PSUVocY5Zd8": "Learn English with Bridgerton — Benedict Meets Sophie", "b6J9f62Dpik": "Learn English with TWILIGHT — Bella Meets the Cullen Family", "wSgwNecMX_4": "Learn English with LITTLE WOMEN — Emma Watson & Saoirse Ronan", "lwK3ZgmuGVU": "Learn English with Disney — Cinderella Meets the Prince", "Bnrl8XyE-cQ": "Learn English with BREAKING BAD — Walter Meets Jesse", "1EcEfTnlcCg": "Learn English with DEMON SLAYER", "3atH6jkZsr4": "Learn English with Disney's THE PRINCESS DIARIES", "YMjRwF8FPSg": "Learn English with Home Alone — Kevin Defends His House", "pPt-u983hPU": "Learn English with AVENGERS: Endgame", "vig6oemGUBY": "Learn English with HOTEL TRANSYLVANIA", "FtEeC2tpHwc": "Learn English with Emily in Paris - Emily Meets Aflie"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ids = Object.keys(T), player = null, curId = null;
+let cont = (() => { try { return localStorage.getItem("movenglish.cont") !== "0"; } catch(e) { return true; } })();
+function drawCont(){ $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; $("contBtn").classList.toggle("on", cont); }
+$("contBtn").onclick = () => { cont = !cont; try { localStorage.setItem("movenglish.cont", cont ? "1" : "0"); } catch(e) {} drawCont(); };
+drawCont();
+const title = (id, i) => T[id] || ("영상 " + (i + 1));
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = ids.map((id, i) => [id, i]).filter(([id, i]) => !q || title(id, i).toLowerCase().includes(q))
+    .map(([id, i]) => `<li><a data-i="${i}" class="${id === curId ? "on" : ""}"><span class="no">${i + 1}</span><span>${esc(title(id, i))}</span></a></li>`).join("")
+    || `<li style="padding:8px;color:#8C96A4">찾는 곡이 없어요.</li>`;
+}
+function setNow(){
+  if (!player || !player.getVideoData) return;
+  const d = player.getVideoData(); const id = d && d.video_id; if (!id || id === curId) return;
+  curId = id; const i = ids.indexOf(id);
+  $("now").textContent = (i >= 0 ? (i + 1) + ". " : "") + title(id, i);
+  drawList(); const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+  try { localStorage.setItem("movenglish.last", String(i)); } catch(e) {}
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-i]"); if (!a || !player) return;
+  player.playVideoAt(+a.dataset.i); window.scrollTo({top:0, behavior:"smooth"});
+});
+drawList();
+const start = (() => { try { return +(localStorage.getItem("movenglish.last") || 0); } catch(e) { return 0; } })();
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    host: "https://www.youtube-nocookie.com",
+    playerVars: { listType: "playlist", list: LIST, index: start, rel: 0, playsinline: 1 },
+    events: {
+      onReady: () => { const pl = player.getPlaylist(); if (pl && pl.length) { ids = pl; drawList(); } setNow(); },
+      onError: () => { if (cont) setTimeout(() => player.nextVideo(), 1500); },
+      onStateChange: e => {
+        const pl = player.getPlaylist(); if (pl && pl.length && pl.length !== ids.length) { ids = pl; drawList(); }
+        setNow();
+        if (e.data === YT.PlayerState.ENDED) {
+          if (cont) { const i = player.getPlaylistIndex(); if (i >= ids.length - 1) player.playVideoAt(0); }
+        }
+      }
+    }
+  });
+};
+// 연속 재생을 끄면 한 편이 끝날 때 다음으로 넘어가지 않게 멈춤
+setInterval(() => {
+  if (cont || !player || !player.getCurrentTime) return;
+  const d = player.getDuration(), t = player.getCurrentTime();
+  if (d && t && d - t < 0.6 && player.getPlayerState() === 1) player.pauseVideo();
+}, 300);
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+</script>
+</body>
+</html>

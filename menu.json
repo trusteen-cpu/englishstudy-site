@@ -99,6 +99,14 @@
       { "name": "수학", "note": "수학 용어 · 영상 수업", "url": "/apps/subj-math/" },
       { "name": "사회 · 지리", "note": "사회 · 지리 영상", "url": "/apps/subj-social/" },
       { "name": "Philosophy of Death - Shelly Kagan, Yale University", "url": "/apps/death-kagan/", "note": "예일대 공개강의 26강" }
-    ]}
+    ]},
+    { "id": "cinema", "title": "Drama/Movie Channel", "ko": "연극·영화 채널", "icon": "🎬", "color": "#8E3B46",
+      "items": [
+        { "name": "영어 연극 통째로 보기", "url": "/apps/full-plays/", "note": "스트랫퍼드 페스티벌 셰익스피어 전편 공연" },
+        { "name": "영어로 소개하는 연극·영화", "url": "/apps/theater-intro/", "note": "Crash Course 연극 51편",
+          "more": [ { "name": "영화의 역사", "url": "/apps/film-history/" }, { "name": "영화 비평", "url": "/apps/film-criticism/" } ] },
+        { "name": "영화 통째로 보기", "url": "/apps/classic-movies/", "note": "고전 영화 전편 · 자막 선택" },
+        { "name": "영화로 배우는 영어", "url": "/apps/movie-english/", "note": "할리우드 영화 장면 해설 130여 편" }
+      ] }
   ]
 }
