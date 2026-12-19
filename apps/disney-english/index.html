@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Learn English With Disney Movies · 마스터 영어</title>
+<meta property="og:title" content="Learn English With Disney Movies · 마스터 영어">
+<meta property="og:description" content="디즈니·픽사 영화 장면으로 영어 배우기">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#14181F;color:#EEF1F5;font-family:"IBM Plex Sans KR",system-ui,sans-serif;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#1D232D;border-bottom:1px solid #2C3440;flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:#F2C14E;color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;white-space:nowrap}
+.top h1{font-size:18px;font-weight:700;flex:1;min-width:0}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:#9AA4B2}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid #3A4352;background:#1D232D;color:#C9D0DA;border-radius:10px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#16241F}
+.main{flex:1;display:grid;grid-template-columns:1fr 360px;min-height:0}
+.stage{padding:16px;overflow:auto}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:12px;font-size:17px;font-weight:700}
+.credit{margin-top:14px;font-size:12.5px;color:#8C96A4;line-height:1.6}
+.credit a{color:#F2C14E}
+.side{border-left:1px solid #2C3440;background:#181D25;overflow:auto;padding:10px}
+.side input{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1.5px solid #2C3440;background:#14181F;color:#EEF1F5;margin-bottom:8px}
+.side ol{list-style:none;padding:0}
+.side a{display:flex;gap:9px;padding:8px 9px;border-radius:9px;text-decoration:none;color:#C9D0DA;font-size:14px;line-height:1.35;cursor:pointer}
+.side a:hover{background:#222935}
+.side a.on{background:#2B3445;color:#fff;font-weight:600}
+.side .no{color:#7D8796;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.main{grid-template-columns:1fr;overflow:auto}.side{border-left:0;border-top:1px solid #2C3440;overflow:visible}.stage{overflow:visible}.top h1 small{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-drama">🏠 홈</a>
+  <h1>🏰 Learn English With Disney Movies<small>디즈니·픽사 영화 장면으로 배우는 영어</small></h1>
+  <button class="cont-btn" id="contBtn"></button>
+</header>
+<div class="main">
+  <section class="stage">
+    <div class="vid"><div id="yt"></div></div>
+    <p class="now" id="now"></p>
+    <p class="credit">영상: <b>Learn English With TV Series</b> 유튜브 채널의 재생목록을 공식 퍼가기로 연결했습니다. 채널에 새 영상이 추가되면 여기에도 함께 나옵니다.
+      <a href="https://www.youtube.com/playlist?list=PLlpAWCqcstzpkZomfDM5P2gwO4dgP0o_5" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></p>
+  </section>
+  <nav class="side" aria-label="영상 목록">
+    <input id="q" type="search" placeholder="영화 찾기 (예: Frozen)">
+    <ol id="list"></ol>
+  </nav>
+</div>
+<script>
+const LIST = "PLlpAWCqcstzpkZomfDM5P2gwO4dgP0o_5";
+const T = {"rc-RNUgQpEk": "Learn English with Disney's LUCA — Luca's Family", "WBDX7RJJkYc": "Learn English with THE LION KING — Rafiki & Simba", "lwK3ZgmuGVU": "Learn English with Disney — Cinderella Meets the Prince", "oZXiFpqxTuw": "Learn English with TANGLED — Rapunzel's Birthday Wish", "C999VNQ3K8M": "Learn English with Inside Out - Anxiety Takes Over", "uziY3iDy71U": "Learn English with UP – Russel Meets Kevin the Snipe", "S0kfnpgY-Gs": "Learn English with TOY STORY — Meet LilyPad", "wZjGV_VwIt4": "Learn English with FROZEN — The Secret Behind Elsa's Power", "9Lfw55X1GMM": "Learn English with RATATOUILLE — Remy's Family", "fSMZ_fDkcqo": "Learn English with the LION KING — Simba & Mufasa", "wGJys14NI3k": "Learn English with Disney's COCO — Miguel Discovers Another World", "QvlVYfz77hc": "Learn English with TANGLED — Rapunzel Visits the Tavern", "PLlpLgP1JD0": "Learn English with Disney's SOUL — Following Your Dream", "u0WX5gxSU0o": "Learn English with INSIDE OUT — Riley Becomes a Teenager", "Y_3NSJqSfBc": "Learn English with ZOOTOPIA — JUDY Meets GARY DE’SNAKE", "wXnez697fBg": "Learn English with FINDING NEMO — Dory Speaks Whale", "SmNSAun4ZDk": "Learn English with THE LION KING — Simba & Nala", "5bPnTi7Pu0E": "Learn English with MONSTERS, INC. — Business & Everyday English", "GXKORIHWjX0": "Learn English with Disney's ELIO", "4hZNuKesMlc": "Learn English with Disney's HOPPERS", "wppNtDrquVc": "Learn English with Disney's UP — The Adventure is Out There", "jtGO8B6ONz4": "Learn English with MOANA 2", "DB3-s5oJFo8": "Learn English with Disney's ELEMENTAL", "yob5sYnLhVs": "Learn English with RATATOUILLE — Linguini is in Love", "fvVY1XDKhZk": "Learn English with INSIDE OUT — The Five Emotions", "pOWZp3X_1aU": "Learn English with ZOOTOPIA 2", "LTVpg8aX_0Q": "Learn English with Disney's A BUG'S LIFE — Meet the Circus Bugs", "UWKcA7h1blI": "Learn English with TOY STORY — Woody Meets Buzz Lightyear", "CmfuAde-_bo": "Learn English with RATATOUILLE — Linguini Meets Colette", "VXAexaaaUdE": "Learn English with Disney's TANGLED — Rapunzel's Mood Swings", "cpp22-kDtp0": "Learn English with Disney's BRAVE", "dIbLuZo5QzM": "Learn English with THE INCREDIBLES — No Capes!", "QMxTi2D66pY": "Learn English with DISNEY Movies — WALL-E", "9GpGky10yOE": "Learn English with Sleeping Beauty", "1jdjbt8W3es": "Learn Advanced English with BEAUTY AND THE BEAST — Emma Watson Movie", "v77yJoX3VeM": "Learn English with DISNEY — The Nightmare Before Christmas", "aU58RGC4IKw": "Learn English with ZOOTOPIA — Judy Meets Nick", "BssKRIhckrc": "Learn English with LILO & STITCH — Stitch Protects Lilo", "tgM230i8Y0o": "Learn English with The Chronicles of Narnia — Father Christmas", "E_rZrNI1zV8": "Learn English with Disney's SNOW WHITE", "6SIqFgxLkSc": "Learn English with Disney's LUCA", "6Oy5_C2Pfiw": "Learn English with A BUG'S LIFE — Disney Pixar", "oQxJWkw0OcU": "Learn ENGLISH with MOANA — Maui Tries to Steal Moana's Canoe", "2mWsO1CmJEc": "Learn English with TANGLED — Rapunzel Heals Flynn", "19iestleXXc": "Learn English with ENCANTO", "uuIZZc_CeFM": "Learn English with FROZEN — Anna Meets Kristoff", "DxQiSEvo77E": "Learn English with FINDING NEMO — Meeting Dory", "0zbPeoZzcPg": "Learn English with UP — Disney Movie", "WQeLu4i3p7Q": "Learn English with Hercules — DISNEY CLASSIC", "R4X5Es1EDCk": "Learn English with MOVIES — Night at the Museum", "X7A19Y66Cao": "Learn English with DISNEY — The Hunchback of Notre Dame", "v4bAKQemBVc": "Learn English with Disney's MARY POPPINS", "-_4WURC6qdY": "Learn English with LILO & STITCH", "FZY1phel0UI": "Learn English with Disney's THE PRINCESS DIARIES", "C1PIHitf6Tg": "Learn English with RATATOUILLE — Linguini's Secret", "-0g8d2A-nYA": "Learn English with TOY STORY 3 — Meet Lotso the Bear", "UpQF2gdw5RY": "Learn English with ZOOTOPIA — New Lesson!", "SPvOyNW-ka4": "Learn English with INSIDE OUT 2 — Meet Anxiety!", "IIhWbZk2B3o": "Learn English with THE LION KING — Be Prepared", "H3hEp79RS6k": "Learn English with Frozen — Anna Meets Olaf", "72iEonc2UUo": "Learn English with Disney's ALADDIN — First Time Meeting GENIE", "fGNl7LPekwI": "Learn English with Disney's STRANGE WORLD", "Xg5fQepURP0": "Learn English with Disney's WISH", "D635dqEmcfY": "Learn ENGLISH with INSIDE OUT — First Day of School", "4JP1nPLVy2Q": "Learn English with FINDING NEMO — First Day of School", "0mRtxySp5cU": "Learn ENGLISH with LUCA — Preparing for the Race", "_kafLt9bNyU": "Learn English with MONSTERS INC.", "UJ8-pkHH-1M": "Learn ENGLISH with TANGLED — Rapunzel Wins Over Maximus", "Lus0ttddiD8": "Learn English with BROTHER BEAR — Disney Classic", "zeYCVVqRCFw": "Learn English with LADY AND THE TRAMP — Disney Classic", "Iw8GvKqYKJI": "What LEVEL is Your English? — TEST with TOY STORY Movies", "W8UVSkBjyrY": "Learn English with MOANA", "8WRjQAKUlio": "Learn English with RATATOUILLE — Remy Meets Linguini", "kMUcwWWmWug": "What Level is Your English? — TEST with ZOOTOPIA", "_v8BHPo4cjk": "Hakuna Matata | Learn English with THE LION KING", "-ln_UCjahfc": "POCAHONTAS with Subtitles for Learning English — ADVANCED Lesson", "XaXMHVdjBlQ": "Learn Advanced English with MICKEY MOUSE", "u0jBb4S8ZIo": "Learn English with DISNEY | Monsters University", "TCUOrnFVvIc": "Learn English with SNOW WHITE", "MQ2lPCpVEac": "Learn English with Disney | ALADDIN", "PvPEhfYnf8c": "Learn English with Disney | TARZAN", "SkViUbosnD4": "Learn English with DISNEY Movies | A BUG'S LIFE", "XHhKbKfJfuI": "Learn English with TURNING RED | New Disney Pixar Movie", "YDTw1qL0wDw": "Learn English with Disney Movies | BIG HERO 6", "q3UH86tOuDI": "Learn English with Disney | FINDING DORY", "GVloe3ztJhA": "Learn English with DISNEY Movies | The Emperor's New Groove", "CbVpH5ehj4U": "Learn English with Disney Movies | The Little Mermaid", "HeQTJE99OXo": "Learn English with The Lion King | DISNEY CLASSIC", "FTHpPLghxFs": "Learn English with Encanto", "8C6523YnBbU": "Learn English with Toy Story 2", "AKze4Iy7FQw": "Learn English with the Disney Princesses and Wreck It Ralph", "Ql17ws1pmiQ": "Learn English with DISNEY Movies | HERCULES", "Ruy5jsEQrVA": "Learn English with Disney Movies | LUCA", "atySD7QuIqI": "Learn English with LILO & STITCH", "OGXbcCZRvi0": "Learn English With Disney Movies | Cars", "ufCndfbsfpw": "Learn English With High School Musical", "sSKSrFlQryA": "Learn English with INCREDIBLES 2", "67E6Dl6LaW4": "Learn English With Disney Movies | Cruella", "IYsurU_B4Qo": "Learn English with Wall-E | RealLife Conversation", "4Pu-xXFfkro": "Learn English With Disney Movies | BRAVE", "55jvFs0JExE": "Learn English with FROZEN — Elsa's Secret Power", "cHWHY-JpAHw": "Learn English With Disney | Cinderella", "WU0W0S5ILHY": "Learn English with Disney | RAYA and the Last Dragon", "5GI2oWXlNt8": "Learn English with TANGLED", "y8RrDy0v8zs": "Learn English with Disney+ | WandaVision", "e1Mno2A2N5E": "Learn English with Disney+ | Soul [Advanced Lesson]", "xZIh2so3-AU": "Learn English with Ratatouille | Describing an Extraordinary Dish", "EQ9RFbIHrFw": "Learn English With Disney Movies | Coco [Advanced Lesson]", "PL7niJMDu5w": "Improve Your English with Disney Movies | Frozen 2", "cj0_XhE_qxE": "Learn English With Disney Movies | Mulan", "2MlWEVKMD_M": "Learn English With Disney Movies | Moana", "LPA52CoT44w": "Learn English With UP", "Dp1I_iFRRVA": "Learn English With Inside Out | How to Speak About Emotions in English", "RjNka8csfYU": "Learn English With Ice Age", "TsL7GeLswJI": "Learn English With Toy Story", "EKxTwv682nU": "Learn English With Disney Movies | Monsters Inc. [Intermediate Level]", "TswCNV6meYM": "Learn English with Finding Nemo", "3xCQrnTYmzY": "Learn English with Disney Movies | The Incredibles", "FikAJxtVgOY": "Learn English with Zootopia", "lQDUEQd9jIs": "LEARN ENGLISH with Frozen", "HUYN0uKIFUA": "Learn English With Angelina Jolie | Maleficent", "aTYNX1pjwwk": "Learn English with Beauty And The Beast & Emma Watson", "UUAENx1NANg": "Learn English with Pirates Of The Caribbean", "HgB2UHli0fU": "Learn English With The Lion King", "SZWxZ_p7ZAo": "Learn English With Movies | \"Aladdin\" with Will Smith"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ids = Object.keys(T), player = null, curId = null;
+let cont = (() => { try { return localStorage.getItem("disney.cont") !== "0"; } catch(e) { return true; } })();
+function drawCont(){ $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; $("contBtn").classList.toggle("on", cont); }
+$("contBtn").onclick = () => { cont = !cont; try { localStorage.setItem("disney.cont", cont ? "1" : "0"); } catch(e) {} drawCont(); };
+drawCont();
+const title = (id, i) => T[id] || ("영상 " + (i + 1));
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = ids.map((id, i) => [id, i]).filter(([id, i]) => !q || title(id, i).toLowerCase().includes(q))
+    .map(([id, i]) => `<li><a data-i="${i}" class="${id === curId ? "on" : ""}"><span class="no">${i + 1}</span><span>${esc(title(id, i))}</span></a></li>`).join("")
+    || `<li style="padding:8px;color:#8C96A4">찾는 영화가 없어요.</li>`;
+}
+function setNow(){
+  if (!player || !player.getVideoData) return;
+  const id = player.getVideoData().video_id; if (!id || id === curId) return;
+  curId = id; const i = ids.indexOf(id);
+  $("now").textContent = (i >= 0 ? (i + 1) + ". " : "") + title(id, i);
+  drawList(); const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+  try { localStorage.setItem("disney.last", String(i)); } catch(e) {}
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-i]"); if (!a || !player) return;
+  player.playVideoAt(+a.dataset.i); window.scrollTo({top:0, behavior:"smooth"});
+});
+drawList();
+const start = (() => { try { return +(localStorage.getItem("disney.last") || 0); } catch(e) { return 0; } })();
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    host: "https://www.youtube-nocookie.com",
+    playerVars: { listType: "playlist", list: LIST, index: start, rel: 0, playsinline: 1 },
+    events: {
+      onReady: () => { const pl = player.getPlaylist(); if (pl && pl.length) { ids = pl; drawList(); } setNow(); },
+      onStateChange: e => {
+        const pl = player.getPlaylist(); if (pl && pl.length && pl.length !== ids.length) { ids = pl; drawList(); }
+        setNow();
+        if (e.data === YT.PlayerState.ENDED) {
+          if (cont) { const i = player.getPlaylistIndex(); if (i >= ids.length - 1) player.playVideoAt(0); }
+        }
+      }
+    }
+  });
+};
+// 연속 재생을 끄면 한 편이 끝날 때 다음으로 넘어가지 않게 멈춤
+setInterval(() => {
+  if (cont || !player || !player.getCurrentTime) return;
+  const d = player.getDuration(), t = player.getCurrentTime();
+  if (d && t && d - t < 0.6 && player.getPlayerState() === 1) player.pauseVideo();
+}, 300);
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+</script>
+</body>
+</html>

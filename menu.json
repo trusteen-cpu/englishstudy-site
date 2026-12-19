@@ -36,7 +36,8 @@
       { "name": "미드 명장면", "url": "/apps/sitcom-scenes/", "note": "공식 클립 · 표현 해설" },
       { "name": "영화 대사", "url": "/apps/movie-lines/", "note": "명대사 · 장면과 표현" },
       { "name": "미드 단골 표현", "url": "/apps/drama-expressions/", "note": "자주 나오는 표현" },
-      { "name": "영화 500장면", "url": "/apps/movie-500/", "note": "6시간 연속 듣기" }
+      { "name": "영화 500장면", "url": "/apps/movie-500/", "note": "6시간 연속 듣기" },
+      { "name": "Learn English With Disney Movies", "url": "/apps/disney-english/", "note": "디즈니·픽사 장면 125편" }
     ]},
     { "id": "exam", "title": "TOEIC · TOEFL", "ko": "시험 영어", "icon": "📝", "color": "#3D5A80", "items": [
       { "name": "TOEIC", "url": "/apps/toeic/", "note": "파트별 요령 · 문제" },
