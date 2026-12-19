@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A History of Philosophy · 마스터 영어</title>
+<meta property="og:title" content="A History of Philosophy · 마스터 영어">
+<meta property="og:description" content="서양 철학사 81강 · 그리스부터 현대까지 (Arthur Holmes)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#14181F;color:#EEF1F5;font-family:"IBM Plex Sans KR",system-ui,sans-serif;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#1D232D;border-bottom:1px solid #2C3440;flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:#F2C14E;color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;white-space:nowrap}
+.top h1{font-size:18px;font-weight:700;flex:1;min-width:0}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:#9AA4B2}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid #3A4352;background:#1D232D;color:#C9D0DA;border-radius:10px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#16241F}
+.main{flex:1;display:grid;grid-template-columns:1fr 360px;min-height:0}
+.stage{padding:16px;overflow:auto}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:12px;font-size:17px;font-weight:700}
+.credit{margin-top:14px;font-size:12.5px;color:#8C96A4;line-height:1.6}
+.credit a{color:#F2C14E}
+.side{border-left:1px solid #2C3440;background:#181D25;overflow:auto;padding:10px}
+.side input{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1.5px solid #2C3440;background:#14181F;color:#EEF1F5;margin-bottom:8px}
+.side ol{list-style:none;padding:0}
+.side a{display:flex;gap:9px;padding:8px 9px;border-radius:9px;text-decoration:none;color:#C9D0DA;font-size:14px;line-height:1.35;cursor:pointer}
+.side a:hover{background:#222935}
+.side a.on{background:#2B3445;color:#fff;font-weight:600}
+.side .no{color:#7D8796;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.main{grid-template-columns:1fr;overflow:auto}.side{border-left:0;border-top:1px solid #2C3440;overflow:visible}.stage{overflow:visible}.top h1 small{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-subjects">🏠 홈</a>
+  <h1>🏛️ A History of Philosophy<small>서양 철학사 81강 · 그리스부터 현대까지 (Arthur Holmes)</small></h1>
+  <button class="cont-btn" id="contBtn"></button>
+</header>
+<div class="main">
+  <section class="stage">
+    <div class="vid"><div id="yt"></div></div>
+    <p class="now" id="now"></p>
+    <p class="credit">영상: <b>Wheaton College (Arthur F. Holmes 교수)</b> 유튜브 채널의 재생목록을 공식 퍼가기로 연결했습니다. 채널에 새 영상이 추가되면 여기에도 함께 나옵니다.
+      <a href="https://www.youtube.com/playlist?list=PL9GwT4_YRZdBf9nIUHs0zjrnUVl-KBNSM" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></p>
+  </section>
+  <nav class="side" aria-label="영상 목록">
+    <input id="q" type="search" placeholder="찾기 (예: Kant)">
+    <ol id="list"></ol>
+  </nav>
+</div>
+<script>
+const LIST = "PL9GwT4_YRZdBf9nIUHs0zjrnUVl-KBNSM";
+const T = {"Yat0ZKduW18": "The Beginning of Greek Philosophy", "c2dyP-OtruM": "The Moral Universe in the Pre-Socratics", "yP3iSIszLeA": "The Greek Sophists", "5xVakHLDxAc": "Plato's Epistemology", "CClQSBvRszI": "Plato's Theory of Forms", "saZcjyXJtO0": "Plato on God", "Npo36rCiSCU": "God and Plato on the Human Soul", "SvrDPaGBtTE": "Plato's Ethics", "noISBCpzyVQ": "Plato (conclusions) and Aristotle's Metaphysics", "kLKHpSPoNKI": "Aristotle's Metaphysics 1", "E8OzLph9gz0": "Aristotle's Metaphysics 2", "NORcMHmx6oA": "Aristotle's God", "AISyO6hR_fI": "Aristotle's Epistemology and the Human Soul", "cxHz6E0KgKg": "Aristotle's Ethics", "sOnU7QS1dHM": "Epicurean Philosophy", "xLJNaLGK5Aw": "Stoicism", "wgCWbaPD8zs": "Greek and Roman Skepticism", "Sic5OdUIkgk": "Middle and Neo-Platonism", "nA5_VgJAceU": "Neo-Platonism and the Church Fathers", "QpBvJs4Pu-4": "Augustine and Neo-Platonism", "1uQnOESB8t4": "Augustine's Christian Philosophy", "AIzbbg4YYLw": "Early Medieval Philosophy", "3pAc2AJaxHU": "Problem of Universals", "wmzP_ymhfrE": "Thomas Aquinas' Christian Aristotelianism", "n9BJvua0LQk": "Aquinas on God", "ZFJwc2tyzFU": "Aquinas' Moral Psychology and Ethics", "-xiW0z5jVN8": "Duns Scotus and William of Ockham", "OuYRAYuyTjU": "Summing Up Ockham's Revolution", "gARxnOJDI-w": "Francis Bacon", "7H0Bj0jJ79Q": "Thomas Hobbes", "j5uNPhCAL30": "Descartes", "iQewi0DEBSI": "Descartes' Meditations 1", "T5GDgEfm5nY": "Descartes' Meditations 2", "r922MHfBeWg": "Descartes on God and Nature", "Q-E6opkY4zU": "Descarte's Moral & Psychological Ethics", "x7qmv1HTE4I": "Spinoza", "PypCQMk_ucc": "Reason and Emotions in Spinoza", "DB3UOuss8iM": "Spinoza (continued), Leibniz", "f1sS-iVyCMg": "Leibinz's \"Monads\"", "rxep9ocvwmA": "Leibniz on Evil", "CM2VHOgb_HA": "John Locke", "A_gTxt4slcE": "John Locke's Theory of Ideas", "Bz6Y91o2SpE": "Locke on Religion, Ethics, and Politics", "6LM8M6lqc8M": "George Berkeley's Idealism", "_P6nNM0aLWo": "Berkeley Replies to Objections", "KOO9cBEP8Nc": "David Hume", "a6UPvc0EHoE": "Hume: Do We Know What's Real?", "TyG2NYZnzW0": "Hume on Religion and Ethics", "juluibyBAvA": "Reactions to David Hume", "2RQRds-GU2o": "Scottish Realism", "Wc9Q3TBFMFs": "Introducing Immanuel Kant", "s7n9Vs6m-fA": "Kant's Epistemology", "oV6mArm3LPY": "Kant on Understanding", "pssT4ggyF20": "Kant on Metaphysics", "rR-syCO7kCU": "Kant's Ethics", "DNA0mrEeHXY": "German Idealism", "ARarjQYOhA4": "Hegel", "H7EIkUp4gWo": "Hegel's Phenomenology of the Mind", "HGVhjGb6eRY": "Hegel on Absolute Spirit", "K4G5-L2LcGs": "Post-Hegelian Idealism", "ysTx1c5-A7s": "Whitehead's Process Philosophy", "Hwgoi0cvwmU": "Whitehead and Process Theology", "x1IwCOx1dlw": "Whitehead's \"Science and Modern World\"", "Dake6Pw-j7Y": "American Pragmatism", "7knMB7YPVH4": "John Dewey", "OKedpamRdoE": "Dewey's \"Reconstructive Philosophy\"", "E7aNaP-b3Ew": "Introduction to Existentialism", "sNPejJVU3L0": "Historical Roots of Existentialism: Kierkegaard", "7AHGUBo7rPo": "Nietzsche and Introduction to Phenomenology", "j6l4pqU98vw": "Husserl and Heidegger", "MLeyHalImBc": "Jean-Paul Satre", "UYAqH1FYxE4": "Other Phenomenologists", "eJ1-wQPrWEU": "19th Century Empiricism", "bHkhzPVbeaQ": "Bertrand Russell -- Logical Atomism", "P28L0AyrimM": "Ludwig Wittgenstein", "jKACapfkGWI": "Logical Positivism", "fRP8PAJUHl8": "A.J. Ayer — Language, Truth and Logic", "XX5mZVJKE3I": "Ordinary Language Philosophy", "US9ZqyZrc4s": "Ethics Since Logical Positivism", "2wDcUVKMfcM": "Philosophy of Language", "9g4gP5F7Apo": "Philosophy Today and Tomorrow"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ids = Object.keys(T), player = null, curId = null;
+let cont = (() => { try { return localStorage.getItem("westphil.cont") !== "0"; } catch(e) { return true; } })();
+function drawCont(){ $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; $("contBtn").classList.toggle("on", cont); }
+$("contBtn").onclick = () => { cont = !cont; try { localStorage.setItem("westphil.cont", cont ? "1" : "0"); } catch(e) {} drawCont(); };
+drawCont();
+const title = (id, i) => T[id] || ("영상 " + (i + 1));
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = ids.map((id, i) => [id, i]).filter(([id, i]) => !q || title(id, i).toLowerCase().includes(q))
+    .map(([id, i]) => `<li><a data-i="${i}" class="${id === curId ? "on" : ""}"><span class="no">${i + 1}</span><span>${esc(title(id, i))}</span></a></li>`).join("")
+    || `<li style="padding:8px;color:#8C96A4">찾는 곡이 없어요.</li>`;
+}
+function setNow(){
+  if (!player || !player.getVideoData) return;
+  const id = player.getVideoData().video_id; if (!id || id === curId) return;
+  curId = id; const i = ids.indexOf(id);
+  $("now").textContent = (i >= 0 ? (i + 1) + ". " : "") + title(id, i);
+  drawList(); const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+  try { localStorage.setItem("westphil.last", String(i)); } catch(e) {}
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-i]"); if (!a || !player) return;
+  player.playVideoAt(+a.dataset.i); window.scrollTo({top:0, behavior:"smooth"});
+});
+drawList();
+const start = (() => { try { return +(localStorage.getItem("westphil.last") || 0); } catch(e) { return 0; } })();
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    host: "https://www.youtube-nocookie.com",
+    playerVars: { listType: "playlist", list: LIST, index: start, rel: 0, playsinline: 1 },
+    events: {
+      onReady: () => { const pl = player.getPlaylist(); if (pl && pl.length) { ids = pl; drawList(); } setNow(); },
+      onError: () => { if (cont) setTimeout(() => player.nextVideo(), 1500); },
+      onStateChange: e => {
+        const pl = player.getPlaylist(); if (pl && pl.length && pl.length !== ids.length) { ids = pl; drawList(); }
+        setNow();
+        if (e.data === YT.PlayerState.ENDED) {
+          if (cont) { const i = player.getPlaylistIndex(); if (i >= ids.length - 1) player.playVideoAt(0); }
+        }
+      }
+    }
+  });
+};
+// 연속 재생을 끄면 한 편이 끝날 때 다음으로 넘어가지 않게 멈춤
+setInterval(() => {
+  if (cont || !player || !player.getCurrentTime) return;
+  const d = player.getDuration(), t = player.getCurrentTime();
+  if (d && t && d - t < 0.6 && player.getPlayerState() === 1) player.pauseVideo();
+}, 300);
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+</script>
+</body>
+</html>

@@ -106,7 +106,8 @@
       { "name": "과학", "note": "초·중등 과학 영상", "url": "/apps/subj-science/" },
       { "name": "수학", "note": "수학 용어 · 영상 수업", "url": "/apps/subj-math/" },
       { "name": "사회 · 지리", "note": "사회 · 지리 영상", "url": "/apps/subj-social/" },
-      { "name": "Philosophy of Death - Shelly Kagan, Yale University", "url": "/apps/death-kagan/", "note": "예일대 공개강의 26강" }
+      { "name": "Philosophy of Death - Shelly Kagan, Yale University", "url": "/apps/death-kagan/", "note": "예일대 공개강의 26강" },
+      { "name": "서양 사상사 - A History of Philosophy", "url": "/apps/western-philosophy/", "note": "Wheaton College 서양 철학사 81강", "more": [ { "name": "정치철학 (예일대)", "url": "/apps/political-philosophy/" }, { "name": "근대 사회사상 (예일대)", "url": "/apps/social-thought/" } ] }
     ]},
     { "id": "cinema", "title": "Drama/Movie Channel", "ko": "연극·영화 채널", "icon": "🎬", "color": "#8E3B46",
       "items": [
