@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>영어로 듣는 문법 강의 · 마스터 영어</title>
+<meta property="og:title" content="영어로 듣는 문법 강의 · 마스터 영어">
+<meta property="og:description" content="engVid 원어민 선생님들의 중급 문법 강의">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#14181F;color:#EEF1F5;font-family:"IBM Plex Sans KR",system-ui,sans-serif;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#1D232D;border-bottom:1px solid #2C3440;flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:#F2C14E;color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;white-space:nowrap}
+.top h1{font-size:18px;font-weight:700;flex:1;min-width:0}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:#9AA4B2}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid #3A4352;background:#1D232D;color:#C9D0DA;border-radius:10px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#16241F}
+.main{flex:1;display:grid;grid-template-columns:1fr 360px;min-height:0}
+.stage{padding:16px;overflow:auto}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:12px;font-size:17px;font-weight:700}
+.credit{margin-top:14px;font-size:12.5px;color:#8C96A4;line-height:1.6}
+.credit a{color:#F2C14E}
+.side{border-left:1px solid #2C3440;background:#181D25;overflow:auto;padding:10px}
+.side input{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1.5px solid #2C3440;background:#14181F;color:#EEF1F5;margin-bottom:8px}
+.side ol{list-style:none;padding:0}
+.side a{display:flex;gap:9px;padding:8px 9px;border-radius:9px;text-decoration:none;color:#C9D0DA;font-size:14px;line-height:1.35;cursor:pointer}
+.side a:hover{background:#222935}
+.side a.on{background:#2B3445;color:#fff;font-weight:600}
+.side .no{color:#7D8796;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.main{grid-template-columns:1fr;overflow:auto}.side{border-left:0;border-top:1px solid #2C3440;overflow:visible}.stage{overflow:visible}.top h1 small{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-grammar">🏠 홈</a>
+  <h1>👩‍🏫 영어로 듣는 문법 강의<small>engVid 원어민 선생님들의 중급 문법 강의</small></h1>
+  <button class="cont-btn" id="contBtn"></button>
+</header>
+<div class="main">
+  <section class="stage">
+    <div class="vid"><div id="yt"></div></div>
+    <p class="now" id="now"></p>
+    <p class="credit">영상: <b>engVid: Learn English</b> 유튜브 채널의 재생목록을 공식 퍼가기로 연결했습니다. 채널에 새 영상이 추가되면 여기에도 함께 나옵니다.
+      <a href="https://www.youtube.com/playlist?list=PLs_glF4TIn5YtumSFsPXjIrPMtcRxDJoP" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></p>
+  </section>
+  <nav class="side" aria-label="영상 목록">
+    <input id="q" type="search" placeholder="찾기 (예: questions)">
+    <ol id="list"></ol>
+  </nav>
+</div>
+<script>
+const LIST = "PLs_glF4TIn5YtumSFsPXjIrPMtcRxDJoP";
+const T = {"khVEeGBUjtk": "PAST SIMPLE or PRESENT PERFECT? Stop The Confusion!", "MSYdI4sFlu8": "Beginner → Intermediate → Advanced: Upgrade Your English Sentences with “ALTHOUGH”", "qrlRhe9yn88": "How to Ask English Questions Correctly", "ee9MGLIBl-A": "What Do Prepositions Actually Do? 3 Things You Need to Know", "PAUZdF8TGjY": "Confusing English Grammar: “HAS BEEN” or “HAS GONE”?", "IA2jZAA7JjM": "Master English Time: HAVE, HAVE HAD, HAD HAD, WILL HAVE HAD", "XiesATEtpUo": "Ask Perfect English Questions | 20 Forms You Should Know", "8gNzzogwFEY": "Present Perfect? Past Simple? Avoid These 6 English Mistakes", "DsFT8exiG5o": "Stop Confusing People: Use Question Words Properly in English", "jaQa_-HdVWg": "12 Confusing English QUESTIONS", "ahsryPvWF_I": "What do MUST, SHOULD, and WOULD Really Mean in Writing?", "PshkHp8dYE4": "“on board”, “in charge” “at large” – English PREPOSITION COLLOCATIONS with AT, ON, IN", "-nIEc4hxqzk": "The 10 Most Common ADVERBS in English", "6b8GeYWWxkc": "WHO, WHOM, or WHOSE? WHICH or WHAT? 🤔", "Jcnf1ewZyX8": "“What do you like doing?” – Gerunds in English Conversation", "c9ZxKIDiF-E": "Noun → Verb: How to Use -ize, -en, -ify, -ate", "EgxMPbpY-Nc": "Master English ADJECTIVES + PREPOSITIONS", "7jlr4NLOagM": "Are you using \"enjoy\" correctly in English?", "Sre8LBYJP4g": "How to Use Subordinating Conjunctions for Better English", "Jp2xeQMQi5E": "Confusing English Grammar: “HAVE” or “HAVING”?", "8uzoEP5ad9w": "When to use DURING, FOR, and SINCE in English", "h967Qow7XN4": "How to Make an Appointment in English – Prepositions & Expressions", "MbVPhYPFWl0": "Master English Modals: “SHOULD” or “SHOULD HAVE”?", "ITZLUXGiPZM": "“He and I” or “Him and me”? Learn the difference! (English Pronoun Rules)", "OIqDAF8szq4": "Easy English Conversation: SUGGEST & RECOMMEND", "pbMAmCi7Cfo": "Master 9 Types of English Questions | Grammar Lesson", "DmLVH5Y096Q": "“I USED TO”, “I GOT USED TO”, “I’M USED TO”: What’s the difference?!", "boxixZkx0WU": "Confusing Subject & Object Pronouns: HE or HIM? I or ME? SHE AND I or HER AND I...?", "zVWoLoxcqqM": "“I” or “ME”?", "mR_resFEgm4": "Watch this! 10 Ways to Use Imperatives", "AFVVvIsRJkA": "How to use the PAST PERFECT TENSE...today!", "8ZydJ_nznXA": "Let’s relax and learn some English vocabulary & expressions!", "qL4IC3GXCUQ": "LEARN ENGLISH: How to talk about people & events in the past", "eJF-sXujcVg": "SIMPLE PAST or PRESENT PERFECT? When + how to use them!", "L8OTpz6AQWI": "LEARN ENGLISH MODALS with Sherlock Holmes", "x-hpny3JTjc": "LOVE AND GRAMMAR: English for Online Dating", "s_VjtqfAdX0": "PREPOSITIONS IN ENGLISH: Learn 20 Verbs with Prepositions", "Mp6SYj9w5mo": "Confusing English Grammar: “THERE IS” or “THERE ARE”?", "ibtu67NN1ZA": "The Future in English: Modals, Conditionals, Clauses, Tenses, Phrases", "cgHZvDzi78U": "Learn English Grammar: INDIRECT SPEECH (REPORTED SPEECH)", "fa44VDTkDYo": "Prepositions Make a Difference: “THINK OF” or “THINK ABOUT”?", "eqg0STvbp1g": "Confusing English Grammar: “IS” or “ARE”?", "aaoMCdGibAM": "Prepositions Make a Difference: “HEAR OF” & “HEAR ABOUT”", "w3YjkvjP6RU": "Essential English Grammar: WILL or WOULD?", "-VkYM6SyJSE": "Learn English Grammar: The 3rd Conditional", "PxR14JwJZt0": "Easy English Conversation: REGRETS", "j8brjlHycW0": "“CAN” or “COULD”? What’s the difference?", "D5ucI2Tw7H0": "GRAMMAR CHALLENGE: PREPOSITIONS – at, on, in, since, for, during, while", "cRKbG4h2YQw": "The 10 Most Frequent Preposition Mistakes in English", "bash3DXnyWU": "5-Minute English: WHO, WHOM, WHOSE, WHO’S", "jYyC-HDdNb8": "Learn English Prepositions: BY, UNTIL, TILL, ’TIL…", "X_P_cJaoxaU": "English Grammar: Which prepositions go with these 12 adjectives?", "NTRQJAtII4U": "Grammar that you don’t need to worry about!", "DiX3FqEIfaI": "English Grammar: Subject-Verb Agreement – all, most, some, none", "NTrvUvlPdXM": "The Most Common Preposition Mistakes in English: AT, ON, IN, TO, WITH...", "Yo1XSo995iU": "Parts of Speech in English Grammar: PREPOSITIONS, PRONOUNS, CONJUNCTIONS, ARTICLES", "CtV77aDVM4U": "English Grammar Hack: Where should you put the adverb?", "-asiiG3KcbE": "Learn English: SUPPOSED TO", "GNafqH-gz18": "How to use songs to learn English", "_1YwKxMvLxA": "Prepositions of Time: 6 Easy Exceptions", "btyuDRy5vQw": "IN or ON? Learn to use these 8 professional English verbs correctly", "azrYbrC-xXg": "English Grammar: When NOT to use an article – 9 rules", "0PJh5M68AzI": "Learn English Tenses: PAST SIMPLE & PRESENT PERFECT", "547J-wczYXw": "Learn the many uses of \"SOME\" in English", "WRwqJG9eyi4": "NOUN or VERB? Listen for the word stress", "y4J66J3l8P4": "10 Common Mistakes with Verbs & Prepositions in English", "bdS8mcTxiwk": "English Grammar: Linking Verbs (Copula)", "WmyTLhLnP1M": "Giving advice in English with ‘SHOULD’ & tips for being in a hospital", "oCyFw_XuXc8": "Improve Your Writing: Common & Proper Nouns", "veTo6eWJQrM": "Learn English Grammar: The 4 Conditionals", "QkRIQDiXFDE": "5 simple English words with many meanings: VERY, TOO, ENOUGH, QUITE, RATHER", "5hkutpZKkwA": "How to use “first” and “last” in English sentences", "fDnXWxXZekw": "Learn English Grammar: What’s the difference between ACTIVE & PASSIVE?", "nEx49LO-j-c": "Parts of Speech in English Grammar: VERBS & ADVERBS", "VZ87Ofx4eKs": "W5 Questions in English: Wherever Whenever Whatever Whoever Whyever", "EZpSew68-eI": "Parts of Speech in English Grammar: NOUNS & ADJECTIVES", "fY1aqPkMtXI": "My EASY English grammar trick for yes/no questions", "8199gpd9AaI": "Improve your English with COMICS & GRAPHIC NOVELS", "IutZFSXfgYs": "Prepositions: Fix 8 Common Errors with the F.U.N. method!", "ExRztbhhacI": "English Vocabulary: Learn 15 words with the prefix OVER-", "phEwlgjVUWQ": "English Vocabulary: Words with the prefix UNDER-", "HZS1ItQFM3U": "English Tips for Arabic Speakers", "60IbxyhRStQ": "Learn English: MUCH & MANY", "vR-QqujzKMQ": "Learn 17 homophone pairs in English: be/bee, know/no, hear/here…", "B3Xd5FRBEx4": "CONTRACTIONS for HAVE, BE, WOULD, WILL:  ’d, ’s, ’ve, ’re, ’m, ’ll", "MWJIScUJSAU": "STATIVE VERBS in English", "hMDdpDY7u54": "How & when to use LESS, FEWER, LESSER, and LEAST in English", "wW2Dra6jCC4": "When & when NOT to use “MAKE” in English", "ZICrA5gWWSc": "DURING or WHILE?", "DmvdlGh6kiM": "Learn English: When to use EACH, EVERY, WHOLE, ENTIRE, ALL", "kD_DXOAaDQU": "How to use the modal SHOULD in English", "YjGSgKmOxt8": "Vocabulary: 7 English words that can be suffixes", "OAcfGDgsOjs": "The Most Common Words in English: 8 ways to use ‘THAT’", "72BI4FaQjEQ": "Tricky Pronouns: ‘I’ or ‘ME’?", "wMFGv6wd5Y8": "S’ or ‘S: Where do I put the apostrophe?", "kbd_CajdXaw": "How to use SO & NEITHER in English: \"So do I\", \"Neither am I\"...", "oCVQEE-i1Mo": "Learn English: 17 HOMOPHONES & Past Participles", "KRmn-23xoDg": "Negative Prefixes in English: UN-, DIS-, NON-, A-, AB-, AN-, ANTI-", "skt3id-vET8": "English Grammar Exceptions: Superlative & Comparative", "FRZxuxjE_bM": "Can I? Could I? May I?", "Q-SETTTzO74": "Learn English Grammar: When to use an ‘-ING’ word after ‘TO’", "AzUuMzrk6FQ": "PREPOSITIONS: 16 ways to use ‘BY’ in English", "tIuUgJMjrQ0": "AT, ON, or IN? The Triangle Method for Prepositions of Place", "FdPSF0_n0uI": "5 ways to use 'SHOULD' in English", "EotlntZQP-4": "Get a new job: Vocabulary & grammar for your RESUME & COVER LETTER", "Qkzyq65bQrw": "English Grammar: How to use 5 confusing indefinite pronouns", "I-P-yQGQKyg": "Learn Negative Prefixes in English: IN-, IM-, IL-, IR-, IG-", "uJ4yvTzW_Xw": "Learn English: How to use I'D BETTER & I'D BETTER NOT", "AGsLrtjfE_M": "Learn 20 intransitive PHRASAL VERBS in English", "Imfmh66zlX8": "Learn English Grammar: How to use the auxiliary verb 'WOULD'", "DPmjYD6Qi5I": "Learn English Grammar: Infinitives of Purpose", "uMhE2dp1rko": "Learn English Grammar: Superlative Adjectives", "2ip8kwjiW6w": "Learn English Grammar: How to use the auxiliary verb 'COULD'", "HHt52kFa2ow": "English Grammar: AUXILIARY VERBS – be, do, have", "UYIiHqZu7kU": "English Grammar: \"BEEN TO\" or \"GONE TO\"?", "e0q24_bB_54": "Learn English Tenses: Past Simple, Past Continuous, Past Perfect, or Present Perfect?", "sX68G8EAczA": "English Grammar: Using 'THE' before 'NEXT' & 'LAST'", "R_H4Ai17jzI": "Are you using \"enough\" correctly?", "lvKA9rH_WlU": "Learn English: MAKE or DO?", "6XUnG0OfEgE": "Improve Your Grammar: 4 ways to use -ING words in English", "n3JaBrsistk": "Prepositions of Time in English: BY, UNTIL, BY THE TIME, NO LATER THAN...", "I9CZ-nj9joM": "Learn English Grammar: USE, USED, and USED TO", "kUpkypydA0g": "English Grammar: Definite Adverbs of Frequency", "o6IWq1YRL_k": "Learn English Grammar: How long does it take?", "McQnOYChcGs": "Grammar: Using THE with common and abstract nouns", "sN5H7YTo_IQ": "English Grammar: The Prepositions ON, AT, IN, BY", "0nDFTCJ7jXA": "English Grammar: How to use \"to\" before an \"-ing\" verb", "HrcAeGzjBIc": "English Grammar: Using PRESENT PERFECT Tense with 'NEVER'", "oDGCCJRZU7I": "Basic English – How and when to use DO, DOES, and DID", "cd_o-94r8iE": "English Grammar: Should you use DO or BE?", "L6zK6Ph1qp0": "Learn English Grammar: How to use \"If I had...\"", "Klnroe1UBRs": "Grammar: How to use IF & WHETHER properly", "FWeTXElJPwc": "Learn English Grammar: \"supposed to\" & \"going to\"", "DmtBX8jDwds": "Common English Grammar Errors with Plurals", "lv8dQNFqcB4": "Learn English Grammar: How to use SO & SO THAT", "tBtc6rpcMz4": "Learn English Grammar: Reported Speech (Indirect Speech)", "kLIQNJGwr44": "Learn English Grammar: Modals - \"could\" or \"should\"?", "nmVN-5oOGy0": "Basic English Grammar: What is an auxiliary verb?", "A6hF53-vHjk": "Learn English Grammar: has, have, have got", "ugHm6tZYHlw": "How to ask questions correctly in English — Embedded Questions", "o0YOITIDdKY": "English Grammar - Causative", "ZyfLxDTlsOQ": "English Grammar: Causative Verbs: Make, Have, Let, Get, Help", "wI-ocRe7XdU": "English Grammar - Word Endings - What are suffixes?", "dmw0kBuuEy4": "English Grammar: Subject-Verb Agreement with EACH, EVERY, ANY, SOME", "IoN1ABki6HU": "3 Quick Grammar Fixes", "n_INbSgEJDY": "Grammar: When to use \"bad\" and \"badly\" in English", "vBQyaHAHmmQ": "English Grammar: Past Simple Time Markers", "KxFf8nF-M3Y": "English Grammar - Comparing: funner & faster or more fun & more fast?", "E4OkbPN4z7o": "When NOT to use 'to' in English", "XoSx7wxIkWs": "English Grammar - REMEMBER & FORGET - gerunds & infinitives", "e33GLlbpUzM": "Learn English Grammar: \"try to do\" or \"try doing\"?", "2_NnkRYCX8s": "English Grammar - UNLESS & IF NOT - negative conditional", "6nDEvB5eWDU": "English Grammar: Comparing with LIKE & AS", "C6pHfjH0Efg": "The Passive: When, why, and how to use it", "yFWVbV3fd3I": "English Grammar - Superlative Adjectives - biggest, best, most beautiful, etc.", "nqSD7LB8HVY": "Using PASSIVE in English to avoid responsibility", "_8ObuO5neR0": "Present Perfect or Past Perfect?", "iHDMy_O6WLQ": "Basic English Grammar - \"Is\" or \"It's\"?", "tHt2aqzUtYI": "English Grammar - By or Until?", "trKQm1ZXmQ0": "English Grammar - like, would like, be like", "zPzjJHKyNwc": "English Grammar - Gerund or Infinitive? ('I like swimming' or 'I like to swim'?)", "U304CZiFgO0": "English Grammar - How to learn tenses - ALL tenses!!", "KMIkuRW864U": "English Grammar - Adverb Suffixes: -ly, -wards, -wise", "CIDxZva9YXA": "English Grammar - Present Simple tense", "bYcdBDJNLf0": "English Grammar - \"Would\" in the past", "DxnmhmwWb7E": "English Grammar - Passive Causative", "aNdfBjeC8eU": "English Grammar - Either & Neither", "9OicD-lK-Sw": "English Grammar - SHOULD &  MUST", "PKN2uqgAnM4": "English Grammar - BEING & BEEN", "3vn5ESmc9As": "English Grammar - \"All\" & \"Every\" - What's the difference?", "W0EBo8rBudc": "English Grammar - Past tense of 'should' - \"I should have\", \"You shouldn't have\", etc.", "3ek7V59tpLI": "English Grammar - Tenses overview - present, past, future, simple, continuous, progressive, perfect!", "4wpjb5rvFZA": "English Grammar - All about phrasal verbs!", "00k85ENbak4": "English Grammar: Giving Advice – SHOULD, OUGHT TO, HAD BETTER", "7ZWXtyavnMw": "English Grammar - Present Perfect Simple & Continuous", "dVvRXsWj93o": "Grammar - Using \"Since\" and \"For\" with the Present Perfect", "4atq1s8u3q8": "Learn English Grammar: PAST PROGRESSIVE", "6IilS4SEqyA": "English Grammar - Past Simple & Present Perfect", "QTQb42w7oig": "English Grammar - Easy Introduction to Passive", "TYPdBpkMl4I": "English Grammar - PASSIVE", "ulezklvGaQk": "English Grammar - \"I used to\" & \"I'm used to\"", "SmSKJ-t8lJ8": "Future Tense - WILL & GOING TO", "g9WO5iZsDn0": "English Grammar: Conditional & Imaginary – IF, WILL, WOULD, WERE", "lu-TZa-ZpGs": "Learn English Grammar: Reported Speech", "JfpBiVFqtrs": "Using the Future Tense in Conversation - English Grammar"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ids = Object.keys(T), player = null, curId = null;
+let cont = (() => { try { return localStorage.getItem("gengvid.cont") !== "0"; } catch(e) { return true; } })();
+function drawCont(){ $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; $("contBtn").classList.toggle("on", cont); }
+$("contBtn").onclick = () => { cont = !cont; try { localStorage.setItem("gengvid.cont", cont ? "1" : "0"); } catch(e) {} drawCont(); };
+drawCont();
+const title = (id, i) => T[id] || ("영상 " + (i + 1));
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = ids.map((id, i) => [id, i]).filter(([id, i]) => !q || title(id, i).toLowerCase().includes(q))
+    .map(([id, i]) => `<li><a data-i="${i}" class="${id === curId ? "on" : ""}"><span class="no">${i + 1}</span><span>${esc(title(id, i))}</span></a></li>`).join("")
+    || `<li style="padding:8px;color:#8C96A4">찾는 곡이 없어요.</li>`;
+}
+function setNow(){
+  if (!player || !player.getVideoData) return;
+  const d = player.getVideoData(); const id = d && d.video_id; if (!id || id === curId) return;
+  curId = id; const i = ids.indexOf(id);
+  $("now").textContent = (i >= 0 ? (i + 1) + ". " : "") + title(id, i);
+  drawList(); const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+  try { localStorage.setItem("gengvid.last", String(i)); } catch(e) {}
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-i]"); if (!a || !player) return;
+  player.playVideoAt(+a.dataset.i); window.scrollTo({top:0, behavior:"smooth"});
+});
+drawList();
+const start = (() => { try { return +(localStorage.getItem("gengvid.last") || 0); } catch(e) { return 0; } })();
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    host: "https://www.youtube-nocookie.com",
+    playerVars: { listType: "playlist", list: LIST, index: start, rel: 0, playsinline: 1 },
+    events: {
+      onReady: () => { const pl = player.getPlaylist(); if (pl && pl.length) { ids = pl; drawList(); } setNow(); },
+      onError: () => { if (cont) setTimeout(() => player.nextVideo(), 1500); },
+      onStateChange: e => {
+        const pl = player.getPlaylist(); if (pl && pl.length && pl.length !== ids.length) { ids = pl; drawList(); }
+        setNow();
+        if (e.data === YT.PlayerState.ENDED) {
+          if (cont) { const i = player.getPlaylistIndex(); if (i >= ids.length - 1) player.playVideoAt(0); }
+        }
+      }
+    }
+  });
+};
+// 연속 재생을 끄면 한 편이 끝날 때 다음으로 넘어가지 않게 멈춤
+setInterval(() => {
+  if (cont || !player || !player.getCurrentTime) return;
+  const d = player.getDuration(), t = player.getCurrentTime();
+  if (d && t && d - t < 0.6 && player.getPlayerState() === 1) player.pauseVideo();
+}, 300);
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+</script>
+</body>
+</html>

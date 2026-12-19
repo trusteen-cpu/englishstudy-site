@@ -65,7 +65,11 @@
     { "id": "grammar", "title": "Grammar", "ko": "문법", "icon": "🧩", "color": "#5B6B2E", "items": [
       { "name": "기초 문법", "url": "/apps/grammar-basic/", "note": "설명 · 예문 · 문제" },
       { "name": "중급 문법", "url": "/apps/grammar-mid/", "note": "설명 · 예문 · 문제" },
-      { "name": "고급 문법 · 구문", "url": "/apps/grammar-adv/", "note": "구문 분석 · 문제" }
+      { "name": "고급 문법 · 구문", "url": "/apps/grammar-adv/", "note": "구문 분석 · 문제" },
+      { "name": "6 Minute Grammar (BBC)", "url": "/apps/grammar-bbc/", "note": "문법 짧게 알려 주는 영상 49편" },
+      { "name": "영어로 듣는 문법 강의", "url": "/apps/grammar-engvid/", "note": "engVid 원어민 문법 강의 185편" },
+      { "name": "한국어로 배우는 영문법", "url": "/apps/grammar-ko1/", "note": "혼공 기초 영문법 Level 1 연속 강의",
+        "more": [ { "name": "Level 2", "url": "/apps/grammar-ko2/" }, { "name": "Level 3", "url": "/apps/grammar-ko3/" } ] }
     ]},
     { "id": "school", "title": "내신 영어", "ko": "School English", "icon": "🏫", "color": "#8A5A2B", "items": [
       { "name": "중학 내신", "url": "/apps/middle-school/", "note": "학년별 문법 · 독해 · 문제" },
