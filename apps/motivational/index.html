@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Inspirational Speeches · 마스터 영어</title>
+<meta property="og:title" content="Inspirational Speeches · 마스터 영어">
+<meta property="og:description" content="영어 자막과 함께 듣는 감동·동기부여 연설">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#14181F;color:#EEF1F5;font-family:"IBM Plex Sans KR",system-ui,sans-serif;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#1D232D;border-bottom:1px solid #2C3440;flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:#F2C14E;color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;white-space:nowrap}
+.top h1{font-size:18px;font-weight:700;flex:1;min-width:0}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:#9AA4B2}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid #3A4352;background:#1D232D;color:#C9D0DA;border-radius:10px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#16241F}
+.main{flex:1;display:grid;grid-template-columns:1fr 360px;min-height:0}
+.stage{padding:16px;overflow:auto}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:12px;font-size:17px;font-weight:700}
+.credit{margin-top:14px;font-size:12.5px;color:#8C96A4;line-height:1.6}
+.credit a{color:#F2C14E}
+.side{border-left:1px solid #2C3440;background:#181D25;overflow:auto;padding:10px}
+.side input{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1.5px solid #2C3440;background:#14181F;color:#EEF1F5;margin-bottom:8px}
+.side ol{list-style:none;padding:0}
+.side a{display:flex;gap:9px;padding:8px 9px;border-radius:9px;text-decoration:none;color:#C9D0DA;font-size:14px;line-height:1.35;cursor:pointer}
+.side a:hover{background:#222935}
+.side a.on{background:#2B3445;color:#fff;font-weight:600}
+.side .no{color:#7D8796;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.main{grid-template-columns:1fr;overflow:auto}.side{border-left:0;border-top:1px solid #2C3440;overflow:visible}.stage{overflow:visible}.top h1 small{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-speaking">🏠 홈</a>
+  <h1>🔥 Inspirational Speeches<small>영어 자막과 함께 듣는 감동·동기부여 연설</small></h1>
+  <button class="cont-btn" id="contBtn"></button>
+</header>
+<div class="main">
+  <section class="stage">
+    <div class="vid"><div id="yt"></div></div>
+    <p class="now" id="now"></p>
+    <p class="credit">영상: <b>English Speeches</b> 유튜브 채널의 재생목록을 공식 퍼가기로 연결했습니다. 채널에 새 영상이 추가되면 여기에도 함께 나옵니다.
+      <a href="https://www.youtube.com/playlist?list=PLosaC3gb0kGDnHOXM-s7Gdxj5j9VOaX2Q" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></p>
+  </section>
+  <nav class="side" aria-label="영상 목록">
+    <input id="q" type="search" placeholder="찾기 (예: Steve Jobs)">
+    <ol id="list"></ol>
+  </nav>
+</div>
+<script>
+const LIST = "PLosaC3gb0kGDnHOXM-s7Gdxj5j9VOaX2Q";
+const T = {"1i9kcBHX2Nw": "STEVE JOBS: Stanford Speech", "6dKimoybmEo": "MARTIN LUTHER KING: I Have a Dream", "hZ0YhrgYejI": "NICK VUJICIC: If you fail, try again", "fBnAMUkNM2k": "Muniba Mazari Speech: I See My Ability", "lJP4b36pTuw": "ADMIRAL WILLIAM H. MCRAVEN: Change the World", "o4gEmLpxHHk": "WILL SMITH: How to Face Fear", "iBBB-vJZB50": "MALALA YOUSAFZAI - Nobel Peace Prize", "42QjAxty_1o": "JIM CARREY: Do What You Love", "KMEe2ni92rQ": "BILL GATES: Harvard Commencement Address", "fN_AV29Ra74": "GEORGE W. BUSH: Emotional Eulogy for His Father", "nIwU-9ZTTJc": "EMMA WATSON: Gender Equality", "AjxbqKcPX_4": "NATALIE PORTMAN: Don’t Doubt Yourself", "ksZpu1s1LV0": "MARK ZUCKERBERG: Find Your Purpose", "bV5uKHsWQtY": "DENZEL WASHINGTON: Put God first", "5mXFlne4JB8": "MINDY KALING: Why Not Me?", "GOkFLs8MZyc": "CONAN O'BRIEN: Failure Happens", "yizq7R0r7iQ": "WILL FERRELL: Trust Your Gut", "iX11qgYyxUU": "STEVEN SPIELBERG: Follow Your Intuition", "bDth6cv5raI": "ELLEN DEGENERES: Be True To Yourself", "Y4znQWi_V98": "PETER DINKLAGE: Are You Afraid Of Change?", "gkr57P0fwbI": "ANNE HATHAWAY: Paid Family Leave", "2u2Sd9MeFUc": "JEFF BEZOS: What Will You Be?", "ftlHd9Bu530": "RIHANNA: Start Helping One Person", "r5-5nFa6oW0": "CHIMAMANDA NGOZI ADICHIE: Be Courageous", "kaypQCpYuNk": "SARAH ABUSHAAR: The Harvard Spring", "_POoaOQ2Xuc": "PRIYANKA CHOPRA: Full Power of Women", "u1gg_L-syCw": "OPRAH WINFREY: God use Me", "kM8HJPbFnJg": "JK ROWLING: The Benefits Of Failure", "MvJSyU_zuLY": "BTS: Speak Yourself", "XkZhzc7b4jg": "ARNOLD SCHWARZENEGGER: Help Others", "ipGmWHe24Is": "ASHTON KUTCHER: The Pursuit of Happiness", "-54zUwySKCg": "OPRAH WINFREY: Learn From Every Mistake", "1TAuuyvIZjA": "TIM MINCHIN: 9 Life Lessons", "46yStqMV4eY": "HILLARY CLINTON: Be Resilient", "xwbI8VOsDTo": "MOHAMMED QAHTANI: The Power Of Words", "aWo5xbRfY4M": "VIOLA DAVIS: We Are All History", "szXreq7f924": "KEN JEONG: Find Your Passion", "1c4QHf5Ul3c": "TOM HANKS: Fear or Faith?", "wjTGbS4JqXk": "TIM COOK: Be a Builder", "ssc3G5-uAoM": "KRISTEN BELL: Build Your Tribe", "BZ7v0wVrKDo": "SHAH RUKH KHAN: Freedom to Be Yourself", "5xRv-eOuras": "JORDAN PETERSON: Freedom to Be Yourself", "RH58QUkNVis": "CHADWICK BOSEMAN: What You Fight For?", "mK53d6aIG48": "R. MADHAVAN: India in 2030", "mi8N5gDVpeg": "BARACK OBAMA: Yes We Can", "8R4TMmU_Ig0": "SIMON SINEK: 5 Rules for Success", "N6ROB3Q_iXg": "BONO U2: What Is Your Big Idea?", "w42rHdvFpVM": "NELSON MANDELA: Freedom and Justice", "Iw363WNPReQ": "SADHGURU: Developing an Inclusive Consciousness", "jkZizIN5aEg": "NICK VUJICIC: How to Stop A Bully", "kBh--e1sa5o": "KOBE BRYANT: Love What You Do!", "3FtDXPHua9o": "BOB PROCTOR: The Billion Dollar Practice", "Hq7a4qvYQqI": "AAMIR KHAN: For a Better India", "T6cqSxGyomI": "JENNIFER LOPEZ: You Can't Stop", "H5bSGdZk8pQ": "KEANU REEVES: Be Thankful", "9rFsLcVYbWg": "DEEPIKA PADUKONE: Mental Health", "jG-4kBIDAzA": "SELENA GOMEZ: Trust Yourself", "S4lTtvlFvyk": "BARACK OBAMA: Ignorance is NOT a Virtue", "TJi24wyCaOs": "MICHAEL JORDAN: Tribute to Kobe Bryant", "dKe3WbGR7Xs": "JENNIFER ANISTON: Find Your Voice", "CZfp0ZUsBdM": "JACK MA: We Never Give Up!", "KLe7Rxkrj94": "THE ROCK: Be Yourself", "Mt_3yRHYmj4": "DEMI LOVATO: Mental Health", "m7-tKX7aZXM": "RATAN TATA: India's Car Industry", "BRfkJ2tkS94": "JENNIFER LAWRENCE: Anti-Corruption", "ZHpyfTC_Ovo": "LADY GAGA: Mental Health & Self-Care", "e6_spMLKR6c": "RITIKA SINGH: Inspiring Message", "lmpOfO30L5g": "WENTWORTH MILLER: Survival Mode", "t6P_BxhGINk": "PHARRELL WILLIAMS: Don’t Be Invisible", "yjo8chlSbQE": "JACINDA ARDEN: Will You Join Us?", "tRm1bwWHPkE": "BEYONCE: Make Them See You", "UUheH1seQuE": "SUNDAR PICHAI: You Will Prevail", "3AIoHLr8nTI": "JUSTIN TRUDEAU: We’re All the Same", "da2N4KMGuFo": "ELLIOT PAGE: Accept Yourself", "ivpmUTIe6PU": "NEIL DeGRASSE TYSON: Human Motivators", "ya7DNE1YZVs": "EMILY BLUNT: Women's Education", "DgTReERU7Bw": "KAMALA HARRIS: Victory Speech", "r01DOmPpxjg": "MUNIBA MAZARI: Motivational Words", "N_H7qoPLOYU": "JOE BIDEN: Victory Speech", "pdYwZhCAeB0": "MS DHONI: Be Honest & Take Risks", "KtjaB1SnA7Y": "EMMA WATSON & MALALA: Amazing Interview", "sjfKL5vYThs": "ANGELINA JOLIE: Equality For Women", "JFd8bnupsQY": "YEONMI PARK: In Search of Freedom", "vs5A3ZgBx1k": "JASON MOMOA: Powerful Climate Speech", "m_DL4xytjCo": "AMANDA GORMAN: The Hill We Climb", "Jye58Lh-UD0": "CHRIS EVANS: Be Present!", "K9Ah9seEDFI": "PRINCESS DIANA: Women and Mental Health", "aDG1T0kJnd4": "PRIYANKA CHOPRA: Be Fearless", "BDIRabVP24o": "ELON MUSK: Think Big & Dream Even Bigger", "3Q4sL85cLIQ": "TERRY CREWS: Abuse of Power", "MME0I87oiJI": "HRITHIK ROSHAN: Know Who You Are", "PwQrtzi8ozc": "MERYL STREEP: Stand Up and Speak Up", "fnCW1NWngP4": "TAAPSEE PANNU: Explore your Opportunities", "69vFAHLkAlI": "MOTHER TERESA: Nobel Peace Prize Speech", "s_vZ5lMRkpA": "WARREN BUFFETT: Becoming successful", "dr7-xoQyDxI": "SUBEKSHA KHADKA: Don't Hesitate", "yrwhd4coEAU": "ED SHEERAN: Embrace Your Weirdness", "S43F1BZfQKY": "PARUL BANSAL: I Shaved My Head", "mmcJdoKftnM": "DEEPAK CHOPRA: 7 Steps to Success", "9MR_i8xpse0": "PRIYANKA CHOPRA: Empower Each Other", "5rbyzJf4ZuQ": "SHAKIRA: The Power of Education", "2D6qaZTOAXs": "SELENA GOMEZ: Emotional Interview", "UDzuZhjo1RI": "R. MADHAVAN: Break the Clutter", "SLEvWp8JS1c": "EMMA WATSON: Find Your Tribe", "BnRMUaYgJPs": "DAVID GOGGINS: Against All Odds", "EQYWOQ-12c8": "RASHMIKA MANDANNA: Dream BIG!", "Xn1adsMTIVU": "ZENDAYA: We're the Future", "fetkfl5hN_c": "DEEPIKA PADUKONE: You're Not Alone", "63u_9rPDSeM": "KATRINA KAIF: Women in India", "3XFalEtQ4xE": "LADY GAGA: Be Kind", "IzOgf2Ww0OQ": "TAYLOR SWIFT: Cringe is Unavoidable", "AFbZYgXCSY4": "KATE MIDDLETON: Catherine, Duchess of Cambridge", "2fWJh-_UG5s": "MATTHEW MCCONAUGHEY: White House Speech", "mgWv-ezYxgU": "AKSHAY KUMAR: Family First", "SIQnLs6m5VM": "SHEREEN SALAMA: The Best Of You", "3Z4TsHqyssc": "NITA AMBANI: Women's empowerment", "E7bpYaxgC5o": "TIM COOK: Serve Humanity", "NSiR8FKsAnA": "SAMANTHA & SADHGURU: Why is life unfair?", "FT-X07WGgI8": "PRIYANKA & INDRA NOOYI: Powerful Indian Women", "KIamZaWHzB0": "KYLE MARTIN: The 16th Second", "TPN-vyGozyM": "MUNIBA MAZARI: Highlights of the Iron Lady of Pakistan", "vPDQOB7pRRM": "SWAMI VIVEKANANDA’s 1893 Speech at Chicago", "f0uqUzEf3A8": "SATYA NADELLA: Importance of Education", "tqmYgFGlgAI": "SRK: Life Lessons!", "eRrhqEYsahw": "SANA AZEM: Protecting Humanity", "HNS6MjiSCZw": "GURUDEV: Overcome Fear Now!", "p5XZZfQ9L9c": "OPRAH WINFREY: Service and Success", "NWXjLo8xOlw": "MICHELLE, MELINDA & AMAL: Stronger Together", "qHc3FY9il1s": "MARTIN LUTHER KING JR.: I Have a Dream!", "74ZgwDcjeGc": "LIONEL MESSI: Heartfelt Farewell Speech", "_tnXsK5qwAk": "SADHGURU & RAKUL SINGH: The Truth About Happiness", "vacGRuHDtO0": "SUDHA MURTY: Discipline and Success", "3TWYqYJqU8U": "KATE WINSLET: Believe in Yourself", "KoFy1t5U4Q4": "KAILASH SATYARTHI: Childhood Restored", "QwSGn8A-nd0": "SELENA GOMEZ: Mental Health Awareness", "6PNDD5Xy5DU": "AYRTON SENNA: The Unstoppable Legend", "S0zxb2mvvK0": "MOTIVATIONAL SPEECH | OVERCOMING ANXIETY: Finding Clarity", "9vwK8mLwyTA": "MALALA: Fight for Education", "svHGvxKhT74": "MATTHIEU RICARD: True Happiness", "7pLuUedTAWI": "RESHMA SAUJANI: Be Brave, Not Perfect", "oe492FoGYng": "LISA KAMAL: Inspirational Graduation Speech", "4CL9gWgg6l4": "LUCILA TAKJERAD: From Algeria to Harvard", "76ZHvFMtVEw": "JESSICA CHASTAIN: Breaking the Cycle", "4Ccisw59i_A": "SMITA SABHARWAL: Leadership Has No Gender!", "x45lP81Pmq8": "MUHAMMAD YUNUS: Zero Poverty Vision", "dX8cybX7dSs": "YASMIN YOUNIS: Reclaim Your Name", "qdLOhTBZjZ4": "POPE FRANCIS: Faith & Freedom", "nI0N3Y3TPu0": "TEJASWINI MANOGNA: The Voice of Women", "uIs3o2eEtUg": "P.V. SINDHU: Just show up", "bR4tDSa3O10": "JENNIFER COOLIDGE: Find Your Own Path", "RnIqGFqPwkQ": "DEEPIKA PADUKONE: Depression is Real", "_Q0ctJPDdGI": "SAMANTHA: Living with Myositis", "1gK42jcb_WM": "YASH: Set Scary Goals", "19rhQUB_FQc": "STEVE CARELL: Choose Kindness", "CqeyXD5RAWw": "NIKHIL KAMATH: Life Beyond Capitalism", "NVS_rFhurgg": "ERIKA KIRK: She Forgave", "aJxynX6kjUE": "SUNITA WILLIAMS: Lessons From Space", "P7T5NTYBxrA": "KRITI SANON: The Power Of Inclusion", "hBYoDp-Zh64": "KERMIT THE FROG: Find Your People", "Y2NgeiX2uYI": "Priyanka Chopra: What Success Can Cost"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ids = Object.keys(T), player = null, curId = null;
+let cont = (() => { try { return localStorage.getItem("motiv.cont") !== "0"; } catch(e) { return true; } })();
+function drawCont(){ $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; $("contBtn").classList.toggle("on", cont); }
+$("contBtn").onclick = () => { cont = !cont; try { localStorage.setItem("motiv.cont", cont ? "1" : "0"); } catch(e) {} drawCont(); };
+drawCont();
+const title = (id, i) => T[id] || ("영상 " + (i + 1));
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = ids.map((id, i) => [id, i]).filter(([id, i]) => !q || title(id, i).toLowerCase().includes(q))
+    .map(([id, i]) => `<li><a data-i="${i}" class="${id === curId ? "on" : ""}"><span class="no">${i + 1}</span><span>${esc(title(id, i))}</span></a></li>`).join("")
+    || `<li style="padding:8px;color:#8C96A4">찾는 곡이 없어요.</li>`;
+}
+function setNow(){
+  if (!player || !player.getVideoData) return;
+  const d = player.getVideoData(); const id = d && d.video_id; if (!id || id === curId) return;
+  curId = id; const i = ids.indexOf(id);
+  $("now").textContent = (i >= 0 ? (i + 1) + ". " : "") + title(id, i);
+  drawList(); const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+  try { localStorage.setItem("motiv.last", String(i)); } catch(e) {}
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-i]"); if (!a || !player) return;
+  player.playVideoAt(+a.dataset.i); window.scrollTo({top:0, behavior:"smooth"});
+});
+drawList();
+const start = (() => { try { return +(localStorage.getItem("motiv.last") || 0); } catch(e) { return 0; } })();
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    host: "https://www.youtube-nocookie.com",
+    playerVars: { listType: "playlist", list: LIST, index: start, rel: 0, playsinline: 1 },
+    events: {
+      onReady: () => { const pl = player.getPlaylist(); if (pl && pl.length) { ids = pl; drawList(); } setNow(); },
+      onError: () => { if (cont) setTimeout(() => player.nextVideo(), 1500); },
+      onStateChange: e => {
+        const pl = player.getPlaylist(); if (pl && pl.length && pl.length !== ids.length) { ids = pl; drawList(); }
+        setNow();
+        if (e.data === YT.PlayerState.ENDED) {
+          if (cont) { const i = player.getPlaylistIndex(); if (i >= ids.length - 1) player.playVideoAt(0); }
+        }
+      }
+    }
+  });
+};
+// 연속 재생을 끄면 한 편이 끝날 때 다음으로 넘어가지 않게 멈춤
+setInterval(() => {
+  if (cont || !player || !player.getCurrentTime) return;
+  const d = player.getDuration(), t = player.getCurrentTime();
+  if (d && t && d - t < 0.6 && player.getPlayerState() === 1) player.pauseVideo();
+}, 300);
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+</script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Church Sermons · 마스터 영어</title>
+<meta property="og:title" content="Church Sermons · 마스터 영어">
+<meta property="og:description" content="빌리 그레이엄 목사의 영어 설교">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#14181F;color:#EEF1F5;font-family:"IBM Plex Sans KR",system-ui,sans-serif;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#1D232D;border-bottom:1px solid #2C3440;flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:#F2C14E;color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;white-space:nowrap}
+.top h1{font-size:18px;font-weight:700;flex:1;min-width:0}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:#9AA4B2}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid #3A4352;background:#1D232D;color:#C9D0DA;border-radius:10px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#16241F}
+.main{flex:1;display:grid;grid-template-columns:1fr 360px;min-height:0}
+.stage{padding:16px;overflow:auto}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:12px;font-size:17px;font-weight:700}
+.credit{margin-top:14px;font-size:12.5px;color:#8C96A4;line-height:1.6}
+.credit a{color:#F2C14E}
+.side{border-left:1px solid #2C3440;background:#181D25;overflow:auto;padding:10px}
+.side input{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1.5px solid #2C3440;background:#14181F;color:#EEF1F5;margin-bottom:8px}
+.side ol{list-style:none;padding:0}
+.side a{display:flex;gap:9px;padding:8px 9px;border-radius:9px;text-decoration:none;color:#C9D0DA;font-size:14px;line-height:1.35;cursor:pointer}
+.side a:hover{background:#222935}
+.side a.on{background:#2B3445;color:#fff;font-weight:600}
+.side .no{color:#7D8796;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.main{grid-template-columns:1fr;overflow:auto}.side{border-left:0;border-top:1px solid #2C3440;overflow:visible}.stage{overflow:visible}.top h1 small{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-speaking">🏠 홈</a>
+  <h1>⛪ Church Sermons<small>빌리 그레이엄 목사의 영어 설교</small></h1>
+  <button class="cont-btn" id="contBtn"></button>
+</header>
+<div class="main">
+  <section class="stage">
+    <div class="vid"><div id="yt"></div></div>
+    <p class="now" id="now"></p>
+    <p class="credit">영상: <b>Billy Graham Evangelistic Association (공식)</b> 유튜브 채널의 재생목록을 공식 퍼가기로 연결했습니다. 채널에 새 영상이 추가되면 여기에도 함께 나옵니다.
+      <a href="https://www.youtube.com/playlist?list=PL79D3613A193294B6" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></p>
+  </section>
+  <nav class="side" aria-label="영상 목록">
+    <input id="q" type="search" placeholder="찾기 (예: Love)">
+    <ol id="list"></ol>
+  </nav>
+</div>
+<script>
+const LIST = "PL79D3613A193294B6";
+const T = {"U-Fe0KIbjd0": "Sex, Power, Riches and Materialism", "_47JL0sLoFE": "The Second Coming of Christ", "TTkwGgYRGHI": "When God Gets Your Attention", "qWrA3mRilXU": "Just Say No", "zbKXkpiLcfk": "The Holy Spirit and You", "1Q6IMhCQnL8": "The Second Coming of Christ", "ASWc-o-Ch_c": "The Person and Work of the Holy Spirit", "sBRylWJeHHE": "Loneliness", "7c_yxXjQMyI": "Jesus Calls You by Name", "39kvqf-rl4k": "True Love", "FEAVWy1ILWo": "Choices", "UdsrlWUkTw0": "Choices We Make", "ahKWms8ItLQ": "True Love", "DdPTER6S6iY": "A Cure for Heart Trouble", "Tq2FlxfHHIk": "Billy Graham: Almost Persuaded", "OXGyACvE6BA": "The Danger of Neutrality", "Gx9ncEwzeU0": "The Holy Spirit and You", "7eud-rKWcBM": "The Death and Resurrection of Christ", "KNgoD5Ekpjg": "Is There A Hell?", "ZIU5KDr-oHA": "A Cure for Heart Trouble", "04dfNlJHhtI": "What’s Wrong With the World?", "vhTs8OgNuVU": "Excuses", "-bSzmwDUdLk": "The Power of Forgiveness", "vyB0A1HzbYc": "Living on the Fault Line", "LypApEAAjbY": "Zacchaeus", "TJPMlUeFdq8": "When the Chips Are Down, Can You Survive?", "-vOGxGce3OM": "The High Cost of Following Christ", "z1mcW0RSW7w": "The Real Meaning of the Cross", "pbE8RPEJ1xg": "Fools", "GGQACnwkWmc": "Life After Death", "reG7zezrH9E": "Narrow is the Road", "vKquHzd2MaM": "The Hands of Jesus", "YJRRFYC0jKM": "Truth and Freedom", "2-jXXiAoFOA": "Blood, Sweat & Tears to Salvation", "E_5PsxxD3PE": "Dead Men Tell No Tales", "QHfynOaDQLQ": "How to Have a Happy Home", "v4cJSTV7xzE": "What You Cannot Do Without", "duJdk-rrI4o": "Jesus, The Hope of the World", "bg7OFjDZH8o": "The Family", "VYQnejWqzKg": "A Cure for Heart Trouble", "hB3f5DzsBNc": "The Power of a Positive No", "sMvCT5uz_xU": "Obstacles to Heaven", "OPVKnrrjTdQ": "Biblical Peace", "2t7Lzs8UpfU": "The Power of the Cross", "k666p962FJw": "Time", "Q4ohujr-ZPI": "Sowing and Reaping", "DsqAuy2xwU0": "The Good Samaritan", "sg4OSE4l37c": "Getting a Piece of the Rock", "fHao5_cXzlU": "The Way of Cain", "FfEG2RsvKXg": "Make Your Peace With God", "_Lq5WBqd_G8": "Choices", "9nQ6_iDQcpQ": "Christ Is Our Hope", "jTaFnBa6wRk": "House of Mercy", "eEGXgBAM7X4": "Life’s Most Important Question", "KS23D4Xo90M": "Can You Run Away from God?", "81AKYJ4N5Ns": "Whose Fool Are You?", "WPM25lcJNa8": "What Is the World Coming to?", "TBtAHTciVxk": "How to Get to Heaven", "8CQgSWg_8Xk": "The High Cost of Following Christ", "pJqGh4nC5kM": "Hope for Broken Things", "jJvPPEY8vOA": "The Holy Spirit and You", "8uoXn5EOmbg": "You Are Called to Minister", "L_v37cB6uF8": "Time", "tGMvsnm2yS0": "Will the World Survive?", "eq5-Vnv9xE4": "Choices We Make", "NDqbCatgrFE": "Hope for Broken Things", "7ACu1nlEkLc": "Conscience", "K-J67f0LirE": "Hope for Broken Things", "YmWh86qAwEI": "Time", "D6PMmVydhgQ": "The Greatest Revival in History", "UJeEPF5yu7k": "Building Relationships", "Xu1lzmZANFU": "Why I Am An Optimist", "PMvhQVNZZx0": "Deathbed Conversion", "EjLvNBZvk2g": "Will Our World End?", "ZrBjoaiEML0": "Living on Death Row", "KX5R7dcTYiU": "Unchanging Love", "wuK9TcKeuMA": "Conscience", "yqr6CtrrJE8": "Truth and Freedom", "byQj8FO4YMk": "Choices", "F7wCyERt7Dc": "Excuse Me, Please", "nwVplg-w7bw": "Loneliness", "HEh56_F1S-8": "A Cure for Heart Trouble", "aH3GvUuAYgg": "The Power of Forgiveness", "kxm_nUflcDQ": "Is the End of the World Close?", "Fde3fOMMXTs": "Sowing and Reaping", "1t2XZem1XuQ": "Conscience", "4847FfAjtz8": "The Hands of Jesus", "XnTJoAJMTbA": "Will The World Survive?", "RWNha1CCjQ8": "Time", "qjlVxZlDC6c": "Loneliness", "9RGUuk9WaU8": "Another Road, Another Chance", "yiGAnQl-ke8": "Choices We Make", "dTCx_YV0OlU": "House of Mercy", "7LsEKYOkT2I": "The Brevity of Time", "nV5NMsn_lS4": "Obstacles to Heaven", "n52uXYN0zL4": "Loneliness", "0-2PuX7U8yA": "Hanging Loose", "J3ZfGxVhHVU": "The High Cost of Following Jesus", "jzzr0jK3ExI": "The Real Meaning of the Cross", "gou_VAIzmAY": "Are You Prepared to Die?", "27y0IFvuPuo": "Unchanging Love", "Mm8G7fYILhA": "Visibility Zero", "PubCxNxZiBM": "Another Road, Another Chance", "iNM-hymabBw": "The Real Meaning of the Cross", "p6rKscR6TIc": "Conscience", "Sgnb_7gX0nc": "Starting Life Over Again", "UmZsp61qQP0": "When The Chips Are Down, Can You Survive?", "vyj6_Nm8ens": "John 3:16", "TGEnJ2zKu90": "You Have to Choose", "j07bbBiqfzs": "Excuse Me, Please", "agPqvq4fhU4": "What Is Truth?", "HnrfAKGwSOM": "Is the End of the World Close?", "dAACmkixpyM": "Starting Life Over Again", "bWnDmVCd2DE": "The Holy Spirit and You", "dZwdOr21RT0": "The Temptations of Christ", "mXFq-4ngoww": "Time", "IxthDg1JR1c": "Choices", "7n3sMDJawOQ": "How to Get to Heaven", "Or4atLZ0XTc": "Rebellion and Youth", "ki0T3IZBgzk": "Life's Most Important Question", "AhkCK9bH8b4": "Whose Fool Are You?", "CGS2A1RBo00": "Born Again", "3AqomV_W-p0": "Zacchaeus", "ypMeV7v6-as": "The University of Life", "dAOnShJjGBI": "The Credibility Gap", "u-0IEIgtZKo": "When God Gets Your Attention", "leVWOxdgziY": "Another Road, Another Chance", "ucy3UrEK_mw": "The New Birth", "I3Rwpk8Z8MQ": "The Eternal Contemporary", "w7nMEQXxb0w": "The Real Meaning of the Cross", "XCgzlQPLWjU": "How To Save Your Marriage", "6LGT_ZP2U3c": "The New Birth", "X_wXNbqmzi8": "The University of Life", "If0-mZQ1RW8": "Excuse Me, Please", "tN9GibDDI2U": "John 3:16", "UGYBe2j-L4U": "Sex, Power, Riches, and Materialism", "ROCEHsiWD1A": "John 3:16", "nU5KyZObK3E": "House of Mercy", "37qGXJtYe4E": "Visibility Zero", "IKGWFztswHw": "The Power of the Cross", "ZeN1HzblJwY": "Who Do You Serve?", "sshgKinBSW4": "Visibility Zero", "cNCasjNfs4M": "Whose Fool Are You?", "MP2iRxXdA48": "What Does It Mean to Be Born Again?", "Efc_LhQq_uY": "Hope", "PwUf1JlHUtU": "Time", "h0XF_68jXxw": "What is Truth?", "tkfAP4lBYu0": "The Optimist", "7DBgxkFYWw4": "The Holy Spirit and You", "Gf5vNDrFvwA": "Time for Decision", "f-NSSL6NrWI": "Handwriting on the Wall", "lToazhEHrJ0": "Excuse Me, Please", "n0QZ56C5SOc": "Are You Offended By The Cross?", "gbudUvHCkes": "Is There A Hell?", "1ihaSK44zeA": "Choices", "4MOcuZ5yM90": "Peace in Our Time", "yx5dIUGpdjg": "Another Road, Another Chance", "qFvMTZoN0So": "The High Cost of Following Christ", "Fxfth_ceTiA": "Whose Fool Are You?", "CuCC_sk_wi0": "Another Road, Another Chance", "fszYeuN0FoU": "The Power of Forgiveness", "J1iJNrvHVcM": "Building Relationships", "ZMSd4S4KwgU": "Building Relationships", "7olCKgKy5B8": "The High Cost of Following Christ", "xMdUOdluisE": "The Power of the Cross", "JdwQY-6MBoE": "Life's Most Important Question", "5sOEbjx4VSo": "Life’s Most Important Question", "w0HvvC37Kfk": "Is There a Hell?", "ZFXxC6quQUs": "Living on Death Row", "4FfRxsOP-gE": "A Cure for Heart Trouble", "sbVTxvVZeX0": "The Power of Forgiveness", "9psFdB-aaCs": "Is The End Of The World Close?", "XIgvyXOTW0E": "House of Mercy", "jT7TRVAgU3E": "Building Relationships", "gKnsbsU6hc8": "Time to Come Home", "NyMbFd4ekgo": "Billy Graham: The Message of Christmas", "R5WlgeeieCs": "America, Is the Handwriting on the Wall?", "FYMJJoncTs4": "Why I Am an Optimist", "hAtWsWxzYto": "The Power of the Cross", "16NkSHAVUpg": "How to Get to Heaven", "_37BFWjQWpI": "The New Birth", "8Pa44ROH-hM": "Unchanging Love", "iZBm1euBorI": "Can You Run Away From God?", "n9n9tbPN6QE": "Obstacles to Heaven | Bill Graham Classic Sermon", "yBO9Ctl_ZO0": "The High Cost of Following Christ", "GQgXmmZY-Cs": "How to Get to Heaven", "XKrB0bcqDp8": "The New Birth", "DJo3CE6zyME": "Building Relationships", "FICCsAOltu4": "The Power of a Positive No", "95X15chwr68": "Life After Death", "SSQrieDJs2w": "Excuse Me, Please", "GEvQm60VXYs": "Whose Fool Are You?", "LhiXk3HMZkI": "How to Live Forever", "Yrfcrs464zM": "How to Get to Heaven", "Kt8GCbKTiUU": "Rebellion and Youth", "p_ZBzsSYhKs": "Visibility Zero", "3rHRZezzXz4": "Life After Death", "oyh2ztTMuk0": "The Hope of the World", "ee4LtDyp89c": "Time for Decision", "kSI6JcKLnmU": "The Holy Spirit and You"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ids = Object.keys(T), player = null, curId = null;
+let cont = (() => { try { return localStorage.getItem("sermon.cont") !== "0"; } catch(e) { return true; } })();
+function drawCont(){ $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; $("contBtn").classList.toggle("on", cont); }
+$("contBtn").onclick = () => { cont = !cont; try { localStorage.setItem("sermon.cont", cont ? "1" : "0"); } catch(e) {} drawCont(); };
+drawCont();
+const title = (id, i) => T[id] || ("영상 " + (i + 1));
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = ids.map((id, i) => [id, i]).filter(([id, i]) => !q || title(id, i).toLowerCase().includes(q))
+    .map(([id, i]) => `<li><a data-i="${i}" class="${id === curId ? "on" : ""}"><span class="no">${i + 1}</span><span>${esc(title(id, i))}</span></a></li>`).join("")
+    || `<li style="padding:8px;color:#8C96A4">찾는 곡이 없어요.</li>`;
+}
+function setNow(){
+  if (!player || !player.getVideoData) return;
+  const d = player.getVideoData(); const id = d && d.video_id; if (!id || id === curId) return;
+  curId = id; const i = ids.indexOf(id);
+  $("now").textContent = (i >= 0 ? (i + 1) + ". " : "") + title(id, i);
+  drawList(); const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+  try { localStorage.setItem("sermon.last", String(i)); } catch(e) {}
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-i]"); if (!a || !player) return;
+  player.playVideoAt(+a.dataset.i); window.scrollTo({top:0, behavior:"smooth"});
+});
+drawList();
+const start = (() => { try { return +(localStorage.getItem("sermon.last") || 0); } catch(e) { return 0; } })();
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    host: "https://www.youtube-nocookie.com",
+    playerVars: { listType: "playlist", list: LIST, index: start, rel: 0, playsinline: 1 },
+    events: {
+      onReady: () => { const pl = player.getPlaylist(); if (pl && pl.length) { ids = pl; drawList(); } setNow(); },
+      onError: () => { if (cont) setTimeout(() => player.nextVideo(), 1500); },
+      onStateChange: e => {
+        const pl = player.getPlaylist(); if (pl && pl.length && pl.length !== ids.length) { ids = pl; drawList(); }
+        setNow();
+        if (e.data === YT.PlayerState.ENDED) {
+          if (cont) { const i = player.getPlaylistIndex(); if (i >= ids.length - 1) player.playVideoAt(0); }
+        }
+      }
+    }
+  });
+};
+// 연속 재생을 끄면 한 편이 끝날 때 다음으로 넘어가지 않게 멈춤
+setInterval(() => {
+  if (cont || !player || !player.getCurrentTime) return;
+  const d = player.getDuration(), t = player.getCurrentTime();
+  if (d && t && d - t < 0.6 && player.getPlayerState() === 1) player.pauseVideo();
+}, 300);
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+</script>
+</body>
+</html>

@@ -26,7 +26,9 @@
       { "name": "VOA shadowing", "note": "문장마다 세 번 따라 말하기", "url": "/apps/voa/" },
       { "name": "Mid English shadowing", "note": "미드 대사 따라 말하기", "url": "/apps/drama-shadowing/" },
       { "name": "발음 (Pronunciation)", "note": "소리·강세·연음", "url": "/apps/pronunciation/" },
-      { "name": "명연설", "note": "역사를 바꾼 연설", "url": "/apps/speeches/" }
+      { "name": "명연설", "note": "역사를 바꾼 연설", "url": "/apps/speeches/" },
+      { "name": "Inspirational Speeches", "url": "/apps/motivational/", "note": "동기부여 연설 · 영어 자막" },
+      { "name": "Church Sermons", "url": "/apps/sermons/", "note": "빌리 그레이엄 영어 설교" }
     ]},
     { "id": "songs", "title": "Songs", "ko": "노래", "icon": "🎵", "color": "#7A3E6E", "items": [
       { "name": "Children songs", "note": "영어 동요 142곡 · 영상, 가사, 표현 해설", "url": "/apps/children-songs/" },
