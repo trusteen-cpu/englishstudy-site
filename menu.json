@@ -43,7 +43,8 @@
       { "name": "TOEIC", "url": "/apps/toeic/", "note": "파트별 요령 · 문제" },
       { "name": "TOEFL", "url": "/apps/toefl/", "note": "영역별 요령 · 문제",
         "more": [ { "name": "TOEFL Listening Practice", "url": "/apps/toefl-listening/" } ] },
-      { "name": "IELTS", "url": "/apps/ielts/", "note": "영역별 요령 · 문제" },
+      { "name": "IELTS", "url": "/apps/ielts/", "note": "영역별 요령 · 문제",
+        "more": [ { "name": "IELTS Listening Practice", "url": "/apps/ielts-listening/" } ] },
       { "name": "수능 · 공무원 영어", "url": "/apps/csat/", "note": "유형별 요령 · 문제" }
     ]},
     { "id": "news", "title": "News English", "ko": "뉴스 영어", "icon": "📰", "color": "#4A5A53", "items": [

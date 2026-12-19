@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>IELTS Listening Practice · 마스터 영어</title>
+<meta property="og:title" content="IELTS Listening Practice · 마스터 영어">
+<meta property="og:description" content="IELTS 리스닝 요령과 모의시험">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#14181F;color:#EEF1F5;font-family:"IBM Plex Sans KR",system-ui,sans-serif;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#1D232D;border-bottom:1px solid #2C3440;flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:#F2C14E;color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;white-space:nowrap}
+.top h1{font-size:18px;font-weight:700;flex:1;min-width:0}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:#9AA4B2}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid #3A4352;background:#1D232D;color:#C9D0DA;border-radius:10px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#16241F}
+.main{flex:1;display:grid;grid-template-columns:1fr 360px;min-height:0}
+.stage{padding:16px;overflow:auto}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:12px;font-size:17px;font-weight:700}
+.credit{margin-top:14px;font-size:12.5px;color:#8C96A4;line-height:1.6}
+.credit a{color:#F2C14E}
+.side{border-left:1px solid #2C3440;background:#181D25;overflow:auto;padding:10px}
+.side input{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1.5px solid #2C3440;background:#14181F;color:#EEF1F5;margin-bottom:8px}
+.side ol{list-style:none;padding:0}
+.side a{display:flex;gap:9px;padding:8px 9px;border-radius:9px;text-decoration:none;color:#C9D0DA;font-size:14px;line-height:1.35;cursor:pointer}
+.side a:hover{background:#222935}
+.side a.on{background:#2B3445;color:#fff;font-weight:600}
+.side .no{color:#7D8796;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.main{grid-template-columns:1fr;overflow:auto}.side{border-left:0;border-top:1px solid #2C3440;overflow:visible}.stage{overflow:visible}.top h1 small{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-exam">🏠 홈</a>
+  <h1>🎧 IELTS Listening Practice<small>IELTS 리스닝 요령과 모의시험</small></h1>
+  <button class="cont-btn" id="contBtn"></button>
+</header>
+<div class="main">
+  <section class="stage">
+    <div class="vid"><div id="yt"></div></div>
+    <p class="now" id="now"></p>
+    <p class="credit">영상: <b>E2 IELTS</b> 유튜브 채널의 재생목록을 공식 퍼가기로 연결했습니다. 채널에 새 영상이 추가되면 여기에도 함께 나옵니다.
+      <a href="https://www.youtube.com/playlist?list=PLdawRnR9ilZC-mB4ir6ek-qNCZ67JSC7X" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></p>
+  </section>
+  <nav class="side" aria-label="영상 목록">
+    <input id="q" type="search" placeholder="찾기 (예: Mock Test)">
+    <ol id="list"></ol>
+  </nav>
+</div>
+<script>
+const LIST = "PLdawRnR9ilZC-mB4ir6ek-qNCZ67JSC7X";
+const T = {"82YKeI784YU": "IELTS Listening: The Complete Band 8+ Method in 50 Minutes", "VUtUOTrJ2Kk": "Full IELTS Listening Test with Answers | 2024", "tU7VNrgCJdU": "15 Listening Tips & Tricks for IELTS Band 9", "20C-VFO0gcA": "Hardest IELTS Practice Test - IELTS Preparation Course with Answers", "6fk6W7Knld8": "IELTS Listening: Techniques and Practice Questions", "v3axTdVoYkY": "IELTS Listening Practice Test with Answers", "d6ou1eTJH3I": "IELTS Listening: How to Answer Matching Questions!", "hOAsUNNyPIs": "IELTS Listening: Don't Make These 4 Mistakes!", "06hh95rpMpw": "Listen out for THIS in the IELTS Listening Test! #ielts #ieltslistening", "iyeUvvvLExw": "IELTS: The EASY Way to Read and Listen for Answers", "NXJa7GFjY3U": "IELTS Full Mock Test", "jlKVRv9W1ns": "Simple IELTS Strategies for MASSIVE IELTS Results", "JRQ_1IXc4jI": "Idioms for IELTS Preparation | Online IELTS Test Tips", "3lL377hQh8Y": "8 Ways Podcasts Can Help Your IELTS Preparation", "GppDnA-xqDk": "IELTS Listening: Mini Mock Test 1 | MULTIPLE CHOICE and MATCHING!", "W1kuA2GuXks": "IELTS Listening Map Labelling with Alex", "_HomSxvEl24": "Band 9 Phrases and Vocabulary for IELTS Map Labelling", "3Gj2EGaLbrk": "IELTS Listening Form Completion with Alex", "as6l3Nw5eSs": "IELTS Listening Multiple Choice with Alex", "qzqLBdKR4oo": "Critical IELTS Test Skill that you NEED TO KNOW!", "vst2ztW3FaY": "Don't Make THIS Mistake in IELTS Listening! #ielts2024", "LM8LZb2j-U0": "Do you know these 30 IELTS Tips to ensure Band 9 Success?", "aQAcJbZ7Iyg": "IELTS Listening Note Completion in 2026 for Band 9 Success", "fG0M_KYM4B4": "IELTS Listening - FREE E2 IELTS Live Class!", "O3Z8Gep67bo": "IELTS Listening - FREE E2 IELTS Live Class!", "k40VzS6p83s": "Ready for IELTS? 2026 Listening Mock Test (Real Exam Practice)", "8WTRuDwnXJg": "IELTS Full Mock Test 2026", "5kOuxAXDT-A": "IELTS Listening Part 4: Stop Losing Easy Marks and Increase Your Score", "jV6sOFQX8dA": "Do you know how to Match Sentences like a Band 9 for IELTS Listening? IELTS Listening Guide 3/4", "X9LztgjC3EI": "IELTS Listening Part 2: The Mistakes Stopping You From Band 7+", "i1vqbto3C_E": "IELTS Listening: Get Band 8+ With These Part 1 Strategies", "bOQOxGjm8rY": "IELTS Test Day 2026: What It Actually Looks Like", "lO96C3eeqqI": "IELTS Listening: The Marks You’re Leaving on the Table", "wRKC5OHtfJ4": "How IELTS Listening Traps You Every Time 🤯", "LwGIsGaBsnk": "Did you know THIS about IELTS Academic vs General? 🤫 #IELTS #IELTSPrep"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ids = Object.keys(T), player = null, curId = null;
+let cont = (() => { try { return localStorage.getItem("ieltsL.cont") !== "0"; } catch(e) { return true; } })();
+function drawCont(){ $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; $("contBtn").classList.toggle("on", cont); }
+$("contBtn").onclick = () => { cont = !cont; try { localStorage.setItem("ieltsL.cont", cont ? "1" : "0"); } catch(e) {} drawCont(); };
+drawCont();
+const title = (id, i) => T[id] || ("영상 " + (i + 1));
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = ids.map((id, i) => [id, i]).filter(([id, i]) => !q || title(id, i).toLowerCase().includes(q))
+    .map(([id, i]) => `<li><a data-i="${i}" class="${id === curId ? "on" : ""}"><span class="no">${i + 1}</span><span>${esc(title(id, i))}</span></a></li>`).join("")
+    || `<li style="padding:8px;color:#8C96A4">찾는 주제가 없어요.</li>`;
+}
+function setNow(){
+  if (!player || !player.getVideoData) return;
+  const id = player.getVideoData().video_id; if (!id || id === curId) return;
+  curId = id; const i = ids.indexOf(id);
+  $("now").textContent = (i >= 0 ? (i + 1) + ". " : "") + title(id, i);
+  drawList(); const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+  try { localStorage.setItem("ieltsL.last", String(i)); } catch(e) {}
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-i]"); if (!a || !player) return;
+  player.playVideoAt(+a.dataset.i); window.scrollTo({top:0, behavior:"smooth"});
+});
+drawList();
+const start = (() => { try { return +(localStorage.getItem("ieltsL.last") || 0); } catch(e) { return 0; } })();
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    host: "https://www.youtube-nocookie.com",
+    playerVars: { listType: "playlist", list: LIST, index: start, rel: 0, playsinline: 1 },
+    events: {
+      onReady: () => { const pl = player.getPlaylist(); if (pl && pl.length) { ids = pl; drawList(); } setNow(); },
+      onStateChange: e => {
+        const pl = player.getPlaylist(); if (pl && pl.length && pl.length !== ids.length) { ids = pl; drawList(); }
+        setNow();
+        if (e.data === YT.PlayerState.ENDED) {
+          if (cont) { const i = player.getPlaylistIndex(); if (i >= ids.length - 1) player.playVideoAt(0); }
+        }
+      }
+    }
+  });
+};
+// 연속 재생을 끄면 한 편이 끝날 때 다음으로 넘어가지 않게 멈춤
+setInterval(() => {
+  if (cont || !player || !player.getCurrentTime) return;
+  const d = player.getDuration(), t = player.getCurrentTime();
+  if (d && t && d - t < 0.6 && player.getPlayerState() === 1) player.pauseVideo();
+}, 300);
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+</script>
+</body>
+</html>
