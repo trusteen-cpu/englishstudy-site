@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Learn English with Stories · 마스터 영어</title>
+<meta property="og:title" content="Learn English with Stories · 마스터 영어">
+<meta property="og:description" content="Luke's English Podcast · 이야기로 듣는 영어">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#14181F;color:#EEF1F5;font-family:"IBM Plex Sans KR",system-ui,sans-serif;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#1D232D;border-bottom:1px solid #2C3440;flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:#F2C14E;color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;white-space:nowrap}
+.top h1{font-size:18px;font-weight:700;flex:1;min-width:0}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:#9AA4B2}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid #3A4352;background:#1D232D;color:#C9D0DA;border-radius:10px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#16241F}
+.main{flex:1;display:grid;grid-template-columns:1fr 360px;min-height:0}
+.stage{padding:16px;overflow:auto}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:12px;font-size:17px;font-weight:700}
+.credit{margin-top:14px;font-size:12.5px;color:#8C96A4;line-height:1.6}
+.credit a{color:#F2C14E}
+.side{border-left:1px solid #2C3440;background:#181D25;overflow:auto;padding:10px}
+.side input{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1.5px solid #2C3440;background:#14181F;color:#EEF1F5;margin-bottom:8px}
+.side ol{list-style:none;padding:0}
+.side a{display:flex;gap:9px;padding:8px 9px;border-radius:9px;text-decoration:none;color:#C9D0DA;font-size:14px;line-height:1.35;cursor:pointer}
+.side a:hover{background:#222935}
+.side a.on{background:#2B3445;color:#fff;font-weight:600}
+.side .no{color:#7D8796;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.main{grid-template-columns:1fr;overflow:auto}.side{border-left:0;border-top:1px solid #2C3440;overflow:visible}.stage{overflow:visible}.top h1 small{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-listening">🏠 홈</a>
+  <h1>📖 Learn English with Stories<small>Luke's English Podcast · 이야기로 듣는 영어</small></h1>
+  <button class="cont-btn" id="contBtn"></button>
+</header>
+<div class="main">
+  <section class="stage">
+    <div class="vid"><div id="yt"></div></div>
+    <p class="now" id="now"></p>
+    <p class="credit">영상: <b>Luke's English Podcast</b> 유튜브 채널의 재생목록을 공식 퍼가기로 연결했습니다. 채널에 새 영상이 추가되면 여기에도 함께 나옵니다.
+      <a href="https://www.youtube.com/playlist?list=PLAy2UiT23ET1dluRcto9nceKyWsSL5mzO" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></p>
+  </section>
+  <nav class="side" aria-label="영상 목록">
+    <input id="q" type="search" placeholder="찾기 (예: Sherlock)">
+    <ol id="list"></ol>
+  </nav>
+</div>
+<script>
+const LIST = "PLAy2UiT23ET1dluRcto9nceKyWsSL5mzO";
+const T = {"PknOS6lbWFw": "Parson's Pleasure by Roald Dahl", "7hOUU07WzcE": "The Mountain", "d-mL1MnkCD0": "DOPPELGANGER", "48ypNTal_NI": "The Birthday Party", "0ldH-RL9ZCU": "Sherlock Holmes: The Adventure of The Speckled Band", "Fxm1vTW5jdg": "The Umbrella Man by Roald Dahl", "VXI4l9Tivq0": "The Invitation", "mLKqMEynYzo": "The Escaped Man Vocabulary & Grammar", "kKiLddHMmFI": "Sherlock Holmes: The Red-headed League", "7Pk2wN8APes": "P35 StoryTime: Learn English with Stories (free LEP Premium Sample) THE BEAR STORY", "u3pUtHNX7YQ": "Aepyornis Island by HG Wells", "LZArpRwziE8": "The Door in the Wall", "8gkut_C0R2Q": "The War of the Worlds by H.G. Wells [Part 1] Learn English with Stories", "E-UecLcbtH4": "The Snowman", "O_dleMcXMqk": "The Simulation", "Hza_paZrYw0": "Mystery Story / Narrative Tenses", "Qv6VwQbBJJk": "The Tell-Tale Heart by Edgar Allan Poe", "u5rIOmG3dqc": "The Abduction", "Vh0JdIjbbhE": "The Lumber-Room", "v62Vlkx4qtU": "The True Story of a LEPster’s Waking Nightmare (and how LEP came to the rescue) Email Story", "noCJuWNIz9k": "Charles Dickens' Christmas Ghost Story", "2esah_21xnM": "Dysfluent", "9dCuLQSuEF8": "The Man Who Could Work Miracles", "fBe1GnDgv8U": "Text Adventure Story: Lemon Simulator", "-vYicUiCTnw": "Sherlock Holmes: The Adventure of the Blue Carbuncle", "klZPB3Nnq1M": "Camp Stabbiwaka by Peter Carlson", "ICM6AI1kPAA": "The Unopened Safe by Peter Carlson", "49wmajcf6-k": "Sherlock Holmes: The Adventure of SILVER BLAZE", "JOZcSHqg5jY": "The Missing Masaccio by Peter Carlson", "1VZ7ub7HQ5s": "Sir Gawain and The Green Knight (by Simon Armitage) Poetry Reading", "9mZ21UAPG9c": "Sherlock Holmes: The Adventure of the Engineer’s Thumb", "HeyMw-8bWyk": "Murder Mystery Story [Part 1] Victorian Detective 3 by Peter Carlson", "3Mo1_nEu-4o": "The Kit-Bag", "0eznZT94GOw": "Sick in Japan: How I ended up in a Japanese hospital (From LEP#118)", "h_OYxX9-pqs": "The Wraith by Peter Carlson", "Y0QyrM0O09c": "The War of the Worlds by H.G. Wells [Part 2] Learn English with Stories", "_hizHFriOX4": "The War of the Worlds by H.G. Wells [Part 3] Learn English with Stories", "MoeETMXV9I4": "FIND 85 VERB + PREPOSITION Collocations / Improvised Story for Learners of English", "tE0Y0juGjQw": "The Phrasal Verb Chronicles 1 / Spot 50 Phrasal Verbs / Improvised Story for Learners of English", "YCPwEDlzmOo": "[1/2] Let's Play Another Text Adventure Game - \"Zombolocaust\" by Peter Carlson", "EJ7dMhcmOOc": "The Talking Dog Story / Improvised Storytelling From LEP#153 / Text Video", "6N_uxe4hZGM": "The Lapworth Walk [From LEP#140 Ghost Stories]", "ZTwCyrhSLFw": "Murder Mystery Story [Part 2] Victorian Detective 3 by Peter Carlson", "pSr0w5dVxO4": "Another Murder Mystery Detective Story (Part 1)", "NFhTyMXDxF8": "Murder Mystery Story [Part 3] Victorian Detective 3 by Peter Carlson", "6SsQYURFdvo": "[2/2] Let's Play Another Text Adventure Game - \"Zombolocaust\" by Peter Carlson", "V14SG5h2DSs": "The Curse of the Lambton Worm / Learn English with Stories [From LEP#173]", "a14FyFdCk8c": "Mystery Story / Narrative Tenses [Originally published in September 2009]", "NdmzLwjkjQM": "The Mystery of the Bouncing Ball [From LEP#140 Ghost Stories]", "BESsMJsxic4": "The Mystery Story Continues... [Originally Published in September 2009]", "HaxqSObG7lc": "The Prawn Story / Improvised Storytelling for Learners of English [From LEP#166]", "Fo9BqeRyoDI": "The Pink Gorilla Story - Learn English with Storytelling", "peMSlWNQiPM": "Another Murder Mystery Detective Story (Part 3)", "iqIWHuhbe9Y": "Another Murder Mystery Detective Story (Part 2)", "SZGLyOuxFbU": "Did Amber really do this? The Lying Game with Amber & Paul [LEP436]", "8_Lnr-l9M_Y": "Did Luke meet Dave Grohl at a Japanese temple? The Lying Game with Amber & Paul [LEP308]", "TbzAapLncd0": "The Bad Room", "NeaeHcwl1rQ": "Sherlock Holmes & The Adventure of the Man with the Twisted Lip"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ids = Object.keys(T), player = null, curId = null;
+let cont = (() => { try { return localStorage.getItem("lepstories.cont") !== "0"; } catch(e) { return true; } })();
+function drawCont(){ $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; $("contBtn").classList.toggle("on", cont); }
+$("contBtn").onclick = () => { cont = !cont; try { localStorage.setItem("lepstories.cont", cont ? "1" : "0"); } catch(e) {} drawCont(); };
+drawCont();
+const title = (id, i) => T[id] || ("영상 " + (i + 1));
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = ids.map((id, i) => [id, i]).filter(([id, i]) => !q || title(id, i).toLowerCase().includes(q))
+    .map(([id, i]) => `<li><a data-i="${i}" class="${id === curId ? "on" : ""}"><span class="no">${i + 1}</span><span>${esc(title(id, i))}</span></a></li>`).join("")
+    || `<li style="padding:8px;color:#8C96A4">찾는 곡이 없어요.</li>`;
+}
+function setNow(){
+  if (!player || !player.getVideoData) return;
+  const id = player.getVideoData().video_id; if (!id || id === curId) return;
+  curId = id; const i = ids.indexOf(id);
+  $("now").textContent = (i >= 0 ? (i + 1) + ". " : "") + title(id, i);
+  drawList(); const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+  try { localStorage.setItem("lepstories.last", String(i)); } catch(e) {}
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-i]"); if (!a || !player) return;
+  player.playVideoAt(+a.dataset.i); window.scrollTo({top:0, behavior:"smooth"});
+});
+drawList();
+const start = (() => { try { return +(localStorage.getItem("lepstories.last") || 0); } catch(e) { return 0; } })();
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    host: "https://www.youtube-nocookie.com",
+    playerVars: { listType: "playlist", list: LIST, index: start, rel: 0, playsinline: 1 },
+    events: {
+      onReady: () => { const pl = player.getPlaylist(); if (pl && pl.length) { ids = pl; drawList(); } setNow(); },
+      onError: () => { if (cont) setTimeout(() => player.nextVideo(), 1500); },
+      onStateChange: e => {
+        const pl = player.getPlaylist(); if (pl && pl.length && pl.length !== ids.length) { ids = pl; drawList(); }
+        setNow();
+        if (e.data === YT.PlayerState.ENDED) {
+          if (cont) { const i = player.getPlaylistIndex(); if (i >= ids.length - 1) player.playVideoAt(0); }
+        }
+      }
+    }
+  });
+};
+// 연속 재생을 끄면 한 편이 끝날 때 다음으로 넘어가지 않게 멈춤
+setInterval(() => {
+  if (cont || !player || !player.getCurrentTime) return;
+  const d = player.getDuration(), t = player.getCurrentTime();
+  if (d && t && d - t < 0.6 && player.getPlayerState() === 1) player.pauseVideo();
+}, 300);
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+</script>
+</body>
+</html>

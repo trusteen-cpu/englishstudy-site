@@ -21,7 +21,8 @@
       { "name": "News", "url": "/apps/news-video/", "note": "영어 뉴스 영상 · 해설" },
       { "name": "TED", "url": "/apps/ted/", "note": "주제별 TED 강연" },
       { "name": "Podcast", "url": "/apps/podcast/", "note": "짧은 학습 팟캐스트" },
-      { "name": "VOA Learning English", "note": "뉴스 영상 231편 · 6개 분야", "url": "/apps/voa-video/" }
+      { "name": "VOA Learning English", "note": "뉴스 영상 231편 · 6개 분야", "url": "/apps/voa-video/" },
+      { "name": "Learn English with Stories", "url": "/apps/lep-stories/", "note": "Luke's English Podcast 이야기 58편" }
     ]},
     { "id": "speaking", "title": "Speaking", "ko": "말하기", "icon": "🗣️", "color": "#C9822B", "items": [
       { "name": "VOA shadowing", "note": "문장마다 세 번 따라 말하기", "url": "/apps/voa/" },
