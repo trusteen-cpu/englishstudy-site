@@ -99,6 +99,7 @@ a{color:inherit}
     <option value="1" selected>보통 1×</option><option value="1.15">조금 빠르게 1.15×</option>
   </select>
   <label title="한 문장 읽고 잠시 멈춤 — 따라 말하기"><input type="checkbox" id="echo"> 따라 말하기</label>
+  <label title="한 편이 끝나면 다음 동화를 이어서 읽어 줌"><input type="checkbox" id="cont"> 🔁 다음 동화로</label>
   <select id="fs" title="글자 크기"><option value="17">가</option><option value="20" selected>가+</option><option value="24">가++</option></select>
   <span class="pos" id="pos"></span>
 </div>
@@ -184,6 +185,11 @@ audio.addEventListener("ended", () => {
   if (idx + 1 >= sents.length) {
     playing = false; DONE.add(cur.id);
     try { localStorage.setItem("stories.done", JSON.stringify([...DONE])); } catch(e) {}
+    if ($("cont").checked && S.length > 1) {
+      const nx = S[(S.indexOf(cur) + 1) % S.length];
+      drawList(); open(nx.id, true); $("pos").textContent = "다음 동화로…";
+      timer = setTimeout(() => { idx = 0; play(); }, 1800); return;
+    }
     idx = 0; mark(); drawList(); $("play").textContent = "🎉 다 읽었어요 · 다시"; return;
   }
   idx++;
@@ -194,6 +200,8 @@ audio.addEventListener("error", () => { if (playing) { playing = false; mark(); 
 $("play").onclick = () => playing ? stop() : play();
 $("prev").onclick = () => { idx = Math.max(0, idx - 1); playing ? play() : mark(); };
 $("next").onclick = () => { idx = Math.min(sents.length - 1, idx + 1); playing ? play() : mark(); };
+$("cont").checked = (() => { try { return localStorage.getItem("stories.cont") !== "0"; } catch(e) { return true; } })();
+$("cont").onchange = () => { try { localStorage.setItem("stories.cont", $("cont").checked ? "1" : "0"); } catch(e) {} };
 $("rate").onchange = () => { audio.playbackRate = +$("rate").value; };
 $("fs").onchange = () => document.documentElement.style.setProperty("--fs", $("fs").value + "px");
 addEventListener("keydown", e => {
