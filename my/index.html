@@ -16,6 +16,7 @@ header .sp{flex:1}
 .mode button{font:inherit;font-weight:700;border:2px solid var(--line);background:var(--card);color:var(--soft);border-radius:999px;padding:7px 14px;cursor:pointer}
 .mode button.on[data-m=A]{background:var(--acc);border-color:var(--acc);color:#14202B}
 .mode button.on[data-m=B]{background:var(--b);border-color:var(--b);color:#14202B}
+.ctl #shuf.on{background:#7FC8A9;color:#14202B;font-weight:700}
 .ctl #snd.warn{background:#E0563B;color:#fff;font-weight:700}
 .ctl button{font:inherit;border:0;background:var(--card);color:var(--ink);border-radius:8px;padding:7px 10px;cursor:pointer}
 .wrap{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 56px)}
@@ -67,7 +68,7 @@ main{padding:16px;min-width:0}
     <button data-m="A" title="고른 재생목록 안에서 끝없이 이어서 봅니다">A · 이 목록 반복</button>
     <button data-m="B" title="재생목록마다 가장 최신 영상 하나씩 돌아가며 봅니다">B · 최신 영상 돌기</button>
   </div>
-  <div class="ctl"><button id="prev" title="이전">⏮</button> <button id="next" title="다음">⏭</button> <button id="snd" title="소리 켜기">🔊 소리 켜기</button></div>
+  <div class="ctl"><button id="prev" title="이전">⏮</button> <button id="next" title="다음">⏭</button> <button id="snd" title="소리 켜기">🔊 소리 켜기</button> <button id="shuf" title="섞어 듣기: 켜면 순서대로가 아니라 아직 안 들은 영상을 골고루 골라 틉니다">🔀 섞기</button></div>
   <div class="sp"></div>
 </header>
 <div class="wrap">
@@ -128,6 +129,9 @@ let mode = store.get("mode", "B");
 let cur = store.get("cur", { pl: PLAYLISTS[0][1], idx: 0 });   // 지금 재생 중인 것
 let view = cur.pl;        // 오른쪽에 보이는 목록
 let player, ready = false, pendingId = null;
+let shuffle = store.get("shuffle", true);
+let heard = store.get("heard", []);        // 섞기에서 최근에 튼 영상 id (되풀이 줄이기)
+let back = [];                             // 섞기에서 ⏮ 로 돌아갈 자리
 
 async function loadPl(id, fresh) {
   if (id === POP) return null;
@@ -197,8 +201,10 @@ async function play(pl, idx) {
     const v = d.items[idx]; vid = v.id; k = PLAYLISTS.find(p => p[1] === pl)[0] + " · " + d.title; t = v.t;
     showLyrics(null);
   }
+  if (shuffle && (cur.pl !== pl || cur.idx !== idx)) { back.push(cur); if (back.length > 50) back.shift(); }
   cur = { pl, idx }; store.set("cur", cur);
-  $("npk").textContent = (mode === "A" ? "A · 이 목록 반복 — " : "B · 최신 영상 돌기 — ") + k;
+  if (!heard.includes(vid)) { heard.push(vid); if (heard.length > 1500) heard = heard.slice(-1500); store.set("heard", heard); }
+  $("npk").textContent = (mode === "A" ? "A · 이 목록 반복" : "B · 최신 영상 돌기") + (shuffle ? " 🔀" : "") + " — " + k;
   $("npv").textContent = t; document.title = t + " · Listening and Speaking Practice";
   if (view !== pl) showList(pl); else { drawSide(); document.querySelectorAll("#list .v").forEach(e => e.classList.toggle("on", +e.dataset.i === idx)); }
   if (ready) player.loadVideoById(vid); else pendingId = vid;
@@ -220,11 +226,36 @@ async function nextLatest(step = 1) {
     if (d && d.latest) return play(ids[i], d.items.findIndex(x => x.id === d.latest));
   }
 }
+// 섞기: 아직 안 들은 것 가운데서 무작위로 (다 들었으면 그 목록은 처음부터 다시 섞음)
+function pickIdx(ids, avoid) {
+  let pool = ids.map((id, i) => [id, i]).filter(([id, i]) => !heard.includes(id) && i !== avoid);
+  if (!pool.length) { const set = new Set(ids); heard = heard.filter(h => !set.has(h)); store.set("heard", heard); pool = ids.map((id, i) => [id, i]).filter(([, i]) => i !== avoid); }
+  if (!pool.length) return 0;
+  return pool[Math.floor(Math.random() * pool.length)][1];
+}
+async function shufflePlay(pl, avoid = -1) {
+  if (pl === POP) { await loadPop(); return play(POP, pickIdx(songs.map(s => s.vid), avoid)); }
+  const d = await loadPl(pl); if (!d || !d.items.length) return null;
+  return play(pl, pickIdx(d.items.map(v => v.id), avoid));
+}
+async function shuffleAny() {        // B 모드 섞기: 아무 재생목록에서 아무 영상이나
+  const ids = PLAYLISTS.map(p => p[1]).filter(id => id !== cur.pl);
+  for (let n = 0; n < 5; n++) {
+    const id = ids[Math.floor(Math.random() * ids.length)];
+    const d = await loadPl(id);
+    if (d && d.items.length) return shufflePlay(id);
+  }
+}
 function next(step = 1) {
+  if (shuffle) {
+    if (step < 0) { const b = back.pop(); if (b) { const keep = shuffle; shuffle = false; return play(b.pl, b.idx).finally(() => shuffle = keep); } return; }
+    if (mode === "B" && cur.pl !== POP) return shuffleAny();
+    return shufflePlay(cur.pl, cur.idx);
+  }
   if (mode === "B" && cur.pl !== POP) return nextLatest(step);
   return play(cur.pl, cur.idx + step);
 }
-function skip(pl) { return mode === "B" ? nextLatest(1) : play(pl, cur.idx + 1); }
+function skip(pl) { return shuffle ? (mode === "B" ? shuffleAny() : null) : mode === "B" ? nextLatest(1) : play(pl, cur.idx + 1); }
 $("next").onclick = () => next(1);
 // 소리: 브라우저가 음소거로 자동 재생하면 풀어 주고, 안 풀리면 단추를 빨갛게 보여 준다
 function soundOn() {
@@ -235,6 +266,9 @@ function soundOn() {
 $("snd").onclick = () => { soundOn(); try { if (player.getPlayerState() !== 1) player.playVideo(); } catch (e) {} };
 document.addEventListener("click", () => { if (ready && player.isMuted && player.isMuted()) soundOn(); }, true);
 $("prev").onclick = () => next(-1);
+function drawShuf() { $("shuf").classList.toggle("on", shuffle); $("shuf").textContent = shuffle ? "🔀 섞기 켬" : "🔀 섞기 끔"; }
+$("shuf").onclick = () => { shuffle = !shuffle; store.set("shuffle", shuffle); back = []; drawShuf(); };
+drawShuf();
 
 function setMode(m) {
   mode = m; store.set("mode", m);
@@ -242,6 +276,10 @@ function setMode(m) {
 }
 document.querySelectorAll(".mode button").forEach(b => b.onclick = async () => {
   setMode(b.dataset.m);
+  if (shuffle) {                      // 섞기: 처음 영상이 아니라 아직 안 들은 영상부터
+    if (b.dataset.m === "B") return shuffleAny();
+    return shufflePlay(view);
+  }
   if (b.dataset.m === "B") {          // 지금 고른 재생목록의 최신 영상부터
     const pl = view === POP ? PLAYLISTS[0][1] : view, d = await loadPl(pl);
     if (d) play(pl, d.items.findIndex(x => x.id === d.latest));
