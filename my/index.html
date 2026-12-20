@@ -307,6 +307,13 @@ const tag = document.createElement("script"); tag.src = "https://www.youtube.com
 // 처음 화면: 지난번 보던 곳에서 이어서(재생은 누를 때)
 setMode(mode); drawSide();
 (async () => {
+  if (shuffle) {                      // 섞기 켬: 첫 영상부터 무작위(A는 같은 목록 안, B는 아무 재생목록)
+    let pl = cur.pl;
+    if (mode === "B" && pl !== POP) { const ids = PLAYLISTS.map(p => p[1]); pl = ids[Math.floor(Math.random() * ids.length)]; }
+    if (pl === POP) { await loadPop(); cur = { pl, idx: pickIdx(songs.map(s => s.vid), -1) }; }
+    else { const d = await loadPl(pl); if (d && d.items.length) cur = { pl, idx: pickIdx(d.items.map(v => v.id), -1) }; }
+    store.set("cur", cur);
+  }
   view = cur.pl; await showList(cur.pl);
   if (cur.pl === POP) { const s = songs[cur.idx] || songs[0]; pendingId = s.vid; showLyrics(s.no); $("npv").textContent = s.title + " — " + s.artist; }
   else { const d = data[cur.pl]; if (d && d.items[cur.idx]) { pendingId = d.items[cur.idx].id; $("npv").textContent = d.items[cur.idx].t; } }
