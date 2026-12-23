@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>영어 소리튜닝 100일 · 마스터 영어</title>
+<meta property="og:title" content="영어 소리튜닝 100일 · 마스터 영어">
+<meta property="og:description" content="주아쌤 소리튠영어 · 소리로 영어 정복 100일 프로젝트">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#14181F;color:#EEF1F5;font-family:"IBM Plex Sans KR",system-ui,sans-serif;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;gap:12px;padding:10px 16px;background:#1D232D;border-bottom:1px solid #2C3440;flex:none}
+.home{display:inline-flex;align-items:center;gap:6px;background:#F2C14E;color:#16241F;font-weight:800;font-size:15px;text-decoration:none;padding:9px 14px;border-radius:11px;white-space:nowrap}
+.top h1{font-size:18px;font-weight:700;flex:1;min-width:0}
+.top h1 small{display:block;font-size:12px;font-weight:500;color:#9AA4B2}
+.cont-btn{font:inherit;font-size:13.5px;font-weight:700;border:1.5px solid #3A4352;background:#1D232D;color:#C9D0DA;border-radius:10px;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.cont-btn.on{background:#F2C14E;border-color:#F2C14E;color:#16241F}
+.main{flex:1;display:grid;grid-template-columns:1fr 360px;min-height:0}
+.stage{padding:16px;overflow:auto}
+.vid{position:relative;aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+.vid>div,.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.now{margin-top:12px;font-size:17px;font-weight:700}
+.credit{margin-top:14px;font-size:12.5px;color:#8C96A4;line-height:1.6}
+.credit a{color:#F2C14E}
+.side{border-left:1px solid #2C3440;background:#181D25;overflow:auto;padding:10px}
+.side input{width:100%;font:inherit;font-size:14px;padding:9px 11px;border-radius:9px;border:1.5px solid #2C3440;background:#14181F;color:#EEF1F5;margin-bottom:8px}
+.side ol{list-style:none;padding:0}
+.side a{display:flex;gap:9px;padding:8px 9px;border-radius:9px;text-decoration:none;color:#C9D0DA;font-size:14px;line-height:1.35;cursor:pointer}
+.side a:hover{background:#222935}
+.side a.on{background:#2B3445;color:#fff;font-weight:600}
+.side .no{color:#7D8796;min-width:26px;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:860px){.main{grid-template-columns:1fr;overflow:auto}.side{border-left:0;border-top:1px solid #2C3440;overflow:visible}.stage{overflow:visible}.top h1 small{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="home" href="/#m-listening">🏠 홈</a>
+  <h1>🔊 영어 소리튜닝 100일<small>주아쌤 소리튠영어 · 소리로 영어 정복 100일 프로젝트</small></h1>
+  <button class="cont-btn" id="contBtn"></button>
+</header>
+<div class="main">
+  <section class="stage">
+    <div class="vid"><div id="yt"></div></div>
+    <p class="now" id="now"></p>
+    <p class="credit">영상: <b>주아쌤_소리튠영어</b> 유튜브 채널의 재생목록 「소리로 영어 정복 · 영어 소리튜닝 100일 프로젝트」를 공식 퍼가기로 연결했습니다. 재생목록에 새 영상이 추가되면 여기에도 함께 나옵니다.
+      <a href="https://www.youtube.com/playlist?list=PLJv1Fpdyo3rb1igDgMGZnSJUprVb9MtmU" target="_blank" rel="noopener">유튜브에서 보기 ↗</a></p>
+  </section>
+  <nav class="side" aria-label="영상 목록">
+    <input id="q" type="search" placeholder="찾기 (예: Day 25)">
+    <ol id="list"></ol>
+  </nav>
+</div>
+<script>
+const LIST = "PLJv1Fpdyo3rb1igDgMGZnSJUprVb9MtmU";
+const T = {"Ck3mvOabkF4": "영어 소리튜닝 100일 프로젝트 강의 사용설명서!!", "wfCHqaFrOh8": "100일 소리튜닝 프로젝트 200% 사용법!!!!", "CzpI0bgBXU0": "영어 소리튜닝 프로젝트 Day 1 (New Version)", "wHf-qqQ978c": "영어 소리튜닝 프로젝트 Day 2 (New Version)", "RnyDwUBv2yM": "영어 소리튜닝 프로젝트 Day 3 (New Version)", "Vg5LrntMB5w": "영어 소리튜닝 프로젝트 Day 4 (New Version)", "ZTSQ8nwveJ8": "영어 소리튜닝 프로젝트 Day 5 (New Version)", "hZ9KwVXV7iw": "영어 소리튜닝 프로젝트 Day 6 (New Version)", "fLnc8rNfNyc": "영어 소리튜닝 프로젝트 Day 7 (New Version)", "QyFiyx0eVcA": "영어 소리튜닝 프로젝트 Day 8 (New Version)", "mwMVioImAGQ": "영어 소리튜닝 프로젝트 Day 9 (New Version)", "BW7nD6aewaQ": "영어 소리튜닝 프로젝트 Day 10 (New Version)", "o7HASa9DkL8": "영어 소리튜닝 프로젝트 Day 1 ~ 10 반복 훈련 영상(10회 재생)", "goOgckzawQI": "영어 소리튜닝 프로젝트 Day 11 (New Version)", "_sfyl7aXNoA": "영어 소리튜닝 프로젝트 Day 12 (New Version)", "3vCZCTicoHE": "영어 소리튜닝 프로젝트 Day 13 (New Version)", "9HnKG_Fu-eY": "영어 소리튜닝 프로젝트 Day 14 (New Version)", "oY8YhlHRkpM": "영어 소리튜닝 프로젝트 Day 15 (New Version)", "S9FVbFwc8u4": "영어 소리튜닝 프로젝트 Day 16 (New Version)", "Ld3VYICn5ZI": "영어 소리튜닝 프로젝트 Day 17 (New Version)", "lQfRtiCnsh8": "영어 소리튜닝 프로젝트 Day 18 (New Version)", "mhV7RgzDr8Q": "영어 소리튜닝 프로젝트 Day 19 (New Version)", "F8Yv4GyUgmA": "영어 소리튜닝 프로젝트 Day 20 (New Version)", "yyblTVekrMc": "영어 소리튜닝 프로젝트 Day 11 ~ 20 반복 훈련 영상(10회 재생)", "ECRYoRwK084": "영어 소리튜닝 프로젝트 Day 21 (New Version)", "9yuR9ns1_Hw": "영어 소리튜닝 프로젝트 Day 22 (New Version)", "5v9V_ejsBG4": "영어 소리튜닝 프로젝트 Day 23 (New Version)", "y54V38buZ7w": "영어 소리튜닝 프로젝트 Day 24 (New Version)", "Y1vqs-gRJg4": "영어 소리튜닝 프로젝트 Day 25 (New Version)", "tIpL4iF1Yhs": "영어 소리튜닝 프로젝트 Day 26 (New Version)", "cAWJrSoQf04": "영어 소리튜닝 프로젝트 Day 27 (New Version)", "NwQbwmotCX0": "영어 소리튜닝 프로젝트 Day 28 (New Version)", "jZnBnkqynyk": "영어 소리튜닝 프로젝트 Day 29 (New Version)", "7gaSYFYZD4M": "영어 소리튜닝 프로젝트 Day 30 (New Version)", "B64hWXEFXvc": "영어 소리튜닝 프로젝트 Day 31 (New Version)", "K525LWRoiLc": "영어 소리튜닝 프로젝트 Day 32 (New Version)", "dQ6dxagRqrg": "영어 소리튜닝 프로젝트 Day 33 (New Version)", "dPiEcLK25mY": "영어 소리튜닝 프로젝트 Day 34 (New Version)", "DndzZXBFc-I": "영어 소리튜닝 프로젝트 Day 35 (New Version)", "RwGUEVeWzlM": "영어 소리튜닝 프로젝트 Day 36 (New Version)", "UWFqXpfGlvM": "영어 소리튜닝 프로젝트 Day 37 (New Version)", "M0e2dIvIS9M": "영어 소리튜닝 프로젝트 Day 38 (New Version)", "eTuNgD_VW3M": "영어 소리튜닝 프로젝트 Day 39 (New Version)", "F8KrldTDDbs": "영어 소리튜닝 프로젝트 Day 40 (New Version)", "ZcFThZ_PVKg": "영어 소리튜닝 프로젝트 Day 41 (New Version)", "oFTNbWJoMWs": "영어 소리튜닝 프로젝트 Day 42 (New Version)", "qda6nB4hCr8": "영어 소리튜닝 프로젝트 Day 43 (New Version)", "0TOzLdJlAZ0": "영어 소리튜닝 프로젝트 Day 44 (New Version)", "BcIObFBPj7E": "영어 소리튜닝 프로젝트 Day 45 (New Version)", "RwoBFtrJ0Ag": "영어 소리튜닝 프로젝트 Day 46 (New Version)", "D6RfKmNFss0": "영어 소리튜닝 프로젝트 Day 47 (New Version)", "uq0AVJ5FXfA": "영어 소리튜닝 프로젝트 Day 48 (New Version)", "kvi4_uAJm5o": "영어 소리튜닝 프로젝트 Day 49 (New Version)", "MqeeZwHqYoQ": "영어 소리튜닝 프로젝트 Day 50 (New Version)", "skyPFbkn_bs": "영어 소리튜닝 프로젝트 Day 51 (New Version)", "VD0IV4z7opQ": "영어 소리튜닝 프로젝트 Day 52 (New Version)", "rI7FxknJBXA": "영어 소리튜닝 프로젝트 Day 53 (New Version)", "pB0OQCiYtDA": "영어 소리튜닝 프로젝트 Day 54 (New Version)", "yP_muj7Vv4c": "영어 소리튜닝 프로젝트 Day 55 (New Version)", "QpfpwMX6Bc0": "영어 소리튜닝 프로젝트 Day 56 (New Version)", "MWyQW_lz9Zc": "영어 소리튜닝 프로젝트 Day57 (New Version)", "1UUrhDF3Ldw": "영어 소리튜닝 프로젝트 Day 58 (New Version)", "U-iTqdBILc8": "영어 소리튜닝 프로젝트 Day 59 (New Version)", "LjNHc0Asa10": "영어 소리튜닝 프로젝트 Day 60 (New Version)", "CTRuVsA3BDI": "영어 소리튜닝 프로젝트 Day 61 (New Version)", "hwY-cPrIvs8": "영어 소리튜닝 프로젝트 Day 62", "koTNDtgHLjc": "영어 소리튜닝 프로젝트 Day 63", "W5b2H5WPF2A": "영어 소리튜닝 프로젝트 Day 64", "cafcEmDmDL0": "영어 소리튜닝 프로젝트 Day 65", "IJAXrz8j-AE": "영어 소리튜닝 프로젝트 Day 66", "tqVITvKZ1Ck": "영어 소리튜닝 프로젝트 Day 67", "0qsIZbms4MY": "영어 소리튜닝 프로젝트 Day 68", "ZKqtIAVT4rM": "영어 소리튜닝 프로젝트 Day 69", "Bj5wCviNxCk": "영어 소리튜닝 프로젝트 Day 70", "DrTaEFhtjrs": "영어 소리튜닝 프로젝트 Day 71", "pJNFCJAtd6U": "영어 소리튜닝 프로젝트 Day 72", "O3UX4h04S6w": "영어 소리튜닝 프로젝트 Day 73", "61L7LiVmnbo": "영어 소리튜닝 프로젝트 Day 74", "Go_h3EJ-i3w": "영어 소리튜닝 프로젝트 Day 75", "mN0eefxRD9A": "영어 소리튜닝 프로젝트 Day 76", "GQrml3ABAgw": "영어 소리튜닝 프로젝트 Day 77", "uW0NLas4sm0": "영어 소리튜닝 프로젝트 Day 78", "dpn3G4rRw-Y": "영어 소리튜닝 프로젝트 Day 79", "uLPoEY1Dt4E": "영어 소리튜닝 프로젝트 Day 80", "fG9ou0Elzko": "영어 소리튜닝 프로젝트 Day 81", "boODBdF57SE": "영어 소리튜닝 프로젝트 Day 82", "lYoW1h4_a5k": "영어 소리튜닝 프로젝트 Day 83", "a-sMo46Jv2o": "영어 소리튜닝 프로젝트 Day 84", "ck2HjCRP5tQ": "영어 소리튜닝 프로젝트 Day 85", "3qx8DYlqVIg": "영어 소리튜닝 프로젝트 Day 86", "yzLM9yV0S2U": "영어 소리튜닝 프로젝트 Day 87", "r0bup33KomE": "영어 소리튜닝 프로젝트 Day 88", "xH7QBnlyrj0": "영어 소리튜닝 프로젝트 Day 89", "Prs2JwBSEiI": "영어 소리튜닝 프로젝트 Day 90", "5tMbUePRI8k": "영어 소리튜닝 프로젝트 Day 91", "K01oeevdkz4": "영어 소리튜닝 프로젝트 Day 92", "SU2IM29oowY": "영어 소리튜닝 프로젝트 Day 93", "lgo6uuj4GYU": "영어 소리튜닝 프로젝트 Day 94", "Xx8t8q6GUA4": "영어 소리튜닝 프로젝트 Day 95", "l-EOgoW_dnk": "영어 소리튜닝 프로젝트 Day 96", "HQHKTKGEgqo": "영어 소리튜닝 프로젝트 Day 97", "wnjsSKZdvEI": "영어 소리튜닝 프로젝트 Day 98", "MX6McgQg8fk": "영어 소리튜닝 프로젝트 Day 99", "7pXjwTU0ShY": "영어 소리튜닝 프로젝트 Day 100", "r_EEq7mfpww": "[3시간 몰아보기] 영어 귀가 뻥! 뚫리는 실전 영어 회화 완전 정복하기 1탄", "QXf6tFSof_k": "[3시간 몰아보기] 영어 귀가 뻥! 뚫리는 실전 영어 회화 완전 정복하기 2탄", "sb3e1C8hO58": "[3시간 몰아보기] 영어 귀가 뻥! 뚫리는 실전 영어 회화 완전 정복하기 3탄"};
+const $ = id => document.getElementById(id);
+const esc = t => String(t).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ids = Object.keys(T), player = null, curId = null;
+let cont = (() => { try { return localStorage.getItem("soritune.cont") !== "0"; } catch(e) { return true; } })();
+function drawCont(){ $("contBtn").textContent = cont ? "🔁 연속 재생 켜짐" : "🔁 연속 재생 꺼짐"; $("contBtn").classList.toggle("on", cont); }
+$("contBtn").onclick = () => { cont = !cont; try { localStorage.setItem("soritune.cont", cont ? "1" : "0"); } catch(e) {} drawCont(); };
+drawCont();
+const title = (id, i) => T[id] || ("영상 " + (i + 1));
+function drawList(){
+  const q = $("q").value.trim().toLowerCase();
+  $("list").innerHTML = ids.map((id, i) => [id, i]).filter(([id, i]) => !q || title(id, i).toLowerCase().includes(q))
+    .map(([id, i]) => `<li><a data-i="${i}" class="${id === curId ? "on" : ""}"><span class="no">${i + 1}</span><span>${esc(title(id, i))}</span></a></li>`).join("")
+    || `<li style="padding:8px;color:#8C96A4">찾는 영상이 없어요.</li>`;
+}
+function setNow(){
+  if (!player || !player.getVideoData) return;
+  const id = player.getVideoData().video_id; if (!id || id === curId) return;
+  curId = id; const i = ids.indexOf(id);
+  $("now").textContent = (i >= 0 ? (i + 1) + ". " : "") + title(id, i);
+  drawList(); const on = document.querySelector(".side a.on"); if (on) on.scrollIntoView({block:"nearest"});
+  try { localStorage.setItem("soritune.last", String(i)); } catch(e) {}
+}
+$("q").addEventListener("input", drawList);
+$("list").addEventListener("click", e => {
+  const a = e.target.closest("a[data-i]"); if (!a || !player) return;
+  player.playVideoAt(+a.dataset.i); window.scrollTo({top:0, behavior:"smooth"});
+});
+drawList();
+const start = (() => { try { return +(localStorage.getItem("soritune.last") || 0); } catch(e) { return 0; } })();
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player("yt", {
+    host: "https://www.youtube-nocookie.com",
+    playerVars: { listType: "playlist", list: LIST, index: start, rel: 0, playsinline: 1 },
+    events: {
+      onReady: () => { const pl = player.getPlaylist(); if (pl && pl.length) { ids = pl; drawList(); } setNow(); },
+      onError: () => { if (cont) setTimeout(() => player.nextVideo(), 1500); },
+      onStateChange: e => {
+        const pl = player.getPlaylist(); if (pl && pl.length && pl.length !== ids.length) { ids = pl; drawList(); }
+        setNow();
+        if (e.data === YT.PlayerState.ENDED) {
+          if (cont) { const i = player.getPlaylistIndex(); if (i >= ids.length - 1) player.playVideoAt(0); }
+        }
+      }
+    }
+  });
+};
+// 연속 재생을 끄면 한 편이 끝날 때 다음으로 넘어가지 않게 멈춤
+setInterval(() => {
+  if (cont || !player || !player.getCurrentTime) return;
+  const d = player.getDuration(), t = player.getCurrentTime();
+  if (d && t && d - t < 0.6 && player.getPlayerState() === 1) player.pauseVideo();
+}, 300);
+const s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api"; document.head.appendChild(s);
+</script>
+</body>
+</html>
