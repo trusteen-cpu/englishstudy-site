@@ -120,10 +120,14 @@ async function ytPlaylist(id) {
   const items = [], seen = new Set(); let tok = [];
   ytWalk(data, items, tok);
   for (let page = 0; tok.length && page < 6; page++) {
-    const r = await fetch("https://www.youtube.com/youtubei/v1/browse?prettyPrint=false", { method: "POST", headers: { ...H, "content-type": "application/json" },
-      body: JSON.stringify({ context: { client: { clientName: "WEB", clientVersion: ver, hl: "en" } }, continuation: tok[tok.length - 1] }) });
-    if (!r.ok) break;
-    tok = []; ytWalk(await r.json(), items, tok);
+    const cand = tok.reverse(), n0 = items.length; tok = [];
+    for (const c of cand) {            // 이어 읽기 표가 여럿이면(팟캐스트 재생목록) 영상이 나오는 것을 찾는다
+      const r = await fetch("https://www.youtube.com/youtubei/v1/browse?prettyPrint=false", { method: "POST", headers: { ...H, "content-type": "application/json" },
+        body: JSON.stringify({ context: { client: { clientName: "WEB", clientVersion: ver, hl: "en" } }, continuation: c }) });
+      if (!r.ok) continue;
+      const t = []; ytWalk(await r.json(), items, t);
+      if (items.length > n0) { tok = t; break; }
+    }
   }
   const list = items.filter(x => !seen.has(x.id) && seen.add(x.id));
   let latest = 0; list.forEach((x, i) => { if (x.sec != null && (list[latest].sec == null || x.sec < list[latest].sec)) latest = i; });
