@@ -144,7 +144,7 @@ async function myPage(req, env, url, p) {
   if (!(await myAuthed(env, req))) return p === "/my/" || p.endsWith(".html") ? myLogin("나만 쓰는 화면입니다. 열쇠를 넣어 주세요.") : json({ error: "locked" }, 401);
   if (p === "/my/api/pl") {
     const id = url.searchParams.get("id") || "";
-    if (!/^PL[\w-]{8,40}$/.test(id)) return json({ error: "bad id" }, 400);
+    if (!/^(PL|UU)[\w-]{8,40}$/.test(id)) return json({ error: "bad id" }, 400);
     const ck = new Request("https://cache.englishstudy.kr/my-pl/" + id), cache = caches.default;
     if (!url.searchParams.has("fresh")) { const hit = await cache.match(ck); if (hit) return hit; }
     try {
